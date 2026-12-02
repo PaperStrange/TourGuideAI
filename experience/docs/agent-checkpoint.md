@@ -1,5 +1,21 @@
 # Agent checkpoint · Explore and Together homepage
 
+2 December 2026 · Ground observations and eastward source coverage active.
+
+Continue at [the owned coverage increment](../sprints/realism-01/ground-coverage-increment.md).
+Audit the five broad contributor albums excluded from the prior whole-collection
+inspection and test source filtering against actual returned positions. Evaluate
+ground observations with the original camera and source identities; the existing
+upper-hemisphere surface remains the preserved baseline. Ranks 67/72 are now
+regression queries. Source proximity, terrain coverage and GPS metadata do not
+qualify continuous surfaces or a measured pedestrian floor.
+
+The user requires a standalone handover prompt after every milestone, stored at
+`docs/handOff/agent-handover.md` on the repository's default branch (`master`,
+verified 2 December). Publish tested revisions, evidence, preview controls,
+remaining acceptance gaps and exact resume instructions there. Continue committing
+and pushing validated work on `chore-sow-delivery-plan` during development.
+
 25 November 2026 · Captured Kyoto surface comparison published and verified.
 
 The [surface increment](../sprints/realism-01/surface-increment.md) is delivered.

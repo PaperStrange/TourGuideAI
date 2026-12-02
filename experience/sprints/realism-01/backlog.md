@@ -1,6 +1,6 @@
 # Realism 01 backlog
 
-25 November 2026. Each owner is the accountable discipline. The delivery lead owns
+2 December 2026. Each owner is the accountable discipline. The delivery lead owns
 integration, checkpoint and remote synchronization. `Documented` describes a
 prepared protocol; `implemented` requires code and validation evidence. Neither
 status establishes the route's production acceptance.
@@ -30,6 +30,7 @@ status establishes the route's production acceptance.
 | R21 | Measured · QA / rendering | Native input timestamps and matched inspection views | R20; R17 candidate evaluation | [Four-view profile](../../evidence/realism-01/review-chunks-profiling/README.md): 17 checks, 15 pass, two exact-repeatability failures; independent Pillow comparison confirms 15 RGB channels differ by 1/255. Seven trusted inputs retain event, submission and later observation clocks; actual stalls remain. Integrity verifies 29 files and all three attempts. Physical fluency remains unverified |
 | R22 | Measured · Reconstruction / independent QA | Official shared-camera panorama recovery | R19 acquired images | [Independent model audit](../../evidence/realism-01/connector-rig-geometry/README.md): denser sequence recovers all four physical positions and 1,377 points, with 4,386 positive-depth observations. Relative geometry passes; physical scale and captured surface quality remain open. Original three-source rig retains its zero-model result |
 | R23 | Delivered research · Scene / evaluation / QA / delivery | Source-derived surfaces and reserved-view evaluation | R22 recovered cameras | [Surface reconstruction](../../evidence/realism-01/connector-surface/README.md) produces 39,651 dense points and 66,755 textured triangles; separate 4096 atlas preserves geometry. [Reserved-view evaluation](../../evidence/realism-01/connector-surface-evaluation/README.md) and independent QA complete: 30.24% / 13.03% eligible-pixel coverage. [Published comparison](../../evidence/realism-01/connector-surface-review/README.md): 57 local and 57 hosted checks; all 198 HTTPS files match. Ground, metric scale, delivery budgets and complete-route quality remain open |
+| R24 | Active · Source / geometry / QA / delivery | Ground observations and eastward source coverage | R19 coverage gaps; R23 baseline | [Owned increment](ground-coverage-increment.md): inspect five broad source albums with verified route filters; assess separate ground observations; retain exact evidence and publish a standalone default-branch handover after the milestone |
 
 The user's 14 November approval of the texture and lighting remains the visual
 reference. R17 is measured, and R18 is published with actual public-file and
