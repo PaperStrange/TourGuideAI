@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "declaredDate": "2026-12-02",
+  "sourceRanks": [68, 69, 70, 71],
+  "virtualCameraIndices": [0, 1, 2, 3],
+  "sourceRoles": "Original fitting sources only; ranks 67/72 are previously evaluated regression sources and are excluded.",
+  "modelRevision": "d3e5499fa8701ff0453ca940a8dfeae39b2f1504",
+  "modelUse": "Research/evaluation only under NVIDIA SegFormer license; no production use.",
+  "candidateLabels": ["road", "sidewalk"],
+  "minimumPredictedProbability": 0.9,
+  "minimumDownwardDegrees": 0,
+  "maximumDownwardDegrees": 60,
+  "maskRule": "Native nearest-camera partition, original-panorama lower rays, fixed nadir cutoff, predicted road/sidewalk with score >=0.90. Predicted masks are unreviewed; probability is not validated accuracy.",
+  "predictionSampling": "512-square input; native logits grid softmax/argmax; labels and maximum probabilities mapped by nearest-neighbor sampling to original virtual view.",
+  "feature": {"maximumFeatures": 2500, "contrastThreshold": 0.02, "ratioThreshold": 0.75},
+  "geometry": {"minimumPhysicalSources": 3, "maximumReprojectionPixels": 4, "minimumParallaxDegrees": 1.5},
+  "floorAcceptance": false,
+  "limitations": "Panorama upright orientation is unsurveyed. Semantic predictions cannot verify moving-content, capture-device or reflection removal. Fixed-pose triangulation establishes model-relative observations only, without physical floor, scale, surface continuity or appearance acceptance."
+}

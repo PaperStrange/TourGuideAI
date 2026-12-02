@@ -1,6 +1,6 @@
 # Agent checkpoint · Explore and Together homepage
 
-2 December 2026 · Ground observations and eastward source coverage active.
+2 December 2026 · Ground diagnostic measured; eastward photo trial active.
 
 Continue at [the owned coverage increment](../sprints/realism-01/ground-coverage-increment.md).
 Audit the five broad contributor albums excluded from the prior whole-collection
@@ -16,8 +16,24 @@ complete: all 18 bounded queries agree on 167 image IDs at 156 declared position
 with zero new IDs. All 9,018 point-to-edge distances reproduce. Within 50 metres
 of the route, 59 images occupy 48 declared positions; the 11 nearby panoramas
 project to chainage zero. The visual coverage board covers all 54 edges. Ground
-observations remain under evaluation; source metadata supplies no new surface
-qualification.
+observations are measured in the [lower-view trial](../evidence/realism-01/connector-ground/README.md):
+16 actual projected views, 449 SIFT keypoints, two mutual-ratio matches, one valid
+two-position pair and zero tracks meeting the declared three-position criterion.
+No ground surface is admitted. Predicted masks remain unreviewed; the model is
+licensed for research/evaluation only. This outcome is specific to the frozen
+source, prediction and matching policy. The
+[independent ground replay](../evidence/realism-01/connector-ground-qa/README.md)
+reproduces all 16 model inferences exactly and all 96 fixed-pose pair outcomes.
+Portable verification needs retained predictions and original inputs; repeating
+neural inference additionally requires the pinned ignored model weights.
+
+Continue at [the eastward perspective-photo increment](../sprints/realism-01/east-photo-increment.md).
+Fourteen existing records near route chainage 863–869 m have not supplied a native
+geometry trial. Freeze Nikon fitting ranks 888/889/890/891/892/894, reserve 885/893,
+and keep six phone photos evaluation-only. Source dates conflict for two phone
+records; independent capture families remain unverified. Actual image acquisition
+and one bounded native CPU COLMAP run are authorized. Repeated GPS coordinates
+and generated descriptions supply no optical-center or street-subject acceptance.
 
 The user requires a standalone handover prompt after every milestone, stored at
 `docs/handOff/agent-handover.md` on the repository's default branch (`master`,

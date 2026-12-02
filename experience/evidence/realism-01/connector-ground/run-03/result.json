@@ -1,0 +1,1106 @@
+{
+  "schemaVersion": 1,
+  "completed": true,
+  "startedAt": "2026-12-02T05:01:46.116594+00:00",
+  "protocol": {
+    "path": "experience/tools/connector-ground/protocol.json",
+    "bytes": 1473,
+    "sha256": "d3a2e11722d79245f2c75275ec183552f035b4ca3ca211ed83d57a19c5933ec9"
+  },
+  "producer": {
+    "path": "experience/tools/connector-ground/run.py",
+    "bytes": 16514,
+    "sha256": "9af1a37878f5ea1ef2a22b19f683bc5fcf3217f224803b496856eeb7bb5a65a1"
+  },
+  "views": [
+    {
+      "rank": 68,
+      "sourceId": "4c9a43fe-f3a7-4ee6-8d2e-eb3c330e2444",
+      "cameraIndex": 0,
+      "imageId": 1,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-0/reference.jpg",
+        "bytes": 245549,
+        "sha256": "31b1d5fa1e81072c892820cfb61c282ff8ad5b51df77a517f31f7bf50130a929"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-0/prediction.npz",
+        "bytes": 8402680,
+        "sha256": "4445b6c646819383bba8db89f48a1699dd8ae3e7ea655ec00251143bf32f91e8"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-0/predicted-mask.png",
+        "bytes": 2319,
+        "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-0/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 56767,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -0.9999995628927882,
+          -0.000933257859857678,
+          5.695611466167126e-05,
+          0.5557362747746999
+        ],
+        [
+          -0.0007317179593913314,
+          0.8190596070484283,
+          0.5737079611531481,
+          2.1911458331627074
+        ],
+        [
+          -0.0005820679169028925,
+          0.573707668705449,
+          -0.819059931913104,
+          -3.0780303659958967
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 56767,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 0,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 68,
+      "sourceId": "4c9a43fe-f3a7-4ee6-8d2e-eb3c330e2444",
+      "cameraIndex": 1,
+      "imageId": 5,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-1/reference.jpg",
+        "bytes": 234469,
+        "sha256": "1d059ce42be2c21df4e6a410c2c7f9700d25a52ddf7710432b5cd4c17291b49c"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-1/prediction.npz",
+        "bytes": 8375449,
+        "sha256": "f1e2c48a0d49eb1b37162580cd6baf04d06245e734ddda650490149e68426ded"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-1/predicted-mask.png",
+        "bytes": 3095,
+        "sha256": "1ccaabde90475d9ee7da0e693eafa48513c1221e282f1b8a29353cf87c16d9f6"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-1/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 101083,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 65438,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          5.7105944484048266e-05,
+          -0.0001605190744145557,
+          0.999999985486269,
+          3.7781644852000413
+        ],
+        [
+          0.5728117130531265,
+          0.8196869717245511,
+          9.886444156026464e-05,
+          -0.29467752024269456
+        ],
+        [
+          -0.8196869756974635,
+          0.5728116990937439,
+          0.00013875620469472327,
+          0.4720933012830266
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 101083,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 83922,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 68,
+      "sourceId": "4c9a43fe-f3a7-4ee6-8d2e-eb3c330e2444",
+      "cameraIndex": 2,
+      "imageId": 17,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-2/reference.jpg",
+        "bytes": 262493,
+        "sha256": "7b18ff6d2d6d74cedb8c7310b4454bd8454c04b050ed5bb9af66078e5102ff24"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-2/prediction.npz",
+        "bytes": 8396299,
+        "sha256": "de086198aa464440d6d90ddca12ec31ace612b3c8256d76aa17c4ea6507d1243"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-2/predicted-mask.png",
+        "bytes": 4514,
+        "sha256": "f0c85b4e027a9028fecafe72ddbbd60335a2621812a92769bc10832ed846478b"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-2/features.npz",
+        "bytes": 8072,
+        "sha256": "4d3d100e34b631c1760d7e19a85e46c639f476cdfa8704eca26da730093fb90d"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 266887,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 220533,
+      "selectedFeatures": 46,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          0.9999995628927885,
+          0.0009332578598576781,
+          -5.69561146615488e-05,
+          -0.5557362747746994
+        ],
+        [
+          -0.0007972272076547923,
+          0.8192437469657665,
+          -0.5734448948994756,
+          -2.142986409575541
+        ],
+        [
+          -0.0004885110145722567,
+          0.5734446896495408,
+          0.8192441328869744,
+          3.1117519574274635
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 266887,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 475295,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 68,
+      "sourceId": "4c9a43fe-f3a7-4ee6-8d2e-eb3c330e2444",
+      "cameraIndex": 3,
+      "imageId": 21,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-3/reference.jpg",
+        "bytes": 269629,
+        "sha256": "900f2855141cbd0378bf9766e55de40d2756e77d97d66436ca34148e1391ae87"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-3/prediction.npz",
+        "bytes": 8376735,
+        "sha256": "6048d49f2f8446f1bab61144f03953bd5b26dad17599c549a711cd2a7f2f158c"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-3/predicted-mask.png",
+        "bytes": 2745,
+        "sha256": "2871bab2c1b8a02824df6490af10a474d5d92805a7df8f41f6a53c7be0efa868"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-68-view-3/features.npz",
+        "bytes": 857,
+        "sha256": "9eb9e2e0f5115bc975d7aebe5deee714fed6e49252c8da65bae1112ceacead68"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 197840,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 3176,
+      "selectedFeatures": 2,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -5.710594448427031e-05,
+          0.00016051907441438917,
+          -0.9999999854862687,
+          -3.7781644852000413
+        ],
+        [
+          -0.5743406582201724,
+          0.8186163822896436,
+          0.00016420181211224127,
+          0.34283694382986063
+        ],
+        [
+          0.8186163967659883,
+          0.5743406592612461,
+          4.544476917511808e-05,
+          -0.43837170985146034
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 447274,
+        "road": 197840,
+        "sidewalk": 0,
+        "person": 2376,
+        "earth": 0,
+        "car": 87690,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 69,
+      "sourceId": "d8bcfff6-7942-4cf8-8610-8a777e3ad150",
+      "cameraIndex": 0,
+      "imageId": 4,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-0/reference.jpg",
+        "bytes": 245680,
+        "sha256": "a4741273bf37d4950646fe08d34585cf1d3fab648cb65cb245ba616752b0b37a"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-0/prediction.npz",
+        "bytes": 8403180,
+        "sha256": "e8d6bd79d45e7981d32ca1ffd1c4f00e9b9378d199f1f88aea92cbb80cfc405e"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-0/predicted-mask.png",
+        "bytes": 2319,
+        "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-0/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 65607,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -0.9999988112061804,
+          -0.0015403910600803466,
+          6.914917874138846e-05,
+          0.47688489132667217
+        ],
+        [
+          -0.0012164744642751966,
+          0.8156859723472794,
+          0.5784936600393745,
+          1.8969389587382774
+        ],
+        [
+          -0.0009475104773364968,
+          0.5784928882114763,
+          -0.8156868765112264,
+          -2.637840452779266
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 65607,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 0,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 69,
+      "sourceId": "d8bcfff6-7942-4cf8-8610-8a777e3ad150",
+      "cameraIndex": 1,
+      "imageId": 8,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-1/reference.jpg",
+        "bytes": 262121,
+        "sha256": "f62a07005cd63771f8f9ca38cf5ca84a509f599e40478ae33c2061d3977f9632"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-1/prediction.npz",
+        "bytes": 8357354,
+        "sha256": "d42b67b7dda7653c5a87d480d0ca0129a618557cadc02f0de4a6439b800875e3"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-1/predicted-mask.png",
+        "bytes": 3151,
+        "sha256": "a8102a3b6e0923318235558f7f5e6c0ca452e374edef1c4badaf9907bab6875e"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-1/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 96317,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 66083,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          7.841405636421772e-05,
+          -0.006015378784583525,
+          0.9999819043709309,
+          3.2488318873309003
+        ],
+        [
+          0.5723143035676388,
+          0.8200197838886703,
+          0.004887940575244221,
+          -0.24004439401743172
+        ],
+        [
+          -0.8200343479288684,
+          0.5723035638970427,
+          0.0035069883973480875,
+          0.41408806289988087
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 96317,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 113814,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 69,
+      "sourceId": "d8bcfff6-7942-4cf8-8610-8a777e3ad150",
+      "cameraIndex": 2,
+      "imageId": 20,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-2/reference.jpg",
+        "bytes": 264734,
+        "sha256": "c581e3eacee925b22f49f948f861b74c5a6c61d23a1e26a457ccd880b6d081ca"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-2/prediction.npz",
+        "bytes": 8408294,
+        "sha256": "1bcb358ad497d9793eec8f3156a53217612664361581d8a8b1c1ec25d78acca7"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-2/predicted-mask.png",
+        "bytes": 4529,
+        "sha256": "47e9acd175c2167f5468f402a45fe36a012f314d54285d2c767a518d5ecf126e"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-2/features.npz",
+        "bytes": 8221,
+        "sha256": "77445f59f9c58e4f1861450380c7dd3d28f3312e442e32580f1a4a7245ed64aa"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 312880,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 259958,
+      "selectedFeatures": 48,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          0.99999881120618,
+          0.001540391060080346,
+          -6.914917874126605e-05,
+          -0.4768848913266718
+        ],
+        [
+          -0.0013064273742937884,
+          0.8225865314004055,
+          -0.568638454209848,
+          -1.8299678737395244
+        ],
+        [
+          -0.0008190444081927922,
+          0.568637868554348,
+          0.8225875659236686,
+          2.6847341113374754
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 312880,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 288,
+        "car": 429014,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 69,
+      "sourceId": "d8bcfff6-7942-4cf8-8610-8a777e3ad150",
+      "cameraIndex": 3,
+      "imageId": 24,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-3/reference.jpg",
+        "bytes": 264706,
+        "sha256": "59ebf44cc8354804ff2d2b036cee7f1f9cb02eb92156182894f037d0db54d0dc"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-3/prediction.npz",
+        "bytes": 8367596,
+        "sha256": "40bcb5cbbf17e4d48b45136eff3c66af4d6def004ec573dc2437b0421f9f16d1"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-3/predicted-mask.png",
+        "bytes": 2319,
+        "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-69-view-3/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 80982,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -7.841405636432874e-05,
+          0.006015378784583469,
+          -0.9999819043709308,
+          -3.2488318873309003
+        ],
+        [
+          -0.5748372054062076,
+          0.8182527198590146,
+          0.00496726525428226,
+          0.30701547901618476
+        ],
+        [
+          0.8182677930433393,
+          0.5748271928687811,
+          0.003393701015094397,
+          -0.3671944043416717
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 520037,
+        "road": 80982,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 141163,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 70,
+      "sourceId": "8fa8dca2-39b0-4a49-9a2f-f61fe86354e7",
+      "cameraIndex": 0,
+      "imageId": 3,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-0/reference.jpg",
+        "bytes": 234217,
+        "sha256": "d7fed6f9941839214221ab480fa3c386eed9a935d594877491366478f6d43ffd"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-0/prediction.npz",
+        "bytes": 8405624,
+        "sha256": "d5270773b0453499571ba0437445d229be3be61a20ce55a05ed9f849572f9074"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-0/predicted-mask.png",
+        "bytes": 2319,
+        "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-0/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 15577,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -0.999988663671348,
+          -0.0043269059388406465,
+          0.0019875647885062367,
+          -0.24498749913415876
+        ],
+        [
+          -0.002391879430758804,
+          0.8174009802558109,
+          0.5760641599593124,
+          -0.983203731774711
+        ],
+        [
+          -0.004117212841328127,
+          0.5760528754913354,
+          -0.8174020633669723,
+          1.3764138833691
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 20696,
+        "road": 15577,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 0,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 70,
+      "sourceId": "8fa8dca2-39b0-4a49-9a2f-f61fe86354e7",
+      "cameraIndex": 1,
+      "imageId": 7,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-1/reference.jpg",
+        "bytes": 281175,
+        "sha256": "ab2c0367c67f4ba76bc70a7d70e8dc18638e7be2bdd0593d30dfc139d37c81ba"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-1/prediction.npz",
+        "bytes": 8380437,
+        "sha256": "f4ccb72ac3bacd3c6ac0fd01b89032c592b7e04141610d9f29bbef6bf96179d1"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-1/predicted-mask.png",
+        "bytes": 2467,
+        "sha256": "3e86018991b7dafccf4ff97fa25841cc470467838cad1f5ac0b89e75d6d4a571"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-1/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 120259,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 4033,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          0.0020006976356706785,
+          -0.0030329492522995216,
+          0.9999933991921164,
+          -1.6914347390279365
+        ],
+        [
+          0.5700305016492135,
+          0.8216224197684048,
+          0.0013514893477210022,
+          0.12748243486122002
+        ],
+        [
+          -0.8216210953952658,
+          0.5700240350658419,
+          0.0033726916164096288,
+          -0.20981035162804496
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 120259,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 255076,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 70,
+      "sourceId": "8fa8dca2-39b0-4a49-9a2f-f61fe86354e7",
+      "cameraIndex": 2,
+      "imageId": 19,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-2/reference.jpg",
+        "bytes": 277793,
+        "sha256": "3d578691d7cfd888f842e7f094c8d67a3b4ccda56b6d906b7482f177970e527a"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-2/prediction.npz",
+        "bytes": 8396540,
+        "sha256": "4fb8136b7d7b53b8f9a5794043857069aaac00daf3c72a5e51e278078e48631d"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-2/predicted-mask.png",
+        "bytes": 3978,
+        "sha256": "7d94a9e49eaedf3267938f7ea46d9ae28635e14bab186f9dc5b99fe259be28d7"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-2/features.npz",
+        "bytes": 28582,
+        "sha256": "a6005d8587a1c7620172ce34cf76e89c3ce958b2733d846855ad6174a4aabf2a"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 291801,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 158893,
+      "selectedFeatures": 168,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          0.9999886636713478,
+          0.004326905938840646,
+          -0.0019875647885061144,
+          0.24498749913415852
+        ],
+        [
+          -0.0046869854709268,
+          0.8208802367033461,
+          -0.5710811406070542,
+          0.9571304880893
+        ],
+        [
+          -0.000839461724800417,
+          0.5710839823308433,
+          0.820891211080468,
+          -1.3946705651432034
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 291801,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 446241,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 70,
+      "sourceId": "8fa8dca2-39b0-4a49-9a2f-f61fe86354e7",
+      "cameraIndex": 3,
+      "imageId": 23,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-3/reference.jpg",
+        "bytes": 265681,
+        "sha256": "8bcc4b55e41c0a495ea7b5406203fcd4584133626c382cbe57dfccb61e92831b"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-3/prediction.npz",
+        "bytes": 8391102,
+        "sha256": "8dd37b290b436e659b0b3fd0fe89ada689e25cd93b98daff61ea9e29f2c4e4e8"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-3/predicted-mask.png",
+        "bytes": 3855,
+        "sha256": "2196d9e2eb065704dab821f43687a0c9d2086beb89a6bafa4e4a870a0d8c742f"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-70-view-3/features.npz",
+        "bytes": 3231,
+        "sha256": "2d330dc8fce46429573ae3c6ed2d93db22ea71bd9b1e993534217c4b8f2bcaa0"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 434974,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 186865,
+      "selectedFeatures": 17,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -0.0020006976356710116,
+          0.0030329492522995216,
+          -0.9999933991921166,
+          1.6914347390279365
+        ],
+        [
+          -0.5771093665508993,
+          0.8166587971907521,
+          0.0036315300045372534,
+          -0.1535556785466311
+        ],
+        [
+          0.8166644208291376,
+          0.5771128227563369,
+          0.00011645609708610394,
+          0.19155366985394195
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 70067,
+        "road": 434974,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 237141,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 71,
+      "sourceId": "6bcac3e5-738b-4e35-9e46-b00819b4ead1",
+      "cameraIndex": 0,
+      "imageId": 2,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-0/reference.jpg",
+        "bytes": 248553,
+        "sha256": "557557ed76e3e07200b1eff3c3661643c06f927ebc2e9628f611be7aa4155bc9"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-0/prediction.npz",
+        "bytes": 8386983,
+        "sha256": "201b48a539755f2e52e577902ec31f15bf7e069efcace1b4410d4aff601d3d7b"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-0/predicted-mask.png",
+        "bytes": 2603,
+        "sha256": "82c6269d95f9db527e474bdc40ff38d333539099e984a33982a41ea92ed55ca3"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-0/features.npz",
+        "bytes": 639,
+        "sha256": "bb65913eff10e9ec8fdf019a26201815a2c78fca3c511a7d2123b93e5f62583c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 77966,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 13540,
+      "selectedFeatures": 1,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -0.9999798075904933,
+          -0.005928228488520212,
+          0.0022892178289316096,
+          -0.9217956063224013
+        ],
+        [
+          -0.0035327718836628405,
+          0.8180201020177315,
+          0.5751787828299286,
+          -3.55622994254942
+        ],
+        [
+          -0.005282417448328207,
+          0.5751590813000245,
+          -0.818024527299771,
+          4.970831642734533
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 77966,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 0,
+        "car": 0,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 71,
+      "sourceId": "6bcac3e5-738b-4e35-9e46-b00819b4ead1",
+      "cameraIndex": 1,
+      "imageId": 6,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-1/reference.jpg",
+        "bytes": 270351,
+        "sha256": "ff4d2adc6a04ed05ce2b590f68e0306d3bdc329f6ab8b3d91733222bb7cda527"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-1/prediction.npz",
+        "bytes": 8375270,
+        "sha256": "5d9c0e830ba61d29681abc335f674ec18538d9b3e6de64ce4947d7bc4a0219ae"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-1/predicted-mask.png",
+        "bytes": 2473,
+        "sha256": "6c69f92f5a6286e52648107f683eb2bdfe94ed34e725a5b74d05f5cc9f1b3113"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-1/features.npz",
+        "bytes": 406,
+        "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 68952,
+      "predictedSidewalkPixels": 456,
+      "thresholdedCandidatePixels": 13814,
+      "selectedFeatures": 0,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          0.0023007883441129584,
+          -0.0019456822594436929,
+          0.9999954603364664,
+          -6.111636599254782
+        ],
+        [
+          0.5687124045978824,
+          0.8225363916846948,
+          0.00029190891856467616,
+          0.4779810372422175
+        ],
+        [
+          -0.8225332256082366,
+          0.5687091512142807,
+          0.002999015778948455,
+          -0.7906187268320473
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 68952,
+        "sidewalk": 456,
+        "person": 432,
+        "earth": 2178,
+        "car": 147916,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 71,
+      "sourceId": "6bcac3e5-738b-4e35-9e46-b00819b4ead1",
+      "cameraIndex": 2,
+      "imageId": 18,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-2/reference.jpg",
+        "bytes": 294942,
+        "sha256": "8c37d97e6dcc3526b61397c0f8333a662f4aac77508ac7221e52fc84c07066d9"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-2/prediction.npz",
+        "bytes": 8369110,
+        "sha256": "eba80c8d1732f8116cdf8c20ff70833ec26a73ca71868d5eb113819169462e5c"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-2/predicted-mask.png",
+        "bytes": 3990,
+        "sha256": "a641162e4afb6e045eaf9b906e0b1152f363018b8f3c534c9cb580c2f72b1c78"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-2/features.npz",
+        "bytes": 23387,
+        "sha256": "e1a9cf3fa22ec75fffc28d9b48e43e6ff5f623c2f4ab6e2b5b407a4c05a97a72"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 327102,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 214920,
+      "selectedFeatures": 137,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          0.9999798075904931,
+          0.00592822848852021,
+          -0.002289217828931486,
+          0.9217956063224005
+        ],
+        [
+          -0.0061721278420919295,
+          0.820252097011018,
+          -0.5719688821840996,
+          3.4547515391969474
+        ],
+        [
+          -0.001513026497214778,
+          0.5719714620993039,
+          0.8202721239288845,
+          -5.0418875857274195
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 327102,
+        "sidewalk": 0,
+        "person": 0,
+        "earth": 2983,
+        "car": 411809,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    },
+    {
+      "rank": 71,
+      "sourceId": "6bcac3e5-738b-4e35-9e46-b00819b4ead1",
+      "cameraIndex": 3,
+      "imageId": 22,
+      "reference": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-3/reference.jpg",
+        "bytes": 340337,
+        "sha256": "45dcaf3ba6c08fb56342112ef7f2c3a287e342e52a727ac358504fd7beb7bb90"
+      },
+      "prediction": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-3/prediction.npz",
+        "bytes": 8415667,
+        "sha256": "fb7b294af3c34a8f98da2e1447aa309cb0db7abc640713e56abb06bc71b06012"
+      },
+      "mask": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-3/predicted-mask.png",
+        "bytes": 3969,
+        "sha256": "8e7d7fb7230a00456eb05aab7a4500c487ae64fe3d19c7a30bb5096f03f437ac"
+      },
+      "featuresFile": {
+        "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-3/features.npz",
+        "bytes": 5630,
+        "sha256": "7db0897dbb7105ecbb56b3f190805593b498dad41849f86349cb3f307d3810f7"
+      },
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 535275,
+      "predictedSidewalkPixels": 24675,
+      "thresholdedCandidatePixels": 224478,
+      "selectedFeatures": 30,
+      "featureCoordinateConvention": "Native COLMAP pixel-edge coordinates; OpenCV keypoint coordinates plus0.5",
+      "featureMaskScope": "SIFT keypoint centers only; descriptor support can extend outside predicted mask",
+      "camFromWorld": [
+        [
+          -0.0023007883441135135,
+          0.001945682259443804,
+          -0.9999954603364665,
+          6.111636599254781
+        ],
+        [
+          -0.5784173043236374,
+          0.8157358073440545,
+          0.002917991727264202,
+          -0.5794594405946905
+        ],
+        [
+          0.8157377816626938,
+          0.5784213921850478,
+          -0.0007514191498354528,
+          0.7195627838391623
+        ]
+      ],
+      "candidateLabelCounts": {
+        "floor": 0,
+        "road": 535275,
+        "sidewalk": 24675,
+        "person": 0,
+        "earth": 24706,
+        "car": 145444,
+        "bus": 0,
+        "truck": 0,
+        "minibike": 0,
+        "bicycle": 0
+      }
+    }
+  ],
+  "floorQualified": false,
+  "geometryQualified": false,
+  "humanReviewedMasks": false,
+  "productionEligible": false,
+  "finishedAt": "2026-12-02T05:02:16.292206+00:00",
+  "model": {
+    "path": "artifacts/realism-01/connector-ground/model/onnx/model.onnx",
+    "bytes": 15335446,
+    "sha256": "3e5c18a4be395f16646438d54c42377ddc202edfa33d5eced0c9506de75c44c2"
+  },
+  "modelConfiguration": {
+    "path": "artifacts/realism-01/connector-ground/model/config.json",
+    "bytes": 6957,
+    "sha256": "435799652b2b64c3e422dea20fed4c59651dae9f0e291fd885e9e067fee0ce2a"
+  },
+  "preprocessing": {
+    "path": "artifacts/realism-01/connector-ground/model/preprocessor_config.json",
+    "bytes": 373,
+    "sha256": "dbabd93c735c8a5c39ef207c6c4459bf2d261a5dcc55e1ba1c1b982e5947f518"
+  },
+  "geometry": {
+    "path": "artifacts/realism-01/connector-ground/run-03/geometry.json",
+    "bytes": 32297,
+    "sha256": "b182bdeeeb0dae64affa09c3b44c1b5812e4298ca7f72363586e803b4c42bc54"
+  },
+  "physicalSources": 4,
+  "virtualViews": 16,
+  "acceptedModelRelativeTracks": 0,
+  "limits": [
+    "Panorama upright orientation is unsurveyed. Semantic predictions cannot verify moving-content, capture-device or reflection removal. Fixed-pose triangulation establishes model-relative observations only, without physical floor, scale, surface continuity or appearance acceptance.",
+    "Research/evaluation only under NVIDIA SegFormer license; no production use.",
+    "No dense surface, ground plane, collision, gravity or metric transformation was produced."
+  ]
+}

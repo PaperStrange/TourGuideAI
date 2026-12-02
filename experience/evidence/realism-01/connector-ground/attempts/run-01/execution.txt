@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/TourGuideAI/experience/tools/connector-ground/run.py", line 238, in <module>
+    main()
+  File "/workspace/TourGuideAI/experience/tools/connector-ground/run.py", line 156, in main
+    rays = panorama.get_virtual_camera_rays(camera)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/TourGuideAI/artifacts/realism-01/connector-ground/python/pycolmap/panorama.py", line 131, in get_virtual_camera_rays
+    size = (camera.width, camera.height)
+            ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'width'

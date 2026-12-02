@@ -1,0 +1,34 @@
+{
+  "nativePredictionFile": {
+    "path": "artifacts/realism-01/connector-ground/run-03/rank-71-view-3/prediction.npz",
+    "bytes": 8415667,
+    "sha256": "fb7b294af3c34a8f98da2e1447aa309cb0db7abc640713e56abb06bc71b06012"
+  },
+  "logits": {
+    "shape": [
+      150,
+      128,
+      128
+    ],
+    "dtype": "float32",
+    "sha256": "54bb522730513f3cfa684c7fa17dd5fcdbfebff3f4afbf42754997a4608ee40d"
+  },
+  "labels": {
+    "shape": [
+      128,
+      128
+    ],
+    "dtype": "uint8",
+    "sha256": "dd16da9414a66e25d25cdec93ec0eb5e8ebc1465b3aa90ea9b02808b56213eaa"
+  },
+  "confidence": {
+    "shape": [
+      128,
+      128
+    ],
+    "dtype": "float32",
+    "sha256": "acd4f2c88b1f1be218bb391076b773be36f02d813da274a32b68b94b177e7102"
+  },
+  "method": "Exact native labels and maximum softmax probabilities extracted from the original full128-square logits output.",
+  "limitations": "Original logits remain ignored. Offline masks/counts can be recomputed; complete inference replay needs the pinned external model."
+}

@@ -49,3 +49,17 @@ That standalone prompt must include the objective, tested source and Pages
 revisions, working branch, preview controls, completed evidence, remaining gates,
 user constraints and exact next actions. Publish the handover document without
 merging application changes into the default branch. Verify its remote bytes.
+
+## Measured outcome
+
+| Work | Retained result |
+| --- | --- |
+| Source discovery gap | [18 actual bounded queries](../../evidence/realism-01/connector-route-sources/README.md), including the five broad albums' spatial slices and both observed origins; 167 existing IDs, no new IDs |
+| Independent spatial checks | [All 9,018 point-edge distances](../../evidence/realism-01/connector-route-qa/README.md) and all 54 edge counts reproduce |
+| Lower-image observations | [16 real projected views](../../evidence/realism-01/connector-ground/README.md); 449 keypoints, two mutual descriptor matches, one valid two-position pair, zero three-position tracks |
+| Independent ground checks | [16 exact model-inference replays](../../evidence/realism-01/connector-ground-qa/README.md), source/mask/SIFT checks and all 96 distinct-physical pairs reproduce |
+
+This diagnostic supplies no admitted ground surface. The original public surface
+study remains unchanged. [The next photo increment](east-photo-increment.md)
+tests existing eastward perspective records that remain metadata-only in this
+audit. It preserves all source, subject and full-route qualification boundaries.

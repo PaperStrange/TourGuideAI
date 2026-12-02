@@ -1,0 +1,1716 @@
+{
+  "schemaVersion": 1,
+  "completed": true,
+  "date": "2026-12-02T05:07:23.282680+00:00",
+  "producer": {
+    "path": "experience/tools/connector-ground-qa/check.py",
+    "sha256": "62d4d62ff916bab98b3e97d9797cbc7e8c75da329ea6c3dd9e18affcfc42aef6"
+  },
+  "source": "experience/evidence/realism-01/connector-ground/run-03",
+  "inputMode": "retained-evidence",
+  "modelInferenceReexecuted": true,
+  "modelSha256": "3e5c18a4be395f16646438d54c42377ddc202edfa33d5eced0c9506de75c44c2",
+  "bindings": [
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/result.json",
+      "bytes": 37674,
+      "sha256": "ef6de37d69b0298d25b8612be90b39b13909ca25600abce5ed4fee3b0d920b89"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/protocol.json",
+      "bytes": 1473,
+      "sha256": "d3a2e11722d79245f2c75275ec183552f035b4ca3ca211ed83d57a19c5933ec9"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/geometry.json",
+      "bytes": 32297,
+      "sha256": "b182bdeeeb0dae64affa09c3b44c1b5812e4298ca7f72363586e803b4c42bc54"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/model/config.json",
+      "bytes": 6957,
+      "sha256": "435799652b2b64c3e422dea20fed4c59651dae9f0e291fd885e9e067fee0ce2a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/model/preprocessor_config.json",
+      "bytes": 373,
+      "sha256": "dbabd93c735c8a5c39ef207c6c4459bf2d261a5dcc55e1ba1c1b982e5947f518"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/result.json",
+      "bytes": 3104099,
+      "sha256": "ede3af285dd9d6461ee6c726c8587a61edc3f6d6338d13f5c93b54fab7768559"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/selected.json",
+      "bytes": 8482,
+      "sha256": "0dd736eb34ab3ec15accc090dc8924da506a7da041ca4f2f2c3e1f9df28de947"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/sparse/0/cameras.bin",
+      "bytes": 584,
+      "sha256": "1c641de92e6c934108223bc2457af784e0099ca23af02f179f5f91c35a2a9b89"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/sparse/0/frames.bin",
+      "bytes": 1048,
+      "sha256": "85216089a62cf6c351cf36fe243aa000b7bdc882b79298a83471f6e3022d83d6"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/sparse/0/images.bin",
+      "bytes": 2379448,
+      "sha256": "d769da3b6831a13fd77a1443fc565f857c4c52370656982ec6e32fd53cb570c7"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/sparse/0/points3D.bin",
+      "bytes": 105323,
+      "sha256": "48f55f6d9c5179ec97cd952311ab01a8ea8e85ca866af23672f84f7d6344910b"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/sparse/0/rigs.bin",
+      "bytes": 739,
+      "sha256": "3526e3c77264a3196620a60b12a0465c6b7b4cd9e154c51942402fbef908c306"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/executed-run.py",
+      "bytes": 16514,
+      "sha256": "9af1a37878f5ea1ef2a22b19f683bc5fcf3217f224803b496856eeb7bb5a65a1"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-rig/run-02/producers/upstream-panorama.py",
+      "bytes": 29292,
+      "sha256": "3536dc027f805e99223ee1098437768f705adb50a733e3fc8146f34a20c82fdf"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-0/reference.jpg",
+      "bytes": 245549,
+      "sha256": "31b1d5fa1e81072c892820cfb61c282ff8ad5b51df77a517f31f7bf50130a929"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-0/prediction-summary.npz",
+      "bytes": 59560,
+      "sha256": "2e950c22e10b286cd8d7a00ba52430c66e87e8dce5a04883f101f8bbf13ae13e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-0/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "7b4fe372fa2086aab44b34f47776d9dc6e78f71b322fb79eab6240fc23562f60"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-0/predicted-mask.png",
+      "bytes": 2319,
+      "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-0/labels.png",
+      "bytes": 1935,
+      "sha256": "d6a19721a3381f12b476db6a65957edd460674b3d67d90496dfb43737c4cc006"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-0/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-1/reference.jpg",
+      "bytes": 234469,
+      "sha256": "1d059ce42be2c21df4e6a410c2c7f9700d25a52ddf7710432b5cd4c17291b49c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-1/prediction-summary.npz",
+      "bytes": 58415,
+      "sha256": "e1d4a4f235e83ae27391c4d827757d5b10b7e3e6e50a96122926ac5c0f0e76b1"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-1/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "08aa8692904996a44da1123f206b62c417ba46022134600c849719402af3e424"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-1/predicted-mask.png",
+      "bytes": 3095,
+      "sha256": "1ccaabde90475d9ee7da0e693eafa48513c1221e282f1b8a29353cf87c16d9f6"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-1/labels.png",
+      "bytes": 1486,
+      "sha256": "302ca6f6248c1562339c0d82056569308b49c9d990938bdc658a359bceec50dd"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-1/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-2/reference.jpg",
+      "bytes": 262493,
+      "sha256": "7b18ff6d2d6d74cedb8c7310b4454bd8454c04b050ed5bb9af66078e5102ff24"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-2/prediction-summary.npz",
+      "bytes": 55200,
+      "sha256": "521fc7f2836db616dbd6b33ac45f32e182a12506b710c1652b44d71544182976"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-2/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "3ef67d0bd10f991bdd25d512e8138e9259fa579c7b55cc58496f2fc37fe6fd85"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-2/predicted-mask.png",
+      "bytes": 4514,
+      "sha256": "f0c85b4e027a9028fecafe72ddbbd60335a2621812a92769bc10832ed846478b"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-2/labels.png",
+      "bytes": 845,
+      "sha256": "cec9dc3ebbcdc4036ecaa7772964eba672d46c295135f248a0c6ff39377217cf"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-2/features.npz",
+      "bytes": 8072,
+      "sha256": "4d3d100e34b631c1760d7e19a85e46c639f476cdfa8704eca26da730093fb90d"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-3/reference.jpg",
+      "bytes": 269629,
+      "sha256": "900f2855141cbd0378bf9766e55de40d2756e77d97d66436ca34148e1391ae87"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-3/prediction-summary.npz",
+      "bytes": 58421,
+      "sha256": "c30b3fa8585e2ec5695153b356e9d85ee0f416f57c418cca9625ef3d38afd693"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-3/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "cd3c77b4321240dd8450128e5737b751b2326d0d7f1cba80b1fac85a81bd2269"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-3/predicted-mask.png",
+      "bytes": 2745,
+      "sha256": "2871bab2c1b8a02824df6490af10a474d5d92805a7df8f41f6a53c7be0efa868"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-3/labels.png",
+      "bytes": 1460,
+      "sha256": "fab60a1f61ae1c0d10e217da5d2bc09a20e43d7ae8f41ef16864861160bbae3f"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-68-view-3/features.npz",
+      "bytes": 857,
+      "sha256": "9eb9e2e0f5115bc975d7aebe5deee714fed6e49252c8da65bae1112ceacead68"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-0/reference.jpg",
+      "bytes": 245680,
+      "sha256": "a4741273bf37d4950646fe08d34585cf1d3fab648cb65cb245ba616752b0b37a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-0/prediction-summary.npz",
+      "bytes": 59831,
+      "sha256": "3557a27f03ecea5668a0b8fed01fcb8268882226649e638f6b0dd662d0cadbd0"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-0/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "e6299d903b185f422de36966b8f4068de7a3fcb4fbf9afb1ac79315a3f0045ba"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-0/predicted-mask.png",
+      "bytes": 2319,
+      "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-0/labels.png",
+      "bytes": 2280,
+      "sha256": "2f559469cea4233361892fb3ced32b63bbacd903b8685fc4798142b949e1f970"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-0/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-1/reference.jpg",
+      "bytes": 262121,
+      "sha256": "f62a07005cd63771f8f9ca38cf5ca84a509f599e40478ae33c2061d3977f9632"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-1/prediction-summary.npz",
+      "bytes": 57661,
+      "sha256": "c9d35b91ac88779fbb4572f8d09d9aebbc006c4681ed6ea9320369779f97965e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-1/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "baf35bb11e651349bc3a098715a5d9aea7da388d041753352559ee30e414d2eb"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-1/predicted-mask.png",
+      "bytes": 3151,
+      "sha256": "a8102a3b6e0923318235558f7f5e6c0ca452e374edef1c4badaf9907bab6875e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-1/labels.png",
+      "bytes": 1131,
+      "sha256": "72a40fe9a3c8a8890bd2b68f2ccb48bfd174fb776699dcbc7470f3430e1270aa"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-1/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-2/reference.jpg",
+      "bytes": 264734,
+      "sha256": "c581e3eacee925b22f49f948f861b74c5a6c61d23a1e26a457ccd880b6d081ca"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-2/prediction-summary.npz",
+      "bytes": 56112,
+      "sha256": "846df2b8850ca094e7ef0e45d3964edc6b33d61a771da1bffaeaed82622432d3"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-2/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "4e09f71e5e91903dfb65ea457cffcf531b6df4aeaf1e6c2e39013fa8da5e6989"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-2/predicted-mask.png",
+      "bytes": 4529,
+      "sha256": "47e9acd175c2167f5468f402a45fe36a012f314d54285d2c767a518d5ecf126e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-2/labels.png",
+      "bytes": 987,
+      "sha256": "fd7c9a71ae26687284eb6e1f986cf700e8832eb1e80c4a6933be95e7bb3b5e64"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-2/features.npz",
+      "bytes": 8221,
+      "sha256": "77445f59f9c58e4f1861450380c7dd3d28f3312e442e32580f1a4a7245ed64aa"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-3/reference.jpg",
+      "bytes": 264706,
+      "sha256": "59ebf44cc8354804ff2d2b036cee7f1f9cb02eb92156182894f037d0db54d0dc"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-3/prediction-summary.npz",
+      "bytes": 57348,
+      "sha256": "7716b576151f8055da8f16c2535deca314ac8bdcd916646c8269812dc4b63d3a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-3/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "e2bbafce1248f96e3f6889471c903f6f72cfeaf6e63cc742c8dd7213e268e68e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-3/predicted-mask.png",
+      "bytes": 2319,
+      "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-3/labels.png",
+      "bytes": 919,
+      "sha256": "5fc6770df42fa049966058284eae8b7af3300eda34637d999bf2ac538e5355ee"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-69-view-3/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-0/reference.jpg",
+      "bytes": 234217,
+      "sha256": "d7fed6f9941839214221ab480fa3c386eed9a935d594877491366478f6d43ffd"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-0/prediction-summary.npz",
+      "bytes": 59217,
+      "sha256": "91338bea47a2fd5fe133e16ac46f7e9470ce04c5b851eb97d707c03df9311e07"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-0/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "57f088b6f180d72a557ca7b681460c762f1e4cee22abaee81bb419d635c0cf62"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-0/predicted-mask.png",
+      "bytes": 2319,
+      "sha256": "3f4e3bf42eb6b9dcd4c046dd4e815993bb63d262e99d8086017960b5aabc8af2"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-0/labels.png",
+      "bytes": 1872,
+      "sha256": "34a2ac850c6636b2a60dbad065f198ea78e92504a34d0b115035f043fad8552c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-0/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-1/reference.jpg",
+      "bytes": 281175,
+      "sha256": "ab2c0367c67f4ba76bc70a7d70e8dc18638e7be2bdd0593d30dfc139d37c81ba"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-1/prediction-summary.npz",
+      "bytes": 58941,
+      "sha256": "792116310c1aac8154d29e71488805f9ae5244dd597868d1abe61e677839a4eb"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-1/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "c1cb357c07eb4af873f060760d70cc4a02e2d0b63d24ab479f6fa749abd49e44"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-1/predicted-mask.png",
+      "bytes": 2467,
+      "sha256": "3e86018991b7dafccf4ff97fa25841cc470467838cad1f5ac0b89e75d6d4a571"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-1/labels.png",
+      "bytes": 1747,
+      "sha256": "1066ecd60886537d7ffed3092f075e163ee3cc1bfea272643150dd7fa0533ae0"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-1/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-2/reference.jpg",
+      "bytes": 277793,
+      "sha256": "3d578691d7cfd888f842e7f094c8d67a3b4ccda56b6d906b7482f177970e527a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-2/prediction-summary.npz",
+      "bytes": 56441,
+      "sha256": "1f4bd4de6f8b4245ee390682995a25260b04825f12888d5a8db33644f7130018"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-2/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "7494b04989a0991922020bddcf26100a0247c89fce84bc5ca0c4e4791f61c22a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-2/predicted-mask.png",
+      "bytes": 3978,
+      "sha256": "7d94a9e49eaedf3267938f7ea46d9ae28635e14bab186f9dc5b99fe259be28d7"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-2/labels.png",
+      "bytes": 818,
+      "sha256": "aad9d8201cd75b396c6e0678248fb2d19a8083a5573a4af3dc05a346ad86b076"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-2/features.npz",
+      "bytes": 28582,
+      "sha256": "a6005d8587a1c7620172ce34cf76e89c3ce958b2733d846855ad6174a4aabf2a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-3/reference.jpg",
+      "bytes": 265681,
+      "sha256": "8bcc4b55e41c0a495ea7b5406203fcd4584133626c382cbe57dfccb61e92831b"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-3/prediction-summary.npz",
+      "bytes": 57617,
+      "sha256": "5b52bca1b3346e9c9c6dc04ba8977f2e46d908a2cbc9641ab43e6547d84b3790"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-3/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "3cfe38f738e0f7a69d91e9ac84bbc83d527f3ec18a938a35daaebf2afb8afc32"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-3/predicted-mask.png",
+      "bytes": 3855,
+      "sha256": "2196d9e2eb065704dab821f43687a0c9d2086beb89a6bafa4e4a870a0d8c742f"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-3/labels.png",
+      "bytes": 1122,
+      "sha256": "1ff6354e2b0001dca6a6476cad331080facbb10e99f5c6e39cf9e9a41b79af5a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-70-view-3/features.npz",
+      "bytes": 3231,
+      "sha256": "2d330dc8fce46429573ae3c6ed2d93db22ea71bd9b1e993534217c4b8f2bcaa0"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-0/reference.jpg",
+      "bytes": 248553,
+      "sha256": "557557ed76e3e07200b1eff3c3661643c06f927ebc2e9628f611be7aa4155bc9"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-0/prediction-summary.npz",
+      "bytes": 59066,
+      "sha256": "55c8b2268ec3ade550d24b095a747ffc70d1efbafaf56420428f7fb8dcf0e531"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-0/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "f5b61d9aafa505f0332d9a91a45721b9fc271d694ad56e0e3dd703699d9d2b8b"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-0/predicted-mask.png",
+      "bytes": 2603,
+      "sha256": "82c6269d95f9db527e474bdc40ff38d333539099e984a33982a41ea92ed55ca3"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-0/labels.png",
+      "bytes": 1666,
+      "sha256": "5d9dc696307e887b6366747f50f1f2e432712dba88f5ab9a500917f339d063c8"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-0/features.npz",
+      "bytes": 639,
+      "sha256": "bb65913eff10e9ec8fdf019a26201815a2c78fca3c511a7d2123b93e5f62583c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-1/reference.jpg",
+      "bytes": 270351,
+      "sha256": "ff4d2adc6a04ed05ce2b590f68e0306d3bdc329f6ab8b3d91733222bb7cda527"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-1/prediction-summary.npz",
+      "bytes": 59038,
+      "sha256": "c1f25bdbee19ed26bfdaa24eab7e646db5c2286e7735e10f1907b440d4d12736"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-1/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "072f2b86edda5020084e91ad985ddce6e564f1ced5b3b3fafce327adc0c99b69"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-1/predicted-mask.png",
+      "bytes": 2473,
+      "sha256": "6c69f92f5a6286e52648107f683eb2bdfe94ed34e725a5b74d05f5cc9f1b3113"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-1/labels.png",
+      "bytes": 1950,
+      "sha256": "1a7f928a3d24e42ec9c62f5428c1005b7f68695fbf23403c96b401fda35edc4a"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-1/features.npz",
+      "bytes": 406,
+      "sha256": "9b49eae70af11c25deffb8c79fcac09e7d01c3774f1403a0f05e62f867e0d53c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-2/reference.jpg",
+      "bytes": 294942,
+      "sha256": "8c37d97e6dcc3526b61397c0f8333a662f4aac77508ac7221e52fc84c07066d9"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-2/prediction-summary.npz",
+      "bytes": 54513,
+      "sha256": "360409e3d68fd31ad67b4bfc23110a141c4213abdbb6a784d5d24cf77b081a00"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-2/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "7fa8bc24d1923f05dfe02c69a7369f3875adf41b0ea5c12cdc37f58706bbc3da"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-2/predicted-mask.png",
+      "bytes": 3990,
+      "sha256": "a641162e4afb6e045eaf9b906e0b1152f363018b8f3c534c9cb580c2f72b1c78"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-2/labels.png",
+      "bytes": 678,
+      "sha256": "86d930412182ddde3e28f9506cae15fe906d5d86e72a83c1a6c56d02c77d41ca"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-2/features.npz",
+      "bytes": 23387,
+      "sha256": "e1a9cf3fa22ec75fffc28d9b48e43e6ff5f623c2f4ab6e2b5b407a4c05a97a72"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-3/reference.jpg",
+      "bytes": 340337,
+      "sha256": "45dcaf3ba6c08fb56342112ef7f2c3a287e342e52a727ac358504fd7beb7bb90"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-3/prediction-summary.npz",
+      "bytes": 57381,
+      "sha256": "e4ab5eb38b8f28d0548fdf43f8d7cc4c7ae262176835c1fcd21647d01edea0d8"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-3/prediction-source.json",
+      "bytes": 1021,
+      "sha256": "106fb0f34a545fb5e54cda49da0df3290f38834c97f9ce7b2fa8139f7c48bb7e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-3/predicted-mask.png",
+      "bytes": 3969,
+      "sha256": "8e7d7fb7230a00456eb05aab7a4500c487ae64fe3d19c7a30bb5096f03f437ac"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-3/labels.png",
+      "bytes": 1038,
+      "sha256": "29df5e873e2c3f8d97af4d513d6de09a1904a0fce8e540868b1f3b21b1ca4ecc"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-ground/run-03/rank-71-view-3/features.npz",
+      "bytes": 5630,
+      "sha256": "7db0897dbb7105ecbb56b3f190805593b498dad41849f86349cb3f307d3810f7"
+    }
+  ],
+  "views": [
+    {
+      "rank": 68,
+      "cameraIndex": 0,
+      "imageId": 1,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 56767,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "bb4306c914bc29847cce13c568b4a13da084feea6b2660778cb090c635c09f49",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 68,
+      "cameraIndex": 1,
+      "imageId": 5,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 101083,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 65438,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "bc44781f7cc88380b1a80f2181c5e3e6f8a647d9201ece743385917f8d1039c2",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 68,
+      "cameraIndex": 2,
+      "imageId": 17,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 266887,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 220533,
+      "features": 46,
+      "inference": {
+        "logitsSha256": "be096a91d28605897d5f68b6c1584422ef53e9ac0bcd1c7ce1f73381c161d05d",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 68,
+      "cameraIndex": 3,
+      "imageId": 21,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 197840,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 3176,
+      "features": 2,
+      "inference": {
+        "logitsSha256": "6b1c035d5bbe9766a97d03a838924b3f1fb8a76460be0926e1bf4615b1cb04cc",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 69,
+      "cameraIndex": 0,
+      "imageId": 4,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 65607,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "3b46e4f610fbd8a2857926766b98cdc1a8465ad12bcc150754b95909178590ee",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 69,
+      "cameraIndex": 1,
+      "imageId": 8,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 96317,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 66083,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "4232b843ac6e65acec6991566fb361bc24feb4529c1bd882bdcf912df512815b",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 69,
+      "cameraIndex": 2,
+      "imageId": 20,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 312880,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 259958,
+      "features": 48,
+      "inference": {
+        "logitsSha256": "2719eea415be2099c88416c045f782a6c00a613f52a75f0003056fdc6f069ec4",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 69,
+      "cameraIndex": 3,
+      "imageId": 24,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 80982,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "f08cc8443fd3e81ae2bda914759d9d7da3981a336ec8cd541b4679e1071ea36f",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 70,
+      "cameraIndex": 0,
+      "imageId": 3,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 15577,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 0,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "7aae9c6209adba27de614dbb83a83720a02ba1d759ee604c7441782c0d9016f2",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 70,
+      "cameraIndex": 1,
+      "imageId": 7,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 120259,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 4033,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "416e45bc2668716eb621f0b5e8797630c6eb12939b719372b167cd8be38110c6",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 70,
+      "cameraIndex": 2,
+      "imageId": 19,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 291801,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 158893,
+      "features": 168,
+      "inference": {
+        "logitsSha256": "65fdb43b8cb08a5bb68c51edb08b9ded9b142426ac527a814f2443087ff21328",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 70,
+      "cameraIndex": 3,
+      "imageId": 23,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 434974,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 186865,
+      "features": 17,
+      "inference": {
+        "logitsSha256": "0c0689a217fc50f10adfcc5ab042010258eb93c74cb22ddc5adfcbb5edcb5b85",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 71,
+      "cameraIndex": 0,
+      "imageId": 2,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 77966,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 13540,
+      "features": 1,
+      "inference": {
+        "logitsSha256": "c568a8c11df9722df0435f790cd6321693c02318d16bf5a7ce5631c1da251089",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 71,
+      "cameraIndex": 1,
+      "imageId": 6,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 68952,
+      "predictedSidewalkPixels": 456,
+      "thresholdedCandidatePixels": 13814,
+      "features": 0,
+      "inference": {
+        "logitsSha256": "e3bd4d27497aa1dd110695172795d86bcf0a80d6601546b24f253af735aad468",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 71,
+      "cameraIndex": 2,
+      "imageId": 18,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 327102,
+      "predictedSidewalkPixels": 0,
+      "thresholdedCandidatePixels": 214920,
+      "features": 137,
+      "inference": {
+        "logitsSha256": "c46714e912f41998973c7711921766889f00d9eb67e9bfca5a86a35745ac424c",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    },
+    {
+      "rank": 71,
+      "cameraIndex": 3,
+      "imageId": 22,
+      "partitionPixels": 946850,
+      "angularCandidatePixels": 742182,
+      "predictedRoadPixels": 535275,
+      "predictedSidewalkPixels": 24675,
+      "thresholdedCandidatePixels": 224478,
+      "features": 30,
+      "inference": {
+        "logitsSha256": "54bb522730513f3cfa684c7fa17dd5fcdbfebff3f4afbf42754997a4608ee40d",
+        "shape": [
+          150,
+          128,
+          128
+        ],
+        "dtype": "float32",
+        "labelsExact": true,
+        "confidenceExact": true
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "imageIds": [
+        1,
+        4
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        8
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        20
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        24
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        19
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        1,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        4
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        8
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        20
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        24
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        19
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        5,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        4
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        8
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        20
+      ],
+      "mutualRatioMatches": 1,
+      "fixedPoseMatches": 1
+    },
+    {
+      "imageIds": [
+        17,
+        24
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        19
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        17,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        4
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        8
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        20
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        24
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        19
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        21,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        19
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        4,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        19
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        8,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        19
+      ],
+      "mutualRatioMatches": 1,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        20,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        3
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        7
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        19
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        23
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        24,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        3,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        3,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        3,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        3,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        7,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        7,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        7,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        7,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        19,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        19,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        19,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        19,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        23,
+        2
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        23,
+        6
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        23,
+        18
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    },
+    {
+      "imageIds": [
+        23,
+        22
+      ],
+      "mutualRatioMatches": 0,
+      "fixedPoseMatches": 0
+    }
+  ],
+  "components": [
+    {
+      "members": [
+        [
+          17,
+          25
+        ],
+        [
+          20,
+          14
+        ]
+      ],
+      "physicalSources": 2
+    }
+  ],
+  "mutualRatioMatches": 2,
+  "fixedPoseMatches": 1,
+  "acceptedTracks": 0,
+  "frozenInputsUnchanged": true,
+  "floorQualified": false,
+  "productionEligible": false,
+  "limitations": [
+    "Predicted ADE20K classes and model-relative feature geometry only; no ground-truth semantic or floor accuracy.",
+    "Native128-grid labels and maximum probabilities use the declared nearest-neighbor source-view policy.",
+    "SIFT mask constrains feature centers; descriptor support can extend beyond selected mask pixels.",
+    "Research/evaluation-only SegFormer model; no production deployment or physical scale acceptance."
+  ]
+}
