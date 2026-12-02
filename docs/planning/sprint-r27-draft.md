@@ -1,6 +1,7 @@
 # Sprint R27 · draft for discussion
 
-2 December 2026 · **Draft, not approved.** Prepared from the
+2 December 2026 · **Draft. Direction decided by the user on 2 Dec (D1–D4, §6);
+dates (D6) and Chinese script (D5) still open.** Prepared from the
 [handover](../handOff/agent-handover.md), the `chore-sow-delivery-plan` backlog
 (R01–R26) and the [December competitive landscape](competitive-landscape-2026-12.md).
 Dates, owners and scope are proposals until the user decides the open points in §6.
@@ -32,12 +33,24 @@ Proposed dates: **Mon 7 Dec – Fri 18 Dec 2026** (two weeks, ending before the 
 
 | ID | Track · owner | Deliverable | Exit evidence |
 | --- | --- | --- | --- |
-| R27-A | Product / QA | Formative test protocol and sessions: 5–8 people, ~30 min each, counterbalanced order of the two variants. Record device, Kyoto/game familiarity and relationship to the author. | Per-participant notes: freely chosen continuation, what they noticed, whether they framed/wrote something, load or control failures kept separate from loss of interest. No statistics claimed. |
-| R27-B | Interface / content | **Variant 3D:** the published Kyoto surface demo plus one shared look (the author's camera position and a short remark), then "frame your own view + one optional sentence". Reuse `experience/src/perspective` patterns. | EN/ZH, desktop and phone layouts; automated browser checks; Pages bytes verified as in previous releases. |
+| R27-A | Product / QA | Formative test protocol and sessions: **2–4 people** (user-confirmed capacity), ~30 min each, counterbalanced order of the two variants. Community members may join if available; the count is reported as is. Record device, Kyoto/game familiarity and relationship to the author. | Per-participant notes: freely chosen continuation, what they noticed, whether they framed/wrote something, load or control failures kept separate from loss of interest. No statistics claimed. |
+| R27-B | Interface / content | **Variant 3D:** the published Kyoto surface demo plus one shared look (the author's camera position and a short remark; see "Shared remark" below), then "frame your own view + one optional sentence". Reuse `experience/src/perspective` patterns. | EN/ZH, desktop and phone layouts; automated browser checks; Pages bytes verified as in previous releases. |
 | R27-C | Interface / content | **Variant story/photo:** the same Panoramax photographs, map position, author remark and the same "keep a view + sentence" action, presented as a well-made flat page. | Same checks as R27-B; matched text and sources, attribution CC BY-SA 4.0 retained. |
-| R27-D | Asset / rendering | One time-boxed (2 days) lossless first-view reduction trial against the complete ledger, as the handover specifies. Failed trials listed in the handover are not repeated. | Gate passed with exact pixel/accessor equality, **or** a short options note for the user (see D3). |
+| R27-D | Asset / rendering | One time-boxed (2 days) lossless first-view reduction trial against the complete ledger, as the handover specifies. Failed trials listed in the handover are not repeated. **If the gap remains,** prepare one explicit lossy candidate (user decision D3): name the encoding and settings, list what changes, and produce before/after renders at the same camera positions plus the byte ledger. | Gate passed losslessly, **or** a lossy candidate the user reviews and accepts or rejects. The lossless release stays published until the user accepts. |
 | R27-E | Research / delivery | Fold this market review into `experience/sprints/realism-01/research/competitors.md`. Refresh the handover on `master` after the sprint. | Committed docs; handover byte readback as usual. |
 | R27-F | Product | Two physical device profiles for R14, using phones that participants and the user already own. | Device model, OS and browser recorded per session. A first real-device observation of the demo. |
+
+### Shared remark: two stages (user decision D4)
+
+1. **Stage 1, AI-authored:** a professional AI agent writes the first remark and
+   chooses the view. Both variants show the label *"Written by an AI guide"* (EN)
+   / *"由 AI 导览撰写"* (ZH). It tests readability and interest, not human connection.
+2. **Stage 2, real contributor:** a member of the team's DC community writes their
+   own remark and view with explicit consent to show it. It is added to both
+   variants under their chosen name.
+
+Each session records which remark the participant saw. AI-authored and real
+remarks are never presented as each other.
 
 ```mermaid
 gantt
@@ -49,7 +62,8 @@ gantt
     Sessions                          :a2, 2026-12-14, 4d
     Synthesis and direction note      :a3, 2026-12-18, 1d
     section Interface / content
-    Author remark and shared look     :b0, 2026-12-07, 2d
+    AI-authored remark and shared look :b0, 2026-12-07, 2d
+    Community contributor remark      :b3, 2026-12-09, 5d
     Variant 3D                        :b1, 2026-12-08, 4d
     Variant story/photo               :c1, 2026-12-08, 3d
     Publish and verify both           :b2, 2026-12-11, 1d
@@ -88,10 +102,10 @@ part of the decision.
 
 | # | Decision | Options | Draft recommendation |
 | --- | --- | --- | --- |
-| D1 | Sprint focus | (a) value test + bounded perf; (b) continue the handover's engineering order (payload, then route); (c) pivot now to story-first | (a) |
-| D2 | Participants | Who can join 5–8 sessions in 14–17 Dec, remote or in person | User's network, colleagues who did not see earlier builds |
-| D3 | 4 MiB gate if the lossless trial does not close it | (i) accept a stated, reviewed lossy trade-off; (ii) count the initial photograph separately and document it; (iii) keep the gate open and move on | (iii) for this sprint; decide after R27-A |
-| D4 | Author of the shared remark | The user or a colleague who knows the Shijō area (real contributor), or a clearly labeled team-authored example | Real contributor |
+| D1 | Sprint focus | (a) value test + bounded perf; (b) continue the handover's engineering order (payload, then route); (c) pivot now to story-first | **Decided: (a)** |
+| D2 | Participants | Who can join sessions in 14–17 Dec, remote or in person | **Decided: 2–4 people** |
+| D3 | 4 MiB gate if the lossless trial does not close it | (i) accept a stated, reviewed lossy trade-off; (ii) count the initial photograph separately and document it; (iii) keep the gate open and move on | **Decided: (i)**, reviewed by the user before release |
+| D4 | Author of the shared remark | Real contributor, or a labeled team-authored example | **Decided: both, in stages.** AI agent first (labeled), then a real contributor from the DC community |
 | D5 | Chinese script | Simplified only, or also Traditional (Taiwan/HK arrivals to Japan grew in 2026 while mainland arrivals fell ~56%) | Note for R28; no change in R27 |
 | D6 | Sprint length and dates | 1 week or 2 weeks | 2 weeks, 7–18 Dec |
 
@@ -99,7 +113,8 @@ part of the decision.
 
 | Risk | Mitigation |
 | --- | --- |
-| Too few participants | Run with whoever is available; report the count as is; no percentages |
+| Too few participants (2–4 confirmed) | Run with whoever is available; report the count as is; no percentages. Treat R27 as one formative round and plan a second round in R28 |
+| Community contributor not ready in time | Run stage-1 sessions with the labeled AI remark; add the real remark when it arrives |
 | The 3D variant loses on load time rather than experience | Record load/control failures separately (protocol already requires this) |
 | Story/photo variant is weaker by construction | Give it the same author, text, sources and keep/share action; use a polished layout |
 | Free-source rights for the photos | Reuse the existing Panoramax CC BY-SA 4.0 sources and attribution records |
