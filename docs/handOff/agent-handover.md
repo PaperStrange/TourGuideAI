@@ -28,12 +28,22 @@ realism, immersion, independent discovery and complete-journey acceptance gates.
 - Website publication branch: **`gh-pages`**.
 - Exact tested/released source: **`c1040299f8d30ff8f1c3f7ca98e2d76928b830bf`**.
 - Hosted proof/checkpoint: **`bc7704fd6d04f5baec406d59723e36169b767c73`**.
+- Implementation checkpoint verified during the **2 December 2026 handover
+  refresh**: **`e50c0a4b5d188ce1a9e348f9972cbb601f713aab`**. Local HEAD and
+  the explicitly fetched remote branch agree; the working tree is clean.
 - Built Pages commit: **`bbd87fbdb6fa764d4f8fbdef3a5a696a1b5b873a`**.
 - Published tree: `ea28d4502b28d13482bd8d787e20989cbb405288`.
 - Package manifest SHA-256:
   **`3aef866457a6e1a42f507b570c019a75f1e9f4ef1ba3abcf0332d0c9e068a977`**.
 - Later proof/checkpoint commits may advance the implementation branch without
   changing the released runtime. Read its latest checkpoint before repeating work.
+
+This refresh completes the delivery handover. The implementation checkpoint
+records the resulting default-branch handover commit and exact content hash.
+Fetch the three branches below to retrieve their latest synchronization records;
+their distinct commit IDs identify implementation, handover and website delivery.
+The next engineering task is the lossless first-view payload trial specified in
+the sprint table. Physical-device and human acceptance remain pending.
 
 Open the [Kyoto surface demo](https://paperstrange.github.io/TourGuideAI/previews/kyoto-source-review/).
 It starts with the original photograph. **Load the 3D surface** opens the captured
@@ -108,7 +118,7 @@ and independent QA use separate files; browser benchmarks run sequentially.
 | P1 · Delivery / QA | Complete: frozen sources, plan, owners, evidence criteria and pushed kickoff |
 | P2 · Asset / rendering | Delivered exact native gzip transport and RGB mip residency; retain less effective and failed alternatives |
 | P3 · Independent QA | Complete for this release: original/source equality, native EN/ZH controls, corrected capture framing, recovery and exact local/hosted images |
-| P4 · Delivery | Published the versioned package, preserved history, verified all hosted files and the actual HTTPS journey; synchronize release proof/checkpoint and this default-branch prompt |
+| P4 · Delivery | Complete: versioned package published, history preserved, all hosted files and the actual HTTPS journey verified, release proof/checkpoint pushed, default-branch handover synchronized |
 | Next · Asset / QA | Investigate one concrete **lossless payload reduction** against the complete first-view ledger; preserve the now-qualified recovery and rendering behavior |
 
 The complete-first-view target remains **4 MiB**, ordinary streamed sections
