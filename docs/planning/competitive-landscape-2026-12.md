@@ -1,11 +1,12 @@
 # Competitive landscape · December 2026
 
 2 December 2026 · Desk research for the next sprint plan. Read with the
-[draft sprint plan](sprint-r27-draft.md).
+[draft sprint plan](sprint-r27-draft.md) and the
+[hands-on review of our own published site](hands-on-review-2026-12.md).
 
 This is a desk review of public web sources (press, official pages, app-store
 listings, trade media). No competitor product was operated hands-on for this
-review. User counts, funding and feature claims are mostly company statements and
+review; our own site was. User counts, funding and feature claims are mostly company statements and
 are marked as such. The earlier boards remain valid context:
 [competitor snapshots, 28 Oct 2026](https://github.com/PaperStrange/TourGuideAI/blob/chore-sow-delivery-plan/experience/sprints/realism-01/research/competitors.md)
 and [competition beyond games, 7 Oct 2026](https://github.com/PaperStrange/TourGuideAI/blob/chore-sow-delivery-plan/experience/docs/city-country-strategy.md#competition-beyond-games).
@@ -48,6 +49,7 @@ quadrantChart
     Google Maps Ask and Immersive Nav: [0.25, 0.80]
     Amap Navigation Live: [0.40, 0.85]
     OTA agents Fliggy Ctrip Expedia: [0.10, 0.35]
+    Agoda and Klook via Meta Muse: [0.15, 0.50]
     Mindtrip and Wanderlog: [0.20, 0.30]
     Polarsteps: [0.55, 0.60]
     VoiceMap audio tours: [0.65, 0.75]
@@ -70,12 +72,25 @@ Placement is a team judgment from the descriptions below, not a measurement.
 | Mindtrip | Free; reported first in-chat flight purchase (May 2026, Sabre + PayPal). ~$22.5M raised. | Secondary blogs |
 | Wanderlog | Free core, Pro ~$39.99/yr for the AI assistant. ~$1.5M seed. | Secondary blogs |
 | Fliggy / Ctrip / Tongcheng | Fliggy launched **飞猪帮帮** (10 Aug 2026): plan, book, change and cancel inside its own ecosystem. Ctrip 问道 and Tongcheng 程心 are tied to their own inventory. | Chinese trade press |
+| **Agoda** | **AI Assistant**: limited beta 15 Sep 2026, then 21 markets (late Oct–early Nov 2026). It plans and books a whole trip in one conversation over 6M+ listings plus flights, tours and attractions, and adds web search beside live inventory. Agoda calls it its first new booking experience in 20+ years. Reported to use OpenAI and Google models. | Press release coverage and Asian trade press |
+| **Klook** | Consumer: bookable **inside Meta's Muse agent in Japan** since 23 Oct 2026. Muse interprets destination, interests and dates, narrows options, answers follow-ups and places the order, then hands off to Klook payment. Merchant side: **K.ai** (3 Nov 2026) is an agent for tour operators that checks bookings, changes prices and drafts listings. Klook reports 3.4× monthly bookings for K.ai users (company figure). | Klook newsroom, Skift |
+| **Trip.com TripGenie** | Since 2023, upgraded with Gemini. ~60% of interactions are now booking-related, and core tool use (hotel comparison, menu help, live translation) is up ~300% year on year (Mar 2026 company data). An agent-pays demo with Mastercard targets commercial rollout from early 2027. | Company releases, Google Cloud case study |
+| **Meta Muse** (channel) | Meta's consumer agent connected to Agoda (Singapore, Japan) and Klook (Japan) in Oct–Nov 2026, so experiences and stays in **Japan** are now bookable inside a social-platform agent. | Skift, Klook newsroom |
 | Funding | Travel-startup funding hit its lowest quarter in Q1 2026 (~$1B, 44 rounds). | Trade press |
 
 **Implication:** the 2025 MVP (an OpenAI itinerary chat on Google Maps) is now a
 free feature of Google Maps and of every large OTA. Reviving it as a standalone
 product would compete against distribution and supplier inventory we do not have.
 The 2026 move away from itinerary generation is supported by the market.
+
+**Agoda and Klook matter most for a Japan product.** Both are Asia-first, both
+already sell Kyoto stays, tours and activities, and both now sit inside Meta's Muse
+in Japan. "Ask an agent, get a bookable Kyoto day" is a solved and well-distributed
+problem. Klook's K.ai also shows where these platforms are going: content and
+listing work done by agents. A real person's authored view of a place is the kind of
+content those agents do not generate. Distributing a paid chapter through such
+platforms is a possible later channel. Kyoto livestream tours are already sold through
+booking platforms, but supplier contact is outside the current free-only period.
 
 ### 3.2 Incumbents are moving into real-place 3D and on-site guidance
 
@@ -160,7 +175,7 @@ cheapest part to test.
 
 | Do not compete on | Reason |
 | --- | --- |
-| Itinerary generation / booking | Free inside Google Maps, Fliggy, Ctrip, Expedia and ChatGPT; needs supplier inventory |
+| Itinerary generation / booking | Free inside Google Maps, Agoda, Klook, Fliggy, Ctrip, Expedia, ChatGPT and Meta Muse; needs supplier inventory |
 | Photoreal coverage | Google and Amap own coverage; capture of a single 1.35 km route from free sources stalled at R25 |
 | AI narration | Commodity; dozens of new apps in 2026 |
 | Multiplayer presence in scanned places | Meta turned it off; no consumer proof |
@@ -181,6 +196,9 @@ realism or byte work.
 - [Forbes, Google Maps adds Gemini, Mar 2026](https://www.forbes.com/sites/anishasircar/2026/03/16/google-maps-adds-gemini-ai-with-conversational-search-and-3d-immersive-navigation/) · [TechCrunch, Ask Maps](https://www.techcrunch.com/2026/03/12/google-maps-is-getting-an-ai-ask-maps-feature-and-upgraded-immersive-navigation/)
 - [10 Minutes News, AI trip planning market 2026](https://en.10minhotel.com/2026/10/16/the-ai-trip-planning-market-2026-10-minutes-news-for-hoteliers/) · [Analytics Insight, AI travel planners 2026](https://www.analyticsinsight.net/artificial-intelligence/best-ai-travel-planners-in-2026-features-prices-and-what-they-offer)
 - [Skift, ChatGPT travel apps](https://skift.com/2025/10/06/expedia-booking-chatgpt-apps-openai/) · [Skift, checkout walkback, Mar 2026](https://skift.com/2026/03/05/openai-chatgpt-checkout-walkback/) · [Skift, hands-on test, Jul 2026](https://skift.com/2026/07/06/chatgpt-apps-claude-connectors-travel-hands-on-test/)
+- [Agoda AI Assistant, 21 markets (Travel Daily News Asia)](https://www.traveldailynews.asia/technology/agoda-ai-assistant-21-markets-travel-booking/) · [Agoda beta (Yahoo Finance)](https://finance.yahoo.com/technology/ai/articles/agoda-begins-limited-public-beta-030000344.html) · [Techgoondu, Agoda assistant](https://www.techgoondu.com/2026/11/03/new-agoda-ai-assistant-promises-simpler-travel-planning-in-one-conversation/) · [Skift, Agoda in Meta Muse](https://skift.com/2026/10/28/agoda-plugs-into-metas-muse-in-singapore-and-japan/)
+- [Klook newsroom, Meta Muse](https://www.klook.com/newsroom/klook-meta-muse-agentic-travel-booking/) · [Skift, Klook K.ai](https://skift.com/2026/11/17/klooks-ai-agent-handles-the-admin-but-operators-want-help-selling/) · [Marketech APAC, K.ai](https://marketech-apac.com/klook-bridges-experience-booking-back-office-automation-with-global-launch-of-k-ai/)
+- [VIR, TripGenie three-year usage](https://vir.com.vn/tripcom-analyzes-three-years-of-ai-travel-assistant-usage-patterns-148571.html) · [Google Cloud, Trip.com case study](https://cloud.google.com/customers/tripgenie)
 - [新浪科技，飞猪帮帮](https://finance.sina.com.cn/tech/roll/2026-08-12/doc-inimzumt4085338.shtml) · [掘金，三大 OTA AI Agent 对比](https://juejin.cn/post/7676253300934066217)
 - [凤凰科技，高德地图 2026 导航Live](https://tech.ifeng.com/c/8wT5lvoOboi) · [数英，高德 AI 伴行](https://www.digitaling.com/articles/1493281.html)
 - [GeekWire, Niantic Spatial mapping platform](https://www.geekwire.com/2026/from-pokemon-go-to-physical-ai-niantic-spatial-unveils-its-global-3d-mapping-platform/) · [Niantic Spatial, Scaniverse](https://nianticspatial.com/blog/scaniverse)

@@ -1,9 +1,10 @@
 # Sprint R27 · draft for discussion
 
 2 December 2026 · **Draft. Direction decided by the user on 2 Dec (D1–D4, §6);
-dates (D6) and Chinese script (D5) still open.** Prepared from the
+dates (D6), Chinese script (D5) and the 3D test scene (D7) still open.** Prepared from the
 [handover](../handOff/agent-handover.md), the `chore-sow-delivery-plan` backlog
-(R01–R26) and the [December competitive landscape](competitive-landscape-2026-12.md).
+(R01–R26), the [December competitive landscape](competitive-landscape-2026-12.md)
+and a [hands-on review of the published site](hands-on-review-2026-12.md).
 Dates, owners and scope are proposals until the user decides the open points in §6.
 
 ## 1 · Proposed goal
@@ -28,14 +29,20 @@ Proposed dates: **Mon 7 Dec – Fri 18 Dec 2026** (two weeks, ending before the 
    cannot proceed until new inputs exist.
 4. **The byte gate is now small and concrete.** The hosted first view is 299,448 bytes
    (6.7%) over 4 MiB. It is worth one time-boxed attempt, not a whole sprint.
+5. **The test vehicle mostly exists.** The hands-on review found that `perspective.html`
+   already has both arms (Walk & look / Map & story), notes, saving, sharing and
+   EN/ZH. What it lacks: real photographs in the story arm (it shows the same 3D
+   render), a recognisable 3D arm, and an error-free first visit (`/api/health` 404,
+   "Nearby places could not load").
 
 ## 3 · Work tracks
 
 | ID | Track · owner | Deliverable | Exit evidence |
 | --- | --- | --- | --- |
 | R27-A | Product / QA | Formative test protocol and sessions: **2–4 people** (user-confirmed capacity), ~30 min each, counterbalanced order of the two variants. Community members may join if available; the count is reported as is. Record device, Kyoto/game familiarity and relationship to the author. | Per-participant notes: freely chosen continuation, what they noticed, whether they framed/wrote something, load or control failures kept separate from loss of interest. No statistics claimed. |
-| R27-B | Interface / content | **Variant 3D:** the published Kyoto surface demo plus one shared look (the author's camera position and a short remark; see "Shared remark" below), then "frame your own view + one optional sentence". Reuse `experience/src/perspective` patterns. | EN/ZH, desktop and phone layouts; automated browser checks; Pages bytes verified as in previous releases. |
-| R27-C | Interface / content | **Variant story/photo:** the same Panoramax photographs, map position, author remark and the same "keep a view + sentence" action, presented as a well-made flat page. | Same checks as R27-B; matched text and sources, attribution CC BY-SA 4.0 retained. |
+| R27-B | Interface / content | **Variant 3D, extending `perspective.html` Walk & look:** one shared look (the author's camera position and a short remark; see "Shared remark" below), then the existing "keep a view + sentence" action. The scene follows decision D7. | EN/ZH, desktop and phone layouts; automated browser checks; Pages bytes verified as in previous releases. |
+| R27-C | Interface / content | **Variant story/photo, extending `perspective.html` Map & story:** replace the synthetic "illustrated view" with the licensed Panoramax photographs of the same spot, keeping the map, the author remark and the same save action. | Same checks as R27-B; matched text and sources, attribution CC BY-SA 4.0 retained. |
+| R27-G | Interface / QA | **Clean first visit before any participant:** stop the `/api/health` request outside the site path on Pages, and show a neutral state instead of "Nearby places could not load" when no service exists. | Zero 4xx responses and no error copy on the homepage, the walk and a search, in EN and ZH. |
 | R27-D | Asset / rendering | One time-boxed (2 days) lossless first-view reduction trial against the complete ledger, as the handover specifies. Failed trials listed in the handover are not repeated. **If the gap remains,** prepare one explicit lossy candidate (user decision D3): name the encoding and settings, list what changes, and produce before/after renders at the same camera positions plus the byte ledger. | Gate passed losslessly, **or** a lossy candidate the user reviews and accepts or rejects. The lossless release stays published until the user accepts. |
 | R27-E | Research / delivery | Fold this market review into `experience/sprints/realism-01/research/competitors.md`. Refresh the handover on `master` after the sprint. | Committed docs; handover byte readback as usual. |
 | R27-F | Product | Two physical device profiles for R14, using phones that participants and the user already own. | Device model, OS and browser recorded per session. A first real-device observation of the demo. |
@@ -66,6 +73,7 @@ gantt
     Community contributor remark      :b3, 2026-12-09, 5d
     Variant 3D                        :b1, 2026-12-08, 4d
     Variant story/photo               :c1, 2026-12-08, 3d
+    Clean first visit (R27-G)         :g1, 2026-12-07, 1d
     Publish and verify both           :b2, 2026-12-11, 1d
     section Asset / rendering
     Lossless first-view trial         :d1, 2026-12-07, 2d
@@ -108,6 +116,7 @@ part of the decision.
 | D4 | Author of the shared remark | Real contributor, or a labeled team-authored example | **Decided: both, in stages.** AI agent first (labeled), then a real contributor from the DC community |
 | D5 | Chinese script | Simplified only, or also Traditional (Taiwan/HK arrivals to Japan grew in 2026 while mainland arrivals fell ~56%) | Note for R28; no change in R27 |
 | D6 | Sprint length and dates | 1 week or 2 weeks | 2 weeks, 7–18 Dec |
+| D7 | Scene for the 3D arm | (a) the existing walkable Shijō street: coherent and walkable, but generic grey buildings; (b) the captured Kyoto surface, recognisable but fragmentary, framed so that empty areas are not the first impression; (c) (a) for walking, with (b) as a "look closer" moment at the same spot | (c). (b) alone looks broken to a newcomer; (a) alone repeats the October "unconvincing" feedback |
 
 ## 7 · Risks
 
@@ -118,3 +127,4 @@ part of the decision.
 | The 3D variant loses on load time rather than experience | Record load/control failures separately (protocol already requires this) |
 | Story/photo variant is weaker by construction | Give it the same author, text, sources and keep/share action; use a polished layout |
 | Free-source rights for the photos | Reuse the existing Panoramax CC BY-SA 4.0 sources and attribution records |
+| Homepage weight (21.4 MB first load) hurts the community-link stage | Send community members the `perspective.html` link (0.6 MB) rather than the homepage; plan homepage weight for R28 |
