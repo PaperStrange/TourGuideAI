@@ -123,3 +123,7 @@ experience/evidence/realism-01/connector-surface-review/** -text whitespace=-bla
 experience/evidence/realism-01/connector-surface-qa/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 # 官方 Three 源码保留原始缩进和供应商哈希。
 experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.core.js -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab,cr-at-eol
+# 地面观测与路线来源审计保留下载响应和运行记录的原始字节。
+experience/evidence/realism-01/connector-route-sources/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+experience/evidence/realism-01/connector-ground/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+experience/evidence/realism-01/connector-route-qa/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol

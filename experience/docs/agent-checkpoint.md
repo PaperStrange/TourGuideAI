@@ -10,6 +10,15 @@ upper-hemisphere surface remains the preserved baseline. Ranks 67/72 are now
 regression queries. Source proximity, terrain coverage and GPS metadata do not
 qualify continuous surfaces or a measured pedestrian floor.
 
+The [route-source refresh](../evidence/realism-01/connector-route-sources/README.md)
+and [independent audit](../evidence/realism-01/connector-route-qa/README.md) are
+complete: all 18 bounded queries agree on 167 image IDs at 156 declared positions,
+with zero new IDs. All 9,018 point-to-edge distances reproduce. Within 50 metres
+of the route, 59 images occupy 48 declared positions; the 11 nearby panoramas
+project to chainage zero. The visual coverage board covers all 54 edges. Ground
+observations remain under evaluation; source metadata supplies no new surface
+qualification.
+
 The user requires a standalone handover prompt after every milestone, stored at
 `docs/handOff/agent-handover.md` on the repository's default branch (`master`,
 verified 2 December). Publish tested revisions, evidence, preview controls,
