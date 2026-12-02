@@ -109,3 +109,25 @@ prepare versioned public assets that preserve all historical URLs, repeat checks
 on the actual release package and verify hosted bytes. The allocation target
 needs a separate evidence-backed experiment; changing file encoding does not
 reduce texture residency. Ordinary-section and full-route gates remain open.
+
+## Recovery and release qualification
+
+The [capture-framing diagnostic](../../evidence/realism-01/connector-surface-recovery/README.md)
+resolves the six compositor failures: the original screenshot auto-scroll clipped
+its fractional bottom row. Full-visibility framing passes all 16 EN/ZH
+desktop/mobile Reset pairs without cropping or changing rendering thresholds.
+
+The [release candidate](../../evidence/realism-01/connector-surface-release/README.md)
+adds model/photo retry and context restoration, bundles renderer modules, loads
+secondary comparison images on request and uses exact native gzip transport.
+The [native RGB residency](../../evidence/realism-01/connector-surface-residency/README.md)
+preserves all 67,108,863 native RGB mip bytes. Measured logical peak is
+89,478,552 bytes and final desktop storage is 85,592,099 bytes, both below 96 MiB;
+physical driver allocation remains unknown.
+
+Final local package `3aef866457a6e1a42f507b570c019a75f1e9f4ef1ba3abcf0332d0c9e068a977`
+passes 169 browser checks, all 32 Reset comparisons, 32 original-buffer comparisons
+and seven recovered-buffer comparisons. Complete local first-view response size
+is 5,100,425 bytes; the 4 MiB target remains open. Source photographs are included
+in that count. Exact hosted bytes and the HTTPS walkthrough are the next release
+steps; local checks alone do not establish public delivery or human acceptance.

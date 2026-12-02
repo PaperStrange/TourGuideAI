@@ -136,3 +136,5 @@ experience/evidence/realism-01/connector-surface-recovery/** -text whitespace=-b
 experience/evidence/realism-01/connector-surface-transport/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 experience/evidence/realism-01/connector-surface-residency/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 experience/evidence/realism-01/connector-surface-release*/** -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+# 保留历史 Three 官方文件原有缩进，不改写既有发布字节。
+experience/evidence/realism-01/connector-surface-release/package/surface/vendor/three.core.js -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab,cr-at-eol

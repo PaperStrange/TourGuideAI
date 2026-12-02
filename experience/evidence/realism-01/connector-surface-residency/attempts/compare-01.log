@@ -1,0 +1,16 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForSelector: Timeout 180000ms exceeded.
+Call log:
+[2m  - waiting for locator('html[data-review-ready="true"]') to be visible[22m
+
+    at /workspace/TourGuideAI/experience/tools/connector-surface-residency/compare-browser.mjs:101:16 {
+  log: [
+    `  - waiting for locator('html[data-review-ready="true"]') to be visible`
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.19.0

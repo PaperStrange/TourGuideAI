@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "realism-01-native-srgb-residency",
+  "recordedAt": "2026-12-02T06:28:35.445Z",
+  "source": {
+    "date": "2026-12-02",
+    "location": "Kyoto Shijo–Karasuma surface west of route start",
+    "rights": "Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0; Three.js MIT",
+    "sourceCommit": "e3a57cb817ea14aa7a891be60de37ef8280cf329",
+    "method": "Public API format probe, native mip transfer, all-mip texel comparison, four-camera compositor comparisons, public GL storage and lifecycle observations"
+  },
+  "limitations": [
+    "SwiftShader logical storage, not physical device allocation or latency acceptance.",
+    "Historical prototypes predate final scheduling/certificate/context-restoration integration; subsequent release QA is required.",
+    "The allocation run may overlap other cloud work; its timings are not comparative performance evidence.",
+    "No full-route, visual/human, floor or metric-scale admission."
+  ],
+  "dependencies": [
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/package-manifest.json",
+      "bytes": 64288,
+      "sha256": "5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface-data.json",
+      "bytes": 334303,
+      "sha256": "180dc06863be5a39d2e2ae3fe345dc227fa19ecd3adfcb18eebf10f34b06915c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/model/scene_textured.gltf",
+      "bytes": 2065135,
+      "sha256": "bea83c71ee23db644978cadcfab8792f4a6e38dbd131ba3c2273da00110d8253"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/model/scene_textured_0.png",
+      "bytes": 4498657,
+      "sha256": "ede707c47f8b61412418534103ecf041afbc4bcd07ca896df77cb04b6b4403a7"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.core.js",
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.module.js",
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-performance-assets/atlas-result.json",
+      "bytes": 3052,
+      "sha256": "a27193d56bbdf907503df1bf6e180af78073d11da455abb4b800254f90bbb3f0"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4217,
+      "sha256": "76ccab5129a36d63599225e5a2d62f7b4cd612c359665d983ff61ad2c14b157f"
+    },
+    {
+      "path": "allocation/baseline-view-68.png",
+      "bytes": 193324,
+      "sha256": "a7722591bc5ffe2973d920f9daf831b22dfca3795560621f5ddf1d24e7e7c1d8"
+    },
+    {
+      "path": "allocation/baseline-view-69.png",
+      "bytes": 184393,
+      "sha256": "bf81c45acda192c7091b0eb58bf454cd3645dd4fbe00deceec2fdc8f2117b983"
+    },
+    {
+      "path": "allocation/baseline-view-70.png",
+      "bytes": 121233,
+      "sha256": "5928a587c1e6ac89eb675e7ef3f91ae8f2d7382a7d3c4880000d44dd50c26f2c"
+    },
+    {
+      "path": "allocation/baseline-view-71.png",
+      "bytes": 125941,
+      "sha256": "44a2584b72ddd0b242ee1353a298b10cdb73d93286a12e5e14a0f492544c10c0"
+    },
+    {
+      "path": "allocation/candidate/external-srgb.mjs",
+      "bytes": 11622,
+      "sha256": "4123190bba4bbd5e7d9f30f0b7c2a86a62a5fdbca6fa0098415fdc08d0d0b961"
+    },
+    {
+      "path": "allocation/candidate/surface-app.js",
+      "bytes": 23207,
+      "sha256": "0983d24f4108feb34f10103160cd6bfb1ed505f2c64693d1294c8dfd69e456b9"
+    },
+    {
+      "path": "allocation/executed-driver.mjs",
+      "bytes": 15512,
+      "sha256": "3047a5a8224e3ea8b04651c4055af618415f953bff65737cdebc0528bc5c44f8"
+    },
+    {
+      "path": "allocation/native-rgb-view-68.png",
+      "bytes": 193324,
+      "sha256": "a7722591bc5ffe2973d920f9daf831b22dfca3795560621f5ddf1d24e7e7c1d8"
+    },
+    {
+      "path": "allocation/native-rgb-view-69.png",
+      "bytes": 184393,
+      "sha256": "bf81c45acda192c7091b0eb58bf454cd3645dd4fbe00deceec2fdc8f2117b983"
+    },
+    {
+      "path": "allocation/native-rgb-view-70.png",
+      "bytes": 121233,
+      "sha256": "5928a587c1e6ac89eb675e7ef3f91ae8f2d7382a7d3c4880000d44dd50c26f2c"
+    },
+    {
+      "path": "allocation/native-rgb-view-71.png",
+      "bytes": 125941,
+      "sha256": "44a2584b72ddd0b242ee1353a298b10cdb73d93286a12e5e14a0f492544c10c0"
+    },
+    {
+      "path": "allocation/pixel-comparison.json",
+      "bytes": 120873,
+      "sha256": "156e74ed0a4c8ce2d2e9dbb175e8507a2c877b84d9f16b1ec827ab3b1f1fd473"
+    },
+    {
+      "path": "allocation/result.json",
+      "bytes": 210548,
+      "sha256": "531b8b95bd831835341ccb2e9db969ee55c6b9e028cad76c5b3db664b8694044"
+    },
+    {
+      "path": "attempts/compare-01-driver.mjs",
+      "bytes": 12017,
+      "sha256": "057be27fcad8c9c69104e8601823feda7f13639188cafa2f99dd38b83a018b5b"
+    },
+    {
+      "path": "attempts/compare-01-result.json",
+      "bytes": 58115,
+      "sha256": "70d2484de2e2c0deaf3a45172382ace644ccaf603ad57d3287f30eb62a992a6b"
+    },
+    {
+      "path": "attempts/compare-01.log",
+      "bytes": 452,
+      "sha256": "051e2ba713d130cd142a8e48dfb5a0ab5221a8e582632289add7f4ef7701d207"
+    },
+    {
+      "path": "attempts/index.json",
+      "bytes": 962,
+      "sha256": "4069949df8a6d43c00431904f1322ed06edb4c6c882bc8b3506be1319cce0243"
+    },
+    {
+      "path": "format/executed-driver.mjs",
+      "bytes": 4639,
+      "sha256": "2a76f7cfa0378cf597fa1a00dec123419a03335ab648018c2a1091cc0ca9358a"
+    },
+    {
+      "path": "format/result.json",
+      "bytes": 2976,
+      "sha256": "7f55fda32a1a2833d9d6327c76ae25e570f643a45301672b90bcb0bc55a01d01"
+    },
+    {
+      "path": "full-mips/baseline-view-68.png",
+      "bytes": 193324,
+      "sha256": "a7722591bc5ffe2973d920f9daf831b22dfca3795560621f5ddf1d24e7e7c1d8"
+    },
+    {
+      "path": "full-mips/baseline-view-69.png",
+      "bytes": 184393,
+      "sha256": "bf81c45acda192c7091b0eb58bf454cd3645dd4fbe00deceec2fdc8f2117b983"
+    },
+    {
+      "path": "full-mips/baseline-view-70.png",
+      "bytes": 121233,
+      "sha256": "5928a587c1e6ac89eb675e7ef3f91ae8f2d7382a7d3c4880000d44dd50c26f2c"
+    },
+    {
+      "path": "full-mips/baseline-view-71.png",
+      "bytes": 125941,
+      "sha256": "44a2584b72ddd0b242ee1353a298b10cdb73d93286a12e5e14a0f492544c10c0"
+    },
+    {
+      "path": "full-mips/candidate/external-srgb.mjs",
+      "bytes": 11515,
+      "sha256": "30b84164866d540fa8fbb2b04230d4709996d801a9e02207688cad6ab602ce36"
+    },
+    {
+      "path": "full-mips/candidate/surface-app.js",
+      "bytes": 23058,
+      "sha256": "d961ebc609ff105621c69746e5149cee43e9025ae2193a83a316f8a3f8cb8a91"
+    },
+    {
+      "path": "full-mips/executed-driver.mjs",
+      "bytes": 12044,
+      "sha256": "5802d28b514317657cfbf6007e0b764fc253129570401053734b09b13690c9c6"
+    },
+    {
+      "path": "full-mips/native-rgb-view-68.png",
+      "bytes": 193324,
+      "sha256": "a7722591bc5ffe2973d920f9daf831b22dfca3795560621f5ddf1d24e7e7c1d8"
+    },
+    {
+      "path": "full-mips/native-rgb-view-69.png",
+      "bytes": 184393,
+      "sha256": "bf81c45acda192c7091b0eb58bf454cd3645dd4fbe00deceec2fdc8f2117b983"
+    },
+    {
+      "path": "full-mips/native-rgb-view-70.png",
+      "bytes": 121233,
+      "sha256": "5928a587c1e6ac89eb675e7ef3f91ae8f2d7382a7d3c4880000d44dd50c26f2c"
+    },
+    {
+      "path": "full-mips/native-rgb-view-71.png",
+      "bytes": 125941,
+      "sha256": "44a2584b72ddd0b242ee1353a298b10cdb73d93286a12e5e14a0f492544c10c0"
+    },
+    {
+      "path": "full-mips/pixel-comparison.json",
+      "bytes": 100101,
+      "sha256": "323bd907a884ce640d8bc85290b90171df0265eca8da64e0e66dae233e2bae88"
+    },
+    {
+      "path": "full-mips/result.json",
+      "bytes": 177908,
+      "sha256": "142327c0d59b30bdbba3e083b18a50edfd113f13f2c1f7402ef7af3d2a512f33"
+    },
+    {
+      "path": "producers/compare-pixels.py",
+      "bytes": 2168,
+      "sha256": "2f354cf70b6a27a585ccb272e3d8ffabd4c622fd1d2e1d6a7763213f518084c8"
+    },
+    {
+      "path": "producers/retain.mjs",
+      "bytes": 8970,
+      "sha256": "e25d70d082df5ff80d0f3171dace6dcc9f632585a6b290e873b8e605f509deca"
+    },
+    {
+      "path": "upstream/records.json",
+      "bytes": 1944,
+      "sha256": "2d33ef06f106e50b8f8ac72a6758e47f960f7fc03f22185de3bd2d0603694d27"
+    },
+    {
+      "path": "uv/executed-driver.mjs",
+      "bytes": 3873,
+      "sha256": "38057bc412991de6e8bb0d52a13fe9864f0e141f8a9014ec1b4b2ce7e2fcc012"
+    },
+    {
+      "path": "uv/result.json",
+      "bytes": 1521,
+      "sha256": "9a80f400d77188a4d59a84b27aedb99ab94ab3b49d965e61cc4a88152acd95b9"
+    }
+  ]
+}

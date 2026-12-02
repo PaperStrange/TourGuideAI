@@ -1,0 +1,91 @@
+{
+  "startedAt": "2026-12-02T06:11:54.909Z",
+  "completed": true,
+  "producerSha256": "2a76f7cfa0378cf597fa1a00dec123419a03335ab648018c2a1091cc0ca9358a",
+  "method": "Public WebGL2 format capability probe with an explicitly synthetic 8 by 8 RGBA test pattern. No scene appearance or physical memory claim.",
+  "console": [],
+  "trials": [
+    {
+      "kind": "SRGB8_ALPHA8",
+      "format": 35907,
+      "storageError": 0,
+      "uploadError": 0,
+      "mipmapError": 0,
+      "framebufferStatus": 36053,
+      "framebufferError": 0,
+      "completeFramebuffer": true,
+      "nativeMipsQualified": true,
+      "context": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "shadingLanguage": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)"
+    },
+    {
+      "kind": "SRGB8",
+      "format": 35905,
+      "storageError": 0,
+      "uploadError": 0,
+      "mipmapError": 1282,
+      "framebufferStatus": 36054,
+      "framebufferError": 0,
+      "completeFramebuffer": false,
+      "nativeMipsQualified": false,
+      "context": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "shadingLanguage": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)"
+    },
+    {
+      "kind": "RGB8",
+      "format": 32849,
+      "storageError": 0,
+      "uploadError": 0,
+      "mipmapError": 0,
+      "framebufferStatus": 36053,
+      "framebufferError": 0,
+      "completeFramebuffer": true,
+      "nativeMipsQualified": true,
+      "context": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "shadingLanguage": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)"
+    }
+  ],
+  "limitations": [
+    "One Chromium/SwiftShader implementation.",
+    "Synthetic pattern checks API validity, not Kyoto imagery or appearance.",
+    "ExternalTexture is a public Three API, but this first probe stops before Three integration if native RGB mip generation is invalid."
+  ],
+  "browserVersion": "151.0.7922.173",
+  "finishedAt": "2026-12-02T06:11:56.623Z"
+}

@@ -1,0 +1,5322 @@
+{
+  "startedAt": "2026-12-02T06:18:49.593Z",
+  "completed": true,
+  "source": {
+    "package": "experience/evidence/realism-01/connector-surface-review/package",
+    "manifestSha256": "5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e",
+    "driverSha256": "5802d28b514317657cfbf6007e0b764fc253129570401053734b09b13690c9c6",
+    "date": "2026-12-02",
+    "location": "Kyoto, Shijo–Karasuma captured surface west of route start",
+    "rights": "Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0; Three.js MIT",
+    "method": "Sequential fresh Chromium contexts; original package compared with explicit native RGB mip transfer through public ExternalTexture."
+  },
+  "runs": [
+    {
+      "variant": "baseline",
+      "preserveDrawingBuffer": true,
+      "pageErrors": [],
+      "consoleWarnings": [],
+      "httpErrors": [],
+      "checks": [
+        {
+          "id": "requested-context",
+          "pass": true,
+          "details": [
+            {
+              "type": "webgl2",
+              "original": {
+                "alpha": true,
+                "depth": true,
+                "stencil": false,
+                "antialias": true,
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "powerPreference": "default",
+                "failIfMajorPerformanceCaveat": false
+              },
+              "requested": {
+                "alpha": true,
+                "depth": true,
+                "stencil": false,
+                "antialias": true,
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "powerPreference": "default",
+                "failIfMajorPerformanceCaveat": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "full-resolution-mips-and-msaa",
+          "pass": true,
+          "details": {
+            "drawingBufferWidth": 760,
+            "drawingBufferHeight": 760,
+            "devicePixelRatio": 1,
+            "appliedPixelRatio": 1,
+            "contextAttributes": {
+              "alpha": true,
+              "antialias": true,
+              "depth": true,
+              "desynchronized": false,
+              "failIfMajorPerformanceCaveat": false,
+              "powerPreference": "default",
+              "premultipliedAlpha": true,
+              "preserveDrawingBuffer": true,
+              "stencil": false,
+              "xrCompatible": false
+            },
+            "samples": 4,
+            "bits": {
+              "red": 8,
+              "green": 8,
+              "blue": 8,
+              "alpha": 8,
+              "depth": 24,
+              "stencil": 0
+            },
+            "textures": [
+              {
+                "width": 4096,
+                "height": 4096,
+                "generateMipmaps": true,
+                "minFilter": 1008,
+                "magFilter": 1006,
+                "format": 1023,
+                "type": 1009,
+                "colorSpace": "srgb",
+                "sourceSampler": {
+                  "generateMipmaps": false,
+                  "minFilter": 1006,
+                  "magFilter": 1006
+                },
+                "estimatedRGBA8Bytes": 89478484
+              }
+            ],
+            "rendererTextureCount": 1,
+            "explicitRenderTargets": 0,
+            "estimatedTextureBytes": 89478484,
+            "estimatedAttachmentBytes": 18483200,
+            "estimatedTextureAndAttachmentBytes": 107961684,
+            "decodedGeometryBufferBytes": 1547040,
+            "physicalAllocationKnown": false,
+            "limitations": "RGBA8 texture mip-chain and reported default framebuffer attachment estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+          }
+        },
+        {
+          "id": "geometry-and-camera-0",
+          "pass": true,
+          "details": {
+            "world": [
+              0.707146852105665,
+              0.0005464088352727936,
+              0.7070664968688825,
+              0,
+              0.4063209219574732,
+              -0.8187080631903341,
+              -0.40573441516189024,
+              0,
+              0.5786593453290785,
+              0.5742097253656688,
+              -0.5791688470202845,
+              0,
+              0.5555477098928208,
+              -0.028270774369531182,
+              -3.7782008031110337,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.0000005713689153,
+              -1,
+              0,
+              0,
+              -0.000036815814728479965,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7071468521056651,
+              0.0005464088352725993,
+              0.7070664968688827,
+              0,
+              0.4063209219574732,
+              -0.8187080631903341,
+              -0.4057344151618903,
+              0,
+              0.5786593453290785,
+              0.5742097253656689,
+              -0.5791688470202841,
+              0,
+              0.5555477098928376,
+              -0.028270774369520635,
+              -3.778200803111047,
+              1
+            ]
+          }
+        },
+        {
+          "id": "geometry-and-camera-1",
+          "pass": true,
+          "details": {
+            "world": [
+              0.7071613876933713,
+              -0.0031642941657226142,
+              0.7070450897913216,
+              0,
+              0.4068089532848478,
+              -0.8160717843445402,
+              -0.41052809687523817,
+              0,
+              0.578298579699857,
+              0.577941891576611,
+              -0.5758071922770478,
+              0,
+              0.4766925207458854,
+              -0.02059996764924321,
+              -3.24905197697284,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.0000006390485057,
+              -1,
+              0,
+              0,
+              -0.00004091900651009003,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7071613876933714,
+              -0.0031642941657227244,
+              0.7070450897913216,
+              0,
+              0.4068089532848475,
+              -0.8160717843445402,
+              -0.41052809687523795,
+              0,
+              0.578298579699857,
+              0.5779418915766107,
+              -0.5758071922770478,
+              0,
+              0.476692520745904,
+              -0.020599967649234798,
+              -3.249051976972852,
+              1
+            ]
+          }
+        },
+        {
+          "id": "geometry-and-camera-2",
+          "pass": true,
+          "details": {
+            "world": [
+              0.7085134720569704,
+              0.0009149655476146656,
+              0.7056966931705316,
+              0,
+              0.40830317981544145,
+              -0.8161555999738543,
+              -0.40887473629941606,
+              0,
+              0.5755842017171563,
+              0.5778314628586474,
+              -0.5786308212187279,
+              0,
+              -0.2416694377420434,
+              0.009724480897901344,
+              1.6919589086534188,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.00000094168057,
+              -1,
+              0,
+              0,
+              -0.000057030458368460844,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7085134720569704,
+              0.0009149655476148044,
+              0.7056966931705315,
+              0,
+              0.40830317981544156,
+              -0.8161555999738546,
+              -0.4088747362994161,
+              0,
+              0.5755842017171561,
+              0.5778314628586474,
+              -0.5786308212187281,
+              0,
+              -0.24166943774204055,
+              0.009724480897909102,
+              1.6919589086534126,
+              1
+            ]
+          }
+        },
+        {
+          "id": "geometry-and-camera-3",
+          "pass": true,
+          "details": {
+            "world": [
+              0.7087194060370541,
+              0.0028160854449688633,
+              0.705484849709228,
+              0,
+              0.40949089465427096,
+              -0.8159426004650623,
+              -0.4081113572807757,
+              0,
+              0.5744858664072862,
+              0.5781260610014729,
+              -0.5794275165102114,
+              0,
+              -0.9080823343986282,
+              0.04458400449651734,
+              6.113840405590203,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.000022191795592,
+              -1,
+              0,
+              0,
+              -0.0012752361786840403,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7087194060370541,
+              0.002816085444968835,
+              0.7054848497092279,
+              0,
+              0.40949089465427074,
+              -0.8159426004650621,
+              -0.40811135728077547,
+              0,
+              0.574485866407286,
+              0.5781260610014728,
+              -0.5794275165102112,
+              0,
+              -0.9080823343986327,
+              0.04458400449651017,
+              6.113840405590205,
+              0.9999999999999998
+            ]
+          }
+        },
+        {
+          "id": "native-turn",
+          "pass": true,
+          "details": {
+            "draws": 10
+          }
+        },
+        {
+          "id": "chinese-controls",
+          "pass": true,
+          "details": null
+        },
+        {
+          "id": "english-controls",
+          "pass": true,
+          "details": null
+        },
+        {
+          "id": "gl-object-plateau",
+          "pass": true,
+          "details": {
+            "initial": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            },
+            "final": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            }
+          }
+        },
+        {
+          "id": "no-additional-storage",
+          "pass": true,
+          "details": [
+            {
+              "method": "texStorage2D",
+              "arguments": [
+                3553,
+                13,
+                35907,
+                4096,
+                4096
+              ]
+            }
+          ]
+        },
+        {
+          "id": "logical-allocation-unchanged",
+          "pass": true,
+          "details": {
+            "initial": 107961684,
+            "final": 107961684
+          }
+        },
+        {
+          "id": "no-gl-page-http-errors",
+          "pass": true,
+          "details": {
+            "gl": 0,
+            "page": [],
+            "http": []
+          }
+        }
+      ],
+      "captures": [
+        {
+          "path": "baseline-view-68.png",
+          "rank": 68,
+          "bytes": 193324,
+          "sha256": "a7722591bc5ffe2973d920f9daf831b22dfca3795560621f5ddf1d24e7e7c1d8",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "45",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 1,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": true,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1023,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGBA8Bytes": 89478484
+                  }
+                ],
+                "rendererTextureCount": 1,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 89478484,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 107961684,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "RGBA8 texture mip-chain and reported default framebuffer attachment estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 40.8848794247438,
+              "camera": {
+                "world": [
+                  0.707146852105665,
+                  0.0005464088352727936,
+                  0.7070664968688825,
+                  0,
+                  0.4063209219574732,
+                  -0.8187080631903341,
+                  -0.40573441516189024,
+                  0,
+                  0.5786593453290785,
+                  0.5742097253656688,
+                  -0.5791688470202845,
+                  0,
+                  0.5555477098928208,
+                  -0.028270774369531182,
+                  -3.7782008031110337,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.0000005713689153,
+                  -1,
+                  0,
+                  0,
+                  -0.000036815814728479965,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7071468521056651,
+                  0.0005464088352725993,
+                  0.7070664968688827,
+                  0,
+                  0.4063209219574732,
+                  -0.8187080631903341,
+                  -0.4057344151618903,
+                  0,
+                  0.5786593453290785,
+                  0.5742097253656689,
+                  -0.5791688470202841,
+                  0,
+                  0.5555477098928376,
+                  -0.028270774369520635,
+                  -3.778200803111047,
+                  1
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 2,
+                "VertexArray": 1
+              },
+              "deleted": {
+                "Texture": 0,
+                "Buffer": 0,
+                "Framebuffer": 0,
+                "Renderbuffer": 0,
+                "Program": 0,
+                "Shader": 2,
+                "VertexArray": 0
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        },
+        {
+          "path": "baseline-view-69.png",
+          "rank": 69,
+          "bytes": 184393,
+          "sha256": "bf81c45acda192c7091b0eb58bf454cd3645dd4fbe00deceec2fdc8f2117b983",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "48",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 2,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": true,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1023,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGBA8Bytes": 89478484
+                  }
+                ],
+                "rendererTextureCount": 1,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 89478484,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 107961684,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "RGBA8 texture mip-chain and reported default framebuffer attachment estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 40.26194909232033,
+              "camera": {
+                "world": [
+                  0.7071613876933713,
+                  -0.0031642941657226142,
+                  0.7070450897913216,
+                  0,
+                  0.4068089532848478,
+                  -0.8160717843445402,
+                  -0.41052809687523817,
+                  0,
+                  0.578298579699857,
+                  0.577941891576611,
+                  -0.5758071922770478,
+                  0,
+                  0.4766925207458854,
+                  -0.02059996764924321,
+                  -3.24905197697284,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.0000006390485057,
+                  -1,
+                  0,
+                  0,
+                  -0.00004091900651009003,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7071613876933714,
+                  -0.0031642941657227244,
+                  0.7070450897913216,
+                  0,
+                  0.4068089532848475,
+                  -0.8160717843445402,
+                  -0.41052809687523795,
+                  0,
+                  0.578298579699857,
+                  0.5779418915766107,
+                  -0.5758071922770478,
+                  0,
+                  0.476692520745904,
+                  -0.020599967649234798,
+                  -3.249051976972852,
+                  1
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 2,
+                "VertexArray": 1
+              },
+              "deleted": {
+                "Texture": 0,
+                "Buffer": 0,
+                "Framebuffer": 0,
+                "Renderbuffer": 0,
+                "Program": 0,
+                "Shader": 2,
+                "VertexArray": 0
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        },
+        {
+          "path": "baseline-view-70.png",
+          "rank": 70,
+          "bytes": 121233,
+          "sha256": "5928a587c1e6ac89eb675e7ef3f91ae8f2d7382a7d3c4880000d44dd50c26f2c",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "47",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 5,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": true,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1023,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGBA8Bytes": 89478484
+                  }
+                ],
+                "rendererTextureCount": 1,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 89478484,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 107961684,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "RGBA8 texture mip-chain and reported default framebuffer attachment estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 36.63309944671169,
+              "camera": {
+                "world": [
+                  0.7085134720569704,
+                  0.0009149655476146656,
+                  0.7056966931705316,
+                  0,
+                  0.40830317981544145,
+                  -0.8161555999738543,
+                  -0.40887473629941606,
+                  0,
+                  0.5755842017171563,
+                  0.5778314628586474,
+                  -0.5786308212187279,
+                  0,
+                  -0.2416694377420434,
+                  0.009724480897901344,
+                  1.6919589086534188,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.00000094168057,
+                  -1,
+                  0,
+                  0,
+                  -0.000057030458368460844,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7085134720569704,
+                  0.0009149655476148044,
+                  0.7056966931705315,
+                  0,
+                  0.40830317981544156,
+                  -0.8161555999738546,
+                  -0.4088747362994161,
+                  0,
+                  0.5755842017171561,
+                  0.5778314628586474,
+                  -0.5786308212187281,
+                  0,
+                  -0.24166943774204055,
+                  0.009724480897909102,
+                  1.6919589086534126,
+                  1
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 2,
+                "VertexArray": 1
+              },
+              "deleted": {
+                "Texture": 0,
+                "Buffer": 0,
+                "Framebuffer": 0,
+                "Renderbuffer": 0,
+                "Program": 0,
+                "Shader": 2,
+                "VertexArray": 0
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        },
+        {
+          "path": "baseline-view-71.png",
+          "rank": 71,
+          "bytes": 125941,
+          "sha256": "44a2584b72ddd0b242ee1353a298b10cdb73d93286a12e5e14a0f492544c10c0",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "46",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 9,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": true,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1023,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGBA8Bytes": 89478484
+                  }
+                ],
+                "rendererTextureCount": 1,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 89478484,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 107961684,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "RGBA8 texture mip-chain and reported default framebuffer attachment estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 33.352143480779084,
+              "camera": {
+                "world": [
+                  0.7087194060370541,
+                  0.0028160854449688633,
+                  0.705484849709228,
+                  0,
+                  0.40949089465427096,
+                  -0.8159426004650623,
+                  -0.4081113572807757,
+                  0,
+                  0.5744858664072862,
+                  0.5781260610014729,
+                  -0.5794275165102114,
+                  0,
+                  -0.9080823343986282,
+                  0.04458400449651734,
+                  6.113840405590203,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.000022191795592,
+                  -1,
+                  0,
+                  0,
+                  -0.0012752361786840403,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7087194060370541,
+                  0.002816085444968835,
+                  0.7054848497092279,
+                  0,
+                  0.40949089465427074,
+                  -0.8159426004650621,
+                  -0.40811135728077547,
+                  0,
+                  0.574485866407286,
+                  0.5781260610014728,
+                  -0.5794275165102112,
+                  0,
+                  -0.9080823343986327,
+                  0.04458400449651017,
+                  6.113840405590205,
+                  0.9999999999999998
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 2,
+                "VertexArray": 1
+              },
+              "deleted": {
+                "Texture": 0,
+                "Buffer": 0,
+                "Framebuffer": 0,
+                "Renderbuffer": 0,
+                "Program": 0,
+                "Shader": 2,
+                "VertexArray": 0
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        }
+      ],
+      "states": [
+        {
+          "stage": "initial",
+          "review": {
+            "loaded": true,
+            "mode": "surface",
+            "language": "en",
+            "selectedView": "45",
+            "inspecting": false,
+            "viewPending": false,
+            "draws": 1,
+            "meshTriangles": 66755,
+            "texturedMeshes": 1,
+            "materials": [
+              {
+                "name": "material",
+                "opacity": 1,
+                "transparent": false,
+                "sourceSide": 2,
+                "renderedSide": 2,
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "textureWidth": 4096,
+                "textureHeight": 4096
+              }
+            ],
+            "allocations": {
+              "drawingBufferWidth": 760,
+              "drawingBufferHeight": 760,
+              "devicePixelRatio": 1,
+              "appliedPixelRatio": 1,
+              "contextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              },
+              "samples": 4,
+              "bits": {
+                "red": 8,
+                "green": 8,
+                "blue": 8,
+                "alpha": 8,
+                "depth": 24,
+                "stencil": 0
+              },
+              "textures": [
+                {
+                  "width": 4096,
+                  "height": 4096,
+                  "generateMipmaps": true,
+                  "minFilter": 1008,
+                  "magFilter": 1006,
+                  "format": 1023,
+                  "type": 1009,
+                  "colorSpace": "srgb",
+                  "sourceSampler": {
+                    "generateMipmaps": false,
+                    "minFilter": 1006,
+                    "magFilter": 1006
+                  },
+                  "estimatedRGBA8Bytes": 89478484
+                }
+              ],
+              "rendererTextureCount": 1,
+              "explicitRenderTargets": 0,
+              "estimatedTextureBytes": 89478484,
+              "estimatedAttachmentBytes": 18483200,
+              "estimatedTextureAndAttachmentBytes": 107961684,
+              "decodedGeometryBufferBytes": 1547040,
+              "physicalAllocationKnown": false,
+              "limitations": "RGBA8 texture mip-chain and reported default framebuffer attachment estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+            },
+            "orbitDistance": 40.8848794247438,
+            "camera": {
+              "world": [
+                0.707146852105665,
+                0.0005464088352727936,
+                0.7070664968688825,
+                0,
+                0.4063209219574732,
+                -0.8187080631903341,
+                -0.40573441516189024,
+                0,
+                0.5786593453290785,
+                0.5742097253656688,
+                -0.5791688470202845,
+                0,
+                0.5555477098928208,
+                -0.028270774369531182,
+                -3.7782008031110337,
+                1
+              ],
+              "projection": [
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                -1.0000005713689153,
+                -1,
+                0,
+                0,
+                -0.000036815814728479965,
+                0
+              ],
+              "expectedSourceWorld": [
+                0.7071468521056651,
+                0.0005464088352725993,
+                0.7070664968688827,
+                0,
+                0.4063209219574732,
+                -0.8187080631903341,
+                -0.4057344151618903,
+                0,
+                0.5786593453290785,
+                0.5742097253656689,
+                -0.5791688470202841,
+                0,
+                0.5555477098928376,
+                -0.028270774369520635,
+                -3.778200803111047,
+                1
+              ]
+            },
+            "renderer": {
+              "triangles": 66755,
+              "calls": 1,
+              "outputColorSpace": "srgb",
+              "toneMapping": 0
+            }
+          },
+          "ledger": {
+            "created": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 2,
+              "VertexArray": 1
+            },
+            "deleted": {
+              "Texture": 0,
+              "Buffer": 0,
+              "Framebuffer": 0,
+              "Renderbuffer": 0,
+              "Program": 0,
+              "Shader": 2,
+              "VertexArray": 0
+            },
+            "live": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            },
+            "storage": [
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  13,
+                  35907,
+                  4096,
+                  4096
+                ]
+              }
+            ],
+            "requests": [
+              {
+                "type": "webgl2",
+                "original": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                },
+                "requested": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                }
+              }
+            ],
+            "glError": 0,
+            "actualContextAttributes": {
+              "alpha": true,
+              "antialias": true,
+              "depth": true,
+              "desynchronized": false,
+              "failIfMajorPerformanceCaveat": false,
+              "powerPreference": "default",
+              "premultipliedAlpha": true,
+              "preserveDrawingBuffer": true,
+              "stencil": false,
+              "xrCompatible": false
+            }
+          }
+        },
+        {
+          "stage": "after-twelve-photo-surface-cycles",
+          "review": {
+            "loaded": true,
+            "mode": "surface",
+            "language": "en",
+            "selectedView": "46",
+            "inspecting": false,
+            "viewPending": false,
+            "draws": 35,
+            "meshTriangles": 66755,
+            "texturedMeshes": 1,
+            "materials": [
+              {
+                "name": "material",
+                "opacity": 1,
+                "transparent": false,
+                "sourceSide": 2,
+                "renderedSide": 2,
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "textureWidth": 4096,
+                "textureHeight": 4096
+              }
+            ],
+            "allocations": {
+              "drawingBufferWidth": 760,
+              "drawingBufferHeight": 760,
+              "devicePixelRatio": 1,
+              "appliedPixelRatio": 1,
+              "contextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              },
+              "samples": 4,
+              "bits": {
+                "red": 8,
+                "green": 8,
+                "blue": 8,
+                "alpha": 8,
+                "depth": 24,
+                "stencil": 0
+              },
+              "textures": [
+                {
+                  "width": 4096,
+                  "height": 4096,
+                  "generateMipmaps": true,
+                  "minFilter": 1008,
+                  "magFilter": 1006,
+                  "format": 1023,
+                  "type": 1009,
+                  "colorSpace": "srgb",
+                  "sourceSampler": {
+                    "generateMipmaps": false,
+                    "minFilter": 1006,
+                    "magFilter": 1006
+                  },
+                  "estimatedRGBA8Bytes": 89478484
+                }
+              ],
+              "rendererTextureCount": 1,
+              "explicitRenderTargets": 0,
+              "estimatedTextureBytes": 89478484,
+              "estimatedAttachmentBytes": 18483200,
+              "estimatedTextureAndAttachmentBytes": 107961684,
+              "decodedGeometryBufferBytes": 1547040,
+              "physicalAllocationKnown": false,
+              "limitations": "RGBA8 texture mip-chain and reported default framebuffer attachment estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+            },
+            "orbitDistance": 33.352143480779084,
+            "camera": {
+              "world": [
+                0.7087194060370541,
+                0.0028160854449688633,
+                0.705484849709228,
+                0,
+                0.40949089465427096,
+                -0.8159426004650623,
+                -0.4081113572807757,
+                0,
+                0.5744858664072862,
+                0.5781260610014729,
+                -0.5794275165102114,
+                0,
+                -0.9080823343986282,
+                0.04458400449651734,
+                6.113840405590203,
+                1
+              ],
+              "projection": [
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                -1.000022191795592,
+                -1,
+                0,
+                0,
+                -0.0012752361786840403,
+                0
+              ],
+              "expectedSourceWorld": [
+                0.7087194060370541,
+                0.002816085444968835,
+                0.7054848497092279,
+                0,
+                0.40949089465427074,
+                -0.8159426004650621,
+                -0.40811135728077547,
+                0,
+                0.574485866407286,
+                0.5781260610014728,
+                -0.5794275165102112,
+                0,
+                -0.9080823343986327,
+                0.04458400449651017,
+                6.113840405590205,
+                0.9999999999999998
+              ]
+            },
+            "renderer": {
+              "triangles": 66755,
+              "calls": 1,
+              "outputColorSpace": "srgb",
+              "toneMapping": 0
+            }
+          },
+          "ledger": {
+            "created": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 2,
+              "VertexArray": 1
+            },
+            "deleted": {
+              "Texture": 0,
+              "Buffer": 0,
+              "Framebuffer": 0,
+              "Renderbuffer": 0,
+              "Program": 0,
+              "Shader": 2,
+              "VertexArray": 0
+            },
+            "live": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            },
+            "storage": [
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  13,
+                  35907,
+                  4096,
+                  4096
+                ]
+              }
+            ],
+            "requests": [
+              {
+                "type": "webgl2",
+                "original": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                },
+                "requested": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                }
+              }
+            ],
+            "glError": 0,
+            "actualContextAttributes": {
+              "alpha": true,
+              "antialias": true,
+              "depth": true,
+              "desynchronized": false,
+              "failIfMajorPerformanceCaveat": false,
+              "powerPreference": "default",
+              "premultipliedAlpha": true,
+              "preserveDrawingBuffer": true,
+              "stencil": false,
+              "xrCompatible": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "variant": "native-rgb",
+      "preserveDrawingBuffer": true,
+      "pageErrors": [],
+      "consoleWarnings": [],
+      "httpErrors": [],
+      "checks": [
+        {
+          "id": "requested-context",
+          "pass": true,
+          "details": [
+            {
+              "type": "webgl2",
+              "original": {
+                "alpha": true,
+                "depth": true,
+                "stencil": false,
+                "antialias": true,
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "powerPreference": "default",
+                "failIfMajorPerformanceCaveat": false
+              },
+              "requested": {
+                "alpha": true,
+                "depth": true,
+                "stencil": false,
+                "antialias": true,
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "powerPreference": "default",
+                "failIfMajorPerformanceCaveat": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "full-resolution-mips-and-msaa",
+          "pass": true,
+          "details": {
+            "drawingBufferWidth": 760,
+            "drawingBufferHeight": 760,
+            "devicePixelRatio": 1,
+            "appliedPixelRatio": 1,
+            "contextAttributes": {
+              "alpha": true,
+              "antialias": true,
+              "depth": true,
+              "desynchronized": false,
+              "failIfMajorPerformanceCaveat": false,
+              "powerPreference": "default",
+              "premultipliedAlpha": true,
+              "preserveDrawingBuffer": true,
+              "stencil": false,
+              "xrCompatible": false
+            },
+            "samples": 4,
+            "bits": {
+              "red": 8,
+              "green": 8,
+              "blue": 8,
+              "alpha": 8,
+              "depth": 24,
+              "stencil": 0
+            },
+            "textures": [
+              {
+                "width": 4096,
+                "height": 4096,
+                "generateMipmaps": false,
+                "minFilter": 1008,
+                "magFilter": 1006,
+                "format": 1022,
+                "type": 1009,
+                "colorSpace": "srgb",
+                "sourceSampler": {
+                  "generateMipmaps": false,
+                  "minFilter": 1006,
+                  "magFilter": 1006
+                },
+                "estimatedRGB8Bytes": 67108863,
+                "nativeMipLevels": 13,
+                "explicitNativeMips": true
+              }
+            ],
+            "rendererTextureCount": 0,
+            "explicitRenderTargets": 0,
+            "estimatedTextureBytes": 67108899,
+            "estimatedAttachmentBytes": 18483200,
+            "estimatedTextureAndAttachmentBytes": 85592099,
+            "decodedGeometryBufferBytes": 1547040,
+            "physicalAllocationKnown": false,
+            "limitations": "Explicit RGB8 native mip-chain plus renderer placeholders and reported default framebuffer estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+          }
+        },
+        {
+          "id": "geometry-and-camera-0",
+          "pass": true,
+          "details": {
+            "world": [
+              0.707146852105665,
+              0.0005464088352727936,
+              0.7070664968688825,
+              0,
+              0.4063209219574732,
+              -0.8187080631903341,
+              -0.40573441516189024,
+              0,
+              0.5786593453290785,
+              0.5742097253656688,
+              -0.5791688470202845,
+              0,
+              0.5555477098928208,
+              -0.028270774369531182,
+              -3.7782008031110337,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.0000005713689153,
+              -1,
+              0,
+              0,
+              -0.000036815814728479965,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7071468521056651,
+              0.0005464088352725993,
+              0.7070664968688827,
+              0,
+              0.4063209219574732,
+              -0.8187080631903341,
+              -0.4057344151618903,
+              0,
+              0.5786593453290785,
+              0.5742097253656689,
+              -0.5791688470202841,
+              0,
+              0.5555477098928376,
+              -0.028270774369520635,
+              -3.778200803111047,
+              1
+            ]
+          }
+        },
+        {
+          "id": "geometry-and-camera-1",
+          "pass": true,
+          "details": {
+            "world": [
+              0.7071613876933713,
+              -0.0031642941657226142,
+              0.7070450897913216,
+              0,
+              0.4068089532848478,
+              -0.8160717843445402,
+              -0.41052809687523817,
+              0,
+              0.578298579699857,
+              0.577941891576611,
+              -0.5758071922770478,
+              0,
+              0.4766925207458854,
+              -0.02059996764924321,
+              -3.24905197697284,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.0000006390485057,
+              -1,
+              0,
+              0,
+              -0.00004091900651009003,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7071613876933714,
+              -0.0031642941657227244,
+              0.7070450897913216,
+              0,
+              0.4068089532848475,
+              -0.8160717843445402,
+              -0.41052809687523795,
+              0,
+              0.578298579699857,
+              0.5779418915766107,
+              -0.5758071922770478,
+              0,
+              0.476692520745904,
+              -0.020599967649234798,
+              -3.249051976972852,
+              1
+            ]
+          }
+        },
+        {
+          "id": "geometry-and-camera-2",
+          "pass": true,
+          "details": {
+            "world": [
+              0.7085134720569704,
+              0.0009149655476146656,
+              0.7056966931705316,
+              0,
+              0.40830317981544145,
+              -0.8161555999738543,
+              -0.40887473629941606,
+              0,
+              0.5755842017171563,
+              0.5778314628586474,
+              -0.5786308212187279,
+              0,
+              -0.2416694377420434,
+              0.009724480897901344,
+              1.6919589086534188,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.00000094168057,
+              -1,
+              0,
+              0,
+              -0.000057030458368460844,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7085134720569704,
+              0.0009149655476148044,
+              0.7056966931705315,
+              0,
+              0.40830317981544156,
+              -0.8161555999738546,
+              -0.4088747362994161,
+              0,
+              0.5755842017171561,
+              0.5778314628586474,
+              -0.5786308212187281,
+              0,
+              -0.24166943774204055,
+              0.009724480897909102,
+              1.6919589086534126,
+              1
+            ]
+          }
+        },
+        {
+          "id": "geometry-and-camera-3",
+          "pass": true,
+          "details": {
+            "world": [
+              0.7087194060370541,
+              0.0028160854449688633,
+              0.705484849709228,
+              0,
+              0.40949089465427096,
+              -0.8159426004650623,
+              -0.4081113572807757,
+              0,
+              0.5744858664072862,
+              0.5781260610014729,
+              -0.5794275165102114,
+              0,
+              -0.9080823343986282,
+              0.04458400449651734,
+              6.113840405590203,
+              1
+            ],
+            "projection": [
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              0,
+              0,
+              0,
+              0,
+              -1.000022191795592,
+              -1,
+              0,
+              0,
+              -0.0012752361786840403,
+              0
+            ],
+            "expectedSourceWorld": [
+              0.7087194060370541,
+              0.002816085444968835,
+              0.7054848497092279,
+              0,
+              0.40949089465427074,
+              -0.8159426004650621,
+              -0.40811135728077547,
+              0,
+              0.574485866407286,
+              0.5781260610014728,
+              -0.5794275165102112,
+              0,
+              -0.9080823343986327,
+              0.04458400449651017,
+              6.113840405590205,
+              0.9999999999999998
+            ]
+          }
+        },
+        {
+          "id": "native-turn",
+          "pass": true,
+          "details": {
+            "draws": 10
+          }
+        },
+        {
+          "id": "chinese-controls",
+          "pass": true,
+          "details": null
+        },
+        {
+          "id": "english-controls",
+          "pass": true,
+          "details": null
+        },
+        {
+          "id": "gl-object-plateau",
+          "pass": true,
+          "details": {
+            "initial": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            },
+            "final": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            }
+          }
+        },
+        {
+          "id": "no-additional-storage",
+          "pass": true,
+          "details": [
+            {
+              "method": "texStorage2D",
+              "arguments": [
+                3553,
+                13,
+                35907,
+                4096,
+                4096
+              ]
+            },
+            {
+              "method": "texStorage2D",
+              "arguments": [
+                3553,
+                13,
+                35905,
+                4096,
+                4096
+              ]
+            },
+            {
+              "method": "texStorage2D",
+              "arguments": [
+                3553,
+                1,
+                35907,
+                4096,
+                128
+              ]
+            }
+          ]
+        },
+        {
+          "id": "logical-allocation-unchanged",
+          "pass": true,
+          "details": {
+            "initial": 85592099,
+            "final": 85592099
+          }
+        },
+        {
+          "id": "no-gl-page-http-errors",
+          "pass": true,
+          "details": {
+            "gl": 0,
+            "page": [],
+            "http": []
+          }
+        }
+      ],
+      "captures": [
+        {
+          "path": "native-rgb-view-68.png",
+          "rank": 68,
+          "bytes": 193324,
+          "sha256": "a7722591bc5ffe2973d920f9daf831b22dfca3795560621f5ddf1d24e7e7c1d8",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "45",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 1,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "residency": [
+                {
+                  "report": {
+                    "width": 4096,
+                    "height": 4096,
+                    "levels": 13,
+                    "stages": [
+                      {
+                        "name": "native-mip-generation",
+                        "milliseconds": 446.20000000018626
+                      },
+                      {
+                        "name": "readback-and-exact-rgb-pack",
+                        "milliseconds": 1207.2999999998137
+                      },
+                      {
+                        "name": "resident-rgb-upload",
+                        "milliseconds": 176.59999999962747
+                      }
+                    ],
+                    "mipmaps": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "rgbBytes": 50331648,
+                        "retained": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "rgbBytes": 12582912,
+                        "retained": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "rgbBytes": 3145728,
+                        "retained": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "rgbBytes": 786432,
+                        "retained": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "rgbBytes": 196608,
+                        "retained": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "rgbBytes": 49152,
+                        "retained": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "rgbBytes": 12288,
+                        "retained": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "rgbBytes": 3072,
+                        "retained": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "rgbBytes": 768,
+                        "retained": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "rgbBytes": 192,
+                        "retained": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "rgbBytes": 48,
+                        "retained": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "rgbBytes": 12,
+                        "retained": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "rgbBytes": 3,
+                        "retained": true
+                      }
+                    ],
+                    "alphaPixelsChecked": 22369621,
+                    "rgbaWorkingBytes": 89478484,
+                    "rgbResidentBytes": 67108863,
+                    "physicalAllocationKnown": false,
+                    "retainedRGBBytes": 67108863,
+                    "largestRGBAReadbackBytes": 2097152,
+                    "method": "Native SRGB8_ALPHA8 mip generation, exact RGBA readback and RGB packing, deletion, then public ExternalTexture with explicit SRGB8 mip uploads.",
+                    "totalMilliseconds": 1832.9000000003725
+                  },
+                  "verification": {
+                    "rows": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "comparedRGBBytes": 50331648,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "comparedRGBBytes": 12582912,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "comparedRGBBytes": 3145728,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "comparedRGBBytes": 786432,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "comparedRGBBytes": 196608,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "comparedRGBBytes": 49152,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "comparedRGBBytes": 12288,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "comparedRGBBytes": 3072,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "comparedRGBBytes": 768,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "comparedRGBBytes": 192,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "comparedRGBBytes": 48,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "comparedRGBBytes": 12,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "comparedRGBBytes": 3,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      }
+                    ],
+                    "exact": true,
+                    "milliseconds": 734,
+                    "method": "Every SRGB8 texel is fetched at integer coordinates and exact mip level, written to a 4096 by 128 SRGB8_ALPHA8 target, read and compared against native generated bytes.",
+                    "extraVerificationTextureBytes": 2097152,
+                    "comparisonShaderChangesProductionMaterial": false
+                  }
+                }
+              ],
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": false,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1022,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGB8Bytes": 67108863,
+                    "nativeMipLevels": 13,
+                    "explicitNativeMips": true
+                  }
+                ],
+                "rendererTextureCount": 0,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 67108899,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 85592099,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "Explicit RGB8 native mip-chain plus renderer placeholders and reported default framebuffer estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 40.8848794247438,
+              "camera": {
+                "world": [
+                  0.707146852105665,
+                  0.0005464088352727936,
+                  0.7070664968688825,
+                  0,
+                  0.4063209219574732,
+                  -0.8187080631903341,
+                  -0.40573441516189024,
+                  0,
+                  0.5786593453290785,
+                  0.5742097253656688,
+                  -0.5791688470202845,
+                  0,
+                  0.5555477098928208,
+                  -0.028270774369531182,
+                  -3.7782008031110337,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.0000005713689153,
+                  -1,
+                  0,
+                  0,
+                  -0.000036815814728479965,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7071468521056651,
+                  0.0005464088352725993,
+                  0.7070664968688827,
+                  0,
+                  0.4063209219574732,
+                  -0.8187080631903341,
+                  -0.4057344151618903,
+                  0,
+                  0.5786593453290785,
+                  0.5742097253656689,
+                  -0.5791688470202841,
+                  0,
+                  0.5555477098928376,
+                  -0.028270774369520635,
+                  -3.778200803111047,
+                  1
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 7,
+                "Buffer": 3,
+                "Framebuffer": 5,
+                "Renderbuffer": 0,
+                "Program": 2,
+                "Shader": 4,
+                "VertexArray": 2
+              },
+              "deleted": {
+                "Texture": 2,
+                "Buffer": 0,
+                "Framebuffer": 2,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 4,
+                "VertexArray": 1
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35905,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    1,
+                    35907,
+                    4096,
+                    128
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        },
+        {
+          "path": "native-rgb-view-69.png",
+          "rank": 69,
+          "bytes": 184393,
+          "sha256": "bf81c45acda192c7091b0eb58bf454cd3645dd4fbe00deceec2fdc8f2117b983",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "48",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 2,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "residency": [
+                {
+                  "report": {
+                    "width": 4096,
+                    "height": 4096,
+                    "levels": 13,
+                    "stages": [
+                      {
+                        "name": "native-mip-generation",
+                        "milliseconds": 446.20000000018626
+                      },
+                      {
+                        "name": "readback-and-exact-rgb-pack",
+                        "milliseconds": 1207.2999999998137
+                      },
+                      {
+                        "name": "resident-rgb-upload",
+                        "milliseconds": 176.59999999962747
+                      }
+                    ],
+                    "mipmaps": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "rgbBytes": 50331648,
+                        "retained": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "rgbBytes": 12582912,
+                        "retained": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "rgbBytes": 3145728,
+                        "retained": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "rgbBytes": 786432,
+                        "retained": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "rgbBytes": 196608,
+                        "retained": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "rgbBytes": 49152,
+                        "retained": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "rgbBytes": 12288,
+                        "retained": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "rgbBytes": 3072,
+                        "retained": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "rgbBytes": 768,
+                        "retained": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "rgbBytes": 192,
+                        "retained": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "rgbBytes": 48,
+                        "retained": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "rgbBytes": 12,
+                        "retained": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "rgbBytes": 3,
+                        "retained": true
+                      }
+                    ],
+                    "alphaPixelsChecked": 22369621,
+                    "rgbaWorkingBytes": 89478484,
+                    "rgbResidentBytes": 67108863,
+                    "physicalAllocationKnown": false,
+                    "retainedRGBBytes": 67108863,
+                    "largestRGBAReadbackBytes": 2097152,
+                    "method": "Native SRGB8_ALPHA8 mip generation, exact RGBA readback and RGB packing, deletion, then public ExternalTexture with explicit SRGB8 mip uploads.",
+                    "totalMilliseconds": 1832.9000000003725
+                  },
+                  "verification": {
+                    "rows": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "comparedRGBBytes": 50331648,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "comparedRGBBytes": 12582912,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "comparedRGBBytes": 3145728,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "comparedRGBBytes": 786432,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "comparedRGBBytes": 196608,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "comparedRGBBytes": 49152,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "comparedRGBBytes": 12288,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "comparedRGBBytes": 3072,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "comparedRGBBytes": 768,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "comparedRGBBytes": 192,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "comparedRGBBytes": 48,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "comparedRGBBytes": 12,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "comparedRGBBytes": 3,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      }
+                    ],
+                    "exact": true,
+                    "milliseconds": 734,
+                    "method": "Every SRGB8 texel is fetched at integer coordinates and exact mip level, written to a 4096 by 128 SRGB8_ALPHA8 target, read and compared against native generated bytes.",
+                    "extraVerificationTextureBytes": 2097152,
+                    "comparisonShaderChangesProductionMaterial": false
+                  }
+                }
+              ],
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": false,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1022,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGB8Bytes": 67108863,
+                    "nativeMipLevels": 13,
+                    "explicitNativeMips": true
+                  }
+                ],
+                "rendererTextureCount": 0,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 67108899,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 85592099,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "Explicit RGB8 native mip-chain plus renderer placeholders and reported default framebuffer estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 40.26194909232033,
+              "camera": {
+                "world": [
+                  0.7071613876933713,
+                  -0.0031642941657226142,
+                  0.7070450897913216,
+                  0,
+                  0.4068089532848478,
+                  -0.8160717843445402,
+                  -0.41052809687523817,
+                  0,
+                  0.578298579699857,
+                  0.577941891576611,
+                  -0.5758071922770478,
+                  0,
+                  0.4766925207458854,
+                  -0.02059996764924321,
+                  -3.24905197697284,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.0000006390485057,
+                  -1,
+                  0,
+                  0,
+                  -0.00004091900651009003,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7071613876933714,
+                  -0.0031642941657227244,
+                  0.7070450897913216,
+                  0,
+                  0.4068089532848475,
+                  -0.8160717843445402,
+                  -0.41052809687523795,
+                  0,
+                  0.578298579699857,
+                  0.5779418915766107,
+                  -0.5758071922770478,
+                  0,
+                  0.476692520745904,
+                  -0.020599967649234798,
+                  -3.249051976972852,
+                  1
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 7,
+                "Buffer": 3,
+                "Framebuffer": 5,
+                "Renderbuffer": 0,
+                "Program": 2,
+                "Shader": 4,
+                "VertexArray": 2
+              },
+              "deleted": {
+                "Texture": 2,
+                "Buffer": 0,
+                "Framebuffer": 2,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 4,
+                "VertexArray": 1
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35905,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    1,
+                    35907,
+                    4096,
+                    128
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        },
+        {
+          "path": "native-rgb-view-70.png",
+          "rank": 70,
+          "bytes": 121233,
+          "sha256": "5928a587c1e6ac89eb675e7ef3f91ae8f2d7382a7d3c4880000d44dd50c26f2c",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "47",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 5,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "residency": [
+                {
+                  "report": {
+                    "width": 4096,
+                    "height": 4096,
+                    "levels": 13,
+                    "stages": [
+                      {
+                        "name": "native-mip-generation",
+                        "milliseconds": 446.20000000018626
+                      },
+                      {
+                        "name": "readback-and-exact-rgb-pack",
+                        "milliseconds": 1207.2999999998137
+                      },
+                      {
+                        "name": "resident-rgb-upload",
+                        "milliseconds": 176.59999999962747
+                      }
+                    ],
+                    "mipmaps": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "rgbBytes": 50331648,
+                        "retained": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "rgbBytes": 12582912,
+                        "retained": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "rgbBytes": 3145728,
+                        "retained": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "rgbBytes": 786432,
+                        "retained": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "rgbBytes": 196608,
+                        "retained": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "rgbBytes": 49152,
+                        "retained": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "rgbBytes": 12288,
+                        "retained": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "rgbBytes": 3072,
+                        "retained": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "rgbBytes": 768,
+                        "retained": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "rgbBytes": 192,
+                        "retained": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "rgbBytes": 48,
+                        "retained": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "rgbBytes": 12,
+                        "retained": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "rgbBytes": 3,
+                        "retained": true
+                      }
+                    ],
+                    "alphaPixelsChecked": 22369621,
+                    "rgbaWorkingBytes": 89478484,
+                    "rgbResidentBytes": 67108863,
+                    "physicalAllocationKnown": false,
+                    "retainedRGBBytes": 67108863,
+                    "largestRGBAReadbackBytes": 2097152,
+                    "method": "Native SRGB8_ALPHA8 mip generation, exact RGBA readback and RGB packing, deletion, then public ExternalTexture with explicit SRGB8 mip uploads.",
+                    "totalMilliseconds": 1832.9000000003725
+                  },
+                  "verification": {
+                    "rows": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "comparedRGBBytes": 50331648,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "comparedRGBBytes": 12582912,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "comparedRGBBytes": 3145728,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "comparedRGBBytes": 786432,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "comparedRGBBytes": 196608,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "comparedRGBBytes": 49152,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "comparedRGBBytes": 12288,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "comparedRGBBytes": 3072,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "comparedRGBBytes": 768,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "comparedRGBBytes": 192,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "comparedRGBBytes": 48,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "comparedRGBBytes": 12,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "comparedRGBBytes": 3,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      }
+                    ],
+                    "exact": true,
+                    "milliseconds": 734,
+                    "method": "Every SRGB8 texel is fetched at integer coordinates and exact mip level, written to a 4096 by 128 SRGB8_ALPHA8 target, read and compared against native generated bytes.",
+                    "extraVerificationTextureBytes": 2097152,
+                    "comparisonShaderChangesProductionMaterial": false
+                  }
+                }
+              ],
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": false,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1022,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGB8Bytes": 67108863,
+                    "nativeMipLevels": 13,
+                    "explicitNativeMips": true
+                  }
+                ],
+                "rendererTextureCount": 0,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 67108899,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 85592099,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "Explicit RGB8 native mip-chain plus renderer placeholders and reported default framebuffer estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 36.63309944671169,
+              "camera": {
+                "world": [
+                  0.7085134720569704,
+                  0.0009149655476146656,
+                  0.7056966931705316,
+                  0,
+                  0.40830317981544145,
+                  -0.8161555999738543,
+                  -0.40887473629941606,
+                  0,
+                  0.5755842017171563,
+                  0.5778314628586474,
+                  -0.5786308212187279,
+                  0,
+                  -0.2416694377420434,
+                  0.009724480897901344,
+                  1.6919589086534188,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.00000094168057,
+                  -1,
+                  0,
+                  0,
+                  -0.000057030458368460844,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7085134720569704,
+                  0.0009149655476148044,
+                  0.7056966931705315,
+                  0,
+                  0.40830317981544156,
+                  -0.8161555999738546,
+                  -0.4088747362994161,
+                  0,
+                  0.5755842017171561,
+                  0.5778314628586474,
+                  -0.5786308212187281,
+                  0,
+                  -0.24166943774204055,
+                  0.009724480897909102,
+                  1.6919589086534126,
+                  1
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 7,
+                "Buffer": 3,
+                "Framebuffer": 5,
+                "Renderbuffer": 0,
+                "Program": 2,
+                "Shader": 4,
+                "VertexArray": 2
+              },
+              "deleted": {
+                "Texture": 2,
+                "Buffer": 0,
+                "Framebuffer": 2,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 4,
+                "VertexArray": 1
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35905,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    1,
+                    35907,
+                    4096,
+                    128
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        },
+        {
+          "path": "native-rgb-view-71.png",
+          "rank": 71,
+          "bytes": 125941,
+          "sha256": "44a2584b72ddd0b242ee1353a298b10cdb73d93286a12e5e14a0f492544c10c0",
+          "state": {
+            "review": {
+              "loaded": true,
+              "mode": "surface",
+              "language": "en",
+              "selectedView": "46",
+              "inspecting": false,
+              "viewPending": false,
+              "draws": 9,
+              "meshTriangles": 66755,
+              "texturedMeshes": 1,
+              "residency": [
+                {
+                  "report": {
+                    "width": 4096,
+                    "height": 4096,
+                    "levels": 13,
+                    "stages": [
+                      {
+                        "name": "native-mip-generation",
+                        "milliseconds": 446.20000000018626
+                      },
+                      {
+                        "name": "readback-and-exact-rgb-pack",
+                        "milliseconds": 1207.2999999998137
+                      },
+                      {
+                        "name": "resident-rgb-upload",
+                        "milliseconds": 176.59999999962747
+                      }
+                    ],
+                    "mipmaps": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "rgbBytes": 50331648,
+                        "retained": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "rgbBytes": 12582912,
+                        "retained": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "rgbBytes": 3145728,
+                        "retained": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "rgbBytes": 786432,
+                        "retained": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "rgbBytes": 196608,
+                        "retained": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "rgbBytes": 49152,
+                        "retained": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "rgbBytes": 12288,
+                        "retained": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "rgbBytes": 3072,
+                        "retained": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "rgbBytes": 768,
+                        "retained": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "rgbBytes": 192,
+                        "retained": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "rgbBytes": 48,
+                        "retained": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "rgbBytes": 12,
+                        "retained": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "rgbBytes": 3,
+                        "retained": true
+                      }
+                    ],
+                    "alphaPixelsChecked": 22369621,
+                    "rgbaWorkingBytes": 89478484,
+                    "rgbResidentBytes": 67108863,
+                    "physicalAllocationKnown": false,
+                    "retainedRGBBytes": 67108863,
+                    "largestRGBAReadbackBytes": 2097152,
+                    "method": "Native SRGB8_ALPHA8 mip generation, exact RGBA readback and RGB packing, deletion, then public ExternalTexture with explicit SRGB8 mip uploads.",
+                    "totalMilliseconds": 1832.9000000003725
+                  },
+                  "verification": {
+                    "rows": [
+                      {
+                        "level": 0,
+                        "width": 4096,
+                        "height": 4096,
+                        "comparedRGBBytes": 50331648,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 1,
+                        "width": 2048,
+                        "height": 2048,
+                        "comparedRGBBytes": 12582912,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 2,
+                        "width": 1024,
+                        "height": 1024,
+                        "comparedRGBBytes": 3145728,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 3,
+                        "width": 512,
+                        "height": 512,
+                        "comparedRGBBytes": 786432,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 4,
+                        "width": 256,
+                        "height": 256,
+                        "comparedRGBBytes": 196608,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 5,
+                        "width": 128,
+                        "height": 128,
+                        "comparedRGBBytes": 49152,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 6,
+                        "width": 64,
+                        "height": 64,
+                        "comparedRGBBytes": 12288,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 7,
+                        "width": 32,
+                        "height": 32,
+                        "comparedRGBBytes": 3072,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 8,
+                        "width": 16,
+                        "height": 16,
+                        "comparedRGBBytes": 768,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 9,
+                        "width": 8,
+                        "height": 8,
+                        "comparedRGBBytes": 192,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 10,
+                        "width": 4,
+                        "height": 4,
+                        "comparedRGBBytes": 48,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 11,
+                        "width": 2,
+                        "height": 2,
+                        "comparedRGBBytes": 12,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      },
+                      {
+                        "level": 12,
+                        "width": 1,
+                        "height": 1,
+                        "comparedRGBBytes": 3,
+                        "differentChannels": 0,
+                        "maximumDifference": 0,
+                        "nonOpaque": 0,
+                        "exact": true
+                      }
+                    ],
+                    "exact": true,
+                    "milliseconds": 734,
+                    "method": "Every SRGB8 texel is fetched at integer coordinates and exact mip level, written to a 4096 by 128 SRGB8_ALPHA8 target, read and compared against native generated bytes.",
+                    "extraVerificationTextureBytes": 2097152,
+                    "comparisonShaderChangesProductionMaterial": false
+                  }
+                }
+              ],
+              "materials": [
+                {
+                  "name": "material",
+                  "opacity": 1,
+                  "transparent": false,
+                  "sourceSide": 2,
+                  "renderedSide": 2,
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "textureWidth": 4096,
+                  "textureHeight": 4096
+                }
+              ],
+              "allocations": {
+                "drawingBufferWidth": 760,
+                "drawingBufferHeight": 760,
+                "devicePixelRatio": 1,
+                "appliedPixelRatio": 1,
+                "contextAttributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": false,
+                  "xrCompatible": false
+                },
+                "samples": 4,
+                "bits": {
+                  "red": 8,
+                  "green": 8,
+                  "blue": 8,
+                  "alpha": 8,
+                  "depth": 24,
+                  "stencil": 0
+                },
+                "textures": [
+                  {
+                    "width": 4096,
+                    "height": 4096,
+                    "generateMipmaps": false,
+                    "minFilter": 1008,
+                    "magFilter": 1006,
+                    "format": 1022,
+                    "type": 1009,
+                    "colorSpace": "srgb",
+                    "sourceSampler": {
+                      "generateMipmaps": false,
+                      "minFilter": 1006,
+                      "magFilter": 1006
+                    },
+                    "estimatedRGB8Bytes": 67108863,
+                    "nativeMipLevels": 13,
+                    "explicitNativeMips": true
+                  }
+                ],
+                "rendererTextureCount": 0,
+                "explicitRenderTargets": 0,
+                "estimatedTextureBytes": 67108899,
+                "estimatedAttachmentBytes": 18483200,
+                "estimatedTextureAndAttachmentBytes": 85592099,
+                "decodedGeometryBufferBytes": 1547040,
+                "physicalAllocationKnown": false,
+                "limitations": "Explicit RGB8 native mip-chain plus renderer placeholders and reported default framebuffer estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+              },
+              "orbitDistance": 33.352143480779084,
+              "camera": {
+                "world": [
+                  0.7087194060370541,
+                  0.0028160854449688633,
+                  0.705484849709228,
+                  0,
+                  0.40949089465427096,
+                  -0.8159426004650623,
+                  -0.4081113572807757,
+                  0,
+                  0.5744858664072862,
+                  0.5781260610014729,
+                  -0.5794275165102114,
+                  0,
+                  -0.9080823343986282,
+                  0.04458400449651734,
+                  6.113840405590203,
+                  1
+                ],
+                "projection": [
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1.0000000000000002,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.000022191795592,
+                  -1,
+                  0,
+                  0,
+                  -0.0012752361786840403,
+                  0
+                ],
+                "expectedSourceWorld": [
+                  0.7087194060370541,
+                  0.002816085444968835,
+                  0.7054848497092279,
+                  0,
+                  0.40949089465427074,
+                  -0.8159426004650621,
+                  -0.40811135728077547,
+                  0,
+                  0.574485866407286,
+                  0.5781260610014728,
+                  -0.5794275165102112,
+                  0,
+                  -0.9080823343986327,
+                  0.04458400449651017,
+                  6.113840405590205,
+                  0.9999999999999998
+                ]
+              },
+              "renderer": {
+                "triangles": 66755,
+                "calls": 1,
+                "outputColorSpace": "srgb",
+                "toneMapping": 0
+              }
+            },
+            "ledger": {
+              "created": {
+                "Texture": 7,
+                "Buffer": 3,
+                "Framebuffer": 5,
+                "Renderbuffer": 0,
+                "Program": 2,
+                "Shader": 4,
+                "VertexArray": 2
+              },
+              "deleted": {
+                "Texture": 2,
+                "Buffer": 0,
+                "Framebuffer": 2,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 4,
+                "VertexArray": 1
+              },
+              "live": {
+                "Texture": 5,
+                "Buffer": 3,
+                "Framebuffer": 3,
+                "Renderbuffer": 0,
+                "Program": 1,
+                "Shader": 0,
+                "VertexArray": 1
+              },
+              "storage": [
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35907,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    13,
+                    35905,
+                    4096,
+                    4096
+                  ]
+                },
+                {
+                  "method": "texStorage2D",
+                  "arguments": [
+                    3553,
+                    1,
+                    35907,
+                    4096,
+                    128
+                  ]
+                }
+              ],
+              "requests": [
+                {
+                  "type": "webgl2",
+                  "original": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  },
+                  "requested": {
+                    "alpha": true,
+                    "depth": true,
+                    "stencil": false,
+                    "antialias": true,
+                    "premultipliedAlpha": true,
+                    "preserveDrawingBuffer": true,
+                    "powerPreference": "default",
+                    "failIfMajorPerformanceCaveat": false
+                  }
+                }
+              ],
+              "glError": 0,
+              "actualContextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              }
+            }
+          }
+        }
+      ],
+      "states": [
+        {
+          "stage": "initial",
+          "review": {
+            "loaded": true,
+            "mode": "surface",
+            "language": "en",
+            "selectedView": "45",
+            "inspecting": false,
+            "viewPending": false,
+            "draws": 1,
+            "meshTriangles": 66755,
+            "texturedMeshes": 1,
+            "residency": [
+              {
+                "report": {
+                  "width": 4096,
+                  "height": 4096,
+                  "levels": 13,
+                  "stages": [
+                    {
+                      "name": "native-mip-generation",
+                      "milliseconds": 446.20000000018626
+                    },
+                    {
+                      "name": "readback-and-exact-rgb-pack",
+                      "milliseconds": 1207.2999999998137
+                    },
+                    {
+                      "name": "resident-rgb-upload",
+                      "milliseconds": 176.59999999962747
+                    }
+                  ],
+                  "mipmaps": [
+                    {
+                      "level": 0,
+                      "width": 4096,
+                      "height": 4096,
+                      "rgbBytes": 50331648,
+                      "retained": true
+                    },
+                    {
+                      "level": 1,
+                      "width": 2048,
+                      "height": 2048,
+                      "rgbBytes": 12582912,
+                      "retained": true
+                    },
+                    {
+                      "level": 2,
+                      "width": 1024,
+                      "height": 1024,
+                      "rgbBytes": 3145728,
+                      "retained": true
+                    },
+                    {
+                      "level": 3,
+                      "width": 512,
+                      "height": 512,
+                      "rgbBytes": 786432,
+                      "retained": true
+                    },
+                    {
+                      "level": 4,
+                      "width": 256,
+                      "height": 256,
+                      "rgbBytes": 196608,
+                      "retained": true
+                    },
+                    {
+                      "level": 5,
+                      "width": 128,
+                      "height": 128,
+                      "rgbBytes": 49152,
+                      "retained": true
+                    },
+                    {
+                      "level": 6,
+                      "width": 64,
+                      "height": 64,
+                      "rgbBytes": 12288,
+                      "retained": true
+                    },
+                    {
+                      "level": 7,
+                      "width": 32,
+                      "height": 32,
+                      "rgbBytes": 3072,
+                      "retained": true
+                    },
+                    {
+                      "level": 8,
+                      "width": 16,
+                      "height": 16,
+                      "rgbBytes": 768,
+                      "retained": true
+                    },
+                    {
+                      "level": 9,
+                      "width": 8,
+                      "height": 8,
+                      "rgbBytes": 192,
+                      "retained": true
+                    },
+                    {
+                      "level": 10,
+                      "width": 4,
+                      "height": 4,
+                      "rgbBytes": 48,
+                      "retained": true
+                    },
+                    {
+                      "level": 11,
+                      "width": 2,
+                      "height": 2,
+                      "rgbBytes": 12,
+                      "retained": true
+                    },
+                    {
+                      "level": 12,
+                      "width": 1,
+                      "height": 1,
+                      "rgbBytes": 3,
+                      "retained": true
+                    }
+                  ],
+                  "alphaPixelsChecked": 22369621,
+                  "rgbaWorkingBytes": 89478484,
+                  "rgbResidentBytes": 67108863,
+                  "physicalAllocationKnown": false,
+                  "retainedRGBBytes": 67108863,
+                  "largestRGBAReadbackBytes": 2097152,
+                  "method": "Native SRGB8_ALPHA8 mip generation, exact RGBA readback and RGB packing, deletion, then public ExternalTexture with explicit SRGB8 mip uploads.",
+                  "totalMilliseconds": 1832.9000000003725
+                },
+                "verification": {
+                  "rows": [
+                    {
+                      "level": 0,
+                      "width": 4096,
+                      "height": 4096,
+                      "comparedRGBBytes": 50331648,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 1,
+                      "width": 2048,
+                      "height": 2048,
+                      "comparedRGBBytes": 12582912,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 2,
+                      "width": 1024,
+                      "height": 1024,
+                      "comparedRGBBytes": 3145728,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 3,
+                      "width": 512,
+                      "height": 512,
+                      "comparedRGBBytes": 786432,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 4,
+                      "width": 256,
+                      "height": 256,
+                      "comparedRGBBytes": 196608,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 5,
+                      "width": 128,
+                      "height": 128,
+                      "comparedRGBBytes": 49152,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 6,
+                      "width": 64,
+                      "height": 64,
+                      "comparedRGBBytes": 12288,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 7,
+                      "width": 32,
+                      "height": 32,
+                      "comparedRGBBytes": 3072,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 8,
+                      "width": 16,
+                      "height": 16,
+                      "comparedRGBBytes": 768,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 9,
+                      "width": 8,
+                      "height": 8,
+                      "comparedRGBBytes": 192,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 10,
+                      "width": 4,
+                      "height": 4,
+                      "comparedRGBBytes": 48,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 11,
+                      "width": 2,
+                      "height": 2,
+                      "comparedRGBBytes": 12,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 12,
+                      "width": 1,
+                      "height": 1,
+                      "comparedRGBBytes": 3,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    }
+                  ],
+                  "exact": true,
+                  "milliseconds": 734,
+                  "method": "Every SRGB8 texel is fetched at integer coordinates and exact mip level, written to a 4096 by 128 SRGB8_ALPHA8 target, read and compared against native generated bytes.",
+                  "extraVerificationTextureBytes": 2097152,
+                  "comparisonShaderChangesProductionMaterial": false
+                }
+              }
+            ],
+            "materials": [
+              {
+                "name": "material",
+                "opacity": 1,
+                "transparent": false,
+                "sourceSide": 2,
+                "renderedSide": 2,
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "textureWidth": 4096,
+                "textureHeight": 4096
+              }
+            ],
+            "allocations": {
+              "drawingBufferWidth": 760,
+              "drawingBufferHeight": 760,
+              "devicePixelRatio": 1,
+              "appliedPixelRatio": 1,
+              "contextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              },
+              "samples": 4,
+              "bits": {
+                "red": 8,
+                "green": 8,
+                "blue": 8,
+                "alpha": 8,
+                "depth": 24,
+                "stencil": 0
+              },
+              "textures": [
+                {
+                  "width": 4096,
+                  "height": 4096,
+                  "generateMipmaps": false,
+                  "minFilter": 1008,
+                  "magFilter": 1006,
+                  "format": 1022,
+                  "type": 1009,
+                  "colorSpace": "srgb",
+                  "sourceSampler": {
+                    "generateMipmaps": false,
+                    "minFilter": 1006,
+                    "magFilter": 1006
+                  },
+                  "estimatedRGB8Bytes": 67108863,
+                  "nativeMipLevels": 13,
+                  "explicitNativeMips": true
+                }
+              ],
+              "rendererTextureCount": 0,
+              "explicitRenderTargets": 0,
+              "estimatedTextureBytes": 67108899,
+              "estimatedAttachmentBytes": 18483200,
+              "estimatedTextureAndAttachmentBytes": 85592099,
+              "decodedGeometryBufferBytes": 1547040,
+              "physicalAllocationKnown": false,
+              "limitations": "Explicit RGB8 native mip-chain plus renderer placeholders and reported default framebuffer estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+            },
+            "orbitDistance": 40.8848794247438,
+            "camera": {
+              "world": [
+                0.707146852105665,
+                0.0005464088352727936,
+                0.7070664968688825,
+                0,
+                0.4063209219574732,
+                -0.8187080631903341,
+                -0.40573441516189024,
+                0,
+                0.5786593453290785,
+                0.5742097253656688,
+                -0.5791688470202845,
+                0,
+                0.5555477098928208,
+                -0.028270774369531182,
+                -3.7782008031110337,
+                1
+              ],
+              "projection": [
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                -1.0000005713689153,
+                -1,
+                0,
+                0,
+                -0.000036815814728479965,
+                0
+              ],
+              "expectedSourceWorld": [
+                0.7071468521056651,
+                0.0005464088352725993,
+                0.7070664968688827,
+                0,
+                0.4063209219574732,
+                -0.8187080631903341,
+                -0.4057344151618903,
+                0,
+                0.5786593453290785,
+                0.5742097253656689,
+                -0.5791688470202841,
+                0,
+                0.5555477098928376,
+                -0.028270774369520635,
+                -3.778200803111047,
+                1
+              ]
+            },
+            "renderer": {
+              "triangles": 66755,
+              "calls": 1,
+              "outputColorSpace": "srgb",
+              "toneMapping": 0
+            }
+          },
+          "ledger": {
+            "created": {
+              "Texture": 7,
+              "Buffer": 3,
+              "Framebuffer": 5,
+              "Renderbuffer": 0,
+              "Program": 2,
+              "Shader": 4,
+              "VertexArray": 2
+            },
+            "deleted": {
+              "Texture": 2,
+              "Buffer": 0,
+              "Framebuffer": 2,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 4,
+              "VertexArray": 1
+            },
+            "live": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            },
+            "storage": [
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  13,
+                  35907,
+                  4096,
+                  4096
+                ]
+              },
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  13,
+                  35905,
+                  4096,
+                  4096
+                ]
+              },
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  1,
+                  35907,
+                  4096,
+                  128
+                ]
+              }
+            ],
+            "requests": [
+              {
+                "type": "webgl2",
+                "original": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                },
+                "requested": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                }
+              }
+            ],
+            "glError": 0,
+            "actualContextAttributes": {
+              "alpha": true,
+              "antialias": true,
+              "depth": true,
+              "desynchronized": false,
+              "failIfMajorPerformanceCaveat": false,
+              "powerPreference": "default",
+              "premultipliedAlpha": true,
+              "preserveDrawingBuffer": true,
+              "stencil": false,
+              "xrCompatible": false
+            }
+          }
+        },
+        {
+          "stage": "after-twelve-photo-surface-cycles",
+          "review": {
+            "loaded": true,
+            "mode": "surface",
+            "language": "en",
+            "selectedView": "46",
+            "inspecting": false,
+            "viewPending": false,
+            "draws": 35,
+            "meshTriangles": 66755,
+            "texturedMeshes": 1,
+            "residency": [
+              {
+                "report": {
+                  "width": 4096,
+                  "height": 4096,
+                  "levels": 13,
+                  "stages": [
+                    {
+                      "name": "native-mip-generation",
+                      "milliseconds": 446.20000000018626
+                    },
+                    {
+                      "name": "readback-and-exact-rgb-pack",
+                      "milliseconds": 1207.2999999998137
+                    },
+                    {
+                      "name": "resident-rgb-upload",
+                      "milliseconds": 176.59999999962747
+                    }
+                  ],
+                  "mipmaps": [
+                    {
+                      "level": 0,
+                      "width": 4096,
+                      "height": 4096,
+                      "rgbBytes": 50331648,
+                      "retained": true
+                    },
+                    {
+                      "level": 1,
+                      "width": 2048,
+                      "height": 2048,
+                      "rgbBytes": 12582912,
+                      "retained": true
+                    },
+                    {
+                      "level": 2,
+                      "width": 1024,
+                      "height": 1024,
+                      "rgbBytes": 3145728,
+                      "retained": true
+                    },
+                    {
+                      "level": 3,
+                      "width": 512,
+                      "height": 512,
+                      "rgbBytes": 786432,
+                      "retained": true
+                    },
+                    {
+                      "level": 4,
+                      "width": 256,
+                      "height": 256,
+                      "rgbBytes": 196608,
+                      "retained": true
+                    },
+                    {
+                      "level": 5,
+                      "width": 128,
+                      "height": 128,
+                      "rgbBytes": 49152,
+                      "retained": true
+                    },
+                    {
+                      "level": 6,
+                      "width": 64,
+                      "height": 64,
+                      "rgbBytes": 12288,
+                      "retained": true
+                    },
+                    {
+                      "level": 7,
+                      "width": 32,
+                      "height": 32,
+                      "rgbBytes": 3072,
+                      "retained": true
+                    },
+                    {
+                      "level": 8,
+                      "width": 16,
+                      "height": 16,
+                      "rgbBytes": 768,
+                      "retained": true
+                    },
+                    {
+                      "level": 9,
+                      "width": 8,
+                      "height": 8,
+                      "rgbBytes": 192,
+                      "retained": true
+                    },
+                    {
+                      "level": 10,
+                      "width": 4,
+                      "height": 4,
+                      "rgbBytes": 48,
+                      "retained": true
+                    },
+                    {
+                      "level": 11,
+                      "width": 2,
+                      "height": 2,
+                      "rgbBytes": 12,
+                      "retained": true
+                    },
+                    {
+                      "level": 12,
+                      "width": 1,
+                      "height": 1,
+                      "rgbBytes": 3,
+                      "retained": true
+                    }
+                  ],
+                  "alphaPixelsChecked": 22369621,
+                  "rgbaWorkingBytes": 89478484,
+                  "rgbResidentBytes": 67108863,
+                  "physicalAllocationKnown": false,
+                  "retainedRGBBytes": 67108863,
+                  "largestRGBAReadbackBytes": 2097152,
+                  "method": "Native SRGB8_ALPHA8 mip generation, exact RGBA readback and RGB packing, deletion, then public ExternalTexture with explicit SRGB8 mip uploads.",
+                  "totalMilliseconds": 1832.9000000003725
+                },
+                "verification": {
+                  "rows": [
+                    {
+                      "level": 0,
+                      "width": 4096,
+                      "height": 4096,
+                      "comparedRGBBytes": 50331648,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 1,
+                      "width": 2048,
+                      "height": 2048,
+                      "comparedRGBBytes": 12582912,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 2,
+                      "width": 1024,
+                      "height": 1024,
+                      "comparedRGBBytes": 3145728,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 3,
+                      "width": 512,
+                      "height": 512,
+                      "comparedRGBBytes": 786432,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 4,
+                      "width": 256,
+                      "height": 256,
+                      "comparedRGBBytes": 196608,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 5,
+                      "width": 128,
+                      "height": 128,
+                      "comparedRGBBytes": 49152,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 6,
+                      "width": 64,
+                      "height": 64,
+                      "comparedRGBBytes": 12288,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 7,
+                      "width": 32,
+                      "height": 32,
+                      "comparedRGBBytes": 3072,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 8,
+                      "width": 16,
+                      "height": 16,
+                      "comparedRGBBytes": 768,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 9,
+                      "width": 8,
+                      "height": 8,
+                      "comparedRGBBytes": 192,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 10,
+                      "width": 4,
+                      "height": 4,
+                      "comparedRGBBytes": 48,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 11,
+                      "width": 2,
+                      "height": 2,
+                      "comparedRGBBytes": 12,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    },
+                    {
+                      "level": 12,
+                      "width": 1,
+                      "height": 1,
+                      "comparedRGBBytes": 3,
+                      "differentChannels": 0,
+                      "maximumDifference": 0,
+                      "nonOpaque": 0,
+                      "exact": true
+                    }
+                  ],
+                  "exact": true,
+                  "milliseconds": 734,
+                  "method": "Every SRGB8 texel is fetched at integer coordinates and exact mip level, written to a 4096 by 128 SRGB8_ALPHA8 target, read and compared against native generated bytes.",
+                  "extraVerificationTextureBytes": 2097152,
+                  "comparisonShaderChangesProductionMaterial": false
+                }
+              }
+            ],
+            "materials": [
+              {
+                "name": "material",
+                "opacity": 1,
+                "transparent": false,
+                "sourceSide": 2,
+                "renderedSide": 2,
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "textureWidth": 4096,
+                "textureHeight": 4096
+              }
+            ],
+            "allocations": {
+              "drawingBufferWidth": 760,
+              "drawingBufferHeight": 760,
+              "devicePixelRatio": 1,
+              "appliedPixelRatio": 1,
+              "contextAttributes": {
+                "alpha": true,
+                "antialias": true,
+                "depth": true,
+                "desynchronized": false,
+                "failIfMajorPerformanceCaveat": false,
+                "powerPreference": "default",
+                "premultipliedAlpha": true,
+                "preserveDrawingBuffer": true,
+                "stencil": false,
+                "xrCompatible": false
+              },
+              "samples": 4,
+              "bits": {
+                "red": 8,
+                "green": 8,
+                "blue": 8,
+                "alpha": 8,
+                "depth": 24,
+                "stencil": 0
+              },
+              "textures": [
+                {
+                  "width": 4096,
+                  "height": 4096,
+                  "generateMipmaps": false,
+                  "minFilter": 1008,
+                  "magFilter": 1006,
+                  "format": 1022,
+                  "type": 1009,
+                  "colorSpace": "srgb",
+                  "sourceSampler": {
+                    "generateMipmaps": false,
+                    "minFilter": 1006,
+                    "magFilter": 1006
+                  },
+                  "estimatedRGB8Bytes": 67108863,
+                  "nativeMipLevels": 13,
+                  "explicitNativeMips": true
+                }
+              ],
+              "rendererTextureCount": 0,
+              "explicitRenderTargets": 0,
+              "estimatedTextureBytes": 67108899,
+              "estimatedAttachmentBytes": 18483200,
+              "estimatedTextureAndAttachmentBytes": 85592099,
+              "decodedGeometryBufferBytes": 1547040,
+              "physicalAllocationKnown": false,
+              "limitations": "Explicit RGB8 native mip-chain plus renderer placeholders and reported default framebuffer estimate. Driver padding, backing buffers, compositor and browser image memory are unknown; this is not physical GPU allocation or a performance acceptance."
+            },
+            "orbitDistance": 33.352143480779084,
+            "camera": {
+              "world": [
+                0.7087194060370541,
+                0.0028160854449688633,
+                0.705484849709228,
+                0,
+                0.40949089465427096,
+                -0.8159426004650623,
+                -0.4081113572807757,
+                0,
+                0.5744858664072862,
+                0.5781260610014729,
+                -0.5794275165102114,
+                0,
+                -0.9080823343986282,
+                0.04458400449651734,
+                6.113840405590203,
+                1
+              ],
+              "projection": [
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                1.0000000000000002,
+                0,
+                0,
+                0,
+                0,
+                -1.000022191795592,
+                -1,
+                0,
+                0,
+                -0.0012752361786840403,
+                0
+              ],
+              "expectedSourceWorld": [
+                0.7087194060370541,
+                0.002816085444968835,
+                0.7054848497092279,
+                0,
+                0.40949089465427074,
+                -0.8159426004650621,
+                -0.40811135728077547,
+                0,
+                0.574485866407286,
+                0.5781260610014728,
+                -0.5794275165102112,
+                0,
+                -0.9080823343986327,
+                0.04458400449651017,
+                6.113840405590205,
+                0.9999999999999998
+              ]
+            },
+            "renderer": {
+              "triangles": 66755,
+              "calls": 1,
+              "outputColorSpace": "srgb",
+              "toneMapping": 0
+            }
+          },
+          "ledger": {
+            "created": {
+              "Texture": 7,
+              "Buffer": 3,
+              "Framebuffer": 5,
+              "Renderbuffer": 0,
+              "Program": 2,
+              "Shader": 4,
+              "VertexArray": 2
+            },
+            "deleted": {
+              "Texture": 2,
+              "Buffer": 0,
+              "Framebuffer": 2,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 4,
+              "VertexArray": 1
+            },
+            "live": {
+              "Texture": 5,
+              "Buffer": 3,
+              "Framebuffer": 3,
+              "Renderbuffer": 0,
+              "Program": 1,
+              "Shader": 0,
+              "VertexArray": 1
+            },
+            "storage": [
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  13,
+                  35907,
+                  4096,
+                  4096
+                ]
+              },
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  13,
+                  35905,
+                  4096,
+                  4096
+                ]
+              },
+              {
+                "method": "texStorage2D",
+                "arguments": [
+                  3553,
+                  1,
+                  35907,
+                  4096,
+                  128
+                ]
+              }
+            ],
+            "requests": [
+              {
+                "type": "webgl2",
+                "original": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                },
+                "requested": {
+                  "alpha": true,
+                  "depth": true,
+                  "stencil": false,
+                  "antialias": true,
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "powerPreference": "default",
+                  "failIfMajorPerformanceCaveat": false
+                }
+              }
+            ],
+            "glError": 0,
+            "actualContextAttributes": {
+              "alpha": true,
+              "antialias": true,
+              "depth": true,
+              "desynchronized": false,
+              "failIfMajorPerformanceCaveat": false,
+              "powerPreference": "default",
+              "premultipliedAlpha": true,
+              "preserveDrawingBuffer": true,
+              "stencil": false,
+              "xrCompatible": false
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "SwiftShader cloud browser, not physical GPU or device fluency acceptance.",
+    "GL object counts and requested storage formats are observations; driver padding, compositor and backing storage are unknown.",
+    "Screenshots are retained and numerically compared without visual or human acceptance.",
+    "Instrumentation adds overhead; elapsed time is not a performance benchmark.",
+    "Candidate is an experiment, not a production runtime change."
+  ],
+  "browserVersion": "151.0.7922.173",
+  "finishedAt": "2026-12-02T06:19:04.950Z"
+}

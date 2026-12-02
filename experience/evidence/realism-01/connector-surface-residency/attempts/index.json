@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "name": "format-01",
+      "status": "completed with rejected SRGB8 native-mipmap candidate",
+      "result": "../format/result.json"
+    },
+    {
+      "name": "compare-01",
+      "status": "setup failure",
+      "result": "compare-01-result.json",
+      "details": "The local server initially served .mjs as application/octet-stream. Browser rejected the module; no candidate rendering result. Correct MIME was applied for subsequent runs."
+    },
+    {
+      "name": "compare-02",
+      "status": "completed",
+      "result": "../full-mips/result.json",
+      "details": "All native mip pixels, four camera screenshots and native controls preserved."
+    },
+    {
+      "name": "compare-03",
+      "status": "completed",
+      "result": "../allocation/result.json",
+      "details": "Explicit GL storage accounting and reduced CPU retention; possible concurrent cloud work makes timing observations non-comparative."
+    }
+  ]
+}

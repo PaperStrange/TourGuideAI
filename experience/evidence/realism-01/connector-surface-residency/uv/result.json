@@ -1,0 +1,50 @@
+{
+  "recordedAt": "2026-12-02T06:10:57.754Z",
+  "source": {
+    "path": "experience/evidence/realism-01/connector-surface-review/package/surface/model/scene_textured.gltf",
+    "sha256": "bea83c71ee23db644978cadcfab8792f4a6e38dbd131ba3c2273da00110d8253",
+    "rights": "Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0",
+    "location": "Kyoto Shijo–Karasuma captured surface west of route start",
+    "method": "glTF Transform NodeIO reads native UV/index accessor arrays; whole-mesh UV extent and conservative triangle bounding-box tiles",
+    "producerSha256": "38057bc412991de6e8bb0d52a13fe9864f0e141f8a9014ec1b4b2ce7e2fcc012"
+  },
+  "vertices": 37299,
+  "triangles": 66755,
+  "uvRanges": [
+    [
+      0.0006250888109207153,
+      0.9954037070274353
+    ],
+    [
+      0.000244140625,
+      0.2958941161632538
+    ]
+  ],
+  "grid": 8,
+  "tileEdge": 512,
+  "wholeMeshBoundingBoxTiles": [
+    "0,0",
+    "1,0",
+    "1,1",
+    "2,0",
+    "2,1",
+    "3,0",
+    "3,1",
+    "4,0",
+    "4,1",
+    "5,0",
+    "5,1",
+    "5,2",
+    "6,0",
+    "6,1",
+    "6,2",
+    "7,0"
+  ],
+  "coveredTiles": 16,
+  "totalTiles": 64,
+  "limitations": [
+    "Conservative bounding-box coverage may include empty pixels; no tile is qualified for eviction from this result.",
+    "Trilinear filtering/mip footprints cross base-level tile boundaries. Any residency implementation needs full mip/border fidelity and peak accounting.",
+    "UV extents and tile counts do not establish camera visibility, image content, or physical GPU savings."
+  ]
+}
