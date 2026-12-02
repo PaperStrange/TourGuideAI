@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "completed": false,
+  "startedAt": "2026-12-02T05:15:12.324525+00:00",
+  "protocol": {
+    "path": "experience/tools/connector-east-geometry/protocol.json",
+    "bytes": 2566,
+    "sha256": "4cc744e47b46522a112f41f43ee4937ef088fbcbeb90c6af317656d2b220ffd4"
+  },
+  "producer": {
+    "path": "experience/tools/connector-east-geometry/run.py",
+    "bytes": 15680,
+    "sha256": "08ced77d527005030821e50c93e30d56bbefde1599184298d6c43931f27b0414"
+  },
+  "sourceMetadata": {
+    "path": "experience/evidence/realism-01/connector-route-sources/responses/origin-panoramax.mapcomplete.org-001.json.gz",
+    "bytes": 20048,
+    "sha256": "80ae1bf84bba1842f02304060655bcdda8b550c5eb21ad6a8e1b2e8c5248f32e"
+  },
+  "assignment": {
+    "path": "artifacts/realism-01/connector-east-images/run-03/assignment.json",
+    "bytes": 33819,
+    "sha256": "e50757a2feee23d4b613eb1baf68f39dd325cbfeed18023e1807109b7777eb39"
+  },
+  "acquisition": {
+    "path": "artifacts/realism-01/connector-east-images/run-03/acquisition.json",
+    "bytes": 57654,
+    "sha256": "cc8b8a4b29367a7243a092af0f491d2bf3fd4ae13dd09d0faaf592903d90f3f9"
+  },
+  "crossRoleDecodedDuplicates": [],
+  "versions": {
+    "pycolmap": "4.2.1",
+    "numpy": "2.5.4",
+    "Pillow": "12.3.0"
+  },
+  "sources": [
+    {
+      "rank": 888,
+      "sourceId": "612046f8-f862-4070-b721-34223abb92dc",
+      "file": {
+        "path": "artifacts/realism-01/connector-east-images/run-03/fit/612046f8-f862-4070-b721-34223abb92dc.jpg",
+        "bytes": 8927617,
+        "sha256": "eeb43b40e21a96de94e5e4688d92c785d7af889ab0985e3c4f6be909a96e2e00"
+      },
+      "decodedRgbSha256": "2cdd9dd5c88376e659702a73321bac639a779b04e1723367d16db71df08941c0",
+      "nativeExif": {
+        "model": "NIKON D5300",
+        "focalLengthMillimetres": 18.0,
+        "focalLengthIn35mmFilm": 27,
+        "orientation": 1
+      },
+      "nativeDecode": {
+        "nativeRgbSha256": "2cdd9dd5c88376e659702a73321bac639a779b04e1723367d16db71df08941c0",
+        "pillowPrimaryRgbSha256": "2cdd9dd5c88376e659702a73321bac639a779b04e1723367d16db71df08941c0",
+        "equalChannels": 72000000,
+        "totalChannels": 72000000,
+        "maximumAbsoluteChannelDifference": 0,
+        "meanAbsoluteChannelDifference": 0.0,
+        "nativeDimensions": [
+          6000,
+          4000
+        ],
+        "pillowContainer": "MPO",
+        "pillowEmbeddedFrames": 3,
+        "pillowSelectedFrame": 0
+      }
+    },
+    {
+      "rank": 889,
+      "sourceId": "8e3d472c-64d3-4d47-9ea7-b7557315a5ba",
+      "file": {
+        "path": "artifacts/realism-01/connector-east-images/run-03/fit/8e3d472c-64d3-4d47-9ea7-b7557315a5ba.jpg",
+        "bytes": 7381611,
+        "sha256": "62f83f4e161717b7466343e17e724a5b57580fcbb256f01f3a6a0a05ade0e357"
+      },
+      "decodedRgbSha256": "502612dd410127364fdd9cd4f6456d49a446a5ecc22479683f83703e7d5a1952",
+      "nativeExif": {
+        "model": "NIKON D5300",
+        "focalLengthMillimetres": 18.0,
+        "focalLengthIn35mmFilm": 27,
+        "orientation": 1
+      },
+      "nativeDecode": {
+        "nativeRgbSha256": "502612dd410127364fdd9cd4f6456d49a446a5ecc22479683f83703e7d5a1952",
+        "pillowPrimaryRgbSha256": "502612dd410127364fdd9cd4f6456d49a446a5ecc22479683f83703e7d5a1952",
+        "equalChannels": 72000000,
+        "totalChannels": 72000000,
+        "maximumAbsoluteChannelDifference": 0,
+        "meanAbsoluteChannelDifference": 0.0,
+        "nativeDimensions": [
+          6000,
+          4000
+        ],
+        "pillowContainer": "MPO",
+        "pillowEmbeddedFrames": 3,
+        "pillowSelectedFrame": 0
+      }
+    },
+    {
+      "rank": 890,
+      "sourceId": "859fc0c4-d6d6-4a08-9a8f-eb6019f60f86",
+      "file": {
+        "path": "artifacts/realism-01/connector-east-images/run-03/fit/859fc0c4-d6d6-4a08-9a8f-eb6019f60f86.jpg",
+        "bytes": 7642826,
+        "sha256": "32d30cb97c32eb8ca066f9929bd529e06d779d360ba805d7b19f0a6608eb222e"
+      },
+      "decodedRgbSha256": "290e0516195c92615ab0b392db1ac56e4d708cf45e5a9b4a85ee5eef081b56a3",
+      "nativeExif": {
+        "model": "NIKON D5300",
+        "focalLengthMillimetres": 18.0,
+        "focalLengthIn35mmFilm": 27,
+        "orientation": 1
+      },
+      "nativeDecode": {
+        "nativeRgbSha256": "290e0516195c92615ab0b392db1ac56e4d708cf45e5a9b4a85ee5eef081b56a3",
+        "pillowPrimaryRgbSha256": "290e0516195c92615ab0b392db1ac56e4d708cf45e5a9b4a85ee5eef081b56a3",
+        "equalChannels": 72000000,
+        "totalChannels": 72000000,
+        "maximumAbsoluteChannelDifference": 0,
+        "meanAbsoluteChannelDifference": 0.0,
+        "nativeDimensions": [
+          6000,
+          4000
+        ],
+        "pillowContainer": "MPO",
+        "pillowEmbeddedFrames": 3,
+        "pillowSelectedFrame": 0
+      }
+    },
+    {
+      "rank": 891,
+      "sourceId": "f88cac2d-0219-4047-a90f-59012fa78c38",
+      "file": {
+        "path": "artifacts/realism-01/connector-east-images/run-03/fit/f88cac2d-0219-4047-a90f-59012fa78c38.jpg",
+        "bytes": 8554304,
+        "sha256": "655f81c44fbb48ad1ce6dcccc01ebe99335cf3f8029ab9e3ed8c318602ddf435"
+      },
+      "decodedRgbSha256": "553db5c449e0fe15871a5dafa8a0efa5e1238740ace050c9f9ea27085c42d151",
+      "nativeExif": {
+        "model": "NIKON D5300",
+        "focalLengthMillimetres": 18.0,
+        "focalLengthIn35mmFilm": 27,
+        "orientation": 1
+      },
+      "nativeDecode": {
+        "nativeRgbSha256": "553db5c449e0fe15871a5dafa8a0efa5e1238740ace050c9f9ea27085c42d151",
+        "pillowPrimaryRgbSha256": "553db5c449e0fe15871a5dafa8a0efa5e1238740ace050c9f9ea27085c42d151",
+        "equalChannels": 72000000,
+        "totalChannels": 72000000,
+        "maximumAbsoluteChannelDifference": 0,
+        "meanAbsoluteChannelDifference": 0.0,
+        "nativeDimensions": [
+          6000,
+          4000
+        ],
+        "pillowContainer": "MPO",
+        "pillowEmbeddedFrames": 3,
+        "pillowSelectedFrame": 0
+      }
+    },
+    {
+      "rank": 892,
+      "sourceId": "b6f555b7-31e9-4b29-8e00-4f1025cd426c",
+      "file": {
+        "path": "artifacts/realism-01/connector-east-images/run-03/fit/b6f555b7-31e9-4b29-8e00-4f1025cd426c.jpg",
+        "bytes": 9724821,
+        "sha256": "18c9f19de4f493d57ab50825646a6e10a603dc7211b8dac20906683e6b4c63a4"
+      },
+      "decodedRgbSha256": "0b2721be955b2d3b2707d4034ccd688e0f4f21bbd8413545de2f222235505d03",
+      "nativeExif": {
+        "model": "NIKON D5300",
+        "focalLengthMillimetres": 18.0,
+        "focalLengthIn35mmFilm": 27,
+        "orientation": 1
+      },
+      "nativeDecode": {
+        "nativeRgbSha256": "0b2721be955b2d3b2707d4034ccd688e0f4f21bbd8413545de2f222235505d03",
+        "pillowPrimaryRgbSha256": "0b2721be955b2d3b2707d4034ccd688e0f4f21bbd8413545de2f222235505d03",
+        "equalChannels": 72000000,
+        "totalChannels": 72000000,
+        "maximumAbsoluteChannelDifference": 0,
+        "meanAbsoluteChannelDifference": 0.0,
+        "nativeDimensions": [
+          6000,
+          4000
+        ],
+        "pillowContainer": "MPO",
+        "pillowEmbeddedFrames": 3,
+        "pillowSelectedFrame": 0
+      }
+    },
+    {
+      "rank": 894,
+      "sourceId": "048c3999-8af3-4487-96ad-03107a4e33b5",
+      "file": {
+        "path": "artifacts/realism-01/connector-east-images/run-03/fit/048c3999-8af3-4487-96ad-03107a4e33b5.jpg",
+        "bytes": 10531111,
+        "sha256": "40901d7cbc96bda97aca330e4ff875aec5d5f3a6d9961d8a9cd4605c1216549e"
+      },
+      "decodedRgbSha256": "afd348dc0a8fdc743108c175f23cc1ab02f2f738a9d8430cfd4a9321c60948ed",
+      "nativeExif": {
+        "model": "NIKON D5300",
+        "focalLengthMillimetres": 18.0,
+        "focalLengthIn35mmFilm": 27,
+        "orientation": 1
+      },
+      "nativeDecode": {
+        "nativeRgbSha256": "afd348dc0a8fdc743108c175f23cc1ab02f2f738a9d8430cfd4a9321c60948ed",
+        "pillowPrimaryRgbSha256": "afd348dc0a8fdc743108c175f23cc1ab02f2f738a9d8430cfd4a9321c60948ed",
+        "equalChannels": 72000000,
+        "totalChannels": 72000000,
+        "maximumAbsoluteChannelDifference": 0,
+        "meanAbsoluteChannelDifference": 0.0,
+        "nativeDimensions": [
+          6000,
+          4000
+        ],
+        "pillowContainer": "MPO",
+        "pillowEmbeddedFrames": 3,
+        "pillowSelectedFrame": 0
+      }
+    }
+  ],
+  "models": [],
+  "sourceGeolocationUsedForFitting": false,
+  "heldoutPixelsUsedForFitting": false,
+  "subjectIdentityVerified": false,
+  "surfaceQualified": false,
+  "routeQualified": false,
+  "stage": "exhaustive-matching",
+  "initialCameras": [
+    {
+      "id": 1,
+      "model": "SIMPLE_RADIAL",
+      "width": 6000,
+      "height": 4000,
+      "params": [
+        4499.647998036871,
+        3000.0,
+        2000.0,
+        0.0
+      ],
+      "hasPriorFocalLength": true
+    }
+  ],
+  "focalPriorImported": true
+}

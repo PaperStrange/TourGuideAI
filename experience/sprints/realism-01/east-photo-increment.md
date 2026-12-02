@@ -37,3 +37,20 @@ coverage and production eligibility remain unqualified.
 Production code and the currently approved public previews remain unchanged
 through this source/geometry diagnostic. No dense mesh or walking segment is
 released from metadata or sparse recovery alone.
+
+## Measured outcome
+
+| Work | Actual result |
+| --- | --- |
+| [Source intake](../../evidence/realism-01/connector-east-images/README.md) | All 28 HD/SD primary images decode; fixed six fitting, two Nikon reserved and six phone evaluation-only roles; 14 unique HD identities |
+| [Source contact board](../../evidence/realism-01/connector-east-gallery/README.md) | Fourteen unchanged SD images with source attribution and role labels; subjects remain unverified |
+| [Native geometry](../../evidence/realism-01/connector-east-geometry/README.md) | 48,551 keypoints; 15 eligible pairs; nine stored tentative rows with 196 matches; zero verified pair rows and zero models |
+| [Independent source audit](../../evidence/realism-01/connector-east-source-qa/README.md) | All roles, receipts, primary pixels and decoder comparisons reproduce |
+| [Independent native audit](../../evidence/realism-01/connector-east-geometry-qa/README.md) | Database rows and all 15 native two-view re-estimates agree; zero verified inliers |
+
+No query localization, dense mesh, ground or new route segment is admitted.
+The result concerns this source selection and native protocol. Preserve the
+reserved inputs and exact failed outcome. Further source qualification needs
+actual overlapping street/ground observations and source-role review. Loading
+and graphics-allocation work on the existing published baseline can continue
+independently under the established fidelity and performance gates.

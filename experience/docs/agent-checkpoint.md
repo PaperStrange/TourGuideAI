@@ -1,14 +1,12 @@
 # Agent checkpoint · Explore and Together homepage
 
-2 December 2026 · Ground diagnostic measured; eastward photo trial active.
+2 December 2026 · Source, ground and eastward photo diagnostics verified.
 
-Continue at [the owned coverage increment](../sprints/realism-01/ground-coverage-increment.md).
-Audit the five broad contributor albums excluded from the prior whole-collection
-inspection and test source filtering against actual returned positions. Evaluate
-ground observations with the original camera and source identities; the existing
-upper-hemisphere surface remains the preserved baseline. Ranks 67/72 are now
-regression queries. Source proximity, terrain coverage and GPS metadata do not
-qualify continuous surfaces or a measured pedestrian floor.
+The [coverage increment](../sprints/realism-01/ground-coverage-increment.md)
+has measured the five broad albums' route-bounded spatial slices and lower-image
+observations. The existing upper-hemisphere surface remains the preserved public
+baseline. Ranks 67/72 are now regression queries. Source proximity, terrain
+coverage and GPS metadata do not qualify continuous surfaces or a measured floor.
 
 The [route-source refresh](../evidence/realism-01/connector-route-sources/README.md)
 and [independent audit](../evidence/realism-01/connector-route-qa/README.md) are
@@ -27,19 +25,42 @@ reproduces all 16 model inferences exactly and all 96 fixed-pose pair outcomes.
 Portable verification needs retained predictions and original inputs; repeating
 neural inference additionally requires the pinned ignored model weights.
 
-Continue at [the eastward perspective-photo increment](../sprints/realism-01/east-photo-increment.md).
-Fourteen existing records near route chainage 863–869 m have not supplied a native
-geometry trial. Freeze Nikon fitting ranks 888/889/890/891/892/894, reserve 885/893,
-and keep six phone photos evaluation-only. Source dates conflict for two phone
-records; independent capture families remain unverified. Actual image acquisition
-and one bounded native CPU COLMAP run are authorized. Repeated GPS coordinates
-and generated descriptions supply no optical-center or street-subject acceptance.
+The [eastward photo intake](../evidence/realism-01/connector-east-images/README.md)
+acquires and verifies all 28 HD/SD primary images for 14 source records near route
+chainage 863–869 m. Its [contact board](../evidence/realism-01/connector-east-gallery/README.md)
+shows exact SD images with source roles and attribution. Nikon fitting ranks
+888/889/890/891/892/894 remain separate from reserved ranks 885/893 and six phone
+evaluation-only candidates. Two phone source dates conflict; capture-family
+independence and actual street subjects remain unverified.
+
+The [native perspective trial](../evidence/realism-01/connector-east-geometry/README.md)
+extracts 48,551 keypoints from six fitting photos. Its 15 eligible pairs produce
+nine stored tentative rows with 196 matches, zero stored verified-geometry rows
+and zero sparse models. Official COLMAP and Pillow primary-frame pixels agree
+exactly. No valid geographic position prior is present. Source bytes, both actual
+attempts and the fixed camera prior/settings remain retained.
+[Independent source checks](../evidence/realism-01/connector-east-source-qa/README.md)
+reproduce all 28 image decodes and all 14 primary HD comparisons; the
+[native geometry audit](../evidence/realism-01/connector-east-geometry-qa/README.md)
+confirms database rows and independently re-estimates all 15 pairs with zero
+verified inliers. No model, ground or new walking segment is admitted.
+
+Next runnable engineering priority: the existing R17/R20 loading and graphics
+allocation budgets, preserving decoded geometry, captured colors and the approved
+appearance. Keep the published baseline available for every comparison. Further
+route construction requires qualifying overlapping street/ground inputs with
+reviewed exclusions and source roles; do not repeat these unchanged fitting sets
+or promote reserved images merely to obtain a model. The full-route milestone,
+metric ground, independent day/night, recognition and physical/human gates remain
+open. These bounded failures do not establish that every method or source fails.
 
 The user requires a standalone handover prompt after every milestone, stored at
 `docs/handOff/agent-handover.md` on the repository's default branch (`master`,
-verified 2 December). Publish tested revisions, evidence, preview controls,
-remaining acceptance gaps and exact resume instructions there. Continue committing
-and pushing validated work on `chore-sow-delivery-plan` during development.
+verified 2 December). The [standalone prompt](https://github.com/PaperStrange/TourGuideAI/blob/master/docs/handOff/agent-handover.md)
+is published; its first R24 version is commit `c27185e47ae74d6d7d0b60b8b916cec348cb5a02`.
+Update tested revisions, evidence, preview controls, remaining acceptance gaps
+and exact resume instructions after each milestone. Continue committing and
+pushing validated work on `chore-sow-delivery-plan` during development.
 
 25 November 2026 · Captured Kyoto surface comparison published and verified.
 

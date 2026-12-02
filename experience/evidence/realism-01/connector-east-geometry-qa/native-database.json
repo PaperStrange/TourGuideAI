@@ -1,0 +1,402 @@
+{
+  "source": {
+    "path": "artifacts/realism-01/connector-east-geometry/run-02/database.db",
+    "bytes": 7483392,
+    "sha256": "0719169ef98ebe309fe7e3d44b1c244ed3550979355957fa91437dc4f908c874"
+  },
+  "originalUnchanged": true,
+  "openedCopyOnly": true,
+  "cameras": [
+    {
+      "id": 1,
+      "model": "SIMPLE_RADIAL",
+      "width": 6000,
+      "height": 4000,
+      "params": [
+        4499.647998036871,
+        3000.0,
+        2000.0,
+        0.0
+      ],
+      "hasPriorFocalLength": true
+    }
+  ],
+  "images": [
+    {
+      "imageId": 1,
+      "name": "612046f8-f862-4070-b721-34223abb92dc.jpg",
+      "cameraId": 1,
+      "keypoints": {
+        "shape": [
+          7919,
+          6
+        ],
+        "dtype": "float32",
+        "sha256": "bb41ee30f587d4e695d157c4bd5d08061d2306e101a89a7a1445c5320bec423d"
+      },
+      "descriptors": {
+        "shape": [
+          7919,
+          128
+        ],
+        "dtype": "uint8",
+        "sha256": "76a7813ace551ae0a02901db7685f4f30aa849a4905e9aa352aa15af9a040fb8"
+      },
+      "descriptorType": "FeatureExtractorType.SIFT"
+    },
+    {
+      "imageId": 2,
+      "name": "048c3999-8af3-4487-96ad-03107a4e33b5.jpg",
+      "cameraId": 1,
+      "keypoints": {
+        "shape": [
+          12028,
+          6
+        ],
+        "dtype": "float32",
+        "sha256": "a6740e6e853aea6ac06fa349c226a70602b3cb8ed04378e864eec4b84ae14cd0"
+      },
+      "descriptors": {
+        "shape": [
+          12028,
+          128
+        ],
+        "dtype": "uint8",
+        "sha256": "61497ed4c23902b44a9a49c5775c610feee632b4bfb0a48802c169fd6841adec"
+      },
+      "descriptorType": "FeatureExtractorType.SIFT"
+    },
+    {
+      "imageId": 3,
+      "name": "859fc0c4-d6d6-4a08-9a8f-eb6019f60f86.jpg",
+      "cameraId": 1,
+      "keypoints": {
+        "shape": [
+          5752,
+          6
+        ],
+        "dtype": "float32",
+        "sha256": "dad076a2c7e2e49ebe751320f442f579870543ff9cb655347b86aebf8d0874c3"
+      },
+      "descriptors": {
+        "shape": [
+          5752,
+          128
+        ],
+        "dtype": "uint8",
+        "sha256": "8b9d5b1a7c7fd5fce58e9c0b9d0436acdec7c89ab3f83e77b584693c2f593057"
+      },
+      "descriptorType": "FeatureExtractorType.SIFT"
+    },
+    {
+      "imageId": 4,
+      "name": "8e3d472c-64d3-4d47-9ea7-b7557315a5ba.jpg",
+      "cameraId": 1,
+      "keypoints": {
+        "shape": [
+          6230,
+          6
+        ],
+        "dtype": "float32",
+        "sha256": "cccd5804f51f68bf863d760bd2e6c7bcb64676ecb2a6daa76bde04b26d8471c4"
+      },
+      "descriptors": {
+        "shape": [
+          6230,
+          128
+        ],
+        "dtype": "uint8",
+        "sha256": "c2996228b28acd497bcdd991421bdc136b783226fee45dbefe549aed54abc92c"
+      },
+      "descriptorType": "FeatureExtractorType.SIFT"
+    },
+    {
+      "imageId": 5,
+      "name": "b6f555b7-31e9-4b29-8e00-4f1025cd426c.jpg",
+      "cameraId": 1,
+      "keypoints": {
+        "shape": [
+          13502,
+          6
+        ],
+        "dtype": "float32",
+        "sha256": "f3a4c78f4063d48bae3ccb610d4acc05f9ad9534af31732cfc4faac3d22a53d8"
+      },
+      "descriptors": {
+        "shape": [
+          13502,
+          128
+        ],
+        "dtype": "uint8",
+        "sha256": "be2739510ae525d7a149a75697324e1f61a34a13f5300ba8a7382faaa612cca8"
+      },
+      "descriptorType": "FeatureExtractorType.SIFT"
+    },
+    {
+      "imageId": 6,
+      "name": "f88cac2d-0219-4047-a90f-59012fa78c38.jpg",
+      "cameraId": 1,
+      "keypoints": {
+        "shape": [
+          3120,
+          6
+        ],
+        "dtype": "float32",
+        "sha256": "bb62e271851fc3c972c6fd9bed35113607a6ea35ffcba90c852688f38a6849ec"
+      },
+      "descriptors": {
+        "shape": [
+          3120,
+          128
+        ],
+        "dtype": "uint8",
+        "sha256": "997d82b6f9397a92123cd105fe56b99199f42c3972e812958517260a4e63ce6d"
+      },
+      "descriptorType": "FeatureExtractorType.SIFT"
+    }
+  ],
+  "matches": [
+    {
+      "pairId": 2147483649,
+      "imageIds": [
+        1,
+        2
+      ],
+      "matches": {
+        "shape": [
+          19,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "11d23dacc0ec974cedae4aa9cfcf8929d1de55a5ae5e7b59014c812b04bae69a"
+      }
+    },
+    {
+      "pairId": 2147483650,
+      "imageIds": [
+        1,
+        3
+      ],
+      "matches": {
+        "shape": [
+          24,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "968208915021739f2b419771904cf540e6e0ec423223bcd2126384751565b9a8"
+      }
+    },
+    {
+      "pairId": 2147483651,
+      "imageIds": [
+        1,
+        4
+      ],
+      "matches": {
+        "shape": [
+          24,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "0d584b323d3e29091cdc5845bd816c556602be20a97263671e3a5a6cb4c85979"
+      }
+    },
+    {
+      "pairId": 2147483652,
+      "imageIds": [
+        1,
+        5
+      ],
+      "matches": {
+        "shape": [
+          25,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "7e2bdd73a2c1dd230ccb79c36ac7d1e7fefeb04463c944e23b43c3d426026ac6"
+      }
+    },
+    {
+      "pairId": 4294967299,
+      "imageIds": [
+        2,
+        5
+      ],
+      "matches": {
+        "shape": [
+          35,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "b648518552150a113cb86410f9e4f8e4762441bd630e14b34aad6263ded26cb2"
+      }
+    },
+    {
+      "pairId": 4294967300,
+      "imageIds": [
+        2,
+        6
+      ],
+      "matches": {
+        "shape": [
+          18,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "c7febca6b16121a56683572486f7639ea0e48dec35dc63fc10f5364159745eb6"
+      }
+    },
+    {
+      "pairId": 6442450946,
+      "imageIds": [
+        3,
+        5
+      ],
+      "matches": {
+        "shape": [
+          19,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "4dc4cb733a7c2130cb6677eb664fc7a5dc4a40adfc62b72f71016b6ace08ffe2"
+      }
+    },
+    {
+      "pairId": 8589934593,
+      "imageIds": [
+        4,
+        5
+      ],
+      "matches": {
+        "shape": [
+          15,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "450a325c175b5278c20467fe39de7ba0f7c756bf1ea70ba9e614c67ba6c6e57c"
+      }
+    },
+    {
+      "pairId": 10737418241,
+      "imageIds": [
+        5,
+        6
+      ],
+      "matches": {
+        "shape": [
+          17,
+          2
+        ],
+        "dtype": "uint32",
+        "sha256": "1f3725b1fc1c998a89f368d3335bc275d2aa99365c655730347aa4a3f81f4164"
+      }
+    }
+  ],
+  "twoViewGeometryRows": 0,
+  "twoViewGeometryPairIds": [],
+  "posePriors": [
+    {
+      "id": 1,
+      "imageId": 1,
+      "hasPosition": false,
+      "coordinateSystem": "PosePriorCoordinateSystem.UNDEFINED",
+      "position": [
+        null,
+        null,
+        null
+      ],
+      "hasGravity": true,
+      "gravity": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "imageId": 2,
+      "hasPosition": false,
+      "coordinateSystem": "PosePriorCoordinateSystem.UNDEFINED",
+      "position": [
+        null,
+        null,
+        null
+      ],
+      "hasGravity": true,
+      "gravity": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 3,
+      "imageId": 3,
+      "hasPosition": false,
+      "coordinateSystem": "PosePriorCoordinateSystem.UNDEFINED",
+      "position": [
+        null,
+        null,
+        null
+      ],
+      "hasGravity": true,
+      "gravity": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 4,
+      "imageId": 4,
+      "hasPosition": false,
+      "coordinateSystem": "PosePriorCoordinateSystem.UNDEFINED",
+      "position": [
+        null,
+        null,
+        null
+      ],
+      "hasGravity": true,
+      "gravity": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 5,
+      "imageId": 5,
+      "hasPosition": false,
+      "coordinateSystem": "PosePriorCoordinateSystem.UNDEFINED",
+      "position": [
+        null,
+        null,
+        null
+      ],
+      "hasGravity": true,
+      "gravity": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 6,
+      "imageId": 6,
+      "hasPosition": false,
+      "coordinateSystem": "PosePriorCoordinateSystem.UNDEFINED",
+      "position": [
+        null,
+        null,
+        null
+      ],
+      "hasGravity": true,
+      "gravity": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "limitations": "Actual native API inspection of an isolated database copy. Retained offline replay checks these observations against pair arrays; the raw database remains an ignored run artifact."
+}

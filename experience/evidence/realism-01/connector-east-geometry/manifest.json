@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "inputs/acquisition.json",
+      "bytes": 57654,
+      "sha256": "cc8b8a4b29367a7243a092af0f491d2bf3fd4ae13dd09d0faaf592903d90f3f9",
+      "source": "experience/evidence/realism-01/connector-east-images/acquisition.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "inputs/assignment.json",
+      "bytes": 33819,
+      "sha256": "e50757a2feee23d4b613eb1baf68f39dd325cbfeed18023e1807109b7777eb39",
+      "source": "experience/evidence/realism-01/connector-east-images/assignment.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "licenses/colmap-license.txt",
+      "bytes": 1909,
+      "sha256": "ab30dabb4f0a6731f980108f57aa160cc8f5cebae6984e01a5d109df99669233",
+      "source": "experience/evidence/realism-01/connector-reconstruction/spherical/producers/colmap-license.txt",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "pair-board.svg",
+      "bytes": 71502,
+      "sha256": "3e74c041e4785a8b5a027bb23138ff7d5b530a17390c3685f2b37aae60f18233",
+      "source": "Actual native photo-content reconstruction measurements",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "producers/protocol.json",
+      "bytes": 2566,
+      "sha256": "4cc744e47b46522a112f41f43ee4937ef088fbcbeb90c6af317656d2b220ffd4",
+      "source": "experience/tools/connector-east-geometry/protocol.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "producers/requirements.txt",
+      "bytes": 63,
+      "sha256": "da4207c4c0bee7732e980b75e33d4e6cc2189102ef6313f61092f3ace47a679a",
+      "source": "experience/tools/connector-east-geometry/requirements.txt",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "producers/retain.py",
+      "bytes": 12560,
+      "sha256": "d876b87ea861ded4199cd41bb3a96f3b49ccff3b00ddea5eb83e7df55a1b7b67",
+      "source": "experience/tools/connector-east-geometry/retain.py",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "producers/run.py",
+      "bytes": 15800,
+      "sha256": "e319d761f36817725e46a33e503afdd174d697d89575d49eb918613de35b1256",
+      "source": "experience/tools/connector-east-geometry/run.py",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-01/api.txt",
+      "bytes": 1640,
+      "sha256": "15b099dc5d3871d53c5d51f20a6fe31694288f67b3ac201636ca7360ab6a5fb5",
+      "source": "artifacts/realism-01/connector-east-geometry/run-01/api.txt",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-01/executed-run.py",
+      "bytes": 15680,
+      "sha256": "08ced77d527005030821e50c93e30d56bbefde1599184298d6c43931f27b0414",
+      "source": "artifacts/realism-01/connector-east-geometry/run-01/executed-run.py",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-01/execution.txt",
+      "bytes": 5899,
+      "sha256": "cfed6421cbed92eb8d6cbd2e8bb5130896c7e5d73b60a62b21c0ca2fd8f07902",
+      "source": "artifacts/realism-01/connector-east-geometry/run-01-execution.txt",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-01/protocol.json",
+      "bytes": 2566,
+      "sha256": "4cc744e47b46522a112f41f43ee4937ef088fbcbeb90c6af317656d2b220ffd4",
+      "source": "artifacts/realism-01/connector-east-geometry/run-01/protocol.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-01/result.json",
+      "bytes": 8793,
+      "sha256": "9cfaedeb3ef78216c083c3a13e60c51b69e6f5d5077d9eb84937ddfff3bd8c69",
+      "source": "artifacts/realism-01/connector-east-geometry/run-01/result.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-01/settings.json",
+      "bytes": 5558,
+      "sha256": "7381008e1427d99e45696c0232bfea62196da887fb6745fe268ce4c4cf156295",
+      "source": "artifacts/realism-01/connector-east-geometry/run-01/settings.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-02/api.txt",
+      "bytes": 1640,
+      "sha256": "15b099dc5d3871d53c5d51f20a6fe31694288f67b3ac201636ca7360ab6a5fb5",
+      "source": "artifacts/realism-01/connector-east-geometry/run-02/api.txt",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-02/executed-run.py",
+      "bytes": 15800,
+      "sha256": "e319d761f36817725e46a33e503afdd174d697d89575d49eb918613de35b1256",
+      "source": "artifacts/realism-01/connector-east-geometry/run-02/executed-run.py",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-02/execution.txt",
+      "bytes": 7126,
+      "sha256": "1db5d0a0f2eb31c5bab8bf5fb258e38bc35cd214911a290d19570d68e96045af",
+      "source": "artifacts/realism-01/connector-east-geometry/run-02-execution.txt",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-02/pair-observations.npz",
+      "bytes": 1043460,
+      "sha256": "4aca95da2e8393ad6e77e63dba220df62eef5fe1ba5e3da6253beffe5c81303a",
+      "source": "artifacts/realism-01/connector-east-geometry/run-02/pair-observations.npz",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-02/protocol.json",
+      "bytes": 2566,
+      "sha256": "4cc744e47b46522a112f41f43ee4937ef088fbcbeb90c6af317656d2b220ffd4",
+      "source": "artifacts/realism-01/connector-east-geometry/run-02/protocol.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-02/result.json",
+      "bytes": 16652,
+      "sha256": "26dd8163ade33868e6f74785d12b957cd51e4c21501fcd36d929aa402fdb817b",
+      "source": "artifacts/realism-01/connector-east-geometry/run-02/result.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "run-02/settings.json",
+      "bytes": 5558,
+      "sha256": "7381008e1427d99e45696c0232bfea62196da887fb6745fe268ce4c4cf156295",
+      "source": "artifacts/realism-01/connector-east-geometry/run-02/settings.json",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    },
+    {
+      "path": "summary.json",
+      "bytes": 809,
+      "sha256": "73fac569d9bec21359d31f8d687dad2c975650a2b2a4c5636aa2fc052e338c3c",
+      "source": "Actual native photo-content reconstruction measurements",
+      "date": "2026-12-02T05:20:02.559905+00:00",
+      "rights": "Photograph-derived measurements: ravidwivedi / MapComplete, CC BY-SA 4.0. COLMAP BSD license retained; project producers retain repository licensing.",
+      "location": "Declared photo positions near Kyoto route chainage 863\u2013869 metres; actual optical centers and visible subjects unverified",
+      "method": "Exact primary-frame decoder comparison, official CPU COLMAP feature extraction, exhaustive matching and sparse mapping with predeclared source roles",
+      "limitations": "Camera prior is estimated from EXIF; GPS is not used for fitting. No reserved image pixels, metric registration, ground or surface qualification."
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "experience/evidence/realism-01/connector-east-images/assignment.json",
+      "sha256": "e50757a2feee23d4b613eb1baf68f39dd325cbfeed18023e1807109b7777eb39"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-east-images/acquisition.json",
+      "sha256": "cc8b8a4b29367a7243a092af0f491d2bf3fd4ae13dd09d0faaf592903d90f3f9"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-east-images/manifest.json",
+      "sha256": "f9a1d606985699e0daa1679ded2d06e2d2c99f548ce48cff2e91ad8fdc799370"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-route-sources/responses/origin-panoramax.mapcomplete.org-001.json.gz",
+      "sha256": "80ae1bf84bba1842f02304060655bcdda8b550c5eb21ad6a8e1b2e8c5248f32e"
+    },
+    {
+      "path": "experience/tools/connector-east-geometry/run.py",
+      "sha256": "e319d761f36817725e46a33e503afdd174d697d89575d49eb918613de35b1256"
+    },
+    {
+      "path": "experience/tools/connector-east-geometry/protocol.json",
+      "sha256": "4cc744e47b46522a112f41f43ee4937ef088fbcbeb90c6af317656d2b220ffd4"
+    }
+  ],
+  "routeQualified": false
+}

@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/workspace/TourGuideAI/experience/tools/connector-east-images/intake.py", line 231, in <module>
+    globals()[arguments.stage.replace("-", "_")](arguments.run.resolve())
+  File "/workspace/TourGuideAI/experience/tools/connector-east-images/intake.py", line 137, in acquire
+    acquired = list(executor.map(acquire_one, rows))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/TourGuideAI/experience/tools/connector-east-images/intake.py", line 127, in acquire_one
+    decoded = decode(run / filename)
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/TourGuideAI/experience/tools/connector-east-images/intake.py", line 88, in decode
+    assert image.format == "JPEG"
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
