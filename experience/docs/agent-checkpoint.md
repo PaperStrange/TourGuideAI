@@ -1,5 +1,21 @@
 # Agent checkpoint · Explore and Together homepage
 
+2 December 2026 · R27 value-test sprint planned with the user.
+
+The [R27 plan](../sprints/r27/README.md) is agreed for Mon 7 – Fri 18 Dec 2026
+(decisions D1–D10). Priority moves from realism and byte work to the first human
+evidence: the approved Borrow-someone's-eyes comparison, run on `perspective.html`
+with 2–4 participants. The 3D arm walks the Shijō street, with the captured surface
+as a "look closer" moment. The story arm uses the licensed Panoramax photographs.
+The stage-1 remark is AI-drafted and labeled; stage 2 adds a consenting Discord
+community contributor. The first-view gap (299,448 bytes over 4 MiB) gets one
+two-day lossless trial; after that, a reviewed lossy candidate needs the user's
+acceptance. Supporting records: [competitive landscape](../sprints/r27/competitive-landscape.md)
+and [hands-on review of the published site](../sprints/r27/hands-on-review.md),
+including the dead `/api/health` request and the 21.4 MB homepage first load.
+By the user's decision, R27 plans live with the implementation on this branch. The
+`master` handover is not updated first. No runtime or Pages change in this entry.
+
 2 December 2026 · Recoverable Kyoto demo published and verified.
 
 The six earlier compositor failures were caused by screenshot auto-scrolling
