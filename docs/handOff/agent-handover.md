@@ -2,319 +2,269 @@
 
 Use this document as the starting prompt for a new Codex session. Continue the
 work below, validate actual results, update the checkpoint and push validated
-commits. The repository is `PaperStrange/TourGuideAI`.
+commits. Repository: `PaperStrange/TourGuideAI`. This prompt lives on the default
+branch; implementation and evidence use the branch specified below.
 
-## Product objective
+## Product objective and user priorities
 
 TourGuideAI is an immersive travel website with solo exploration and collaborative
-travel planning. The user values recognizable real places, detailed buildings,
-captured texture and lighting, fluent interactions and useful travel experiences.
-Guidance and contextual controls must support English and Chinese. The SOW guides
-the original design; the user permits better product ideas.
+planning. Preserve recognizable real places, detailed captured buildings and
+lighting, fluent controls, useful travel decisions and English/Chinese guidance.
+The SOW is initial guidance; the user welcomes better product ideas. Free sources
+only during this period: no supplier outreach, purchases or paid hosting.
 
-The active realism objective is the approved Kyoto route: **1,353.444 metres,
-54 edges, 55 nodes, six sights and 13 cells**. A small inspectable surface is an
-experiment; it does not complete this walking milestone. Preserve realism,
-immersion, independent sight discovery, performance and the complete user journey.
+The approved full Kyoto milestone remains **1,353.444 metres, 54 edges, 55 nodes,
+six sights and 13 cells**. The current surface demo is a bounded experiment west
+of its starting point. It does not establish continuous walking, full-route
+coverage, measured ground, real-world scale or multiplayer traversal. Preserve
+realism, immersion, independent discovery and complete-journey acceptance gates.
 
-## Branches and verified baseline
+## Branches and current verified release
 
-- Default branch: `master`. This handover lives here. Current implementation and
-  evidence are on **`chore-sow-delivery-plan`**. Fetch that branch explicitly;
-  restored environments have previously opened an older default-branch checkout.
-- Published website branch: `gh-pages`.
-- Latest tested performance checkpoint: `8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d`.
-- Latest tested research checkpoint: `e5f9755e088ec71a8c86dad9c4633f6fd51797c6`.
-- Ground/source checkpoint: `b4119994a6003ad2b85f3cd6221e752abc758db2`.
-- Surface-study source checkpoint: `14bc3fbcc74f2760dafdf740763f3198b2aa1488`.
-- Exact published package source: `e3a57cb817ea14aa7a891be60de37ef8280cf329`.
-- Published Pages commit: `a3fce128e0d70d455c3d6975d5c88026bfc975db`.
+- Default branch: **`master`**. Publish only this handover here unless the user
+  authorizes additional default-branch changes.
+- Implementation/evidence branch: **`chore-sow-delivery-plan`**. Fetch it explicitly;
+  restored workspaces have previously opened an older default-branch checkout.
+- Website publication branch: **`gh-pages`**.
+- Exact tested/released source: **`c1040299f8d30ff8f1c3f7ca98e2d76928b830bf`**.
+- Hosted proof/checkpoint: **`bc7704fd6d04f5baec406d59723e36169b767c73`**.
+- Built Pages commit: **`bbd87fbdb6fa764d4f8fbdef3a5a696a1b5b873a`**.
+- Published tree: `ea28d4502b28d13482bd8d787e20989cbb405288`.
 - Package manifest SHA-256:
-  `5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e`.
+  **`3aef866457a6e1a42f507b570c019a75f1e9f4ef1ba3abcf0332d0c9e068a977`**.
+- Later proof/checkpoint commits may advance the implementation branch without
+  changing the released runtime. Read its latest checkpoint before repeating work.
 
-The [Kyoto surface preview](https://paperstrange.github.io/TourGuideAI/previews/kyoto-source-review/)
-offers **Load the 3D surface**, four matched photo/camera positions, drag, zoom,
-arrow keys, `+`/`−`, Home, Reset and English/Chinese controls. The
-[approved architectural preview](https://paperstrange.github.io/TourGuideAI/previews/realism-01/)
-uses a Hall capture in Canada. Preserve its approved texture/lighting; keep its
-location distinct from Kyoto.
+Open the [Kyoto surface demo](https://paperstrange.github.io/TourGuideAI/previews/kyoto-source-review/).
+It starts with the original photograph. **Load the 3D surface** opens the captured
+scene; select four camera positions, drag, zoom, use arrow keys and `+`/`−`, or
+press Home/Reset. **Photograph** returns to the source. The language button switches
+EN/ZH; `?lang=zh` opens Chinese directly. Evaluation photographs load only when
+their disclosure is opened. Failed model/photo requests have explicit retry.
+Graphics-context restoration re-uploads exact texture levels and redraws.
 
-The Kyoto release passed 57 local and 57 hosted checks. All 198 published files
-matched the tested package. Its four original panorama positions produce 39,651
-dense points and 66,755 triangles. The 4096 atlas preserves native geometry;
-same-sequence reserved-view coverage is only **30.24% / 13.03%**, with sky included
-in the denominator. Model download is 6,563,792 bytes. Texture/framebuffer
-estimates are 102.96 MiB desktop and 89.01 MiB mobile viewport under SwiftShader;
-physical GPU allocation and device fluency remain unverified.
+The [approved architectural preview](https://paperstrange.github.io/TourGuideAI/previews/realism-01/)
+remains unchanged. Its Hall capture is in **Canada**, not Kyoto. Preserve its
+approved texture and lighting and keep the two locations distinct.
 
-## Active sprint: preserve the captured appearance while reducing loading cost
+## Completed performance/recovery increment
 
-The sprint is active on `chore-sow-delivery-plan`. Its plan was published first
-on `master` at `643ca928f6cd7a5f0b8043e73b80cfdfdb7ccb23`, then kickoff
-`6bd73aa24d2b21ca05fa2b5573575070da5e44ef` was validated and pushed. The first
-measured candidate and independent QA are now committed and pushed at
-`8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d`. The delivery lead owns integration,
-checkpoints and publication. Asset engineering, rendering engineering and
-independent QA work in parallel on separate files; browser comparisons run
-sequentially on the same environment. Free sources and existing captures only.
+The user asked to fix the earlier failures and verify the actual demo before a
+human playthrough. The bounded release is deployed and independently verified:
 
-The first bounded implementation is the **Kyoto captured-surface viewer**. Its
-6,563,792-byte geometry/texture payload and 102.96 MiB desktop allocation estimate
-provide a reproducible baseline. The Hall preview remains the approved art
-reference; its 37/39 oversized streamed sections remain a separate open budget.
-Do not describe this surface study as a complete walking route.
-
-| Phase / owner | Work and dependencies | Required evidence / exit |
-| --- | --- | --- |
-| 1 · Delivery + QA | Freeze source/package hashes, capture settings and previous failures; create `experience/sprints/realism-01/performance-increment.md`, backlog R26 and checkpoint before implementation | Baseline, roles, exact reproduction commands and acceptance rules committed and pushed |
-| 2 · Asset engineering | Measure lossless atlas encoding and mature-library geometry packaging; preserve all source pixels, geometry, UVs, triangles, cameras and attribution | Original and derivative hashes, decoded equality, complete byte accounting and retained unsuccessful variants |
-| 2 · Rendering engineering | Inspect real resource lifetimes, texture formats/mipmaps and framebuffer allocations; evaluate supported allocation changes | Measured GL formats, sample counts, dimensions, resource lifecycle and explicit limits; preserve native controls and appearance |
-| 3 · Independent QA | Compare baseline/candidate sequentially at all four matched cameras; exercise EN/ZH desktop and mobile viewport controls, reset and recovery | Geometry/color identity, actual browser screenshots and numeric comparison, input results, cold-load requests and allocations; do not claim human or physical-device acceptance |
-| 4 · Delivery | Integrate only a qualified improvement, verify a clean checkout, push source and publish validated package when eligible | Exact served-file hashes, historical URL preservation, preview link, checkpoint and this default-branch handover updated with actual results |
-
-**Acceptance:** target at most **4 MiB for the complete first 3D view**, at most
-**2 MiB per ordinary streamed section**, and at most **96 MiB for textures plus
-render targets**. Complete first-view accounting includes cold navigation,
-modules and assets through the fully rendered view, with prefetched, cancelled
-and partial requests disclosed. The initial photo or first visible fragment does
-not satisfy this gate. Report transfer bodies and transport overhead separately.
-Count mipmaps, actual sample counts and render attachments; distinguish a logical
-allocation estimate from unknown physical driver/compositor allocation.
-
-Keep the original full-resolution atlas and native geometry. Lossless transfer
-changes must reproduce every decoded source color and geometry value. Compare
-actual browser output as well, because format and renderer changes can affect
-appearance despite source equality. Record edge/color differences and failed
-comparisons explicitly. No lower resolution, deleted geometry, changed lighting
-or unreviewed quality trade-off merely to meet a budget. An improvement can be
-delivered with remaining gates marked open; it cannot close the full milestone.
-
-The first measured baseline, lossless encoding trial and independent allocation
-investigation are complete; continue from the results below. Read prior R17/R20/R21 results
-before selecting a variant: outer gzip saved only 9,176 bytes; official S8Delta
-grew the Hall payload and changed decoded orientation; matched native-input
-profiling retained two exact-repeatability failures. Do not rerun those unchanged
-experiments. Keep raw runs/caches/profiles in ignored
-`artifacts/realism-01/surface-performance/`; retain reviewed evidence and producers
-in the established `experience/evidence/realism-01/` and `experience/tools/`
-structure. Use actual measurements to choose the next implementation.
-
-The **1,353.444 m / six-sight** route remains open. Qualifying overlapping street
-and ground observations, metric scale, independent day/night references, fresh
-participant discovery and physical-device fluency remain required. This sprint
-addresses loading and allocation without inventing the missing surroundings.
-
-### First measured checkpoint and next execution
-
-| Measurement | Actual outcome |
+| Check | Actual result |
 | --- | --- |
-| Geometry + texture body bytes | 6,563,792 → 4,601,842, saving 29.89%; every decoded source pixel, geometry/UV/index value and scene/sampler setting preserved |
-| Complete local first-view responses | 10,684,668 → 8,722,943 bytes, saving 18.36%; cold navigation, modules, early lazy images and interrupted streams included; 4 MiB still fails |
-| Actual browser checks | 102 pass across four source cameras, desktop/mobile viewports and native EN/ZH controls |
-| Relative rendered appearance | All 32 baseline/candidate comparisons exact, including full drawing buffers and compositor screenshots |
-| Distinct Reset redraws | All 16 full-buffer comparisons exact; six of 16 compositor comparisons fail identically in both variants, affecting one bottom row; cause not established |
-| Allocation variant | `preserveDrawingBuffer=false` produces no measured saving; corrected logical atlas/placeholder/attachment estimate 107,961,720 bytes, above 96 MiB; physical memory unknown |
+| Local and actual HTTPS walkthrough | **169 local + 169 hosted checks pass**, with strict TLS |
+| Hosted bytes | **All 209 files** match the tested package, including its manifest |
+| Local/hosted rendered images | **64 comparisons exact**: full drawing buffers and compositor screenshots |
+| Reset repeatability | All 32 comparisons per final run exact across EN/ZH and desktop/mobile viewports |
+| Original captured appearance | All 32 full-buffer comparisons per run exact against the original baseline |
+| Recovery | Seven buffers per run after retries, context restoration and fallback match the original exactly |
+| Model body | Native gzip GLB **4,036,563 bytes**, preserving every decoded geometry/UV/index value and texture payload |
+| Full local first-view response | **5,100,425 bytes**, with initial photograph and all modules/assets included |
+| Full hosted first-view response | **4,493,752 bytes desktop / 4,493,728 mobile**; 4 MiB target remains open |
+| Logical allocation | Peak **89,478,552 bytes / 85.33 MiB**; final desktop **85,592,099 bytes / 81.63 MiB** |
 
-The source and browser evidence is a **local candidate**, not a public release.
-The isolated package explicitly reports `publicationEligible: false`. Public
-previews, renderer settings, historical URLs and original capture bytes remain
-unchanged. Preserve every failed or superseded attempt. The six compositor
-repeatability failures cannot be presented as an all-pass acceptance result.
+Allocation/image results cover the recorded viewport conditions at DPR 1 using
+Chromium/ANGLE SwiftShader. Physical driver padding, compositor/backing storage,
+high-DPR device behavior and real-device latency remain unverified. This is a
+working functional preview for human review, not human realism acceptance or
+completion of the full Kyoto route.
 
-Read the [active sprint](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/sprints/realism-01/performance-increment.md),
-[asset trial](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/evidence/realism-01/connector-surface-performance-assets/README.md),
-[allocation trial](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/evidence/realism-01/connector-surface-performance-memory/README.md)
-and [independent QA](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/evidence/realism-01/connector-surface-performance-qa/README.md).
-Their matching tool READMEs contain exact reproduction commands. Asset evidence
-verifies 17 files and five source bindings; allocation evidence verifies 15 files
-and ten dependencies; independent QA verifies 146 records, all 197 baseline and
-200 candidate content files. Clean-checkout verification passes 102 Markdown
-documents, 997 relative targets and 859 JSON records. Original public-package
-evidence still verifies all 235 retained files and 114 historical browser checks.
+The six old screenshot failures came from Playwright auto-scrolling: a fractional
+canvas bottom extended 0.15625 px below the viewport. Centering the entire canvas
+and asserting its rounded bounds fit resolves the capture defect. No pixels are
+cropped and no tolerance is relaxed. Independent diagnosis passes all sixteen
+EN/ZH desktop/mobile Reset pairs and preserves the old failed captures.
 
-Continue R26 with two bounded actions: resolve or explicitly bound the identical
-compositor bottom-row differences, and use the measured cold-request ledger to
-select the next loading change. It exposes 1,162,107 bytes of reserved-view
-comparison images loaded before the first 3D view and 2,328,457 bytes across six
-rendering modules. Investigate deliberate loading of secondary comparisons and
-supported module packaging, preserving the same controls and decoded appearance.
-Those are measured inputs to a new trial, not promised savings.
+The runtime fixes actual model/photo retry dead ends, remembers the failed photo
+requested for retry, clears recovered error messages and restores a lost graphics
+context. Secondary comparison images and diagnostic projection references load on
+demand. Renderer modules are bundled. All 196 old content files keep their bytes;
+the old canonical index and manifest are archived. Other published pages remain
+unchanged. Future releases must keep this historical URL/byte policy.
 
-Before publishing, prepare versioned assets and a canonical entry that preserve
-all old public URLs and bytes, run checks against that exact release package,
-then verify hosted bytes and ordinary controls. The current isolated trial tool
-does not perform this migration. A separate memory experiment must measure actual
-residency and sampling; compression alone leaves texture storage unchanged. Do
-not repeat the unchanged drawing-buffer trial or claim physical-device latency
-from local uncompressed HTTP and SwiftShader results. Complete first-view,
-ordinary-section, memory and full-route gates remain open.
+The new residency helper uses **public APIs**. In a one-pixel preparation buffer,
+it generates the original native `SRGB8_ALPHA8` mip chain, reads exact RGB values,
+releases that work texture, then uploads full `SRGB8` mip levels through Three's
+`ExternalTexture`. All **67,108,863 native RGB bytes** were checked exactly. Source
+resolution, UVs, camera matrices, shaders, filters and four-sample antialiasing are
+preserved. The original image supplies the base level and lower levels remain
+available for context recovery. A hash of the actual decoded GLB binds the opaque
+source certificate before skipping redundant base-alpha readback. Uncompressed
+fallbacks keep the full alpha check. GPU fences and scheduling yields preserve
+responsiveness during preparation; timing records establish no physical speedup.
 
-## Completed research increment and evidence
+## Sprint plan and next execution
 
-The 2 December ground/source diagnostic is measured and verified. Its 18 queries
-cover route-bounded spatial slices of the five broad contributor albums omitted
-from the previous whole-collection audit, all current route-bounded collections
-and both observed source services. The union contains 167 image IDs at 156
-declared positions, with zero new IDs. All 9,018 point-edge distances reproduce.
-The 16-view ground trial yields 449 SIFT keypoints, two mutual descriptor matches,
-one valid two-position pair and **zero tracks meeting the three-position rule**.
-Independent QA reran all 16 model inferences exactly and all 96 geometry pairs.
-No ground surface is admitted. These outcomes apply to the tested sources and
-method; they do not prove that every source or reconstruction method will fail.
+R26's detailed plan was published on `master` before execution at
+`643ca928f6cd7a5f0b8043e73b80cfdfdb7ccb23`; kickoff was
+`6bd73aa24d2b21ca05fa2b5573575070da5e44ef`. The delivery lead owns integration,
+checkpoints, publication and this prompt. Asset engineering, rendering engineering
+and independent QA use separate files; browser benchmarks run sequentially.
 
-The eastward perspective-photo trial is also measured and independently verified.
-All 28 HD/SD primary images decode; all 14 HD primary images match native COLMAP
-exactly. Frozen Nikon fitting ranks are 888, 889, 890, 891, 892 and 894. Nikon
-885/893 and all six phone images remained excluded from fitting. Roles were
-declared before acquisition. Two phone records have conflicting service/EXIF
-dates, so capture-family independence remains unverified.
+| Phase / owner | State and required work |
+| --- | --- |
+| P1 · Delivery / QA | Complete: frozen sources, plan, owners, evidence criteria and pushed kickoff |
+| P2 · Asset / rendering | Delivered exact native gzip transport and RGB mip residency; retain less effective and failed alternatives |
+| P3 · Independent QA | Complete for this release: original/source equality, native EN/ZH controls, corrected capture framing, recovery and exact local/hosted images |
+| P4 · Delivery | Published the versioned package, preserved history, verified all hosted files and the actual HTTPS journey; synchronize release proof/checkpoint and this default-branch prompt |
+| Next · Asset / QA | Investigate one concrete **lossless payload reduction** against the complete first-view ledger; preserve the now-qualified recovery and rendering behavior |
 
-The six fitting images produce 48,551 keypoints. Among 15 eligible pairs, nine
-stored tentative-match rows contain 196 matches; there are **zero stored verified
-geometry rows and zero sparse models**. Independent native two-view re-estimation
-of every pair also returns zero verified inliers. No query localization or
-appearance evaluation followed, because no fitted model exists. The EXIF focal
-prior is present; native frame-prior records have undefined geographic positions
-and default gravity vectors. They supply no measured floor or scale.
+The complete-first-view target remains **4 MiB**, ordinary streamed sections
+**2 MiB**, and textures/render targets **96 MiB** under declared conditions.
+Model plus the initial photograph alone total **4,299,634 bytes**, already above
+4 MiB. More module minification alone cannot close that gate. Do not exclude the
+photograph, hide interrupted requests, use photo-only readiness, lower resolution,
+delete geometry or change lighting merely to obtain a passing number. Report
+transport overhead, partial/cancelled requests and incomplete accounting honestly.
 
-Nikon files are MPO-marked JPEG-compatible containers; only their primary images
-are decoded for the trial. Embedded frames are not extra cameras. Repeated GPS
-coordinates and generated captions provide no optical-center or street-subject
-acceptance. Preserve all failed outcomes and reserved roles. These bounded
-results do not prove that all images or reconstruction methods are exhausted.
+Read the complete current ledger before selecting the next trial. A new lossless
+atlas/geometry encoding must preserve every source pixel/accessor and pass actual
+browser comparisons, recovery and full-view accounting. If a trade-off changes
+the experience or quality, make it explicit instead of silently weakening a gate.
+The model is not a spatially streamed route section; section acceptance remains
+separate. Human/device feedback can guide subsequent priorities, but do not ask
+the user to perform checks that the agent can run independently.
 
-**Next runnable task: execute the active performance sprint above (R26).** Keep
-the original comparison and full first-view accounting. Do not repeat unchanged
-failed source fits or move reserved images into fitting simply to obtain a model.
+Do not repeat unchanged failed trials: ordinary `preserveDrawingBuffer=false`
+showed no allocation benefit; direct native `generateMipmap` on `SRGB8` fails;
+default meshopt TRIANGLES changed **42,579 indices**. Exact INDICES encoding is
+retained but saves only 138,180 bytes over native gzip after its raw decoder, with
+extra loader integration. Separate attributes save only another 623 bytes.
+Earlier Hall S8Delta grew the payload and changed decoded orientations. The Hall
+has 37/39 oversized sections and retains its earlier repeatability findings.
 
-Further route construction needs qualifying overlapping street/ground captures,
-reviewed exclusions and declared evaluation roles. That input gap remains open;
-synthetic floors or invented street detail cannot close it. Keep the current
-public previews available throughout engineering work.
+## Evidence and reproduction
 
-Read these files **after switching to the implementation branch**:
+The [published release proof](https://github.com/PaperStrange/TourGuideAI/blob/bc7704fd6d04f5baec406d59723e36169b767c73/experience/evidence/realism-01/connector-surface-release/README.md)
+and [independent hosted QA](https://github.com/PaperStrange/TourGuideAI/blob/bc7704fd6d04f5baec406d59723e36169b767c73/experience/evidence/realism-01/connector-surface-release-qa/README.md)
+pin the completed delivery. Its clean checkout passes 114 Markdown documents,
+1,072 relative targets, 1,007 JSON records and all new offline bundle verifiers.
 
-1. `experience/docs/agent-checkpoint.md` — current outcome and next action.
-2. `experience/sprints/realism-01/east-photo-increment.md` and
-   `ground-coverage-increment.md` — measured outcomes and preserved boundaries.
-3. `experience/sprints/realism-01/{backlog,acceptance,benchmark,lessons}.md` —
-   remaining milestone gates and prior user feedback.
-4. `experience/evidence/realism-01/connector-route-sources/README.md` and
-   `experience/tools/connector-route-sources/README.md` — exact source coverage,
-   visual board, provenance and offline reproduction.
-5. `experience/evidence/realism-01/connector-ground/README.md` and its matching
-   tool README — actual ground-observation experiment and limitations.
-6. `experience/evidence/realism-01/connector-route-qa/README.md` and
-   `connector-ground-qa/README.md` — independent verification of the new evidence.
-7. `experience/evidence/realism-01/connector-east-images/README.md`,
-   `connector-east-geometry/README.md`, `connector-east-source-qa/README.md` and
-   `connector-east-geometry-qa/README.md` — the complete eastward trial.
-8. `experience/evidence/realism-01/review-loading/README.md`,
-   `review-chunks/README.md` and `review-chunks-profiling/README.md` — prior loading
-   improvements, unsuccessful encoding and repeatability findings. Keep the
-   declared quality gates and retain actual failures.
+Read these paths on the implementation branch:
 
-The [current ground result](https://github.com/PaperStrange/TourGuideAI/blob/b4119994a6003ad2b85f3cd6221e752abc758db2/experience/evidence/realism-01/connector-ground/README.md),
-[54-edge source board](https://github.com/PaperStrange/TourGuideAI/blob/b4119994a6003ad2b85f3cd6221e752abc758db2/experience/evidence/realism-01/connector-route-sources/README.md)
-and [ground/source protocol](https://github.com/PaperStrange/TourGuideAI/blob/b4119994a6003ad2b85f3cd6221e752abc758db2/experience/sprints/realism-01/ground-coverage-increment.md)
-are pinned references. The [fourteen-photo contact board](https://github.com/PaperStrange/TourGuideAI/blob/e5f9755e088ec71a8c86dad9c4633f6fd51797c6/experience/evidence/realism-01/connector-east-gallery/README.md)
-and [verified eastward result](https://github.com/PaperStrange/TourGuideAI/blob/e5f9755e088ec71a8c86dad9c4633f6fd51797c6/experience/evidence/realism-01/connector-east-geometry/README.md)
-identify the latest increment. Its clean checkout passes all new offline
-verifiers, 96 Markdown documents, 964 relative link targets and 842 JSON records.
-Later validated commits on the implementation branch may
-advance this task; check its latest checkpoint before repeating work.
+1. `experience/docs/agent-checkpoint.md` and
+   `experience/sprints/realism-01/performance-increment.md` — latest delivery and
+   remaining gates; `backlog.md`, `acceptance.md`, `benchmark.md`, `lessons.md`
+   preserve the full-route criteria and user feedback.
+2. `experience/evidence/realism-01/connector-surface-release/README.md` — exact
+   package, source binding, publication audit, built commit and HTTPS receipts.
+3. `experience/evidence/realism-01/connector-surface-release-qa/README.md` —
+   316 retained files across four actual attempts, including the failed photo
+   reselection attempt, final local/public results and 64 cross-environment image
+   comparisons. Its verifier recomputes images and raw request accounting.
+4. `experience/evidence/realism-01/connector-surface-recovery/README.md`,
+   `connector-surface-transport/README.md`, `connector-surface-residency/README.md`
+   — exact diagnosis, codec and native-mip trials, including failures.
+5. The matching directories under `experience/tools/` — complete reproduction
+   commands, native dependencies and portable verification. The release producer
+   is `experience/tools/connector-surface-release/package.mjs`.
 
-The established [surface release evidence](https://github.com/PaperStrange/TourGuideAI/blob/14bc3fbcc74f2760dafdf740763f3198b2aa1488/experience/evidence/realism-01/connector-surface-review/README.md)
-and [source coverage audit](https://github.com/PaperStrange/TourGuideAI/blob/14bc3fbcc74f2760dafdf740763f3198b2aa1488/experience/evidence/realism-01/connector-source-intake/README.md)
-remain immutable references.
+The [exact release source](https://github.com/PaperStrange/TourGuideAI/blob/c1040299f8d30ff8f1c3f7ca98e2d76928b830bf/experience/tools/connector-surface-release/README.md)
+and [source-bound residency evidence](https://github.com/PaperStrange/TourGuideAI/blob/c1040299f8d30ff8f1c3f7ca98e2d76928b830bf/experience/evidence/realism-01/connector-surface-residency/README.md)
+are immutable references. Later proof commits contain hosted records; use the
+latest checkpoint for their exact identities. The release evidence verifies the
+original package remains intact; original source revision is
+`e3a57cb817ea14aa7a891be60de37ef8280cf329` and its manifest is
+`5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e`.
+
+Raw runs, caches, dependencies, profiles and NSS trust stay ignored under
+`artifacts/realism-01/surface-release/`. Browser temporary directories use short
+ignored paths. Restore dependencies from the recorded locks; a clean checkout
+must verify committed evidence without those ignored runs. Preserve inherited
+proxy/CA settings and strict TLS. The task-local NSS wrapper provides browser
+trust without changing shared trust or `HOME`.
+
+## Full-route source gap and preserved scientific boundaries
+
+The native Kyoto surface has **66,755 triangles**, fitted from four panorama
+positions, with arbitrary scale and no admitted pedestrian floor. Source photos
+and derivatives are **Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0**. Retain original
+attribution, source dates, location, method, limitations and hashes.
+
+- Fitting panoramas are ranks 68–71 from collection
+  `cf65c61d-2a42-452d-8095-a1daee44e6a9`. Preserve their recovered native poses.
+  Ranks 67/72 have already been evaluated and are now regression queries. Their
+  coverage is only **30.24% / 13.03%**, with sky in the denominator; this is
+  same-capture-family evaluation, not independent recognition.
+- R24's source refresh used eighteen bounded queries and found 167 existing
+  image IDs, zero new IDs. Nearby positions are candidates, not surface overlap.
+  The sixteen downward-view trial found zero tracks supported by three physical
+  positions. No ground surface was admitted. Predicted masks remain unreviewed
+  and the segmentation model is research/evaluation-only.
+- R25's eastward trial near chainage 863–869 m used six fitting Nikon photos
+  (888/889/890/891/892/894), keeping Nikon 885/893 and six phone images excluded.
+  It produced 196 tentative matches, zero verified pairs and zero models.
+  Date conflicts and undefined geographic priors remain recorded. Do not promote
+  reserved images or rerun unchanged inputs merely to obtain a model.
+- Terrain coverage, camera proximity, repeated GPS coordinates and declared GPS
+  accuracy do not establish a floor, scale or actual street subjects. Keep missing
+  surfaces visibly missing; synthetic floors cannot close measured-route gates.
+
+The retained `connector-route-sources`, `connector-ground`, `connector-east-images`
+and `connector-east-geometry` evidence plus their independent QA provide complete
+details. Prior research checkpoint is `e5f9755e088ec71a8c86dad9c4633f6fd51797c6`.
+Broader route construction still needs qualified overlapping street/ground
+observations, reviewed exclusions, declared evaluation roles and day/night inputs.
+Bounded failures do not prove every free source or reconstruction method fails.
 
 ## Resume safely and execute
 
-Inspect the current checkout and existing edits. Preserve user changes. In a clean
-checkout, fetch the implementation and publication branches explicitly:
+Inspect the checkout and preserve existing edits. Fetch explicit branches:
 
 ```sh
 git status --short
-git fetch origin refs/heads/chore-sow-delivery-plan:refs/remotes/origin/chore-sow-delivery-plan refs/heads/gh-pages:refs/remotes/origin/gh-pages
+git fetch origin refs/heads/chore-sow-delivery-plan:refs/remotes/origin/chore-sow-delivery-plan refs/heads/gh-pages:refs/remotes/origin/gh-pages refs/heads/master:refs/remotes/origin/master
 ```
 
-If the local implementation branch exists, switch to it and fast-forward:
+If the implementation branch exists, switch and fast-forward:
 
 ```sh
 git switch chore-sow-delivery-plan
 git merge --ff-only origin/chore-sow-delivery-plan
 ```
 
-If it does not exist, create it from the explicit remote ref:
+Otherwise create it from the explicit remote ref:
 
 ```sh
 git switch -c chore-sow-delivery-plan origin/chore-sow-delivery-plan
 ```
 
-Read the checkpoint before selecting the next task. Verify `HEAD` and local edits
-before running tests. Reuse retained evidence and official pinned toolchains.
-Dependencies, source HD images and browser profiles are intentionally ignored;
-a fresh environment may require restoration through the recorded acquisition
-tools. Install dependencies only into project/task locations and keep all caches
-and temporary directories under ignored `artifacts/`.
+Read its latest checkpoint and inspect `HEAD` before selecting work. Validate
+actual outputs and a clean checkout, commit/push useful checkpoints, and verify
+served bytes and the ordinary HTTPS journey before announcing a release. After
+each milestone, update this standalone prompt on verified default branch `master`
+and read back its exact bytes. Keep the implementation branch selected while
+publishing the default-branch handover separately.
 
-For each completed increment, run its documented offline verification, inspect
-actual outputs and verify a clean checkout. Run browser checks when browser code
-changes. Publish and verify exact served bytes before claiming a preview release.
-Commit and push validated checkpoints during work. After every milestone, update
-this standalone prompt on the verified default branch and verify its remote bytes.
-Keep default-branch publication limited to the handover document unless the user
-authorizes additional changes.
+## User working instructions to preserve
 
-## Scientific and release boundaries
-
-- Free sources only. No supplier outreach, purchase, paid account or hosting charge.
-- Four fitting panoramas are ranks 68–71 from collection
-  `cf65c61d-2a42-452d-8095-a1daee44e6a9`. Preserve their original poses and baseline
-  outputs. Source photos are Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0.
-- Ranks 67/72 have already been evaluated. Treat them as regression queries;
-  newly claimed evaluation independence requires unused inputs and declared roles.
-- Camera proximity, collection counts, terrain heights and declared 4 m GPS
-  accuracy do not establish visible surfaces, a measured floor or metric scale.
-- The prior terrain covers all 1,434 sampled positions; detailed pedestrian
-  geometry covers 0/54 edges and 0/6 anchors. Keep those meanings separate.
-- Predicted semantic masks remain unreviewed. Retain model rights and uncertainty;
-  research-only models cannot enter production. Reflections, vehicles and moving
-  subjects need explicit treatment before ground reconstruction is qualified.
-- Keep unsupported geometry visibly missing. Never invent ground, fill gaps with
-  synthetic surfaces and report them as measured, or imply that the full route
-  is finished. Physical-device, fresh-participant, lighting and recognition gates
-  remain open until their actual evidence exists.
-
-## Working instructions preserved from the user
-
-- Use `apply_patch` or the file-editing tool for authored changes. Do not rewrite
-  code through scripts, heredocs, `sed` or similar commands.
-- Never read or write `/tmp`. Use ignored task directories inside the workspace.
-- Do not roll back code with Git or discard user edits. Do not fabricate data,
-  tests, source evidence or claims. Preserve actual experiment outcomes.
+- Use `apply_patch` or a file-editing tool for authored changes. Do not rewrite
+  code using scripts, heredocs, `sed` or similar commands.
+- **Never read or write `/tmp`**. Use ignored workspace artifacts for temporary
+  files, dependencies, caches and browser profiles. Do not repurpose `HOME`.
+- Do not reset/roll back Git, discard user edits, fabricate tests or evidence, or
+  remove actual failed experiments. Keep source inputs and historical URLs intact.
 - Do not use vision features unless explicitly requested. Retained screenshots
-  and numerical browser checks do not constitute visual or human acceptance.
+  and numeric comparisons do not constitute visual or human acceptance.
 - Use mature parsers for established formats. Import required libraries directly;
-  do not hide import failures. Read relevant complete upstream documentation
-  before claiming library misuse. Fail explicitly when required evidence is absent.
-- Keep code identifiers in English and comments in Chinese. Python files have no
-  top-level docstring or shebang. Communicate plainly, avoid workload judgments,
-  invented terminology and unnecessary contrastive framing.
-- Use Mermaid for necessary diagrams; do not draw ASCII diagrams. Put substantial
-  shell/Python scripts in task files instead of long inline commands. Read the
-  complete relevant linked content before relying on or sharing it.
-- Treat questions as questions; continue already-authorized active work after
-  answering. Do not infer Plan Mode from the user's wording. Obey the actual
-  execution-mode instructions supplied by the environment.
-- Test the work yourself. Do not stop after implementation to ask the user to test.
-  Ask only for a decision or missing input that materially blocks progress; report
-  an actual blocker directly.
-- Review repository issues from the current year only. The 2 December 2026 queries
-  for issues created or updated during 2026 returned zero results.
+  do not hide missing dependencies or substitute fake fallbacks to pass checks.
+  Read complete relevant upstream documentation before claiming library misuse.
+- Code identifiers are English; authored comments are Chinese. Python files have
+  no top-level docstring or shebang. Put substantial scripts in task files.
+- Communicate plainly, with concrete outcomes and evidence. Avoid workload
+  judgments, invented terminology and unnecessary contrasts. Use Mermaid for
+  necessary diagrams, not ASCII art.
+- Treat questions as questions while continuing already-authorized active work.
+  Do not infer Plan Mode from the user's wording or ask them to toggle it; obey
+  the environment's actual execution-mode instructions.
+- Test independently. Ask only for a decision or missing input that materially
+  blocks progress. No supplier contact, paid inputs or purchases in this period.
+- Review repository issues from the current year only. The 2 December 2026
+  created/updated issue queries previously returned zero results.
 
-The original uploaded guideline was previously stored in ignored
-`artifacts/onboarding/AGENTS.md`, which may be absent in restored environments.
-This prompt preserves the essential working constraints. Read any available
-current `AGENTS.md` and user-provided guideline before further work. Re-read that
-guideline whenever the user explicitly mentions it.
+The original uploaded guideline may be absent from restored environments; it was
+previously retained at `artifacts/onboarding/AGENTS.md`. This prompt preserves its
+essential constraints. Read available current `AGENTS.md` and user-provided
+guidelines, and re-read the guideline whenever the user explicitly mentions it.
