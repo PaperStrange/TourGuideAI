@@ -63,3 +63,19 @@ published surface's retained baseline, and recomputes transfer rows. Pixel
 failures are retained as measured results. Screenshots are not interpreted
 visually. Software rendering and emulated mobile input do not establish human
 realism, physical-device fluency or the complete Kyoto walking route.
+
+## Race and failure-path checks
+
+`race-checks.mjs` (added 2 December 2026 with the R27 pre-sprint review) serves a
+prepared package locally and forces three paths the walkthrough does not: missing
+`surface-data.json`, a superseded failing photo request, and a view change while
+the surface loads. It writes a small JSON result:
+
+```sh
+cd experience
+EXPERIENCE_QA_CHROMIUM=/path/to/chrome node tools/connector-surface-release-qa/race-checks.mjs ../artifacts/realism-01/surface-release/package-N ../artifacts/realism-01/surface-release/qa/race-N.json
+```
+
+Keep `TMPDIR` short for every browser run here: Chromium aborts with "Socket path
+too long" when its temporary directory path is long.
+[Results and the fixes they verify](../../evidence/realism-01/pre-sprint-code-review/README.md).

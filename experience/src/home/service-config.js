@@ -18,9 +18,16 @@ export function normalizeServiceURL(value) {
   return canonicalURL(url);
 }
 
+// 构建时默认地址：与页面同源时沿用页面自身协议；跨源地址必须满足手动输入的 HTTPS/本机规则。
+// 地址无法使用（含 file: 页面）时返回 null，页面显示“服务不可用”，而不是在模块加载时崩溃。
 export function defaultServiceURL(configured, pageURL) {
-  const page = new URL(pageURL);
-  return canonicalURL(new URL(configured || page.origin, page));
+  try {
+    const page = new URL(pageURL);
+    const url = new URL(configured || page.origin, page);
+    return url.origin === page.origin ? canonicalURL(url) : normalizeServiceURL(url.href);
+  } catch {
+    return null;
+  }
 }
 
 export function parseServiceSelection(serialized) {

@@ -353,6 +353,18 @@ try {
       && await page.locator('#note').inputValue() === note, { saved: saved.view.pose, restored });
     await isolation(page, 'live-keeps-kyoto-save-and-appearance-unchanged');
     report.observations.liveRenderer = await page.evaluate(() => window.__TOUR_GAME__.renderer());
+    // 模拟往返缓存：先离开（pagehide 销毁实时视图），再以 persisted 恢复，视图应按离开前的视角重建
+    // 无头 Chromium 不会真正从往返缓存恢复本页，因此以同序的标准事件驱动
+    const beforeHide = await liveState(page);
+    await page.evaluate(() => {
+      window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true }));
+      window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+    });
+    await waitLive(page);
+    const afterShow = await liveState(page);
+    check('cache-restore-rebuilds-live-view-at-previous-pose', (await snapshot(page)).sceneStatus === 'ready'
+      && await page.locator('#live-stage canvas').count() === 1 && !await page.locator('#look-here').isDisabled()
+      && JSON.stringify(afterShow.view) === JSON.stringify(beforeHide.view), { beforeHide: beforeHide.view, afterShow: afterShow.view });
     await close(context);
   });
 

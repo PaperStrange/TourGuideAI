@@ -19,8 +19,15 @@ By the user's decision, R27 plans live with the implementation on this branch. T
 Pre-sprint, same day: a scoped [code review](../evidence/realism-01/pre-sprint-code-review/README.md)
 confirmed two `perspective.html` defects that would corrupt R27 data: a returning
 participant's trial assignment was overwritten, and re-saving kept the first framing.
-Both are fixed in source, with browser checks that fail on the old build and pass on
-the new one. They are not yet published to Pages; they ship with the R27-B/C package.
+At the user's direction, all ten findings were then fixed: perspective cache restore,
+three surface-viewer race/failure paths, the build-time service URL, room-client
+revision reset and reconnect floor, and discovery classification. Each fix has a
+check that fails on the old build and passes on the new one (perspective suite 88/88,
+surface race checks 3/3, unit tests 238/238). The fixed viewer also passes the full
+independent surface release QA (169/169), and its drawing buffers are byte-identical
+to the published release. Use a short `TMPDIR` for browser runs: a long one breaks
+Chromium ("Socket path too long"). Not yet published to Pages; the fixes ship with
+the R27-B/C package and the next surface release.
 The hands-on finding about "dead backend calls" was corrected: designed fallback plus
 Wikipedia throttling of this container. [Stage-1 remark drafts](../sprints/realism-01/research/remark-drafts-20261202.md)
 were offered; the user selected Candidate A, with 乌丸 in Chinese UI text and

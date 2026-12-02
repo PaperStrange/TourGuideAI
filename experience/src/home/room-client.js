@@ -1,5 +1,8 @@
 import { createParser } from 'eventsource-parser';
 
+// SSE 失败后的最短重连间隔（毫秒）；轮询路径已以 pollIntervalMs 为下限
+export const MIN_RECONNECT_DELAY_MS = 250;
+
 export class RoomClientError extends Error {
   constructor(message, { status = 0, code = 'room_service_error', room = null } = {}) {
     super(message);
@@ -133,9 +136,11 @@ export function createRoomClient({
           throw new RoomClientError('The room snapshot is invalid.', { code: 'invalid_snapshot' });
         }
         retryCount = 0;
+        // （重新）连接后的第一份快照就是服务当前的完整状态：即使版本号变小（服务重启、版本重置）也接受。
+        const firstAfterConnect = !connected;
         if (!connected) { connected = true; onStatus?.('connected'); }
-        // 定时读取完整状态；相同版本无需重复渲染，较早版本不得覆盖当前状态。
-        if (room.revision > lastRevision) {
+        // 同一连接内定时读取完整状态；相同版本无需重复渲染，较早版本不得覆盖当前状态。
+        if (firstAfterConnect || room.revision > lastRevision) {
           lastRevision = room.revision;
           onRoom(room);
         }
@@ -220,8 +225,9 @@ export function createRoomClient({
             if (!room || room.id !== session.roomId || !Number.isSafeInteger(room.revision) || room.revision < 0) {
               throw new RoomClientError('The room snapshot is invalid.', { code: 'invalid_snapshot' });
             }
-            // 重连接收完整状态，旧版本不得覆盖已经收到的更新。
-            if (room.revision < lastRevision) return;
+            // 每次（重新）连接的第一份快照是服务当前的完整状态，即使版本号变小也接受；
+            // 同一连接内，旧版本不得覆盖已经收到的更新。
+            if (receivedSnapshot && room.revision < lastRevision) return;
             lastRevision = room.revision;
             if (!receivedSnapshot) {
               receivedSnapshot = true;
@@ -251,7 +257,8 @@ export function createRoomClient({
         if (willRetry) {
           retryCount++;
           onStatus?.('reconnecting');
-          const delay = Math.min(reconnectDelayMs * 2 ** Math.min(retryCount - 1, 4), 30000);
+          // 重连间隔设下限，避免 reconnectDelayMs 为 0 时紧密循环重连
+          const delay = Math.min(Math.max(reconnectDelayMs, MIN_RECONNECT_DELAY_MS) * 2 ** Math.min(retryCount - 1, 4), 30000);
           timer = setTimeout(() => { if (!stopped) void connect(); }, delay);
         } else close();
       } finally {

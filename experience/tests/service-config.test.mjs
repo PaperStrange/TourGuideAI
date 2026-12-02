@@ -27,6 +27,18 @@ test('build-time default retains same-origin and configured base-path behavior',
   assert.equal(defaultServiceURL('https://api.example.com/base/', page), 'https://api.example.com/base');
 });
 
+test('unusable build-time defaults return null instead of throwing at page load', () => {
+  const page = 'https://paperstrange.github.io/TourGuideAI/index.html';
+  // 跨源配置与手动输入同样只允许 HTTPS 或本机 HTTP，且不得带查询或片段
+  for (const configured of ['https://api.example.com/?v=1', 'https://api.example.com/#x', 'http://api.example.com', 'ftp://api.example.com']) {
+    assert.equal(defaultServiceURL(configured, page), null, configured);
+  }
+  assert.equal(defaultServiceURL('', 'file:///home/user/experience/dist/index.html'), null);
+  // 同源默认沿用页面协议，局域网 HTTP 开发不受影响
+  assert.equal(defaultServiceURL('', 'http://192.168.1.20:4185/index.html'), 'http://192.168.1.20:4185');
+  assert.equal(defaultServiceURL('http://localhost:8787', page), 'http://localhost:8787');
+});
+
 test('saved selections require a valid endpoint and explicit update method', () => {
   assert.equal(parseServiceSelection(null), null);
   assert.deepEqual(parseServiceSelection('{"endpoint":"http://localhost:8787/","transport":"poll"}'),

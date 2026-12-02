@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "package": "release-20261202/surface-data.json",
+  "checks": [
+    {
+      "id": "missing-surface-data-shows-a-visible-message",
+      "pass": false,
+      "evidence": {
+        "hidden": true,
+        "text": ""
+      }
+    },
+    {
+      "id": "superseded-failed-photo-does-not-flag-the-newer-photo",
+      "pass": false,
+      "evidence": {
+        "view": "47",
+        "loadingHidden": false,
+        "retryHidden": false,
+        "photo": "surface/source/rank-70.jpg",
+        "errors": []
+      }
+    },
+    {
+      "id": "view-change-during-load-keeps-surface-and-controls",
+      "pass": false,
+      "evidence": {
+        "error": "page.waitForFunction: Timeout 120000ms exceeded."
+      }
+    }
+  ],
+  "limitations": [
+    "Software-rendered Chromium; behaviour only, not device performance."
+  ]
+}

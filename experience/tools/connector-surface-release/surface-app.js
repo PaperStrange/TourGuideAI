@@ -4,11 +4,25 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { createOpaqueSRGBTexture } from '../connector-surface-residency/external-srgb.mjs';
 
 const dataName = 'surface-data.json';
-const response = await fetch(new URL(dataName, import.meta.url));
-if (!response.ok) throw new Error(`Surface evidence returned ${response.status}`);
-const data = await response.json();
-if (data.schemaVersion !== 1 || data.routeQualified !== false || !Array.isArray(data.views) || !data.views.length) {
-  throw new Error('Verified surface data and source views are required');
+// 启动数据不可用时显示明确的双语失败状态，而不是留下空白页面；随后仍抛出错误以停止模块
+const startupFailure = {
+  en: 'The surface study could not be loaded. Please reload the page to try again.',
+  zh: '表面研究数据未能加载，请刷新页面重试。',
+};
+let data;
+try {
+  const response = await fetch(new URL(dataName, import.meta.url));
+  if (!response.ok) throw new Error(`Surface evidence returned ${response.status}`);
+  data = await response.json();
+  if (data.schemaVersion !== 1 || data.routeQualified !== false || !Array.isArray(data.views) || !data.views.length) {
+    throw new Error('Verified surface data and source views are required');
+  }
+} catch (error) {
+  const startupLanguage = new URL(location.href).searchParams.get('lang') === 'zh' ? 'zh' : 'en';
+  document.documentElement.lang = startupLanguage === 'zh' ? 'zh-CN' : 'en';
+  const status = document.querySelector('#loading');
+  if (status) { status.textContent = startupFailure[startupLanguage]; status.hidden = false; }
+  throw error;
 }
 const translations = {
   en: {
@@ -166,7 +180,9 @@ async function selectView(id) {
   const photo = new Image(); photo.src = requested.referenceImage;
   try { await photo.decode(); }
   catch (error) {
-    if (generation === viewGeneration) { viewPending = false; element('#view').value = selected.id; }
+    // 已被更新的选择取代时，旧请求的失败不得在新照片上显示错误
+    if (generation !== viewGeneration) return;
+    viewPending = false; element('#view').value = selected.id;
     throw error;
   }
   if (generation !== viewGeneration) return;
@@ -175,39 +191,41 @@ async function selectView(id) {
   element('#stage').style.aspectRatio = `${selected.width} / ${selected.height}`;
   element('#source-photo').src = selected.referenceImage;
   inspecting = false;
-  if (loaded) {
-    const matrix = new THREE.Matrix4().set(...selected.camFromWorld[0], ...selected.camFromWorld[1], ...selected.camFromWorld[2], 0, 0, 0, 1).invert();
-    // COLMAP 使用向下的 Y 轴和向前的 Z 轴，Three 相机使用相反的两根轴。
-    matrix.multiply(new THREE.Matrix4().makeScale(1, -1, -1));
-    matrix.decompose(camera.position, camera.quaternion, new THREE.Vector3());
-    camera.up.setFromMatrixColumn(matrix, 1).normalize();
-    currentPose = matrix.toArray();
-    camera.near = selected.near;
-    camera.far = selected.far;
-    camera.projectionMatrix.makePerspective(-selected.cx * camera.near / selected.fx,
-      (selected.width - selected.cx) * camera.near / selected.fx,
-      selected.cy * camera.near / selected.fy, -(selected.height - selected.cy) * camera.near / selected.fy,
-      camera.near, camera.far, THREE.WebGLCoordinateSystem);
-    camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert();
-    const target = camera.position.clone().add(camera.getWorldDirection(new THREE.Vector3()).multiplyScalar(selected.orbitDistance));
-    controls?.dispose();
-    controls = new OrbitControls(camera, element('#surface-canvas'));
-    controls.target.copy(target); controls.enableDamping = false; controls.enablePan = false;
-    controls.minDistance = selected.orbitDistance * 0.15; controls.maxDistance = selected.orbitDistance * 4;
-    controls.update();
-    controls.addEventListener('change', () => { inspecting = true; element('#view-status').textContent = dictionary().inspecting; draw(); });
-    controls.enabled = mode === 'surface';
-    camera.updateMatrixWorld(true);
-    resize();
-  }
+  if (loaded) applyPose(selected);
   viewPending = false;
   photoError = false;
   failedPhotoId = null;
   element('#loading').hidden = !loading && !loadError && !contextLost;
   translated();
 }
+// 按所选拍摄位置设置相机与轨道控制；与照片解码分开，表面加载不依赖照片请求的成败或先后
+function applyPose(view) {
+  const matrix = new THREE.Matrix4().set(...view.camFromWorld[0], ...view.camFromWorld[1], ...view.camFromWorld[2], 0, 0, 0, 1).invert();
+  // COLMAP 使用向下的 Y 轴和向前的 Z 轴，Three 相机使用相反的两根轴。
+  matrix.multiply(new THREE.Matrix4().makeScale(1, -1, -1));
+  matrix.decompose(camera.position, camera.quaternion, new THREE.Vector3());
+  camera.up.setFromMatrixColumn(matrix, 1).normalize();
+  currentPose = matrix.toArray();
+  camera.near = view.near;
+  camera.far = view.far;
+  camera.projectionMatrix.makePerspective(-view.cx * camera.near / view.fx,
+    (view.width - view.cx) * camera.near / view.fx,
+    view.cy * camera.near / view.fy, -(view.height - view.cy) * camera.near / view.fy,
+    camera.near, camera.far, THREE.WebGLCoordinateSystem);
+  camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert();
+  const target = camera.position.clone().add(camera.getWorldDirection(new THREE.Vector3()).multiplyScalar(view.orbitDistance));
+  controls?.dispose();
+  controls = new OrbitControls(camera, element('#surface-canvas'));
+  controls.target.copy(target); controls.enableDamping = false; controls.enablePan = false;
+  controls.minDistance = view.orbitDistance * 0.15; controls.maxDistance = view.orbitDistance * 4;
+  controls.update();
+  controls.addEventListener('change', () => { inspecting = true; element('#view-status').textContent = dictionary().inspecting; draw(); });
+  controls.enabled = mode === 'surface';
+  camera.updateMatrixWorld(true);
+  resize();
+}
 function move(operation, value) {
-  if (!loaded || mode !== 'surface') return;
+  if (!loaded || mode !== 'surface' || !controls) return;
   controls[operation](value);
 }
 async function performLoadSurface() {
@@ -288,7 +306,10 @@ async function performLoadSurface() {
   scene = new THREE.Scene(); scene.background = new THREE.Color('#e6ece5'); scene.add(object);
   camera = new THREE.PerspectiveCamera();
   loaded = true;
-  await selectView(element('#view').value);
+  // 直接以当前已显示照片的拍摄位置设置相机，不再重新请求照片：
+  // 若用户此时正在切换位置，那次切换完成后会自行应用新位置；照片失败也不会拆掉已加载的表面
+  inspecting = false;
+  applyPose(selected);
   element('#loading').hidden = true;
   element('#load-surface').hidden = true;
   element('#show-surface').disabled = false;

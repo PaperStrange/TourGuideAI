@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "package": "release-20261202/surface-data.json",
+  "checks": [
+    {
+      "id": "missing-surface-data-shows-a-visible-message",
+      "pass": true,
+      "evidence": {
+        "hidden": false,
+        "text": "The surface study could not be loaded. Please reload the page to try again."
+      }
+    },
+    {
+      "id": "superseded-failed-photo-does-not-flag-the-newer-photo",
+      "pass": true,
+      "evidence": {
+        "view": "47",
+        "loadingHidden": true,
+        "retryHidden": true,
+        "photo": "surface/source/rank-70.jpg",
+        "errors": []
+      }
+    },
+    {
+      "id": "view-change-during-load-keeps-surface-and-controls",
+      "pass": true,
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "controlsHidden": false,
+        "view": "45",
+        "errors": []
+      }
+    }
+  ],
+  "limitations": [
+    "Software-rendered Chromium; behaviour only, not device performance."
+  ]
+}

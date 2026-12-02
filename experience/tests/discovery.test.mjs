@@ -45,6 +45,22 @@ test('Wikipedia filters actual non-place articles, keeps nearby source coordinat
   assert.equal(articleKind('Honnō-ji Incident', '1582 attempted assassination of Oda Nobunaga'), null);
 });
 
+test('article kinds follow what a place is now, not words that merely mention a past event', () => {
+  // 纪念事件的实体地点、改作他用的旧建筑仍可游览
+  for (const [description, kind] of [
+    ['War memorial in Kyoto', 'heritage'],
+    ['Former residence of a merchant family, now a museum', 'culture'],
+    ['Museum in a former bank building', 'culture'],
+    ['Museum about the Boshin War', 'culture'],
+    ['Site of the Battle of Toba–Fushimi, now a park', 'outdoors'],
+  ]) assert.equal(articleKind('Example', description), kind, description);
+  // 事件本身，以及已不存在或未建成的地点，仍然排除
+  for (const description of ['Battle of Sekigahara', 'Siege of Osaka Castle', 'Former temple in Kyoto',
+    'Demolished castle', 'Proposed museum', 'Roman Catholic diocese in Japan']) {
+    assert.equal(articleKind('Example', description), null, description);
+  }
+});
+
 test('three distinct suggestions preserve sourced places and export every selected pin', () => {
   const original = structuredClone(nearby);
   const routes = suggestRoutes(center, nearby);

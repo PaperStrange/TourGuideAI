@@ -336,5 +336,12 @@ document.querySelectorAll('[data-locale]').forEach(button=>button.addEventListen
 
 if(hasSharedHash)recipient();else landing();
 applyCopy();
-window.addEventListener('pagehide',()=>{++liveSequence;live?.destroy();});
+let hiddenPose=null;
+window.addEventListener('pagehide',()=>{hiddenPose=live?.captureView()??null;++liveSequence;live?.destroy();live=null;});
+// 从往返缓存恢复时脚本不会重新执行，而 pagehide 已销毁实时视图：按离开前的视角重建
+window.addEventListener('pageshow',event=>{
+  if(!event.persisted)return;
+  if(hasSharedHash){recipient();return;}
+  if(begun&&record.mode==='walk')startLive(hiddenPose??undefined);
+});
 if(params.get('qa')==='1')Object.defineProperty(window,'__PERSPECTIVE__',{value:Object.freeze({snapshot:()=>structuredClone({record,locale,begun,sceneStatus,position,selectedFrame,storyFrame,recipient:Boolean(shared),shareError:shareError?.code??null})})});

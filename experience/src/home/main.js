@@ -29,7 +29,7 @@ const defaultEndpoint = defaultServiceURL(import.meta.env.VITE_TRAVEL_API_URL ||
 let serviceSettings = { endpoint: defaultEndpoint, transport: 'sse' }, serviceSettingsSaved = true;
 try { serviceSettings = parseServiceSelection(sessionStorage.getItem(SERVICE_SELECTION_KEY)) || serviceSettings; }
 catch { serviceSettingsSaved = false; }
-let api = createRoomClient({ baseURL: serviceSettings.endpoint, transport: serviceSettings.transport });
+let api = createRoomClient({ baseURL: serviceSettings.endpoint ?? '', transport: serviceSettings.transport });
 let serviceGeneration = 0, serviceController = new AbortController();
 let connectionMessage = 'serviceChecking', connectionPending = false;
 let invitationNeedsConfirmation = false;
@@ -425,13 +425,13 @@ async function connectService(reset = false) {
   else if (!reset) invitationNeedsConfirmation = false;
   busy = false; serviceReady = false; aiReady = false; roomMessage = 'serviceChecking';
   $('#generate-plan').textContent = t('generate');
-  serviceSettings = next; api = createRoomClient({ baseURL: next.endpoint, transport: next.transport });
+  serviceSettings = next; api = createRoomClient({ baseURL: next.endpoint ?? '', transport: next.transport });
   try {
     if (reset) sessionStorage.removeItem(SERVICE_SELECTION_KEY);
     else sessionStorage.setItem(SERVICE_SELECTION_KEY, JSON.stringify(next));
     serviceSettingsSaved = true;
   } catch { serviceSettingsSaved = false; }
-  $('#service-endpoint').value = next.endpoint; $('#service-transport').value = next.transport;
+  $('#service-endpoint').value = next.endpoint ?? ''; $('#service-transport').value = next.transport;
   $('#service-endpoint').removeAttribute('aria-invalid');
   renderRoom(); updateMap(); updatePreviewCopy();
   await checkService();
@@ -497,6 +497,12 @@ function renderRoom() {
 }
 
 async function checkService() {
+  // 构建配置的服务地址不可用时不发请求，直接显示“共同规划不可用”
+  if (!serviceSettings.endpoint) {
+    serviceReady = false; aiReady = false; connectionPending = false;
+    roomMessage = 'serviceUnavailable'; connectionMessage = 'serviceInvalid';
+    renderConnection(); renderRoom(); return;
+  }
   const operation = serviceOperation();
   connectionPending = true; connectionMessage = 'serviceChecking'; renderConnection();
   try {
@@ -653,7 +659,7 @@ function boot() {
     } catch { /* 确认服务地址后仍可通过当前邀请加入。 */ }
   }
   $('#home-app').innerHTML = markup();
-  $('#service-endpoint').value = serviceSettings.endpoint; $('#service-transport').value = serviceSettings.transport;
+  $('#service-endpoint').value = serviceSettings.endpoint ?? ''; $('#service-transport').value = serviceSettings.transport;
   $('#testing-connection').open = invitationNeedsConfirmation;
   $('#place-query').maxLength = 120; $('#place-query').minLength = 2;
   const attribution = document.createElement('p'); attribution.className = 'data-attribution';

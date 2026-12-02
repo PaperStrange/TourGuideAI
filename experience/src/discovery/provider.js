@@ -53,13 +53,20 @@ export function normalizePhoton(data) {
 }
 
 // 分类依据文章描述中的地点词；事件、机构和行政区域不作为游览地点。
+// 以地点的现用途为准：“…, now a museum” 只看 now 之后的部分。
+// 已不存在或未建成的地点（描述以 former/demolished 等开头）排除；
+// 事件本身（battle、incident 等）排除，但纪念它的碑、馆仍是可游览的地点（如 “War memorial in Kyoto”）。
 export function articleKind(title, description = '') {
   const subject = text(description) || text(title);
-  if (/\b(former|demolished|destroyed|defunct|proposed|unbuilt|incident|battle|assassination|massacre|war|diocese)\b/i.test(subject)) return null;
-  if (/\b(museum|gallery|art cent(?:er|re)|theat(?:er|re)|opera house)\b/i.test(subject)) return 'culture';
-  if (/\b(temple|shrine|church|cathedral|mosque|synagogue|monastery|castle|palace|monument|memorial|historic building|fortress)\b/i.test(subject)) return 'heritage';
-  if (/\b(park|garden|viewpoint|waterfall|beach|botanical)\b/i.test(subject)) return 'outdoors';
-  if (/\b(market|marketplace|shopping street|pedestrian street|square|plaza)\b/i.test(subject)) return 'street';
+  const current = /\bnow (?:a|an|the)\s+(.+)$/i.exec(subject)?.[1] ?? subject;
+  if (/^(?:\d{3,4}\s+)?(former|demolished|destroyed|defunct|proposed|unbuilt)\b/i.test(current)) return null;
+  if (/\bdiocese\b/i.test(current)) return null;
+  if (/\b(incident|battle|siege|assassination|massacre|war|rebellion|uprising)\b/i.test(current)
+    && !/\b(memorial|monument|museum|cenotaph)\b/i.test(current)) return null;
+  if (/\b(museum|gallery|art cent(?:er|re)|theat(?:er|re)|opera house)\b/i.test(current)) return 'culture';
+  if (/\b(temple|shrine|church|cathedral|mosque|synagogue|monastery|castle|palace|monument|memorial|historic building|fortress)\b/i.test(current)) return 'heritage';
+  if (/\b(park|garden|viewpoint|waterfall|beach|botanical)\b/i.test(current)) return 'outdoors';
+  if (/\b(market|marketplace|shopping street|pedestrian street|square|plaza)\b/i.test(current)) return 'street';
   return null;
 }
 
