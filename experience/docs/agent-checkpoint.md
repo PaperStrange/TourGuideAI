@@ -35,6 +35,13 @@ Keep source, geometry, captured lighting and all actual failures. Complete-first
 view 4 MiB, section 2 MiB and memory 96 MiB targets remain open. The public previews
 and the 1,353.444 m / six-sight milestone status are unchanged.
 
+After validating and pushing performance checkpoint
+`8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d`, the standalone handover was updated
+on `master` at `18929aa944c65a438abeed4cb7d930802d3cf459`. Remote readback
+matches SHA-256 `4b26d2f704059c82cd5a4b40308f12283d5cfb019f559c3d3f9374e021cd695d`;
+only that document changed on the default branch. It includes the detailed plan,
+actual first-checkpoint results, failed comparisons and exact continuation steps.
+
 2 December 2026 · Source, ground and eastward photo diagnostics verified.
 
 The [coverage increment](../sprints/realism-01/ground-coverage-increment.md)
