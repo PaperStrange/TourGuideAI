@@ -57,7 +57,12 @@ open. These bounded failures do not establish that every method or source fails.
 The user requires a standalone handover prompt after every milestone, stored at
 `docs/handOff/agent-handover.md` on the repository's default branch (`master`,
 verified 2 December). The [standalone prompt](https://github.com/PaperStrange/TourGuideAI/blob/master/docs/handOff/agent-handover.md)
-is published; its first R24 version is commit `c27185e47ae74d6d7d0b60b8b916cec348cb5a02`.
+is published. Its R24/R25 version is default-branch commit
+`1d8f737793c8eba74ffb06ca168bcb58bba2dbd8`; remote bytes match SHA-256
+`89e2a805dce58f1b5bea67af211d55ad0d796f3ff7e9e1bd41ea0d744354e13b`.
+The default-branch change is limited to that document. The prompt pins tested
+research commit `e5f9755e088ec71a8c86dad9c4633f6fd51797c6` and the unchanged
+published preview identities, with source/ground outcomes and exact resume steps.
 Update tested revisions, evidence, preview controls, remaining acceptance gaps
 and exact resume instructions after each milestone. Continue committing and
 pushing validated work on `chore-sow-delivery-plan` during development.
