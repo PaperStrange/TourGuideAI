@@ -39,12 +39,16 @@ physical/human and full 1.35 km / six-sight gates remain separate.
 
 Hosted proof/checkpoint `bc7704fd6d04f5baec406d59723e36169b767c73` is pushed.
 The [standalone handover](https://github.com/PaperStrange/TourGuideAI/blob/master/docs/handOff/agent-handover.md)
-is updated on `master` at `08db7256a742676025a2a025ee28c0338a8573ef`.
+is updated on `master` at `e6e3e1899f4d67f98350b0a64088f928d9e64879`.
 Remote bytes match SHA-256
-`8a7d9327f5df3a94fd8fe16e1c43744f08fa84bd85355a3192e290a918ea94ea`;
+`2d71ed9a5ea80f49d8e2e0d9ed5fd0d04d997b828e43e435be42698fcb6b1eee`;
 that default-branch commit changes only the handover. It contains the actual demo
 controls, verified release/proof identities, sprint state, remaining gates and
-exact continuation instructions.
+exact continuation instructions. The 2 December handover refresh verifies the
+implementation baseline `e50c0a4b5d188ce1a9e348f9972cbb601f713aab` against the
+fetched remote, marks P4 delivery complete and preserves the next lossless-payload
+trial. This synchronization updates documentation; the tested runtime and Pages
+release above remain unchanged.
 
 2 December 2026 · R26 started; first performance candidate measured.
 

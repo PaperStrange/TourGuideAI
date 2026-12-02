@@ -117,7 +117,7 @@ resolves the six compositor failures: the original screenshot auto-scroll clippe
 its fractional bottom row. Full-visibility framing passes all 16 EN/ZH
 desktop/mobile Reset pairs without cropping or changing rendering thresholds.
 
-The [release candidate](../../evidence/realism-01/connector-surface-release/README.md)
+The [published release](../../evidence/realism-01/connector-surface-release/README.md)
 adds model/photo retry and context restoration, bundles renderer modules, loads
 secondary comparison images on request and uses exact native gzip transport.
 The [native RGB residency](../../evidence/realism-01/connector-surface-residency/README.md)
@@ -129,8 +129,8 @@ Final local package `3aef866457a6e1a42f507b570c019a75f1e9f4ef1ba3abcf0332d0c9e06
 passes 169 browser checks, all 32 Reset comparisons, 32 original-buffer comparisons
 and seven recovered-buffer comparisons. Complete local first-view response size
 is 5,100,425 bytes; the 4 MiB target remains open. Source photographs are included
-in that count. Exact hosted bytes and the HTTPS walkthrough are the next release
-steps; local checks alone do not establish public delivery or human acceptance.
+in that count. The hosted measurements below establish public delivery;
+physical-device and human acceptance remain pending.
 
 The exact package is now published as Pages commit
 `bbd87fbdb6fa764d4f8fbdef3a5a696a1b5b873a`. All 209 hosted files match; 169 hosted
