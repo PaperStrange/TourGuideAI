@@ -1,5 +1,23 @@
 # Agent checkpoint · Explore and Together homepage
 
+2 December 2026 · Public-demo recovery and performance fixes in progress.
+
+The six earlier compositor failures were caused by screenshot auto-scrolling
+that clipped the bottom row. [Independent recovery evidence](../evidence/realism-01/connector-surface-recovery/README.md)
+now verifies 16 centered Reset pairs across EN/ZH and desktop/mobile, with all
+32 raw-buffer comparisons exact. No geometry, sampling or pixel tolerance changed.
+The [transport trial](../evidence/realism-01/connector-surface-transport/README.md)
+retains an exact 4,036,563-byte native gzip model and the rejected triangle-index
+encoding. Full first-view and device acceptance remain separate.
+
+The active release source is `experience/tools/connector-surface-release/`;
+independent local/HTTPS QA is `experience/tools/connector-surface-release-qa/`.
+Release work adds recoverable model/photo loading, graphics-context recovery,
+on-demand comparison images, lean initial metadata and full native RGB mip
+residency. Public rendering and source equality, failed attempts, historical URLs
+and exact hosted bytes must be checked before announcing this release. The
+production preview is unchanged at this checkpoint; implementation and QA continue.
+
 2 December 2026 · R26 started; first performance candidate measured.
 
 The [performance increment](../sprints/realism-01/performance-increment.md) is the

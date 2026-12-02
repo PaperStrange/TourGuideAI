@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "date": "2026-12-02",
+  "method": "First independent native gzip/NodeIO verifier execution",
+  "failure": "assert.deepEqual compared a Uint8Array image payload with a Buffer subclass and rejected their different prototypes despite identical displayed bytes",
+  "location": "experience/tools/connector-surface-transport/verify.mjs texture-payload assertion",
+  "correction": "Convert both payloads to Uint8Array before strict comparison; retain every byte and subsequent native decode checks",
+  "limitations": "Verification-driver type mismatch, not measured image corruption or a source-identity failure"
+}

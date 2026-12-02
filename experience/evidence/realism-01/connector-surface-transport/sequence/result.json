@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-12-02T06:14:24.768Z",
+  "source": {
+    "path": "experience/evidence/realism-01/connector-surface-performance-assets/external-webp/surface.gltf",
+    "bytes": 2514,
+    "sha256": "6a28afbf1b9bb1a314db5bb95c47bcec8a8d4d9186f6286bdce75c34d5d4e6d4"
+  },
+  "method": "NodeIO JSONDocument output with standard EXT_meshopt_compression metadata; official ATTRIBUTES/INDICES codecs, no reorder/quantize/filter",
+  "rights": "Irvin Chen / Panoramax Taiwan CC BY-SA 4.0; glTF Transform and meshoptimizer MIT",
+  "location": "Kyoto source-relative four-panorama surface",
+  "toolchain": {
+    "gltfTransform": "4.5.1",
+    "meshoptimizer": "1.3.0",
+    "node": "v24.19.0"
+  },
+  "sourceAccessors": [
+    {
+      "name": "vertexPositionAccessor",
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 37299,
+      "normalized": false,
+      "bytes": 447588,
+      "sha256": "fb360694cff6c6959bcda2dab0477e206ac5d7b4a53704b40ac688cbec9aa2ab"
+    },
+    {
+      "name": "vertexTexcoordAccessor",
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 37299,
+      "normalized": false,
+      "bytes": 298392,
+      "sha256": "92724dea023b6344829708ebc9a818c0eafaa7e1c59b9ea8b62c1f5d106dda38"
+    },
+    {
+      "name": "triangleAccessor",
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 200265,
+      "normalized": false,
+      "bytes": 801060,
+      "sha256": "1f1315298302164eb18fe82644e4eb57012fc8e5eb709b54c7ec47a39756b277"
+    }
+  ],
+  "views": [
+    {
+      "index": 0,
+      "mode": "ATTRIBUTES",
+      "count": 37299,
+      "stride": 20,
+      "source": {
+        "bytes": 745980,
+        "sha256": "b09b3f35cb7510cf83085bc1060eb00d059b7b15380dea8420674bfde61a9e3b"
+      },
+      "compressed": {
+        "bytes": 547350,
+        "sha256": "87acb5fb7aa4d4080d94ecc2b15980d04804b77804fda9cac684cb33c91b1f41"
+      },
+      "exact": true
+    },
+    {
+      "index": 1,
+      "mode": "INDICES",
+      "count": 200265,
+      "stride": 4,
+      "source": {
+        "bytes": 801060,
+        "sha256": "1f1315298302164eb18fe82644e4eb57012fc8e5eb709b54c7ec47a39756b277"
+      },
+      "compressed": {
+        "bytes": 322187,
+        "sha256": "7c6722cd04c13faa4aef66af50e367933df609506a33ef59ebf6c75a67faf421"
+      },
+      "exact": true
+    }
+  ],
+  "files": [
+    {
+      "path": "surface.gltf",
+      "bytes": 1994,
+      "sha256": "97988cf97d6b7499b7be3d451409ce16906427144797d923699feb8c802c446e"
+    },
+    {
+      "path": "atlas-lossless.webp",
+      "bytes": 3052288,
+      "sha256": "65e709381125c2c6057947ba9b9b640fd44ddb78d100cb4311af01a77c0a8b55"
+    },
+    {
+      "path": "geometry.meshopt.bin",
+      "bytes": 869540,
+      "sha256": "e5b56994502552b4475edbbce313fb1a2c9dec1b5e6b5ff732faa2d12c9ac1a0"
+    }
+  ],
+  "totalBodies": 3923822,
+  "gzipGeometry": {
+    "bytes": 815082,
+    "sha256": "af370e27a24f37a63dac6869e758bf4114c256b04ed3781737e048b3609084c8"
+  },
+  "totalBodiesWithGzipGeometry": 3869364,
+  "decoder": {
+    "bytes": 29019,
+    "sha256": "10b313edaa0e322b0c1b46443f6c8b186b42139fe1eca189d50c09511d0ebedc"
+  },
+  "allDecodedAccessorsExact": true,
+  "limitations": [
+    "External gzip geometry requires explicit decompression and URL remapping before official GLTFLoader.",
+    "Decoder, navigation and other application requests are additional; no full-view budget claim.",
+    "Rendering and physical allocation are separate tests."
+  ]
+}

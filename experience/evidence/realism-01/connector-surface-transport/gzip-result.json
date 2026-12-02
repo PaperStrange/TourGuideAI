@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-12-02T06:07:58.557Z",
+  "input": {
+    "path": "experience/evidence/realism-01/connector-surface-performance-assets/external-webp/surface.gltf",
+    "bytes": 2514,
+    "sha256": "6a28afbf1b9bb1a314db5bb95c47bcec8a8d4d9186f6286bdce75c34d5d4e6d4"
+  },
+  "method": "glTF Transform NodeIO binary serialization, then Node native deterministic gzip; no numeric or texture transform",
+  "rights": "Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0; glTF Transform MIT; Node zlib",
+  "location": "Kyoto four-panorama relative surface west of route start",
+  "toolchain": {
+    "node": "v24.19.0",
+    "gltfTransformCore": "4.5.1",
+    "gltfTransformExtensions": "4.5.1",
+    "zlib": "1.3.2.1-motley-3246f1b"
+  },
+  "originalBinary": {
+    "bytes": 4600940,
+    "sha256": "f3f8cfc41bd12df3192608763d4afb84446d00ada1a29c028155c9aa0176b60e"
+  },
+  "sourceFingerprint": {
+    "accessors": [
+      {
+        "name": "vertexPositionAccessor",
+        "type": "VEC3",
+        "componentType": 5126,
+        "count": 37299,
+        "normalized": false,
+        "bytes": 447588,
+        "sha256": "fb360694cff6c6959bcda2dab0477e206ac5d7b4a53704b40ac688cbec9aa2ab"
+      },
+      {
+        "name": "vertexTexcoordAccessor",
+        "type": "VEC2",
+        "componentType": 5126,
+        "count": 37299,
+        "normalized": false,
+        "bytes": 298392,
+        "sha256": "92724dea023b6344829708ebc9a818c0eafaa7e1c59b9ea8b62c1f5d106dda38"
+      },
+      {
+        "name": "triangleAccessor",
+        "type": "SCALAR",
+        "componentType": 5125,
+        "count": 200265,
+        "normalized": false,
+        "bytes": 801060,
+        "sha256": "1f1315298302164eb18fe82644e4eb57012fc8e5eb709b54c7ec47a39756b277"
+      }
+    ],
+    "textures": [
+      {
+        "size": [
+          4096,
+          4096
+        ],
+        "mimeType": "image/webp",
+        "bytes": 3052288,
+        "sha256": "65e709381125c2c6057947ba9b9b640fd44ddb78d100cb4311af01a77c0a8b55"
+      }
+    ],
+    "nodes": [
+      {
+        "name": "node",
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "name": "material",
+        "doubleSided": true,
+        "alphaMode": "OPAQUE",
+        "alphaCutoff": 0.5,
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "unlit": true,
+        "sampler": {
+          "texCoord": 0,
+          "minFilter": 9729,
+          "magFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      }
+    ]
+  },
+  "variants": [
+    {
+      "path": "surface-level-6.glb.gz",
+      "level": 6,
+      "bytes": 4036563,
+      "sha256": "181d06fd9259a2769b6b732b1d1b7da6ac61e8ee63c4d10dd0a5b234a0e3dd67",
+      "allDecodedBytesExact": true,
+      "allParsedAccessorsTextureAndMaterialExact": true
+    },
+    {
+      "path": "surface-level-9.glb.gz",
+      "level": 9,
+      "bytes": 4036584,
+      "sha256": "6d50791eb8d5f010b8c6df4c1f03d354e5a908cdf688c5e1668d64c32d5fcb1d",
+      "allDecodedBytesExact": true,
+      "allParsedAccessorsTextureAndMaterialExact": true
+    }
+  ],
+  "limitations": [
+    "Asset bytes only; full navigation and browser execution must be measured independently.",
+    "Gzip delivery on static Pages requires explicit browser decompression, not assumed Content-Encoding.",
+    "Full-resolution texture storage and geometry allocations are unchanged."
+  ]
+}
