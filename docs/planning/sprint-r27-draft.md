@@ -1,7 +1,7 @@
 # Sprint R27 · draft for discussion
 
-2 December 2026 · **Draft. Direction decided by the user on 2 Dec (D1–D4, §6);
-dates (D6), Chinese script (D5) and the 3D test scene (D7) still open.** Prepared from the
+2 December 2026 · **Plan agreed with the user on 2 Dec 2026 (decisions D1–D10, §6).**
+Execution starts Mon 7 Dec. Prepared from the
 [handover](../handOff/agent-handover.md), the `chore-sow-delivery-plan` backlog
 (R01–R26), the [December competitive landscape](competitive-landscape-2026-12.md)
 and a [hands-on review of the published site](hands-on-review-2026-12.md).
@@ -59,6 +59,21 @@ Proposed dates: **Mon 7 Dec – Fri 18 Dec 2026** (two weeks, ending before the 
 Each session records which remark the participant saw. AI-authored and real
 remarks are never presented as each other.
 
+#### Stage-1 authoring checks (D9)
+
+The user asked for both **reliability** and **lively, local expression**. The
+delegated subagent drafts 2–3 short EN/ZH remarks for the Shijō–Karasuma spot.
+Before anything ships, the delivery lead checks each one:
+
+| Check | Rule |
+| --- | --- |
+| Grounded | Every factual phrase (building name, date, function, what is visible) traces to the licensed Panoramax photographs, the `city-packs/kyoto-shijo` records or a cited public source. Unsupported claims are cut, not softened. |
+| Visible | The remark points at something a participant can actually see from the chosen camera position in both arms. |
+| Local voice | Concrete, sensory, the way someone who walks there would say it: a texture, a sound, a habit of the street. Authentic Japanese place names and signage kept as written. No brochure adjectives. |
+| Natural ZH | The Chinese text is written as Chinese, not translated word for word, in Simplified script. |
+| Honest frame | Labeled "Written by an AI guide" / "由 AI 导览撰写". No invented personal visit ("when I was there…"). |
+| User approval | The user picks or approves the remark shown to participants. |
+
 ```mermaid
 gantt
     title R27 proposal (7–18 Dec 2026)
@@ -114,9 +129,12 @@ part of the decision.
 | D2 | Participants | Who can join sessions in 14–17 Dec, remote or in person | **Decided: 2–4 people** |
 | D3 | 4 MiB gate if the lossless trial does not close it | (i) accept a stated, reviewed lossy trade-off; (ii) count the initial photograph separately and document it; (iii) keep the gate open and move on | **Decided: (i)**, reviewed by the user before release |
 | D4 | Author of the shared remark | Real contributor, or a labeled team-authored example | **Decided: both, in stages.** AI agent first (labeled), then a real contributor from the DC community |
-| D5 | Chinese script | Simplified only, or also Traditional (Taiwan/HK arrivals to Japan grew in 2026 while mainland arrivals fell ~56%) | Note for R28; no change in R27 |
-| D6 | Sprint length and dates | 1 week or 2 weeks | 2 weeks, 7–18 Dec |
-| D7 | Scene for the 3D arm | (a) the existing walkable Shijō street: coherent and walkable, but generic grey buildings; (b) the captured Kyoto surface, recognisable but fragmentary, framed so that empty areas are not the first impression; (c) (a) for walking, with (b) as a "look closer" moment at the same spot | (c). (b) alone looks broken to a newcomer; (a) alone repeats the October "unconvincing" feedback |
+| D5 | Chinese script | Simplified only, or also Traditional (Taiwan/HK arrivals to Japan grew in 2026 while mainland arrivals fell ~56%) | **Decided: EN + Simplified Chinese for now.** Revisit if participants or community members read Traditional Chinese |
+| D6 | Sprint length and dates | 1 week or 2 weeks | **Decided: 2 weeks, Mon 7 – Fri 18 Dec 2026** |
+| D7 | Scene for the 3D arm | (a) the existing walkable Shijō street; (b) the captured Kyoto surface; (c) (a) for walking, with (b) as a "look closer" moment at the same spot | **Decided: (c).** Frame the surface so empty areas are not the first impression |
+| D8 | Where the plan lives | `master` handover, implementation branch, or session branch | **Decided: with the implementation** on `chore-sow-delivery-plan`, under `experience/sprints/r27/`. The user waived the handover's publish-to-`master`-first step for R27 |
+| D9 | Which AI writes the stage-1 remark | This session, a named agent, or candidates to choose from | **Decided: a delegated subagent drafts it.** See "Stage-1 authoring checks" below |
+| D10 | How a DC community contributor submits | Via the site or by message | **Decided: Discord, via the site.** The contributor uses the perspective page's "keep a view + sentence" and share link, then posts the link in the Discord server with consent to show it |
 
 ## 7 · Risks
 
