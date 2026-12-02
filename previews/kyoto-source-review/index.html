@@ -4,10 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="surface-style.css">
+  <link rel="stylesheet" href="release-20261202/surface-style.css">
   <title>Kyoto · reconstructed surfaces</title>
-  <script type="importmap">{"imports":{"three":"./surface/vendor/three.module.js"}}</script>
-  <script type="module" src="surface-app.js"></script>
+  <script type="module" src="release-20261202/surface-app.js"></script>
 </head>
 <body>
 <main>
@@ -32,7 +31,7 @@
       <canvas id="surface-canvas" tabindex="0" hidden aria-label="Interactive reconstructed surface"></canvas>
       <div id="loading" class="loading" hidden role="status"></div>
     </div>
-    <div class="load-row"><button type="button" class="primary" id="load-surface" disabled data-text="load">Load the 3D surface</button><span id="download-size"></span></div>
+    <div class="load-row"><button type="button" class="primary" id="load-surface" disabled data-text="load">Load the 3D surface</button><button type="button" id="retry-photo" hidden data-text="retryPhoto">Retry photograph</button><span id="download-size"></span></div>
     <div class="controls" id="controls" hidden>
       <button type="button" id="turn-left" data-text="left">Turn left</button>
       <button type="button" id="turn-right" data-text="right">Turn right</button>
@@ -53,7 +52,7 @@
   <section class="evaluation" aria-labelledby="evaluation-title">
     <h2 id="evaluation-title" data-text="evaluationTitle">Photographs kept for evaluation</h2>
     <p data-text="evaluationIntro">Two adjacent captures were reserved before reconstruction. Their results measure this capture sequence; independent place recognition remains a separate check.</p>
-    <div id="heldout-results"></div>
+    <details id="comparison-details"><summary data-text="comparePhotos">Open the evaluation photographs</summary><div id="heldout-results"></div></details>
   </section>
   <footer>
     <p data-text="credits">Photographs and derived surfaces: Irvin Chen / Panoramax Taiwan · CC BY-SA 4.0. Virtual views are projections of the original panoramas.</p>
