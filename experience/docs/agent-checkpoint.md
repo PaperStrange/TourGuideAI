@@ -1,8 +1,8 @@
 # Agent checkpoint · Explore and Together homepage
 
-2 December 2026 · R27 value-test sprint planned with the user.
+2 December 2026 · R27 value-test increment planned with the user.
 
-The [R27 plan](../sprints/r27/README.md) is agreed for Mon 7 – Fri 18 Dec 2026
+The [R27 value-test increment](../sprints/realism-01/value-test-increment.md) is agreed for Mon 7 – Fri 18 Dec 2026
 (decisions D1–D10). Priority moves from realism and byte work to the first human
 evidence: the approved Borrow-someone's-eyes comparison, run on `perspective.html`
 with 2–4 participants. The 3D arm walks the Shijō street, with the captured surface
@@ -10,20 +10,26 @@ as a "look closer" moment. The story arm uses the licensed Panoramax photographs
 The stage-1 remark is AI-drafted and labeled; stage 2 adds a consenting Discord
 community contributor. The first-view gap (299,448 bytes over 4 MiB) gets one
 two-day lossless trial; after that, a reviewed lossy candidate needs the user's
-acceptance. Supporting records: [competitive landscape](../sprints/r27/competitive-landscape.md)
-and [hands-on review of the published site](../sprints/r27/hands-on-review.md),
-including the dead `/api/health` request and the 21.4 MB homepage first load.
+acceptance. Supporting records: [competitive landscape](../sprints/realism-01/research/competitive-landscape-20261202.md)
+and [hands-on review of the published site](../evidence/realism-01/hands-on-review/README.md),
+including the 21.4 MB homepage first load.
 By the user's decision, R27 plans live with the implementation on this branch. The
 `master` handover is not updated first. No Pages change in this entry.
 
-Pre-sprint, same day: a scoped [code review](../sprints/r27/code-review-2026-12-02.md)
+Pre-sprint, same day: a scoped [code review](../evidence/realism-01/pre-sprint-code-review/README.md)
 confirmed two `perspective.html` defects that would corrupt R27 data: a returning
 participant's trial assignment was overwritten, and re-saving kept the first framing.
 Both are fixed in source, with browser checks that fail on the old build and pass on
 the new one. They are not yet published to Pages; they ship with the R27-B/C package.
 The hands-on finding about "dead backend calls" was corrected: designed fallback plus
-Wikipedia throttling of this container. [Stage-1 remark drafts](../sprints/r27/remark-drafts.md)
+Wikipedia throttling of this container. [Stage-1 remark drafts](../sprints/realism-01/research/remark-drafts-20261202.md)
 await the user's choice.
+
+Same day, naming alignment at the user's request: R27 files follow the sprint's
+conventions (`value-test-increment.md`, `research/*-20261202.md`, evidence under
+`experience/evidence/realism-01/<topic>/` with a provenance README, ESM `.mjs` tools
+with a README, raw output under `artifacts/realism-01/`). The earlier
+`experience/sprints/r27/` paths no longer exist.
 
 2 December 2026 · Recoverable Kyoto demo published and verified.
 

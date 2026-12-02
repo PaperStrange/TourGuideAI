@@ -239,4 +239,4 @@ fallback, if the user wants history.
   `experience/src/content/perspectives.js`, Panoramax records under
   `experience/evidence/realism-01/connector-source-intake/selection/`.
 
-Scratch crops used for checking are in `artifacts/r27/crops/` (git-ignored).
+Scratch crops used for checking are in `artifacts/realism-01/value-test/crops/` (git-ignored).

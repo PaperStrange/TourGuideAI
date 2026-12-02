@@ -14,6 +14,12 @@ Production renderer selection and milestone acceptance remain open.
 
 ## Work and evidence
 
+The [R27 value-test increment](value-test-increment.md), planned for 7–18 December,
+runs the first human comparison of live 3D and a matched photo/story version on
+`perspective.html`. Its [December competitive landscape](research/competitive-landscape-20261202.md)
+and [hands-on review of the published site](../../evidence/realism-01/hands-on-review/README.md)
+explain the change of priority.
+
 The [25 November surface increment](surface-increment.md) owns dense reconstruction,
 held-out view evaluation and delivery from the recovered four-camera input.
 

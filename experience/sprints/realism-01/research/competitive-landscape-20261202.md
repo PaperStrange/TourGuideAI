@@ -1,15 +1,15 @@
 # Competitive landscape · December 2026
 
 2 December 2026 · Desk research for the next sprint plan. Read with the
-[R27 sprint plan](README.md) and the
-[hands-on review of our own published site](hands-on-review.md).
+[R27 value-test increment](../value-test-increment.md) and the
+[hands-on review of our own published site](../../../evidence/realism-01/hands-on-review/README.md).
 
 This is a desk review of public web sources (press, official pages, app-store
 listings, trade media). No competitor product was operated hands-on for this
 review; our own site was. User counts, funding and feature claims are mostly company statements and
 are marked as such. The earlier boards remain valid context:
-[competitor snapshots, 28 Oct 2026](../realism-01/research/competitors.md)
-and [competition beyond games, 7 Oct 2026](../../docs/city-country-strategy.md#competition-beyond-games).
+[competitor snapshots, 28 Oct 2026](competitors.md)
+and [competition beyond games, 7 Oct 2026](../../../docs/city-country-strategy.md#competition-beyond-games).
 
 ## 1 · Where TourGuideAI stands today
 

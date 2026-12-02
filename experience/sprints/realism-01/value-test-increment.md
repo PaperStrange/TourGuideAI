@@ -1,11 +1,12 @@
-# Sprint R27 · value test
+# R27 value-test increment
 
 2 December 2026 · **Plan agreed with the user on 2 Dec 2026 (decisions D1–D10, §6).**
-Execution starts Mon 7 Dec. Prepared from the
+Execution starts Mon 7 Dec. Backlog row R27 in [backlog.md](backlog.md); it follows
+the R23–R26 increments in this sprint. Prepared from the
 [handover](https://github.com/PaperStrange/TourGuideAI/blob/master/docs/handOff/agent-handover.md),
-the [Realism 01 backlog](../realism-01/backlog.md) (R01–R26), the
-[December competitive landscape](competitive-landscape.md) and a
-[hands-on review of the published site](hands-on-review.md).
+the [backlog](backlog.md) (R01–R26), the
+[December competitive landscape](research/competitive-landscape-20261202.md) and a
+[hands-on review of the published site](../../evidence/realism-01/hands-on-review/README.md).
 
 ## 1 · Goal
 
@@ -32,7 +33,7 @@ Proposed dates: **Mon 7 Dec – Fri 18 Dec 2026** (two weeks, ending before the 
 5. **The test vehicle mostly exists.** The hands-on review found that `perspective.html`
    already has both arms (Walk & look / Map & story), notes, saving, sharing and
    EN/ZH. What it lacks: real photographs in the story arm (it shows the same 3D
-   render) and a recognisable 3D arm. The pre-sprint [code review](code-review-2026-12-02.md)
+   render) and a recognisable 3D arm. The pre-sprint [code review](../../evidence/realism-01/pre-sprint-code-review/README.md)
    found and fixed two defects that would have corrupted test data.
 
 ## 3 · Work tracks
@@ -42,7 +43,7 @@ Proposed dates: **Mon 7 Dec – Fri 18 Dec 2026** (two weeks, ending before the 
 | R27-A | Product / QA | Formative test protocol and sessions: **2–4 people** (user-confirmed capacity), ~30 min each, counterbalanced order of the two variants. Community members may join if available; the count is reported as is. Record device, Kyoto/game familiarity and relationship to the author. | Per-participant notes: freely chosen continuation, what they noticed, whether they framed/wrote something, load or control failures kept separate from loss of interest. No statistics claimed. |
 | R27-B | Interface / content | **Variant 3D, extending `perspective.html` Walk & look:** one shared look (the author's camera position and a short remark; see "Shared remark" below), then the existing "keep a view + sentence" action. The scene follows decision D7. | EN/ZH, desktop and phone layouts; automated browser checks; Pages bytes verified as in previous releases. |
 | R27-C | Interface / content | **Variant story/photo, extending `perspective.html` Map & story:** replace the synthetic "illustrated view" with the licensed Panoramax photographs of the same spot, keeping the map, the author remark and the same save action. | Same checks as R27-B; matched text and sources, attribution CC BY-SA 4.0 retained. |
-| R27-G | Interface / QA | **Test-page integrity (redefined 2 Dec).** The original item, a clean first visit on the homepage, was dropped: the `/api/health` 404 is designed fallback and the nearby-places error was this container's Wikipedia throttling (see [hands-on review](hands-on-review.md) H4). It was replaced by the two `perspective.html` defects the [pre-sprint review](code-review-2026-12-02.md) confirmed. **Done before the sprint:** a returning participant's trial assignment is kept, and re-saving records the current framing. Moderators reset the page between participants on a shared device. | New browser checks fail on the old code and pass on the fixed code; fix released with the R27-B/C package. |
+| R27-G | Interface / QA | **Test-page integrity (redefined 2 Dec).** The original item, a clean first visit on the homepage, was dropped: the `/api/health` 404 is designed fallback and the nearby-places error was this container's Wikipedia throttling (see [hands-on review](../../evidence/realism-01/hands-on-review/README.md) H4). It was replaced by the two `perspective.html` defects the [pre-sprint review](../../evidence/realism-01/pre-sprint-code-review/README.md) confirmed. **Done before the sprint:** a returning participant's trial assignment is kept, and re-saving records the current framing. Moderators reset the page between participants on a shared device. | New browser checks fail on the old code and pass on the fixed code; fix released with the R27-B/C package. |
 | R27-D | Asset / rendering | One time-boxed (2 days) lossless first-view reduction trial against the complete ledger, as the handover specifies. Failed trials listed in the handover are not repeated. **If the gap remains,** prepare one explicit lossy candidate (user decision D3): name the encoding and settings, list what changes, and produce before/after renders at the same camera positions plus the byte ledger. | Gate passed losslessly, **or** a lossy candidate the user reviews and accepts or rejects. The lossless release stays published until the user accepts. |
 | R27-E | Research / delivery | Fold this market review into `experience/sprints/realism-01/research/competitors.md`. Whether to refresh the `master` handover after the sprint is to be confirmed with the user (D8). | Committed docs. |
 | R27-F | Product | Two physical device profiles for R14, using phones that participants and the user already own. | Device model, OS and browser recorded per session. A first real-device observation of the demo. |
@@ -74,7 +75,7 @@ Before anything ships, the delivery lead checks each one:
 | Honest frame | Labeled "Written by an AI guide" / "由 AI 导览撰写". No invented personal visit ("when I was there…"). |
 | User approval | The user picks or approves the remark shown to participants. |
 
-**Status 2 Dec:** three candidates are in [remark-drafts.md](remark-drafts.md), all
+**Status 2 Dec:** three candidates are in [remark-drafts-20261202.md](research/remark-drafts-20261202.md), all
 about the Kyoto Mitsui Building corner seen across 四条烏丸 from Panoramax positions
 68–71. The delivery lead checked the address and 1984 completion against the
 building manager's page, the OSM date in `city-packs/kyoto-shijo/places.json`, and
@@ -139,7 +140,7 @@ part of the decision.
 | D5 | Chinese script | Simplified only, or also Traditional (Taiwan/HK arrivals to Japan grew in 2026 while mainland arrivals fell ~56%) | **Decided: EN + Simplified Chinese for now.** Revisit if participants or community members read Traditional Chinese |
 | D6 | Sprint length and dates | 1 week or 2 weeks | **Decided: 2 weeks, Mon 7 – Fri 18 Dec 2026** |
 | D7 | Scene for the 3D arm | (a) the existing walkable Shijō street; (b) the captured Kyoto surface; (c) (a) for walking, with (b) as a "look closer" moment at the same spot | **Decided: (c).** Frame the surface so empty areas are not the first impression |
-| D8 | Where the plan lives | `master` handover, implementation branch, or session branch | **Decided: with the implementation** on `chore-sow-delivery-plan`, under `experience/sprints/r27/`. The user waived the handover's publish-to-`master`-first step for R27 |
+| D8 | Where the plan lives | `master` handover, implementation branch, or session branch | **Decided: with the implementation** on `chore-sow-delivery-plan`, as this increment file in `experience/sprints/realism-01/` (repository naming: `*-increment.md`, research under `research/` with `-YYYYMMDD`, evidence under `experience/evidence/realism-01/<topic>/`). The user waived the handover's publish-to-`master`-first step for R27 |
 | D9 | Which AI writes the stage-1 remark | This session, a named agent, or candidates to choose from | **Decided: a delegated subagent drafts it.** See "Stage-1 authoring checks" below |
 | D10 | How a DC community contributor submits | Via the site or by message | **Decided: Discord, via the site.** The contributor uses the perspective page's "keep a view + sentence" and share link, then posts the link in the Discord server with consent to show it |
 

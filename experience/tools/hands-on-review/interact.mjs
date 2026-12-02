@@ -1,10 +1,12 @@
 // 第二轮：按普通用户路径实际操作各体验，记录每一步耗时、可见文字变化与截图
-const { chromium, devices } = require('playwright');
-const fs = require('fs');
-const path = require('path');
+import { chromium, devices } from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const base = 'https://paperstrange.github.io/TourGuideAI/';
-const outDir = path.join(__dirname, 'out', 'play');
+// 输出写入已忽略的工作区目录，不进入版本库
+const outDir = fileURLToPath(new URL('../../../artifacts/realism-01/hands-on-review/interact/', import.meta.url));
 fs.mkdirSync(outDir, { recursive: true });
 const log = [];
 const note = (s) => { log.push(s); console.log(s); };
@@ -36,7 +38,7 @@ const visibleText = (page, sel) => page.locator(sel).first().innerText().then(t 
 const desktop = { viewport: { width: 1366, height: 768 }, deviceScaleFactor: 1 };
 
 (async () => {
-  const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+  const browser = await chromium.launch({ executablePath: process.env.EXPERIENCE_QA_CHROMIUM || undefined, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
 
   await session(browser, 'kyoto-surface', 'previews/kyoto-source-review/', desktop, [
     ['click Load the 3D surface and wait for ready', async p => {

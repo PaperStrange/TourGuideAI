@@ -1,11 +1,15 @@
 // 第三轮：核对 perspective 两种变体的完整流程，以及搜索结果点开后的体验
-const { chromium } = require('playwright');
-const path = require('path');
-const out = path.join(__dirname, 'out', 'play');
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+// 输出写入已忽略的工作区目录，不进入版本库
+const out = fileURLToPath(new URL('../../../artifacts/realism-01/hands-on-review/interact/', import.meta.url));
+fs.mkdirSync(out, { recursive: true });
 const base = 'https://paperstrange.github.io/TourGuideAI/';
 
 (async () => {
-  const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+  const browser = await chromium.launch({ executablePath: process.env.EXPERIENCE_QA_CHROMIUM || undefined, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
   const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 }, deviceScaleFactor: 1 });
   const p = await ctx.newPage();
   const txt = async () => (await p.locator('main, body').first().innerText()).replace(/\s+/g, ' ');

@@ -49,7 +49,7 @@ download (`download.saveAs: canceled`, test line 273). It is unrelated to these
 changes and is probably caused by the download handling in this cloud container.
 It still needs confirming in a normal environment before the R27 release. The
 perspective unit tests pass (11/11). The browser suite ran on software-rendered
-Chromium in the container. Output stayed in the ignored `artifacts/r27/`.
+Chromium in the container. Output stayed in the ignored `artifacts/realism-01/value-test/`.
 
 ## Process note for R27 sessions
 

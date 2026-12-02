@@ -1,18 +1,20 @@
 // 首轮巡览：逐页打开公开站点，记录加载耗时、传输字节、控制台错误与可见按钮，并截图
-const { chromium } = require('playwright');
-const fs = require('fs');
-const path = require('path');
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const base = 'https://paperstrange.github.io/TourGuideAI/';
 const pages = process.argv.slice(2).length ? process.argv.slice(2) : [
   '', 'previews/kyoto-source-review/', 'previews/realism-01/', 'previews/shijo-east-c13/',
   'travel.html', 'perspective.html', 'walk.html', 'journey.html', 'comparison.html',
 ];
-const outDir = path.join(__dirname, 'out');
+// 输出写入已忽略的工作区目录，不进入版本库
+const outDir = fileURLToPath(new URL('../../../artifacts/realism-01/hands-on-review/', import.meta.url));
 fs.mkdirSync(outDir, { recursive: true });
 
 (async () => {
-  const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+  const browser = await chromium.launch({ executablePath: process.env.EXPERIENCE_QA_CHROMIUM || undefined, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
   const results = [];
   for (const p of pages) {
     const ctx = await browser.newContext({ viewport: { width: 1366, height: 768 }, deviceScaleFactor: 1 });
