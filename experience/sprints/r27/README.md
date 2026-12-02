@@ -32,8 +32,8 @@ Proposed dates: **Mon 7 Dec – Fri 18 Dec 2026** (two weeks, ending before the 
 5. **The test vehicle mostly exists.** The hands-on review found that `perspective.html`
    already has both arms (Walk & look / Map & story), notes, saving, sharing and
    EN/ZH. What it lacks: real photographs in the story arm (it shows the same 3D
-   render), a recognisable 3D arm, and an error-free first visit (`/api/health` 404,
-   "Nearby places could not load").
+   render) and a recognisable 3D arm. The pre-sprint [code review](code-review-2026-12-02.md)
+   found and fixed two defects that would have corrupted test data.
 
 ## 3 · Work tracks
 
@@ -42,9 +42,9 @@ Proposed dates: **Mon 7 Dec – Fri 18 Dec 2026** (two weeks, ending before the 
 | R27-A | Product / QA | Formative test protocol and sessions: **2–4 people** (user-confirmed capacity), ~30 min each, counterbalanced order of the two variants. Community members may join if available; the count is reported as is. Record device, Kyoto/game familiarity and relationship to the author. | Per-participant notes: freely chosen continuation, what they noticed, whether they framed/wrote something, load or control failures kept separate from loss of interest. No statistics claimed. |
 | R27-B | Interface / content | **Variant 3D, extending `perspective.html` Walk & look:** one shared look (the author's camera position and a short remark; see "Shared remark" below), then the existing "keep a view + sentence" action. The scene follows decision D7. | EN/ZH, desktop and phone layouts; automated browser checks; Pages bytes verified as in previous releases. |
 | R27-C | Interface / content | **Variant story/photo, extending `perspective.html` Map & story:** replace the synthetic "illustrated view" with the licensed Panoramax photographs of the same spot, keeping the map, the author remark and the same save action. | Same checks as R27-B; matched text and sources, attribution CC BY-SA 4.0 retained. |
-| R27-G | Interface / QA | **Clean first visit before any participant:** stop the `/api/health` request outside the site path on Pages, and show a neutral state instead of "Nearby places could not load" when no service exists. | Zero 4xx responses and no error copy on the homepage, the walk and a search, in EN and ZH. |
+| R27-G | Interface / QA | **Test-page integrity (redefined 2 Dec).** The original item, a clean first visit on the homepage, was dropped: the `/api/health` 404 is designed fallback and the nearby-places error was this container's Wikipedia throttling (see [hands-on review](hands-on-review.md) H4). It was replaced by the two `perspective.html` defects the [pre-sprint review](code-review-2026-12-02.md) confirmed. **Done before the sprint:** a returning participant's trial assignment is kept, and re-saving records the current framing. Moderators reset the page between participants on a shared device. | New browser checks fail on the old code and pass on the fixed code; fix released with the R27-B/C package. |
 | R27-D | Asset / rendering | One time-boxed (2 days) lossless first-view reduction trial against the complete ledger, as the handover specifies. Failed trials listed in the handover are not repeated. **If the gap remains,** prepare one explicit lossy candidate (user decision D3): name the encoding and settings, list what changes, and produce before/after renders at the same camera positions plus the byte ledger. | Gate passed losslessly, **or** a lossy candidate the user reviews and accepts or rejects. The lossless release stays published until the user accepts. |
-| R27-E | Research / delivery | Fold this market review into `experience/sprints/realism-01/research/competitors.md`. Refresh the handover on `master` after the sprint. | Committed docs; handover byte readback as usual. |
+| R27-E | Research / delivery | Fold this market review into `experience/sprints/realism-01/research/competitors.md`. Whether to refresh the `master` handover after the sprint is to be confirmed with the user (D8). | Committed docs. |
 | R27-F | Product | Two physical device profiles for R14, using phones that participants and the user already own. | Device model, OS and browser recorded per session. A first real-device observation of the demo. |
 
 ### Shared remark: two stages (user decision D4)
@@ -73,6 +73,13 @@ Before anything ships, the delivery lead checks each one:
 | Natural ZH | The Chinese text is written as Chinese, not translated word for word, in Simplified script. |
 | Honest frame | Labeled "Written by an AI guide" / "由 AI 导览撰写". No invented personal visit ("when I was there…"). |
 | User approval | The user picks or approves the remark shown to participants. |
+
+**Status 2 Dec:** three candidates are in [remark-drafts.md](remark-drafts.md), all
+about the Kyoto Mitsui Building corner seen across 四条烏丸 from Panoramax positions
+68–71. The delivery lead checked the address and 1984 completion against the
+building manager's page, the OSM date in `city-packs/kyoto-shijo/places.json`, and
+that photo rank 70 shows what Candidate A describes. **Waiting for the user's choice**,
+and for one ZH spelling (烏丸 in the drafts vs 乌丸 in the current UI).
 
 ```mermaid
 gantt

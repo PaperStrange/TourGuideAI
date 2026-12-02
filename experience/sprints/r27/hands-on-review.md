@@ -50,7 +50,7 @@ at the user's request on 2 Dec 2026.
 | H1 | **The Kyoto 3D surface looks broken to a newcomer.** Fragments of facades float on a blank background, and most of the frame is empty. The page explains "relative scale" and "surface study", but the picture reads as failure, not as a place. | [03](../../evidence/r27/hands-on/03-kyoto-surface-desktop.png), [04](../../evidence/r27/hands-on/04-kyoto-surface-phone.png) | This is the latest release. Shown in a test as "the 3D version", it would lose to almost any photo/story page for reasons unrelated to the idea. |
 | H2 | **The walkable Kyoto still looks generic.** Grey boxes with repeated windows and a small avatar. It is coherent and walkable, but it matches the colleagues' October feedback ("rigid, unconvincing"). | [02](../../evidence/r27/hands-on/02-six-sight-walk.png) | The 3D arm of any test would be a walkable but unrecognisable street, or a recognisable but broken surface. |
 | H3 | **Homepage weight: 21.4 MB on first load**, the same for `walk.html` and `comparison.html`. Look closer took ~15 s here (software rendering). | survey log | Far above the 4 MiB target the team holds the surface demo to. It is the main entry point. |
-| H4 | **Dead backend calls.** Every homepage and walk load requests `https://paperstrange.github.io/api/health` (404, outside the site path). After a search, "Nearby places could not load". | play log | There is no API on Pages. Visitors see an error state the first time they search. |
+| H4 | ~~Dead backend calls; visitors see an error the first time they search.~~ **Corrected 2 Dec after investigation.** (a) The `/api/health` 404 is the designed fallback: with no service configured, the room client probes the page origin, and Plan together then says "Shared planning is unavailable". Visitors see it only in developer tools. (b) "Nearby places could not load" came from Wikipedia answering this container's Chromium with **429 Too Many Requests** and no CORS header, for any user agent, while `curl` from the same IP mostly got 200. That is throttling of the cloud egress, not a demonstrated product bug. | play log, `cors.js` / `cors-ua.js` reruns | Not a blocker for R27: `perspective.html` calls neither service. Remaining real risk: Wikipedia and Google Maps are unreachable from mainland China, so mainland ZH users would always hit this message (noted for R28). |
 | H5 | **Map & story is not a photo/story variant.** It shows the same 3D render as a fixed "illustrated view" with sliders and a schematic map. | [05](../../evidence/r27/hands-on/05-perspective-map-story.png) | The approved A/B needs a credible flat alternative: real photographs and a map. Today both arms use the same synthetic imagery. |
 | H6 | **Five different worlds.** Homepage street, six-sight walk, perspective loop, captured Kyoto surface and a building in **Canada**, each with its own visual level and controls. | all | Lesson L06 ("old links and fragmented paths disrupted immersion") is still visible from the public site. |
 | H7 | The best-looking capture is the **Canada Hall**, which is unrelated to the Kyoto story. | [06](../../evidence/r27/hands-on/06-canada-hall.png) | It demonstrates the approved texture and lighting quality, but a visitor cannot connect it to a journey. |
@@ -64,8 +64,9 @@ at the user's request on 2 Dec 2026.
    generic walk (H2), a better-framed captured surface (H1), or both shown in turn.
 3. **The story arm needs the real Panoramax photographs** (CC BY-SA 4.0, already
    licensed and recorded) in place of the synthetic illustration (H5).
-4. **Fix H4 before any participant sees the site.** Remove or guard the `/api/health`
-   and nearby-places calls on Pages, so the first search does not end in an error.
+4. ~~Fix H4 before any participant sees the site.~~ H4 was corrected (see the table).
+   The pre-sprint [code review](code-review-2026-12-02.md) found two real defects in
+   the test page itself instead. Both are fixed.
 5. H3 (21.4 MB homepage) does not block a moderated test on good connections. It
    matters for any public or community link (the DC community stage).
 

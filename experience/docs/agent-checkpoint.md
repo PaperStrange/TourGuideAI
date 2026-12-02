@@ -14,7 +14,16 @@ acceptance. Supporting records: [competitive landscape](../sprints/r27/competiti
 and [hands-on review of the published site](../sprints/r27/hands-on-review.md),
 including the dead `/api/health` request and the 21.4 MB homepage first load.
 By the user's decision, R27 plans live with the implementation on this branch. The
-`master` handover is not updated first. No runtime or Pages change in this entry.
+`master` handover is not updated first. No Pages change in this entry.
+
+Pre-sprint, same day: a scoped [code review](../sprints/r27/code-review-2026-12-02.md)
+confirmed two `perspective.html` defects that would corrupt R27 data: a returning
+participant's trial assignment was overwritten, and re-saving kept the first framing.
+Both are fixed in source, with browser checks that fail on the old build and pass on
+the new one. They are not yet published to Pages; they ship with the R27-B/C package.
+The hands-on finding about "dead backend calls" was corrected: designed fallback plus
+Wikipedia throttling of this container. [Stage-1 remark drafts](../sprints/r27/remark-drafts.md)
+await the user's choice.
 
 2 December 2026 · Recoverable Kyoto demo published and verified.
 

@@ -124,7 +124,8 @@ function shell() {
     const view = selectedFrame ?? captureFrame();
     if (!view) { toast(ct('loading')); return; }
     record = saveMoment(record,{momentId:moment().id,note:$('#note').value,view});
-    selectedFrame = view; persist(); renderSaved(); renderMoment(); toast(ct(storageOK?'momentSaved':'storageUnavailable'));
+    // 保存后清除取景：再次保存时记录当前画面，除非参与者重新点击“保留此视角”
+    selectedFrame = null; persist(); renderSaved(); renderMoment(); toast(ct(storageOK?'momentSaved':'storageUnavailable'));
   });
   $('#share-moment').addEventListener('click',()=>openShare(currentSaved()));
   $('#saved-moments').addEventListener('click',event=>{
@@ -245,7 +246,9 @@ function changeMode(mode) {
   if(!['walk','story'].includes(mode))return;
   preserveDraft();
   if(record.mode!==mode){record.trial.crossover=true;record.mode=mode;selectedFrame=null;}
-  if(!begun){record.trial.assignment=mode;record.trial.source='choice';record.trial.crossover=false;markMode();return;}
+  // 只有首次到访（无已存记录）时，开始前的选择才算作分组；回访者保留原分组，切换计为 crossover
+  if(!begun&&!previous){record.trial.assignment=mode;record.trial.source='choice';record.trial.crossover=false;markMode();return;}
+  if(!begun){record.trial.crossover=record.trial.crossover||mode!==record.trial.assignment;persist();markMode();return;}
   persist();markMode();
   if(mode==='walk'&&!live)startLive();
   else if(mode==='story'){++liveSequence;live?.destroy();live=null;sceneStatus='idle';approaching=false;}

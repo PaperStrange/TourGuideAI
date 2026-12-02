@@ -247,6 +247,12 @@ try {
     const afterEdit = await stored(page);
     check('explicit-edit-updates-only-the-selected-private-moment', afterEdit.moments.find(item => item.momentId === 'arrive').note === 'Edited saved note'
       && afterEdit.moments.find(item => item.momentId === 'mitsui-rhythm').note === secondNote, afterEdit);
+    // 保存后再调整取景并再次保存：应记录新的画面，而不是沿用第一次的取景
+    await page.locator('#story-y').focus(); await page.keyboard.press('ArrowRight');
+    await page.locator('#save-moment').click();
+    const reframed = (await stored(page)).moments.find(item => item.momentId === 'arrive');
+    check('saving-again-records-the-current-framing', reframed.view.y > original.view.y
+      && reframed.view.scale === original.view.scale, { original: original.view, reframed: reframed.view });
     await page.locator('[data-delete-moment="arrive"]').click();
     await page.reload(); await begin(page);
     const afterDelete = await stored(page);
@@ -430,6 +436,25 @@ try {
     await page.locator('.invalid-share a').click(); await page.locator('#begin').waitFor();
     check('invalid-link-can-start-own-experience', await page.locator('#begin').isVisible(), {});
     await close(context);
+  });
+
+  await runCase('returning-trial-record', async () => {
+    // 回访者在开始前点选另一种形式：原分组与来源必须保留，并记为 crossover
+    const returning = createRecord({ mode: 'walk', locale: 'en' });
+    returning.trial = { assignment: 'walk', source: 'random', crossover: false };
+    const { page, context } = await scenario('returning-trial-record', { url: `${entry}&lang=en`, seed: { [key]: JSON.stringify(returning) } });
+    await ready(page); await page.locator('#mode-story').click();
+    const trial = (await stored(page)).trial;
+    check('returning-landing-choice-keeps-assignment-and-records-crossover', trial.assignment === 'walk'
+      && trial.source === 'random' && trial.crossover === true, trial);
+    await close(context);
+    // 首次到访者在开始前的选择仍然算作分组
+    const first = await scenario('first-visit-trial-choice', { url: `${entry}&lang=en` });
+    await ready(first.page); await first.page.locator('#mode-story').click(); await first.page.locator('#begin').click();
+    const chosen = (await stored(first.page)).trial;
+    check('first-visit-landing-choice-sets-assignment', chosen.assignment === 'story' && chosen.source === 'choice'
+      && chosen.crossover === false, chosen);
+    await close(first.context);
   });
 
   await runCase('storage-denied', async () => {
