@@ -23,6 +23,7 @@ immersion, independent sight discovery, performance and the complete user journe
   evidence are on **`chore-sow-delivery-plan`**. Fetch that branch explicitly;
   restored environments have previously opened an older default-branch checkout.
 - Published website branch: `gh-pages`.
+- Latest tested performance checkpoint: `8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d`.
 - Latest tested research checkpoint: `e5f9755e088ec71a8c86dad9c4633f6fd51797c6`.
 - Ground/source checkpoint: `b4119994a6003ad2b85f3cd6221e752abc758db2`.
 - Surface-study source checkpoint: `14bc3fbcc74f2760dafdf740763f3198b2aa1488`.
@@ -48,8 +49,11 @@ physical GPU allocation and device fluency remain unverified.
 
 ## Active sprint: preserve the captured appearance while reducing loading cost
 
-Start this sprint now on `chore-sow-delivery-plan`, from verified checkpoint
-`6510b2c278ef855a238bb83287d5fc355ba5b860`. The delivery lead owns integration,
+The sprint is active on `chore-sow-delivery-plan`. Its plan was published first
+on `master` at `643ca928f6cd7a5f0b8043e73b80cfdfdb7ccb23`, then kickoff
+`6bd73aa24d2b21ca05fa2b5573575070da5e44ef` was validated and pushed. The first
+measured candidate and independent QA are now committed and pushed at
+`8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d`. The delivery lead owns integration,
 checkpoints and publication. Asset engineering, rendering engineering and
 independent QA work in parallel on separate files; browser comparisons run
 sequentially on the same environment. Free sources and existing captures only.
@@ -85,8 +89,8 @@ comparisons explicitly. No lower resolution, deleted geometry, changed lighting
 or unreviewed quality trade-off merely to meet a budget. An improvement can be
 delivered with remaining gates marked open; it cannot close the full milestone.
 
-The first execution step is a measured baseline and lossless encoding trial,
-alongside an independent allocation investigation. Read prior R17/R20/R21 results
+The first measured baseline, lossless encoding trial and independent allocation
+investigation are complete; continue from the results below. Read prior R17/R20/R21 results
 before selecting a variant: outer gzip saved only 9,176 bytes; official S8Delta
 grew the Hall payload and changed decoded orientation; matched native-input
 profiling retained two exact-repeatability failures. Do not rerun those unchanged
@@ -99,6 +103,51 @@ The **1,353.444 m / six-sight** route remains open. Qualifying overlapping stree
 and ground observations, metric scale, independent day/night references, fresh
 participant discovery and physical-device fluency remain required. This sprint
 addresses loading and allocation without inventing the missing surroundings.
+
+### First measured checkpoint and next execution
+
+| Measurement | Actual outcome |
+| --- | --- |
+| Geometry + texture body bytes | 6,563,792 → 4,601,842, saving 29.89%; every decoded source pixel, geometry/UV/index value and scene/sampler setting preserved |
+| Complete local first-view responses | 10,684,668 → 8,722,943 bytes, saving 18.36%; cold navigation, modules, early lazy images and interrupted streams included; 4 MiB still fails |
+| Actual browser checks | 102 pass across four source cameras, desktop/mobile viewports and native EN/ZH controls |
+| Relative rendered appearance | All 32 baseline/candidate comparisons exact, including full drawing buffers and compositor screenshots |
+| Distinct Reset redraws | All 16 full-buffer comparisons exact; six of 16 compositor comparisons fail identically in both variants, affecting one bottom row; cause not established |
+| Allocation variant | `preserveDrawingBuffer=false` produces no measured saving; corrected logical atlas/placeholder/attachment estimate 107,961,720 bytes, above 96 MiB; physical memory unknown |
+
+The source and browser evidence is a **local candidate**, not a public release.
+The isolated package explicitly reports `publicationEligible: false`. Public
+previews, renderer settings, historical URLs and original capture bytes remain
+unchanged. Preserve every failed or superseded attempt. The six compositor
+repeatability failures cannot be presented as an all-pass acceptance result.
+
+Read the [active sprint](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/sprints/realism-01/performance-increment.md),
+[asset trial](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/evidence/realism-01/connector-surface-performance-assets/README.md),
+[allocation trial](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/evidence/realism-01/connector-surface-performance-memory/README.md)
+and [independent QA](https://github.com/PaperStrange/TourGuideAI/blob/8eca9be6edcf0dad8ec86b4cb2826b78b9d7c06d/experience/evidence/realism-01/connector-surface-performance-qa/README.md).
+Their matching tool READMEs contain exact reproduction commands. Asset evidence
+verifies 17 files and five source bindings; allocation evidence verifies 15 files
+and ten dependencies; independent QA verifies 146 records, all 197 baseline and
+200 candidate content files. Clean-checkout verification passes 102 Markdown
+documents, 997 relative targets and 859 JSON records. Original public-package
+evidence still verifies all 235 retained files and 114 historical browser checks.
+
+Continue R26 with two bounded actions: resolve or explicitly bound the identical
+compositor bottom-row differences, and use the measured cold-request ledger to
+select the next loading change. It exposes 1,162,107 bytes of reserved-view
+comparison images loaded before the first 3D view and 2,328,457 bytes across six
+rendering modules. Investigate deliberate loading of secondary comparisons and
+supported module packaging, preserving the same controls and decoded appearance.
+Those are measured inputs to a new trial, not promised savings.
+
+Before publishing, prepare versioned assets and a canonical entry that preserve
+all old public URLs and bytes, run checks against that exact release package,
+then verify hosted bytes and ordinary controls. The current isolated trial tool
+does not perform this migration. A separate memory experiment must measure actual
+residency and sampling; compression alone leaves texture storage unchanged. Do
+not repeat the unchanged drawing-buffer trial or claim physical-device latency
+from local uncompressed HTTP and SwiftShader results. Complete first-view,
+ordinary-section, memory and full-route gates remain open.
 
 ## Completed research increment and evidence
 
