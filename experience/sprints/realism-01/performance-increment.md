@@ -81,5 +81,31 @@ default-branch publication limited to the handover document.
 The handover plan is published at default-branch commit
 `643ca928f6cd7a5f0b8043e73b80cfdfdb7ccb23`, SHA-256
 `339a4825c55a738540882ed033f6689b413e797ca242b16ec052f5cb12a61253`.
-Asset and allocation investigations have started. No performance improvement or
-new public release is claimed at kickoff; the existing previews remain live.
+Kickoff checkpoint `6bd73aa24d2b21ca05fa2b5573575070da5e44ef` was validated from
+an isolated checkout and pushed before the measured investigations. The existing
+previews remain live.
+
+## First measured checkpoint
+
+| Investigation | Actual result | Decision |
+| --- | --- | --- |
+| Full-resolution lossless atlas + external geometry | 6,563,792 → 4,601,842 asset bytes; 29.89% smaller; all decoded colors/accessors and scene semantics exact | Retain as the local integration candidate |
+| Complete local first 3D view | 10,684,668 → 8,722,943 response bytes; 18.36% smaller, including navigation and modules | Improvement measured; 4 MiB gate still fails; no hosted latency claim |
+| Four-view browser comparison, desktop/mobile viewports | All 32 baseline/candidate image comparisons exact; 102 native/runtime checks pass | Source and relative browser fidelity established in this environment |
+| Distinct Reset redraws | All 16 full drawing-buffer comparisons exact; six of 16 compositor comparisons differ identically in baseline and candidate | Retain the strict compositor repeatability failures; no physical presentation or human approval claim |
+| Drawing-buffer allocation variant | Same 107,961,720-byte logical estimate after including 36 placeholder bytes; no observed growth over twelve cycles | No demonstrated saving; keep the current renderer |
+
+Read the [asset measurements](../../evidence/realism-01/connector-surface-performance-assets/README.md),
+[allocation trial](../../evidence/realism-01/connector-surface-performance-memory/README.md)
+and [independent browser/source comparison](../../evidence/realism-01/connector-surface-performance-qa/README.md)
+for the actual outputs, comparison boards and reproduction commands. Asset and
+allocation checkpoint `dd58325` is committed and pushed; original runtime and
+public package bytes remain preserved.
+
+This is a measured sprint checkpoint, not a public release or completion of R26.
+The isolated package deliberately reports `publicationEligible: false`. Next,
+resolve or bound compositor-repeatability behavior before a release decision,
+prepare versioned public assets that preserve all historical URLs, repeat checks
+on the actual release package and verify hosted bytes. The allocation target
+needs a separate evidence-backed experiment; changing file encoding does not
+reduce texture residency. Ordinary-section and full-route gates remain open.

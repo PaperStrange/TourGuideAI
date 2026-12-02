@@ -1,6 +1,6 @@
 # Agent checkpoint · Explore and Together homepage
 
-2 December 2026 · R26 performance sprint started.
+2 December 2026 · R26 started; first performance candidate measured.
 
 The [performance increment](../sprints/realism-01/performance-increment.md) is the
 active task. Its detailed phases, owners, dependencies, comparison rules and
@@ -9,15 +9,31 @@ commit `643ca928f6cd7a5f0b8043e73b80cfdfdb7ccb23`. A remote readback matches
 SHA-256 `339a4825c55a738540882ed033f6689b413e797ca242b16ec052f5cb12a61253`;
 that default-branch commit changes only the handover document.
 
-Lossless full-resolution asset delivery and supported graphics-allocation
-investigations run in parallel against the existing Kyoto surface package.
-Independent browser comparisons follow eligible variants, sequentially at four
-matched cameras with native EN/ZH controls. Preserve all original source bytes,
-geometry, lighting, failures and historical URLs. Targets are complete first 3D
-view at most 4 MiB, each ordinary section at most 2 MiB and texture/target
-allocation at most 96 MiB; partial assets and logical estimates cannot establish
-complete-view or physical-device acceptance. No new performance result or public
-release is claimed at kickoff. The 1,353.444 m / six-sight milestone remains open.
+Kickoff checkpoint `6bd73aa24d2b21ca05fa2b5573575070da5e44ef` was pushed before
+the parallel asset and allocation work. Lossless WebP plus external geometry
+reduces asset bodies from 6,563,792 to 4,601,842 bytes (29.89%). Independent
+decoded source colors and geometry match. Complete local first-view responses
+fall from 10,684,668 to 8,722,943 bytes (18.36%), including navigation/modules.
+These local uncompressed HTTP observations do not establish hosted load latency.
+
+Across four cameras and desktop/mobile viewports, 102 native/runtime checks pass;
+all 32 baseline/candidate image comparisons and 16 full-buffer Reset redraw
+comparisons are exact. Six compositor Reset-repeatability comparisons differ
+identically in both variants; retain those failures. The allocation trial yields
+no saving: corrected logical atlas/placeholder/attachment estimate is
+107,961,720 bytes, with physical memory unknown. Preserve current renderer settings.
+
+The smaller package is an isolated candidate, explicitly not publication-ready.
+Retained evidence: [lossless assets](../evidence/realism-01/connector-surface-performance-assets/README.md),
+[allocation](../evidence/realism-01/connector-surface-performance-memory/README.md)
+and [independent QA](../evidence/realism-01/connector-surface-performance-qa/README.md).
+The asset/allocation checkpoint `dd58325` was independently replayed, verified
+from an isolated checkout and pushed during development.
+Next resolve or bound compositor repeatability, prepare a versioned release that
+preserves historical URLs, test that release package and verify hosted bytes.
+Keep source, geometry, captured lighting and all actual failures. Complete-first-
+view 4 MiB, section 2 MiB and memory 96 MiB targets remain open. The public previews
+and the 1,353.444 m / six-sight milestone status are unchanged.
 
 2 December 2026 · Source, ground and eastward photo diagnostics verified.
 
