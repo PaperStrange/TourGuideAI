@@ -131,3 +131,10 @@ and seven recovered-buffer comparisons. Complete local first-view response size
 is 5,100,425 bytes; the 4 MiB target remains open. Source photographs are included
 in that count. Exact hosted bytes and the HTTPS walkthrough are the next release
 steps; local checks alone do not establish public delivery or human acceptance.
+
+The exact package is now published as Pages commit
+`bbd87fbdb6fa764d4f8fbdef3a5a696a1b5b873a`. All 209 hosted files match; 169 hosted
+checks and all 64 local/hosted image comparisons pass with strict TLS. Actual
+hosted first-view responses are 4,493,752 / 4,493,728 bytes at desktop/mobile
+viewports. This closes the bounded functional release and screenshot-repeatability
+work. The 4 MiB, ordinary-section, physical-device and full-route gates remain open.

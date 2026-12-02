@@ -1,6 +1,6 @@
 # Agent checkpoint · Explore and Together homepage
 
-2 December 2026 · Public-demo recovery and performance fixes in progress.
+2 December 2026 · Recoverable Kyoto demo published and verified.
 
 The six earlier compositor failures were caused by screenshot auto-scrolling
 that clipped the bottom row. [Independent recovery evidence](../evidence/realism-01/connector-surface-recovery/README.md)
@@ -10,13 +10,33 @@ The [transport trial](../evidence/realism-01/connector-surface-transport/README.
 retains an exact 4,036,563-byte native gzip model and the rejected triangle-index
 encoding. Full first-view and device acceptance remain separate.
 
-The active release source is `experience/tools/connector-surface-release/`;
-independent local/HTTPS QA is `experience/tools/connector-surface-release-qa/`.
-Release work adds recoverable model/photo loading, graphics-context recovery,
-on-demand comparison images, lean initial metadata and full native RGB mip
-residency. Public rendering and source equality, failed attempts, historical URLs
-and exact hosted bytes must be checked before announcing this release. The
-production preview is unchanged at this checkpoint; implementation and QA continue.
+The [release](../evidence/realism-01/connector-surface-release/README.md) is live at
+the canonical Kyoto surface preview. Exact source is
+`c1040299f8d30ff8f1c3f7ca98e2d76928b830bf`; built Pages commit is
+`bbd87fbdb6fa764d4f8fbdef3a5a696a1b5b873a`. Package manifest is
+`3aef866457a6e1a42f507b570c019a75f1e9f4ef1ba3abcf0332d0c9e068a977`.
+All 209 HTTPS files match. Historical content URLs remain byte-identical and the
+old index/manifest are archived. Other published pages are unchanged.
+
+[Independent release QA](../evidence/realism-01/connector-surface-release-qa/README.md)
+passes 169 local and 169 hosted checks with strict TLS. All 64 local/hosted image
+comparisons, original/Reset comparisons and seven recovered buffers per run are
+exact. Model/photo retries, the failed-requested-photo target, bilingual guidance,
+touch/keyboard controls and actual WebGL context restoration work. The initial
+failed-photo retry attempt remains retained. The
+[native RGB residency](../evidence/realism-01/connector-surface-residency/README.md)
+preserves all 67,108,863 native RGB mip bytes at full resolution. Measured logical
+peak is 89,478,552 bytes and desktop final is 85,592,099 bytes at DPR 1;
+physical driver allocation and device latency remain unverified.
+
+Hosted full first-view responses are 4,493,752 bytes desktop / 4,493,728 mobile.
+The 4 MiB target remains open; the model and initial photograph alone already
+exceed it. Next investigate a concrete lossless payload reduction using this
+complete ledger, preserving the now-qualified renderer and recovery behavior.
+Do not repeat the failed triangle-index codec, remove the photograph from byte
+accounting or treat module minification alone as sufficient. The ordinary-section,
+physical/human and full 1.35 km / six-sight gates remain separate. Update the
+standalone handover on `master` after this release and verify its remote bytes.
 
 2 December 2026 · R26 started; first performance candidate measured.
 
