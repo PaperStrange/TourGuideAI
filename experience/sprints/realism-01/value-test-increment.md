@@ -79,8 +79,9 @@ Before anything ships, the delivery lead checks each one:
 about the Kyoto Mitsui Building corner seen across 四条烏丸 from Panoramax positions
 68–71. The delivery lead checked the address and 1984 completion against the
 building manager's page, the OSM date in `city-packs/kyoto-shijo/places.json`, and
-that photo rank 70 shows what Candidate A describes. **Waiting for the user's choice**,
-and for one ZH spelling (烏丸 in the drafts vs 乌丸 in the current UI).
+that photo rank 70 shows what Candidate A describes. **Selected 2 Dec: Candidate A,
+with 乌丸 in Chinese and "Shijō–Karasuma" in English** (D11, D12); final text is at
+the top of the drafts file.
 
 ```mermaid
 gantt
@@ -143,6 +144,9 @@ part of the decision.
 | D8 | Where the plan lives | `master` handover, implementation branch, or session branch | **Decided: with the implementation** on `chore-sow-delivery-plan`, as this increment file in `experience/sprints/realism-01/` (repository naming: `*-increment.md`, research under `research/` with `-YYYYMMDD`, evidence under `experience/evidence/realism-01/<topic>/`). The user waived the handover's publish-to-`master`-first step for R27 |
 | D9 | Which AI writes the stage-1 remark | This session, a named agent, or candidates to choose from | **Decided: a delegated subagent drafts it.** See "Stage-1 authoring checks" below |
 | D10 | How a DC community contributor submits | Via the site or by message | **Decided: Discord, via the site.** The contributor uses the perspective page's "keep a view + sentence" and share link, then posts the link in the Discord server with consent to show it |
+| D11 | Stage-1 remark | Candidates A, B, C in the [drafts](research/remark-drafts-20261202.md) | **Decided: A** ("first look", position 70, the Mitsui corner) |
+| D12 | Chinese spelling of the crossing | 烏丸 or 乌丸 | **Decided: 乌丸** in Chinese UI text, matching the existing UI; Japanese proper names keep 烏丸. English uses "Shijō–Karasuma" (lesson L07) |
+| D13 | Session protocol | Approve or change the [protocol](value-test-protocol.md) | **Open:** the user is holding this for now; sessions are 14–17 Dec |
 
 ## 7 · Risks
 

@@ -23,7 +23,9 @@ Both are fixed in source, with browser checks that fail on the old build and pas
 the new one. They are not yet published to Pages; they ship with the R27-B/C package.
 The hands-on finding about "dead backend calls" was corrected: designed fallback plus
 Wikipedia throttling of this container. [Stage-1 remark drafts](../sprints/realism-01/research/remark-drafts-20261202.md)
-await the user's choice.
+were offered; the user selected Candidate A, with 乌丸 in Chinese UI text and
+"Shijō–Karasuma" in English (D11, D12). The [session protocol](../sprints/realism-01/value-test-protocol.md)
+is drafted; the user is holding its review (D13).
 
 Same day, naming alignment at the user's request: R27 files follow the sprint's
 conventions (`value-test-increment.md`, `research/*-20261202.md`, evidence under

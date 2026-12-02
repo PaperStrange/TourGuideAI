@@ -1,9 +1,32 @@
 # R27 stage-1 shared remark: drafts for review
 
-Drafted 2 December 2026 by a delegated subagent (decision D9). Draft only: the
-delivery lead checks it and the user approves it before anything ships. Shown
-in both variants with the label **"Written by an AI guide" / "由 AI 导览撰写"**.
+Drafted 2 December 2026 by a delegated subagent (decision D9). Shown in both
+variants with the label **"Written by an AI guide" / "由 AI 导览撰写"**.
 Web sources were read on 2 December 2026.
+
+## Selected · 2 December 2026
+
+The user selected **Candidate A** (D11) and the Chinese spelling **乌丸** (D12),
+which matches the existing Chinese UI. Japanese proper names (signage, OSM
+building and station names) keep 烏丸 as written. Following lesson L07 (no
+other-language text inside the English UI), the English text uses the UI's
+romanization **Shijō–Karasuma** instead of embedded kanji. No other words change.
+The fact table under Candidate A still applies.
+
+**Capture position 70**, view ENE (compass about 65°), the Kyoto Mitsui Building
+corner across the crossing.
+
+**EN (final)**
+> Look across Shijō–Karasuma at the far corner. A tall pale wall, ruled into squares and dotted with small dark windows in tidy rows. Then, low on the corner, the grid breaks off and a curved front of tall columns takes over, as if a smaller, older building had been tucked into the corner.
+
+**ZH (final)**
+> 隔着四条乌丸望向对面的街角：浅色的墙面被划成一格一格，嵌满小小的深色窗，排得整整齐齐。可到了底下几层，格子忽然断开，换成一段弧形的立面，几根高高的柱子立在那里——像是有一栋更小、更老的房子，被塞进了墙角。
+
+Delivery-lead checks done before selection: the address and 1984 completion match
+the building manager's page; OSM `start_date 1984-09` matches
+`city-packs/kyoto-shijo/places.json`; photo rank 70 shows the window grid and the
+curved columned corner. Candidates B and C below are kept as the record of what
+was offered.
 
 All three candidates use the same subject, so every arm can show it: **the
 curved, columned corner of 京都三井ビル (Kyoto Mitsui Building), seen across
