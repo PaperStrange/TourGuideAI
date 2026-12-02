@@ -46,7 +46,61 @@ in the denominator. Model download is 6,563,792 bytes. Texture/framebuffer
 estimates are 102.96 MiB desktop and 89.01 MiB mobile viewport under SwiftShader;
 physical GPU allocation and device fluency remain unverified.
 
-## Current increment and evidence
+## Active sprint: preserve the captured appearance while reducing loading cost
+
+Start this sprint now on `chore-sow-delivery-plan`, from verified checkpoint
+`6510b2c278ef855a238bb83287d5fc355ba5b860`. The delivery lead owns integration,
+checkpoints and publication. Asset engineering, rendering engineering and
+independent QA work in parallel on separate files; browser comparisons run
+sequentially on the same environment. Free sources and existing captures only.
+
+The first bounded implementation is the **Kyoto captured-surface viewer**. Its
+6,563,792-byte geometry/texture payload and 102.96 MiB desktop allocation estimate
+provide a reproducible baseline. The Hall preview remains the approved art
+reference; its 37/39 oversized streamed sections remain a separate open budget.
+Do not describe this surface study as a complete walking route.
+
+| Phase / owner | Work and dependencies | Required evidence / exit |
+| --- | --- | --- |
+| 1 · Delivery + QA | Freeze source/package hashes, capture settings and previous failures; create `experience/sprints/realism-01/performance-increment.md`, backlog R26 and checkpoint before implementation | Baseline, roles, exact reproduction commands and acceptance rules committed and pushed |
+| 2 · Asset engineering | Measure lossless atlas encoding and mature-library geometry packaging; preserve all source pixels, geometry, UVs, triangles, cameras and attribution | Original and derivative hashes, decoded equality, complete byte accounting and retained unsuccessful variants |
+| 2 · Rendering engineering | Inspect real resource lifetimes, texture formats/mipmaps and framebuffer allocations; evaluate supported allocation changes | Measured GL formats, sample counts, dimensions, resource lifecycle and explicit limits; preserve native controls and appearance |
+| 3 · Independent QA | Compare baseline/candidate sequentially at all four matched cameras; exercise EN/ZH desktop and mobile viewport controls, reset and recovery | Geometry/color identity, actual browser screenshots and numeric comparison, input results, cold-load requests and allocations; do not claim human or physical-device acceptance |
+| 4 · Delivery | Integrate only a qualified improvement, verify a clean checkout, push source and publish validated package when eligible | Exact served-file hashes, historical URL preservation, preview link, checkpoint and this default-branch handover updated with actual results |
+
+**Acceptance:** target at most **4 MiB for the complete first 3D view**, at most
+**2 MiB per ordinary streamed section**, and at most **96 MiB for textures plus
+render targets**. Complete first-view accounting includes cold navigation,
+modules and assets through the fully rendered view, with prefetched, cancelled
+and partial requests disclosed. The initial photo or first visible fragment does
+not satisfy this gate. Report transfer bodies and transport overhead separately.
+Count mipmaps, actual sample counts and render attachments; distinguish a logical
+allocation estimate from unknown physical driver/compositor allocation.
+
+Keep the original full-resolution atlas and native geometry. Lossless transfer
+changes must reproduce every decoded source color and geometry value. Compare
+actual browser output as well, because format and renderer changes can affect
+appearance despite source equality. Record edge/color differences and failed
+comparisons explicitly. No lower resolution, deleted geometry, changed lighting
+or unreviewed quality trade-off merely to meet a budget. An improvement can be
+delivered with remaining gates marked open; it cannot close the full milestone.
+
+The first execution step is a measured baseline and lossless encoding trial,
+alongside an independent allocation investigation. Read prior R17/R20/R21 results
+before selecting a variant: outer gzip saved only 9,176 bytes; official S8Delta
+grew the Hall payload and changed decoded orientation; matched native-input
+profiling retained two exact-repeatability failures. Do not rerun those unchanged
+experiments. Keep raw runs/caches/profiles in ignored
+`artifacts/realism-01/surface-performance/`; retain reviewed evidence and producers
+in the established `experience/evidence/realism-01/` and `experience/tools/`
+structure. Use actual measurements to choose the next implementation.
+
+The **1,353.444 m / six-sight** route remains open. Qualifying overlapping street
+and ground observations, metric scale, independent day/night references, fresh
+participant discovery and physical-device fluency remain required. This sprint
+addresses loading and allocation without inventing the missing surroundings.
+
+## Completed research increment and evidence
 
 The 2 December ground/source diagnostic is measured and verified. Its 18 queries
 cover route-bounded spatial slices of the five broad contributor albums omitted
@@ -80,13 +134,8 @@ coordinates and generated captions provide no optical-center or street-subject
 acceptance. Preserve all failed outcomes and reserved roles. These bounded
 results do not prove that all images or reconstruction methods are exhausted.
 
-**Next runnable task: loading and graphics-allocation budgets on the existing
-published baseline (R17/R20).** Read the retained loading, chunking and fidelity
-results before choosing a new experiment. Evaluate a concrete transport or
-allocation change against unchanged source geometry, decoded colors and actual
-browser output; retain the original comparison. Measure complete first-view and
-ordinary-section transfer, mipmaps and render targets. A smaller download alone
-does not qualify appearance or physical-device fluency. Do not repeat unchanged
+**Next runnable task: execute the active performance sprint above (R26).** Keep
+the original comparison and full first-view accounting. Do not repeat unchanged
 failed source fits or move reserved images into fitting simply to obtain a model.
 
 Further route construction needs qualifying overlapping street/ground captures,
