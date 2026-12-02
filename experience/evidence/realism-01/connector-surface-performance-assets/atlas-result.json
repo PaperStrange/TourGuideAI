@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T05:50:31.626951+00:00",
+  "method": "Pillow native lossless WebP and optimized PNG; full decoded RGB/RGBA identity",
+  "location": "Kyoto; original four-panorama model-relative surface, west of route edge 1",
+  "rights": "Source photographs and surface: Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0",
+  "toolchain": {
+    "python": "3.12.14",
+    "pillow": "12.3.0",
+    "libwebp": "1.6.0"
+  },
+  "source": {
+    "path": "experience/evidence/realism-01/connector-surface-review/package/surface/model/scene_textured_0.png",
+    "bytes": 4498657,
+    "sha256": "ede707c47f8b61412418534103ecf041afbc4bcd07ca896df77cb04b6b4403a7",
+    "decoded": {
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 4096,
+      "height": 4096,
+      "metadataKeys": [],
+      "rgbSha256": "aee50a583bae283b46460a648e06b3c562a0e9ab83d93b82d4c25f746838a502",
+      "rgbaSha256": "3cac945570f25f9cee5850d7fa57d69cc055f0b1eaf95eaa8abc71258cdae08c",
+      "opaque": true
+    }
+  },
+  "variants": [
+    {
+      "path": "atlas-lossless.webp",
+      "options": {
+        "format": "WEBP",
+        "lossless": true,
+        "quality": 100,
+        "method": 6,
+        "exact": true
+      },
+      "encodingSeconds": 14.552131786000245,
+      "bytes": 3052288,
+      "sha256": "65e709381125c2c6057947ba9b9b640fd44ddb78d100cb4311af01a77c0a8b55",
+      "decoded": {
+        "format": "WEBP",
+        "mode": "RGB",
+        "width": 4096,
+        "height": 4096,
+        "metadataKeys": [
+          "background",
+          "duration",
+          "loop",
+          "timestamp"
+        ],
+        "rgbSha256": "aee50a583bae283b46460a648e06b3c562a0e9ab83d93b82d4c25f746838a502",
+        "rgbaSha256": "3cac945570f25f9cee5850d7fa57d69cc055f0b1eaf95eaa8abc71258cdae08c",
+        "opaque": true
+      },
+      "bytesSaved": 1446369,
+      "allSourceRgbAndOpaqueAlphaExact": true
+    },
+    {
+      "path": "atlas-optimized.png",
+      "options": {
+        "format": "PNG",
+        "optimize": true,
+        "compress_level": 9
+      },
+      "encodingSeconds": 2.8852051120002216,
+      "bytes": 4380737,
+      "sha256": "14cdad18056436e04c648f676e357b5fdd0dca73ad23ea52a8806745dc344306",
+      "decoded": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 4096,
+        "height": 4096,
+        "metadataKeys": [],
+        "rgbSha256": "aee50a583bae283b46460a648e06b3c562a0e9ab83d93b82d4c25f746838a502",
+        "rgbaSha256": "3cac945570f25f9cee5850d7fa57d69cc055f0b1eaf95eaa8abc71258cdae08c",
+        "opaque": true
+      },
+      "bytesSaved": 117920,
+      "allSourceRgbAndOpaqueAlphaExact": true
+    }
+  ],
+  "limitations": [
+    "File-body bytes only; complete first-view navigation and browser transfer remain separate.",
+    "Lossless transport does not reduce decoded texture dimensions or graphics allocation.",
+    "Browser color handling, filtering and rendered appearance require separate actual-browser comparison.",
+    "No new surface, floor, scale, lighting or continuous-route qualification."
+  ]
+}

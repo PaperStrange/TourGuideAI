@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T05:52:03.315Z",
+  "method": "glTF Transform NodeIO reserialization only; no mesh transforms, quantization, decimation or vertex reorder",
+  "source": {
+    "path": "experience/evidence/realism-01/connector-surface-review/package/surface/model/scene_textured.gltf",
+    "bytes": 2065135,
+    "sha256": "bea83c71ee23db644978cadcfab8792f4a6e38dbd131ba3c2273da00110d8253",
+    "imageSha256": "ede707c47f8b61412418534103ecf041afbc4bcd07ca896df77cb04b6b4403a7",
+    "bodyBytes": 6563792
+  },
+  "webp": {
+    "path": "artifacts/realism-01/surface-performance/assets/atlas-01/atlas-lossless.webp",
+    "bytes": 3052288,
+    "sha256": "65e709381125c2c6057947ba9b9b640fd44ddb78d100cb4311af01a77c0a8b55"
+  },
+  "toolchain": {
+    "node": "v24.19.0",
+    "gltfTransformCore": "4.5.1",
+    "gltfTransformExtensions": "4.5.1"
+  },
+  "sourceStructure": {
+    "accessors": [
+      {
+        "name": "triangleAccessor",
+        "type": "SCALAR",
+        "count": 200265,
+        "componentType": 5125,
+        "normalized": false,
+        "bytes": 801060,
+        "sha256": "1f1315298302164eb18fe82644e4eb57012fc8e5eb709b54c7ec47a39756b277"
+      },
+      {
+        "name": "vertexPositionAccessor",
+        "type": "VEC3",
+        "count": 37299,
+        "componentType": 5126,
+        "normalized": false,
+        "bytes": 447588,
+        "sha256": "fb360694cff6c6959bcda2dab0477e206ac5d7b4a53704b40ac688cbec9aa2ab"
+      },
+      {
+        "name": "vertexTexcoordAccessor",
+        "type": "VEC2",
+        "count": 37299,
+        "componentType": 5126,
+        "normalized": false,
+        "bytes": 298392,
+        "sha256": "92724dea023b6344829708ebc9a818c0eafaa7e1c59b9ea8b62c1f5d106dda38"
+      }
+    ],
+    "meshes": [
+      {
+        "name": "mesh",
+        "weights": [],
+        "primitives": [
+          {
+            "mode": 4,
+            "indices": {
+              "name": "triangleAccessor",
+              "type": "SCALAR",
+              "count": 200265,
+              "componentType": 5125,
+              "normalized": false,
+              "bytes": 801060,
+              "sha256": "1f1315298302164eb18fe82644e4eb57012fc8e5eb709b54c7ec47a39756b277"
+            },
+            "attributes": {
+              "POSITION": {
+                "name": "vertexPositionAccessor",
+                "type": "VEC3",
+                "count": 37299,
+                "componentType": 5126,
+                "normalized": false,
+                "bytes": 447588,
+                "sha256": "fb360694cff6c6959bcda2dab0477e206ac5d7b4a53704b40ac688cbec9aa2ab"
+              },
+              "TEXCOORD_0": {
+                "name": "vertexTexcoordAccessor",
+                "type": "VEC2",
+                "count": 37299,
+                "componentType": 5126,
+                "normalized": false,
+                "bytes": 298392,
+                "sha256": "92724dea023b6344829708ebc9a818c0eafaa7e1c59b9ea8b62c1f5d106dda38"
+              }
+            },
+            "material": 0,
+            "morphTargets": 0
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "name": "material",
+        "doubleSided": true,
+        "alphaMode": "OPAQUE",
+        "alphaCutoff": 0.5,
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "unlit": true,
+        "textureIndex": 0,
+        "textureInfo": {
+          "texCoord": 0,
+          "minFilter": 9729,
+          "magFilter": 9729,
+          "wrapS": 33071,
+          "wrapT": 33071
+        }
+      }
+    ],
+    "nodes": [
+      {
+        "name": "node",
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "weights": [],
+        "mesh": 0,
+        "children": []
+      }
+    ],
+    "scenes": [
+      {
+        "name": "scene",
+        "children": [
+          0
+        ]
+      }
+    ],
+    "defaultScene": 0,
+    "cameras": 0,
+    "animations": 0,
+    "skins": 0,
+    "textureDimensions": [
+      [
+        4096,
+        4096
+      ]
+    ]
+  },
+  "variants": [
+    {
+      "name": "external-png",
+      "entry": "external-png/surface.gltf",
+      "files": [
+        {
+          "path": "atlas-original.png",
+          "bytes": 4498657,
+          "sha256": "ede707c47f8b61412418534103ecf041afbc4bcd07ca896df77cb04b6b4403a7"
+        },
+        {
+          "path": "geometry.bin",
+          "bytes": 1547040,
+          "sha256": "9eeeda034f1052f75ae9944c4e42c69a307deb5e41d464a8e086432c20506707"
+        },
+        {
+          "path": "surface.gltf",
+          "bytes": 2360,
+          "sha256": "9a5aca0da809497a034236821a679c02615873c7efd33b3af9141bb50c25071e"
+        }
+      ],
+      "bodyBytes": 6048057,
+      "bytesSavedAgainstSource": 515735,
+      "encodingMilliseconds": 41.138957000000005,
+      "allAccessorBytesAndSceneSemanticsExact": true,
+      "imagePayloadSha256": "ede707c47f8b61412418534103ecf041afbc4bcd07ca896df77cb04b6b4403a7",
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": []
+    },
+    {
+      "name": "external-webp",
+      "entry": "external-webp/surface.gltf",
+      "files": [
+        {
+          "path": "atlas-lossless.webp",
+          "bytes": 3052288,
+          "sha256": "65e709381125c2c6057947ba9b9b640fd44ddb78d100cb4311af01a77c0a8b55"
+        },
+        {
+          "path": "geometry.bin",
+          "bytes": 1547040,
+          "sha256": "9eeeda034f1052f75ae9944c4e42c69a307deb5e41d464a8e086432c20506707"
+        },
+        {
+          "path": "surface.gltf",
+          "bytes": 2514,
+          "sha256": "6a28afbf1b9bb1a314db5bb95c47bcec8a8d4d9186f6286bdce75c34d5d4e6d4"
+        }
+      ],
+      "bodyBytes": 4601842,
+      "bytesSavedAgainstSource": 1961950,
+      "encodingMilliseconds": 18.294812000000007,
+      "allAccessorBytesAndSceneSemanticsExact": true,
+      "imagePayloadSha256": "65e709381125c2c6057947ba9b9b640fd44ddb78d100cb4311af01a77c0a8b55",
+      "extensionsUsed": [
+        "EXT_texture_webp",
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [
+        "EXT_texture_webp"
+      ]
+    },
+    {
+      "name": "binary-webp",
+      "entry": "binary-webp/surface.glb",
+      "files": [
+        {
+          "path": "surface.glb",
+          "bytes": 4600940,
+          "sha256": "f3f8cfc41bd12df3192608763d4afb84446d00ada1a29c028155c9aa0176b60e"
+        }
+      ],
+      "bodyBytes": 4600940,
+      "bytesSavedAgainstSource": 1962852,
+      "encodingMilliseconds": 45.181051000000025,
+      "allAccessorBytesAndSceneSemanticsExact": true,
+      "imagePayloadSha256": "65e709381125c2c6057947ba9b9b640fd44ddb78d100cb4311af01a77c0a8b55",
+      "extensionsUsed": [
+        "EXT_texture_webp",
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [
+        "EXT_texture_webp"
+      ]
+    }
+  ],
+  "rights": "Source photographs and surface: Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0; glTF Transform: MIT",
+  "location": "Kyoto; native arbitrary-scale four-panorama surface west of route edge 1",
+  "limitations": [
+    "Asset body bytes exclude navigation, application modules, request overhead and incomplete/cancelled transfers.",
+    "Decoded texture dimensions and graphics allocation remain unchanged by packaging.",
+    "NodeIO semantic round-trip is not an independent browser rendering or physical-device acceptance test.",
+    "WebP variant requires EXT_texture_webp and browser WebP support; no PNG fallback included."
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "realism-01-surface-performance-memory",
+  "recordedAt": "2026-12-02T05:55:04.345Z",
+  "source": {
+    "package": "experience/evidence/realism-01/connector-surface-review/package",
+    "manifestSha256": "5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e",
+    "driverSha256": "8e6505cd958cc6ba9da5f0da993660cb7c2fc7c45e995302a329ecabd474910e",
+    "date": "2026-12-02",
+    "location": "Kyoto, Shijo–Karasuma captured surface west of route start",
+    "rights": "Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0; Three.js MIT",
+    "method": "Sequential fresh Chromium contexts; same package bytes; candidate changes only the public canvas context preserveDrawingBuffer option via a diagnostic interceptor."
+  },
+  "limitations": [
+    "SwiftShader cloud browser, not physical GPU or device fluency acceptance.",
+    "GL object counts and requested storage formats are observations; driver padding, compositor and backing storage are unknown.",
+    "Screenshots are retained and numerically compared without visual or human acceptance.",
+    "Instrumentation adds overhead; elapsed time is not a performance benchmark.",
+    "Candidate is an experiment, not a production runtime change."
+  ],
+  "dependencies": [
+    {
+      "path": "experience/tools/connector-surface-review/surface-app.js",
+      "bytes": 21915,
+      "sha256": "67d72737c14a53467307882904497a3e13a2d4e1fbd8ce6c7fdd44c7bf84a5d0"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/package-manifest.json",
+      "bytes": 64288,
+      "sha256": "5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface-data.json",
+      "bytes": 334303,
+      "sha256": "180dc06863be5a39d2e2ae3fe345dc227fa19ecd3adfcb18eebf10f34b06915c"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.module.js",
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.core.js",
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/qa/1-local/result.json",
+      "bytes": 232437,
+      "sha256": "cac68354d6dd885b81fc24ef81bc0262d6027552e88cea918d9598cc0e20ae13"
+    },
+    {
+      "path": "experience/tools/connector-surface-performance-memory/browser.mjs",
+      "bytes": 11299,
+      "sha256": "8e6505cd958cc6ba9da5f0da993660cb7c2fc7c45e995302a329ecabd474910e"
+    },
+    {
+      "path": "experience/tools/connector-surface-performance-memory/compare.py",
+      "bytes": 2170,
+      "sha256": "e7cefa99823a4a04641fe6dc21f078f7328cd0f71093ad24524122d24031b618"
+    },
+    {
+      "path": "experience/tools/connector-surface-performance-memory/audit.mjs",
+      "bytes": 9492,
+      "sha256": "f841d6434f193d5e20c6dc787451af658bf627f4ca9624aec7f8d595ce19b0e0"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3772,
+      "sha256": "d598869d72efdecda2b236ae8a5ce8de33fc1561ffb8627b7c55560d1b542537"
+    },
+    {
+      "path": "attempts/index.json",
+      "bytes": 488,
+      "sha256": "4b02cf858f9005c8a4457cadd802ff94dcfd5bd0b02382422af2ce1d77cd4f11"
+    },
+    {
+      "path": "attempts/run-01-result.json",
+      "bytes": 1202,
+      "sha256": "a73671908ed900443c62502924c85ebfff0dd09d2f9731b817b511fec0f3d412"
+    },
+    {
+      "path": "browser/executed-driver.mjs",
+      "bytes": 11299,
+      "sha256": "8e6505cd958cc6ba9da5f0da993660cb7c2fc7c45e995302a329ecabd474910e"
+    },
+    {
+      "path": "browser/pixel-comparison.json",
+      "bytes": 59457,
+      "sha256": "a4ac6f76975783f8131ea9d773ae8af7b07ec110ba779a34218959040cf339b6"
+    },
+    {
+      "path": "browser/preserve-false-view-68.png",
+      "bytes": 193297,
+      "sha256": "10f219501751fc14407dfeacc441573e6e15085b020a1113c1379eab1f980da4"
+    },
+    {
+      "path": "browser/preserve-false-view-69.png",
+      "bytes": 184367,
+      "sha256": "cc305eae9fe83ee8365ec07c6c88b790cda25aed21ae93eed35c6e721ec24fe1"
+    },
+    {
+      "path": "browser/preserve-false-view-70.png",
+      "bytes": 121207,
+      "sha256": "407caab31e8958069b38fe6e9023dbebe4207ea910b89d831db4eb800d4293aa"
+    },
+    {
+      "path": "browser/preserve-false-view-71.png",
+      "bytes": 125915,
+      "sha256": "1cbf2130f896e3626cb7d6f911367fccfc448a6692538f5c762ca505e2eb154a"
+    },
+    {
+      "path": "browser/preserve-true-view-68.png",
+      "bytes": 193297,
+      "sha256": "10f219501751fc14407dfeacc441573e6e15085b020a1113c1379eab1f980da4"
+    },
+    {
+      "path": "browser/preserve-true-view-69.png",
+      "bytes": 184367,
+      "sha256": "cc305eae9fe83ee8365ec07c6c88b790cda25aed21ae93eed35c6e721ec24fe1"
+    },
+    {
+      "path": "browser/preserve-true-view-70.png",
+      "bytes": 121207,
+      "sha256": "407caab31e8958069b38fe6e9023dbebe4207ea910b89d831db4eb800d4293aa"
+    },
+    {
+      "path": "browser/preserve-true-view-71.png",
+      "bytes": 125915,
+      "sha256": "1cbf2130f896e3626cb7d6f911367fccfc448a6692538f5c762ca505e2eb154a"
+    },
+    {
+      "path": "browser/result.json",
+      "bytes": 114074,
+      "sha256": "ac4e67db6c98ef02de7d155d7a8d204c9490a74e39271bb4cd2d4eea4f0d16e5"
+    },
+    {
+      "path": "findings.json",
+      "bytes": 6207,
+      "sha256": "1bdd8c2b4b9874e083f129716f10079ae1c5915bfc8bcf931255109b9ee0922f"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "recordedAt": "2026-12-02T05:55:04.344Z",
+  "sourceDate": "2026-12-02",
+  "source": {
+    "package": "experience/evidence/realism-01/connector-surface-review/package",
+    "manifestSha256": "5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e",
+    "driverSha256": "8e6505cd958cc6ba9da5f0da993660cb7c2fc7c45e995302a329ecabd474910e",
+    "date": "2026-12-02",
+    "location": "Kyoto, Shijo–Karasuma captured surface west of route start",
+    "rights": "Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0; Three.js MIT",
+    "method": "Sequential fresh Chromium contexts; same package bytes; candidate changes only the public canvas context preserveDrawingBuffer option via a diagnostic interceptor."
+  },
+  "observed": {
+    "mipLevels": [
+      {
+        "width": 4096,
+        "pixels": 16777216
+      },
+      {
+        "width": 2048,
+        "pixels": 4194304
+      },
+      {
+        "width": 1024,
+        "pixels": 1048576
+      },
+      {
+        "width": 512,
+        "pixels": 262144
+      },
+      {
+        "width": 256,
+        "pixels": 65536
+      },
+      {
+        "width": 128,
+        "pixels": 16384
+      },
+      {
+        "width": 64,
+        "pixels": 4096
+      },
+      {
+        "width": 32,
+        "pixels": 1024
+      },
+      {
+        "width": 16,
+        "pixels": 256
+      },
+      {
+        "width": 8,
+        "pixels": 64
+      },
+      {
+        "width": 4,
+        "pixels": 16
+      },
+      {
+        "width": 2,
+        "pixels": 4
+      },
+      {
+        "width": 1,
+        "pixels": 1
+      }
+    ],
+    "sizedAtlasFormat": "SRGB8_ALPHA8",
+    "atlasLevels": 13,
+    "atlasDimensions": [
+      4096,
+      4096
+    ],
+    "atlasLogicalBytes": 89478484,
+    "defaultFramebufferAttachmentEstimate": 18483200,
+    "oldAtlasAndAttachmentEstimate": 107961684,
+    "placeholderLogicalBytesFromPinnedSource": 36,
+    "correctedLogicalEstimate": 107961720,
+    "physicalAllocationKnown": false,
+    "exactCompositorViews": 4,
+    "nativeChecks": 26,
+    "cyclesPerVariant": 12,
+    "liveObjectsAfterCycles": [
+      {
+        "preserveDrawingBuffer": true,
+        "Texture": 5,
+        "Buffer": 3,
+        "Framebuffer": 3,
+        "Renderbuffer": 0,
+        "Program": 1,
+        "Shader": 0,
+        "VertexArray": 1
+      },
+      {
+        "preserveDrawingBuffer": false,
+        "Texture": 5,
+        "Buffer": 3,
+        "Framebuffer": 3,
+        "Renderbuffer": 0,
+        "Program": 1,
+        "Shader": 0,
+        "VertexArray": 1
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "candidate": "preserveDrawingBuffer=false",
+      "status": "measured; no demonstrated allocation benefit",
+      "evidence": "Four exact compositor views and unchanged logical storage/object counts. Keep current runtime until a material benefit and recovery/readback behavior are established."
+    },
+    {
+      "candidate": "RGBFormat/SRGB8 drop-in",
+      "status": "not qualified by pinned renderer contract; not a runtime failure test",
+      "evidence": "getInternalFormat has no automatic unsigned-byte RGB sized-format branch. verifyColorSpace explicitly requests RGBAFormat and UnsignedByteType for uncompressed sRGB. No private renderer patch or hidden warning is proposed."
+    },
+    {
+      "candidate": "texture disposal during photo mode",
+      "status": "no leak observed in bounded lifecycle test",
+      "evidence": "Five GL texture objects include four renderer placeholders; one atlas is retained deliberately. Twelve native photo/surface/camera cycles allocate no additional storage or objects. Disposing the live atlas would require re-upload on return."
+    },
+    {
+      "candidate": "remove mipmaps, lower resolution or reduce MSAA",
+      "status": "quality-changing candidates excluded from this lossless iteration",
+      "evidence": "These changes alter minification or edge sampling. Budget arithmetic does not qualify visual fidelity."
+    }
+  ],
+  "sourcePointers": [
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.module.js",
+      "lines": [
+        10066,
+        10097
+      ],
+      "purpose": "Complete four-placeholder constructor and calls; nine RGBA8 texels"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.module.js",
+      "lines": [
+        11147,
+        11269
+      ],
+      "purpose": "Complete automatic internal-format selection"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.module.js",
+      "lines": [
+        11342,
+        11425
+      ],
+      "purpose": "Texture disposal and source reference accounting"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.module.js",
+      "lines": [
+        13450,
+        13483
+      ],
+      "purpose": "Complete uncompressed color-space verification"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.core.js",
+      "lines": [
+        7428,
+        7453
+      ],
+      "purpose": "Public texture format, internalFormat and type documentation"
+    },
+    {
+      "path": "experience/evidence/realism-01/connector-surface-review/package/surface/vendor/three.module.js",
+      "lines": [
+        16496,
+        16498
+      ],
+      "purpose": "Three constructor scratch/src/dst framebuffer objects"
+    }
+  ],
+  "limitations": [
+    "SwiftShader cloud browser, not physical GPU or device fluency acceptance.",
+    "GL object counts and requested storage formats are observations; driver padding, compositor and backing storage are unknown.",
+    "Screenshots are retained and numerically compared without visual or human acceptance.",
+    "Instrumentation adds overhead; elapsed time is not a performance benchmark.",
+    "Candidate is an experiment, not a production runtime change.",
+    "Placeholder bytes are derived from the pinned constructor and observed object count; driver storage/padding remains unknown.",
+    "The observation concerns this single desktop viewport and bounded lifecycle, not every navigation or memory-pressure scenario."
+  ]
+}

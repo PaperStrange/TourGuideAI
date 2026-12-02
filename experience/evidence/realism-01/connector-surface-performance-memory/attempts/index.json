@@ -1,0 +1,16 @@
+{
+  "attempts": [
+    {
+      "id": "run-01",
+      "status": "incomplete",
+      "result": "run-01-result.json",
+      "explanation": "The default sandbox rejected local server bind: listen EPERM 127.0.0.1. Browser had not launched; no rendering outcome."
+    },
+    {
+      "id": "run-02",
+      "status": "completed",
+      "result": "../browser/result.json",
+      "explanation": "Same driver, network permission enabled for local listener; all actual outcomes retained."
+    }
+  ]
+}

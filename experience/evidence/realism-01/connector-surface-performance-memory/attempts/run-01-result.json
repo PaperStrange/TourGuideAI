@@ -1,0 +1,21 @@
+{
+  "startedAt": "2026-12-02T05:51:59.950Z",
+  "completed": false,
+  "source": {
+    "package": "experience/evidence/realism-01/connector-surface-review/package",
+    "manifestSha256": "5625b6dd2289308c7629d74c3c10d05fea8c0f1e1a275f3126725af52b5f2c8e",
+    "driverSha256": "8e6505cd958cc6ba9da5f0da993660cb7c2fc7c45e995302a329ecabd474910e",
+    "date": "2026-12-02",
+    "location": "Kyoto, Shijo–Karasuma captured surface west of route start",
+    "rights": "Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0; Three.js MIT",
+    "method": "Sequential fresh Chromium contexts; same package bytes; candidate changes only the public canvas context preserveDrawingBuffer option via a diagnostic interceptor."
+  },
+  "runs": [],
+  "limitations": [
+    "SwiftShader cloud browser, not physical GPU or device fluency acceptance.",
+    "GL object counts and requested storage formats are observations; driver padding, compositor and backing storage are unknown.",
+    "Screenshots are retained and numerically compared without visual or human acceptance.",
+    "Instrumentation adds overhead; elapsed time is not a performance benchmark.",
+    "Candidate is an experiment, not a production runtime change."
+  ]
+}
