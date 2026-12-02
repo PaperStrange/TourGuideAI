@@ -1,5 +1,24 @@
 # Agent checkpoint · Explore and Together homepage
 
+2 December 2026 · R26 performance sprint started.
+
+The [performance increment](../sprints/realism-01/performance-increment.md) is the
+active task. Its detailed phases, owners, dependencies, comparison rules and
+release gates were published first in the standalone handover on `master`,
+commit `643ca928f6cd7a5f0b8043e73b80cfdfdb7ccb23`. A remote readback matches
+SHA-256 `339a4825c55a738540882ed033f6689b413e797ca242b16ec052f5cb12a61253`;
+that default-branch commit changes only the handover document.
+
+Lossless full-resolution asset delivery and supported graphics-allocation
+investigations run in parallel against the existing Kyoto surface package.
+Independent browser comparisons follow eligible variants, sequentially at four
+matched cameras with native EN/ZH controls. Preserve all original source bytes,
+geometry, lighting, failures and historical URLs. Targets are complete first 3D
+view at most 4 MiB, each ordinary section at most 2 MiB and texture/target
+allocation at most 96 MiB; partial assets and logical estimates cannot establish
+complete-view or physical-device acceptance. No new performance result or public
+release is claimed at kickoff. The 1,353.444 m / six-sight milestone remains open.
+
 2 December 2026 · Source, ground and eastward photo diagnostics verified.
 
 The [coverage increment](../sprints/realism-01/ground-coverage-increment.md)
