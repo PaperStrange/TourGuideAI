@@ -54,5 +54,5 @@ Chromium in the container. Output stayed in the ignored `artifacts/realism-01/va
 ## Process note for R27 sessions
 
 The page keeps one record per browser. On a shared device, the moderator must use
-**Start over** between participants, or each participant must use a fresh private
+**Begin again** (重新开始) between participants, or each participant must use a fresh private
 window. Otherwise participant 2 inherits participant 1's notes and trial record.
