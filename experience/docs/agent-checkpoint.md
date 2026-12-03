@@ -34,6 +34,15 @@ were offered; the user selected Candidate A, with 乌丸 in Chinese UI text and
 "Shijō–Karasuma" in English (D11, D12). The [session protocol](../sprints/realism-01/value-test-protocol.md)
 is drafted; the user is holding its review (D13).
 
+3 December 2026 · The one-or-three-moments question became a contrast designed with
+the user (D14): every participant starts with remark A alone, then the page offers two
+more moments. Choosing to continue is the measure, observed in the first arm only;
+the second arm opens with `continue=0`. Moments 01 and 03 get AI-written remarks
+(D15), drafted by a subagent under the remark-A checks and awaiting the user's
+approval. The protocol gains the offer step, a specific Mitsui-corner recall question
+and continuation fields. Page changes (single-moment start, offer, trial-record
+fields) belong to R27-B/C.
+
 Same day, naming alignment at the user's request: R27 files follow the sprint's
 conventions (`value-test-increment.md`, `research/*-20261202.md`, evidence under
 `experience/evidence/realism-01/<topic>/` with a provenance README, ESM `.mjs` tools

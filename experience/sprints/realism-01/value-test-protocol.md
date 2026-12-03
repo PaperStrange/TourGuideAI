@@ -60,16 +60,20 @@ as a crossover; that behaviour was fixed and verified before the sprint (see the
 - [ ] Remote sessions: the participant shares their screen; the moderator does not
       control their pointer.
 
-## Session script (~30 minutes)
+## Session script (~35 minutes)
+
+The first arm starts with **one moment** (remark A, the Mitsui corner) and then
+offers two more (decision D14; see "Structure contrast" in the
+[increment](value-test-increment.md)). The second arm shows the single moment only.
 
 | Step | Moderator says / does | Observe |
 | --- | --- | --- |
 | 0 · Copy check | Before the first session: the reveal button currently reads **"Read the studio's thought"** (读读团队的感想). With a remark labeled "Written by an AI guide" that wording is untrue; R27-B/C must change it (for example "Read the guide's note" / 读读导览的话) and the "Studio sample" author label to match the remark's real author. | — |
 | 1 · Intro (2 min) | Consent lines. "Explore this the way you would if a friend sent you the link. Think aloud if you like. Stop whenever you would normally stop." Do **not** say which version is new or preferred. | — |
-| 2 · First arm, free (≤10 min) | Silence. Help **only** if they are stuck for 60 s, and record every hint. Do **not** ask them to save or write. | Time to first meaningful action; whether they reveal the remark; whether they continue past moment 1 unprompted; what they look at; spontaneous "keep this view" or notes; load or control failures (kept separate from loss of interest); quotes |
-| 3 · Recall (2 min) | "What do you remember noticing?" "Did anything make you want to look again?" | Concrete details named, especially the remark's subject (the Mitsui corner columns) |
+| 2 · First arm, free (≤15 min) | Silence. Help **only** if they are stuck for 60 s, and record every hint. Do **not** ask them to save or write. When the page offers "Two more moments nearby", **say nothing**; if asked, answer "Whatever you'd normally do." | Time to first meaningful action; whether they reveal remark A; what they look at; spontaneous "keep this view" or notes; **the offer: Continue or Finish here, at what time, any reason spoken, which moments they then view**; load or control failures (kept separate from loss of interest); quotes |
+| 3 · Recall (2 min) | Open first: "What do you remember noticing?" "Did anything make you want to look again?" Then specific: "What do you remember about the corner building across the crossing?" | Concrete details named, first unprompted, then for the Mitsui corner (window grid, curved columns), to see whether attention on remark A holds when it was one of three |
 | 4 · Reflection (1 min) | Point to the optional in-page reflection; they may skip. | Enjoyment 1–5 and their reason, exactly as given |
-| 5 · Second arm (≤8 min) | "Here is another way to see the same place." Open the other arm. | Same observations, marked "second arm" |
+| 5 · Second arm (≤8 min) | "Here is another way to see the same place." Open the other arm with `continue=0`: the single moment only, no offer. | Same observations, marked "second arm" |
 | 6 · Comparison (3 min) | "If you came back tomorrow, which way would you choose to continue, and why?" "What got in the way in each?" | Preference and reasons; friction per arm |
 | 7 · Close (1 min) | Thank them. Optional: "Would you leave a sentence for the next visitor?" (counts as **instructed**, kept apart from spontaneous saving) | — |
 
@@ -86,19 +90,22 @@ Per participant, a note file `p<N>.md` in
 # P<N> · <date> · <EN|ZH> · first arm <walk|story>
 Background: Kyoto <…> · 3D games <…> · relationship to author <…>
 Device: <model> · <OS> · <browser + version> · <input> · <connection>
-Remark shown: <stage-1 AI candidate X | stage-2 contributor>
+Remark shown: <remark A, stage-1 AI | stage-2 contributor> · continuation remarks: <01 id, 03 id>
 Consent: yes, notes only
 
 ## First arm
 - First meaningful action at <m:ss>: <…>
-- Revealed remark: <yes/no, when> · Continued past moment 1 unprompted: <yes/no>
+- Revealed remark A: <yes/no, when>
+- Offer "Two more moments nearby": <Continue | Finish here> at <m:ss> · reason spoken: "<…>"
+- If continued: moments viewed <01 / 03> · remarks revealed <…> · stopped at <m:ss>, because "<…>"
 - Spontaneous view kept / note written: <…>
 - Hints given: <none | time + words>
 - Failures (load/controls): <…>
 - Quotes: "<…>"
 
 ## Recall
-<what they named>
+Open: <what they named unprompted>
+Mitsui corner: <details named: window grid / curved columns / other / nothing>
 
 ## Reflection
 Enjoyment: <1–5 | skipped> · Reason: "<…>"
@@ -112,9 +119,10 @@ Friction 3D: <…> · Friction story: <…>
 ```
 
 The page's **Download my feedback** (下载我的反馈) file, where the participant agrees, is saved as
-`p<N>-feedback.json` beside the note. It holds the trial record and the 1–5 score,
-not notes or camera positions. Export still needs confirming on real devices: it
-failed in the cloud test container (see the code review). The folder README lists
+`p<N>-feedback.json` beside the note. It holds the trial record (including the
+continuation offer and response) and the 1–5 score, not notes or camera positions.
+The export passes in the browser suite; confirm it once on a real device before
+the first session. The folder README lists
 every file with its byte count and SHA-256, as for other evidence.
 
 ## Synthesis (18 Dec)
@@ -124,3 +132,10 @@ arm; whether any participant showed added noticing or enjoyment **in their first
 arm** that the other arm's first-arm participants did not; and how that maps onto
 the three outcomes in §5 of the increment. With two to four people, the honest
 result may be "mixed"; say so.
+
+Report the structure contrast separately, per person: who continued after remark A
+and why, who stopped and why, and whether those who continued still named the
+Mitsui corner's details. Write it as counts with reasons ("3 of 4 continued: …"),
+never as a rate. This shows whether people want more after one borrowed look. It
+does not show that three moments are better than one: the sequence is always seen
+second.

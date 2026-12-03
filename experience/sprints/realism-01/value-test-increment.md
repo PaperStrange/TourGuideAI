@@ -83,6 +83,32 @@ that photo rank 70 shows what Candidate A describes. **Selected 2 Dec: Candidate
 with 乌丸 in Chinese and "Shijō–Karasuma" in English** (D11, D12); final text is at
 the top of the drafts file.
 
+### Structure contrast: offer to continue (D14, D15)
+
+The question behind "one moment or three" is **whether one borrowed look is
+enough, or whether a short sequence carries people further**. With 2–4
+participants, splitting them by structure would leave one person per condition.
+Instead every participant starts with the single moment, and the page **offers**
+the sequence. Choosing to continue is the observed measure.
+
+```mermaid
+flowchart LR
+    A[Remark A · Mitsui corner<br/>single moment] --> O{"Two more moments nearby:<br/>continue?"}
+    O -- Continue --> B[Moments 01 crossing + 03 Daiya<br/>AI-written remarks]
+    O -- Finish here --> R[Recall and reflection]
+    B --> R
+```
+
+| Element | Rule |
+| --- | --- |
+| Start | The chapter opens on the Mitsui moment with remark A. The other two moments are not shown until the offer is accepted. |
+| Offer | After the participant reveals remark A and either saves or moves on, a neutral offer: "Two more moments nearby" / "附近还有两个视角", with **Continue** / **Finish here**. Neither button is styled as the default. |
+| Authorship (D15) | Moments 01 (crossing) and 03 (Daiya) get **AI-written** remarks, drafted by a subagent with the same checks as remark A and approved by the user, so authorship is constant in the session. Status: drafting. |
+| Which arm | The offer is observed in the **first arm** only. The second arm opens with the single moment and no offer (`continue=0`), so the media comparison stays matched. |
+| Recorded | In the page's trial record and feedback export: offered (time), accepted / declined, response time. The moderator notes the reason if spoken and which moments were viewed. |
+| Recall | After the first arm, ask specifically about the Mitsui corner as well as the open question, to see whether attention on remark A holds when it is one of three. |
+| Claim limit | Continuation is **wanting more after A**, not a fair satisfaction comparison: the sequence is always seen second. Results are reported per person, e.g. "3 of 4 continued; reasons…", with no rate. If interest is mixed, a randomised split via the Discord stage can follow in R28. |
+
 ```mermaid
 gantt
     title R27 proposal (7–18 Dec 2026)
@@ -147,6 +173,8 @@ part of the decision.
 | D11 | Stage-1 remark | Candidates A, B, C in the [drafts](research/remark-drafts-20261202.md) | **Decided: A** ("first look", position 70, the Mitsui corner) |
 | D12 | Chinese spelling of the crossing | 烏丸 or 乌丸 | **Decided: 乌丸** in Chinese UI text, matching the existing UI; Japanese proper names keep 烏丸. English uses "Shijō–Karasuma" (lesson L07) |
 | D13 | Session protocol | Approve or change the [protocol](value-test-protocol.md) | **Open:** the user is holding this for now; sessions are 14–17 Dec |
+| D14 | One moment or three | Offer to continue; random split via Discord; both in stages; full 2×2 | **Decided 3 Dec: offer to continue** (see "Structure contrast") |
+| D15 | Authorship of moments 01 and 03 | All AI-written, or keep the studio remarks | **Decided 3 Dec: all AI-written**, with the same checks and user approval as remark A |
 
 ## 7 · Risks
 
