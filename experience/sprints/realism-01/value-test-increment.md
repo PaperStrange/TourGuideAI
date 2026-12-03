@@ -103,7 +103,8 @@ flowchart LR
 | --- | --- |
 | Start | The chapter opens on the Mitsui moment with remark A. The other two moments are not shown until the offer is accepted. |
 | Offer | After the participant reveals remark A and either saves or moves on, a neutral offer: "Two more moments nearby" / "附近还有两个视角", with **Continue** / **Finish here**. Neither button is styled as the default. |
-| Authorship (D15) | Moments 01 (crossing) and 03 (Daiya) get **AI-written** remarks, drafted by a subagent with the same checks as remark A and approved by the user, so authorship is constant in the session. Status 3 Dec: three candidates per moment in [remark-drafts-continuation-20261203.md](research/remark-drafts-continuation-20261203.md); the recommended pair (AR-2, D-1) passed the delivery-lead checks; **awaiting the user's choice**. The Daiya building is covered by licensed panoramas (ranks 58, 59, 72), so no subject change is needed. |
+| Authorship (D15) | Moments 01 (crossing) and 03 (Daiya) get **AI-written** remarks, drafted by a subagent with the same checks as remark A and approved by the user, so authorship is constant in the session. Status 3 Dec: three candidates per moment in [remark-drafts-continuation-20261203.md](research/remark-drafts-continuation-20261203.md); the recommended pair passed the delivery-lead checks and **was selected: AR-2 and D-1** (D16, D17). The Daiya building is covered by licensed panoramas (ranks 58, 59, 72), so no subject change is needed. |
+| Camera (D18) | For all three moments the shared look uses the photograph's viewpoint in both arms: position 70 for remark A, licensed panorama `c76c8058` at the crossing for moments 01 and 03. In 3D this is a fixed camera; walking resumes afterwards. |
 | Which arm | The offer is observed in the **first arm** only. The second arm opens with the single moment and no offer (`continue=0`), so the media comparison stays matched. |
 | Recorded | In the page's trial record and feedback export: offered (time), accepted / declined, response time. The moderator notes the reason if spoken and which moments were viewed. |
 | Recall | After the first arm, ask specifically about the Mitsui corner as well as the open question, to see whether attention on remark A holds when it is one of three. |
@@ -175,6 +176,10 @@ part of the decision.
 | D13 | Session protocol | Approve or change the [protocol](value-test-protocol.md) | **Open:** the user is holding this for now; sessions are 14–17 Dec |
 | D14 | One moment or three | Offer to continue; random split via Discord; both in stages; full 2×2 | **Decided 3 Dec: offer to continue** (see "Structure contrast") |
 | D15 | Authorship of moments 01 and 03 | All AI-written, or keep the studio remarks | **Decided 3 Dec: all AI-written**, with the same checks and user approval as remark A |
+| D16 | Remark for moment 01 (crossing) | AR-1, AR-2, AR-3 in the [continuation drafts](research/remark-drafts-continuation-20261203.md) | **Decided 3 Dec: AR-2** (both buildings share 長刀鉾町; the street as the middle of a 両側町) |
+| D17 | Remark for moment 03 (Daiya) | D-1, D-2, D-3 | **Decided 3 Dec: D-1** (1925 bank, 1998 preservation request, 2007 building, two columns again) |
+| D18 | 3D camera for moments 01 and 03 | Match the photo's viewpoint, or keep the current 3D spots | **Decided 3 Dec: match the photo** (`c76c8058`), as for remark A |
+| D19 | Organisation names in Chinese | Simplified or Japanese form | **Decided 3 Dec: Simplified** (三菱银行, 日本建筑学会); place names quoted from addresses keep their written form |
 
 ## 7 · Risks
 

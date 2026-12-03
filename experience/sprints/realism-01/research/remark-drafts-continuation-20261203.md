@@ -5,8 +5,31 @@ remarks carry the label **"Written by an AI guide" / "由 AI 导览撰写"**, li
 remark A. Web sources were read on 3 December 2026. Scratch views and crops are
 in `artifacts/realism-01/value-test/cont/` (git-ignored).
 
-**Status 3 Dec: awaiting the user's choice.** Delivery-lead checks of the two
-recommended candidates (AR-2, D-1), done before showing them:
+## Selected · 3 December 2026
+
+The user selected **AR-2** for `arrive` (D16) and **D-1** for `daiya-rhythm` (D17).
+The 3D camera for both moments **matches the photograph's viewpoint** at the
+crossing (licensed panorama `c76c8058`), as for remark A (D18). Chinese text writes
+organisation names in **Simplified** form (三菱银行, 日本建筑学会); place names
+quoted from addresses keep their written form (長刀鉾町) (D19). No words change from
+the drafts below.
+
+**`arrive` · EN (final)**
+> That crossing doesn't take you out of the neighbourhood: the two buildings at either end give the same name in their addresses, Naginataboko-chō. It's an old Kyoto pattern. After the Ōnin War of the late 1400s, a chō grew from the two rows of houses facing each other across one street, so the street was its middle, not its edge.
+
+**`arrive` · ZH (final)**
+> 走过这条斑马线，你其实没有走出这个街坊：两头的两栋楼，地址里写着同一个町名——長刀鉾町。这是老京都的格局：十五世纪后期应仁之乱以后，隔着一条街、面对面的两排人家结成一个"町"。街道不是町的边界，而是它的正中间。
+
+**`daiya-rhythm` · EN (final)**
+> In 1925 the Mitsubishi Bank finished its Kyoto branch on this corner: granite walls, two columns on the front. In 1998 the Architectural Institute of Japan asked the bank to find a way to keep the building on site. Today's block dates from 2007. Look at its corner: a pale classical front, two columns again, glass straight above.
+
+**`daiya-rhythm` · ZH (final)**
+> 1925 年，三菱银行把京都分行盖在了这个街角：外墙贴着花岗岩，正面立着两根柱子。1998 年，日本建筑学会专门写信给银行，请它设法把这栋楼原地保留下来。你眼前这栋楼是 2007 年落成的。再看它的转角：一段浅色的古典立面，又是两根柱子，上面直接接着玻璃。
+
+The moments' invitation and fact lines in `experience/src/content/perspectives.js`
+still frame the old studio remarks; R27-B/C rewrites them to match.
+
+Delivery-lead checks of the two selected candidates, done before showing them:
 
 | Claim | Checked against | Result |
 | --- | --- | --- |

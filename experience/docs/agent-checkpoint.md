@@ -43,6 +43,13 @@ approval. The protocol gains the offer step, a specific Mitsui-corner recall que
 and continuation fields. Page changes (single-moment start, offer, trial-record
 fields) belong to R27-B/C.
 
+Same day: the [continuation remarks](../sprints/realism-01/research/remark-drafts-continuation-20261203.md)
+were drafted and checked (addresses in `places.json`, the Kyoto City machiya
+booklet, the Architectural Institute of Japan's 1998 request, OSM dates, licensed
+panorama `c76c8058`). The user selected AR-2 for the crossing and D-1 for the Daiya
+building, cameras matched to the photographs, and Simplified organisation names in
+Chinese (D16–D19). All three remark texts are now final; R27-B/C can be built.
+
 Same day, naming alignment at the user's request: R27 files follow the sprint's
 conventions (`value-test-increment.md`, `research/*-20261202.md`, evidence under
 `experience/evidence/realism-01/<topic>/` with a provenance README, ESM `.mjs` tools
