@@ -103,7 +103,7 @@ flowchart LR
 | --- | --- |
 | Start | The chapter opens on the Mitsui moment with remark A. The other two moments are not shown until the offer is accepted. |
 | Offer | After the participant reveals remark A and either saves or moves on, a neutral offer: "Two more moments nearby" / "附近还有两个视角", with **Continue** / **Finish here**. Neither button is styled as the default. |
-| Authorship (D15) | Moments 01 (crossing) and 03 (Daiya) get **AI-written** remarks, drafted by a subagent with the same checks as remark A and approved by the user, so authorship is constant in the session. Status: drafting. |
+| Authorship (D15) | Moments 01 (crossing) and 03 (Daiya) get **AI-written** remarks, drafted by a subagent with the same checks as remark A and approved by the user, so authorship is constant in the session. Status 3 Dec: three candidates per moment in [remark-drafts-continuation-20261203.md](research/remark-drafts-continuation-20261203.md); the recommended pair (AR-2, D-1) passed the delivery-lead checks; **awaiting the user's choice**. The Daiya building is covered by licensed panoramas (ranks 58, 59, 72), so no subject change is needed. |
 | Which arm | The offer is observed in the **first arm** only. The second arm opens with the single moment and no offer (`continue=0`), so the media comparison stays matched. |
 | Recorded | In the page's trial record and feedback export: offered (time), accepted / declined, response time. The moderator notes the reason if spoken and which moments were viewed. |
 | Recall | After the first arm, ask specifically about the Mitsui corner as well as the open question, to see whether attention on remark A holds when it is one of three. |
