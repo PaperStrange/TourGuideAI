@@ -191,3 +191,63 @@ part of the decision.
 | Story/photo variant is weaker by construction | Give it the same author, text, sources and keep/share action; use a polished layout |
 | Free-source rights for the photos | Reuse the existing Panoramax CC BY-SA 4.0 sources and attribution records |
 | Homepage weight (21.4 MB first load) hurts the community-link stage | Send community members the `perspective.html` link (0.6 MB) rather than the homepage; plan homepage weight for R28 |
+| 3D camera registration for D18 | Panorama GPS positions are about 8 m off from where the photos show the camera. Align each fixed 3D camera by matching the 3D render to the photograph, and record the method and the remaining offset |
+
+## 8 · Readiness and kickoff
+
+### Readiness check · 4 December 2026
+
+Run on a **clean checkout** of `chore-sow-delivery-plan` at `0afef7f`, so nothing
+depends on a local workspace.
+
+| Check | Result |
+| --- | --- |
+| `npm ci` in `experience/` | Installs cleanly |
+| Unit tests | 238 / 238 pass |
+| Repository gates | 17 / 17 pass |
+| Realism verifier | Passed: 121 documents, 1,125 relative links |
+| Production build (`vite build`) | Passes |
+| Perspective browser suite | 88 / 88 pass |
+| Licensed photos for the three moments | `connector-surface-review/package/surface/source/rank-70.jpg` and `connector-rig-review/package/records/c76c8058-…-sd.jpg` are tracked |
+| Live site | Pages `bbd87fb` unchanged; `perspective.html`, the Kyoto surface preview and the homepage return 200 |
+| Remark texts | A, AR-2 and D-1 final in EN and ZH (D11, D16, D17) |
+
+Environment notes for any session that executes R27:
+
+- Keep `TMPDIR` short (for example `<repo>/artifacts/t`); a long path makes Chromium
+  abort with "Socket path too long".
+- Point `EXPERIENCE_QA_CHROMIUM` at an installed Chromium. The surface release QA
+  harness expects `/usr/bin/chromium`; in a cloud container, link that path to the
+  pre-installed browser (a container-only change).
+- Install the verifier's pinned Python packages into ignored `artifacts/`, as the
+  [sprint README](README.md) describes.
+- Write outputs only under ignored `artifacts/`, never `/tmp`. Author changes with an
+  editing tool; English identifiers, Chinese comments.
+
+### Needed from the user
+
+| Item | Needed by | Status 4 Dec |
+| --- | --- | --- |
+| 2–4 participants with sessions booked for 14–17 Dec (D2) | Fri 11 Dec | Open |
+| Protocol review (D13) | Fri 11 Dec | Held |
+| Each participant's own device, recorded at the session (R27-F) | Sessions | Open |
+| One Discord member for stage 2 (D4, D10), invited once the test page is published | After 11 Dec | Open |
+| Whether to refresh the `master` handover after the sprint (R27-E, D8) | Fri 18 Dec | Open |
+
+### Kickoff task list · from Monday 7 December
+
+| Day | Task | Done when |
+| --- | --- | --- |
+| Mon 7 | **K0 · Workspace.** Fetch `chore-sow-delivery-plan`, check it out, `npm ci`, read the [agent checkpoint](../../docs/agent-checkpoint.md), repeat the readiness check above | Results match the readiness table |
+| Mon 7 | **K1 · Content (R27-B/C).** In `src/content/perspectives.js`: start the chapter on `mitsui-rhythm`; replace the three remarks with A, AR-2 and D-1 (final EN/ZH); rewrite invitation and fact lines to match; update source lists (AIJ 1998 request, Kyoto City machiya booklet, building managers' pages, OSM); author label "Written by an AI guide" / "由 AI 导览撰写"; reveal button "Read the guide's note" / "读读导览的话" | Unit and browser checks updated; EN/ZH copy reviewed against the remark drafts |
+| Mon 7 – Tue 8 | **K2 · First-view trial (R27-D).** One lossless reduction against the complete ledger, time-boxed to two days | Gate passed losslessly, or one lossy candidate with before/after views and the byte ledger, prepared for the user's review (D3) |
+| Tue 8 | **K3 · Offer to continue (D14).** Single-moment start; neutral "Two more moments nearby" offer; `continue=0`; continuation fields in the trial record and the feedback export, compatible with existing saved records | Browser checks: offer appears once, both answers recorded, `continue=0` hides it, returning participant keeps the record |
+| Tue 8 – Wed 9 | **K4 · Photo arm (R27-C).** A reproducible, tracked tool that produces perspective views from `rank-70` and `c76c8058` at the chosen viewpoints, replacing the synthetic "illustrated view" images, with "Photograph · Irvin Chen / Panoramax Taiwan · CC BY-SA 4.0" attribution | Tool README; output hashes; the three views checked against the remarks |
+| Wed 9 | **K5 · 3D arm (R27-B, D7, D18).** Fixed cameras at the photo viewpoints for all three moments (see the registration risk above); the captured surface as the "look closer" moment for remark A | Browser checks; one recorded frame per shared look |
+| Thu 10 | **K6 · Full verification.** Perspective suite in EN/ZH on desktop and phone layouts; surface race checks; gates; verifier. Create `experience/evidence/realism-01/value-test-sessions/` with its README and note template | All pass |
+| Fri 11 | **K7 · Publish.** Package, publish to Pages, verify every served byte and the ordinary HTTPS journey, update the checkpoint, send the user the participant links | Hosted checks pass |
+| 14–17 Dec | Sessions (user's participants; protocol as approved) | Notes `p1.md`…`p4.md` |
+| Fri 18 | Synthesis and R28 recommendation; fold the market review into the competitor board (R27-E) | Synthesis page committed |
+
+Publishing (K7) waits until K1–K6 pass. If K2 produces a lossy candidate, nothing
+lossy ships before the user accepts it.

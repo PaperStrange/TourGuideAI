@@ -1,5 +1,17 @@
 # Agent checkpoint · Explore and Together homepage
 
+4 December 2026 · R27 ready; execution starts Monday 7 December.
+
+At the user's request, work waits for the official start. A readiness check on a
+clean checkout at `0afef7f` passed: `npm ci`, 238/238 unit tests, 17/17 gates, the
+realism verifier, the production build and 88/88 perspective browser checks. The
+licensed photos are tracked and the live site is unchanged at `bbd87fb`. **Next
+session: follow the kickoff task list K0–K7** in
+[§8 of the value-test increment](../sprints/realism-01/value-test-increment.md#8--readiness-and-kickoff),
+starting with K0 (workspace) and K1 (content). Items needed from the user
+(participants, protocol review D13, Discord contributor) are listed there with due
+dates. A scheduled task resumes this work on 7 December.
+
 2 December 2026 · R27 value-test increment planned with the user.
 
 The [R27 value-test increment](../sprints/realism-01/value-test-increment.md) is agreed for Mon 7 – Fri 18 Dec 2026
