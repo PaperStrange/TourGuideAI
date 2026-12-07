@@ -242,12 +242,40 @@ Environment notes for any session that executes R27:
 | Mon 7 | **K1 · Content (R27-B/C).** In `src/content/perspectives.js`: start the chapter on `mitsui-rhythm`; replace the three remarks with A, AR-2 and D-1 (final EN/ZH); rewrite invitation and fact lines to match; update source lists (AIJ 1998 request, Kyoto City machiya booklet, building managers' pages, OSM); author label "Written by an AI guide" / "由 AI 导览撰写"; reveal button "Read the guide's note" / "读读导览的话" | Unit and browser checks updated; EN/ZH copy reviewed against the remark drafts |
 | Mon 7 – Tue 8 | **K2 · First-view trial (R27-D).** One lossless reduction against the complete ledger, time-boxed to two days | Gate passed losslessly, or one lossy candidate with before/after views and the byte ledger, prepared for the user's review (D3) |
 | Tue 8 | **K3 · Offer to continue (D14).** Single-moment start; neutral "Two more moments nearby" offer; `continue=0`; continuation fields in the trial record and the feedback export, compatible with existing saved records | Browser checks: offer appears once, both answers recorded, `continue=0` hides it, returning participant keeps the record |
+| Tue 8 | **W1 · Agent walkthrough, round 1** (see below), on the build with K1 and K3 | Five persona reports; findings triaged into must-fix / should-fix / note |
 | Tue 8 – Wed 9 | **K4 · Photo arm (R27-C).** A reproducible, tracked tool that produces perspective views from `rank-70` and `c76c8058` at the chosen viewpoints, replacing the synthetic "illustrated view" images, with "Photograph · Irvin Chen / Panoramax Taiwan · CC BY-SA 4.0" attribution | Tool README; output hashes; the three views checked against the remarks |
 | Wed 9 | **K5 · 3D arm (R27-B, D7, D18).** Fixed cameras at the photo viewpoints for all three moments (see the registration risk above); the captured surface as the "look closer" moment for remark A | Browser checks; one recorded frame per shared look |
 | Thu 10 | **K6 · Full verification.** Perspective suite in EN/ZH on desktop and phone layouts; surface race checks; gates; verifier. Create `experience/evidence/realism-01/value-test-sessions/` with its README and note template | All pass |
+| Thu 10 | **W2 · Agent walkthrough, round 2**, on the complete build, with first arms swapped; confirms round-1 fixes | No open must-fix finding |
 | Fri 11 | **K7 · Publish.** Package, publish to Pages, verify every served byte and the ordinary HTTPS journey, update the checkpoint, send the user the participant links | Hosted checks pass |
 | 14–17 Dec | Sessions (user's participants; protocol as approved) | Notes `p1.md`…`p4.md` |
 | Fri 18 | Synthesis and R28 recommendation; fold the market review into the competitor board (R27-E) | Synthesis page committed |
 
-Publishing (K7) waits until K1–K6 pass. If K2 produces a lossy candidate, nothing
-lossy ships before the user accepts it.
+Publishing (K7) waits until K1–K6 pass and no must-fix walkthrough finding is open.
+If K2 produces a lossy candidate, nothing lossy ships before the user accepts it.
+
+### Agent walkthrough pilot (added 7 December at the user's request)
+
+Before real participants arrive, **independent AI agents walk through the test as
+simulated participants** with different travel-planning experience. The aim is to
+catch common product-design and protocol mistakes early: unclear wording,
+confusing controls, a broken flow, a script step that doesn't work. **It is not
+evidence of human enjoyment or of the 3D-vs-photo question**, so its findings are
+kept apart from session results and never counted in the R27 synthesis.
+
+| Persona | Travel-planning experience | Language · device | First arm (round 1 / round 2) |
+| --- | --- | --- | --- |
+| W-A | First trip abroad; plans everything ahead with maps and blogs; never been to Japan | EN · desktop | walk / story |
+| W-B | Has visited Kyoto many times; plans own walks; sceptical of AI-written content | EN · laptop trackpad | story / walk |
+| W-C | Armchair traveller in mainland China; not travelling to Japan now; finds places through social feeds | ZH · phone | walk / story |
+| W-D | Taiwan-based; reads Traditional Chinese natively; books trips quickly through booking apps | ZH · phone | story / walk |
+| W-E | Careful planner with little 3D or game experience; prefers a fixed itinerary | EN · desktop mouse | walk / story |
+
+| Rule | Detail |
+| --- | --- |
+| Independence | One fresh agent per persona per round. Each sees only the participant-facing consent lines and instructions from the [protocol](value-test-protocol.md), its persona and a local copy of the built page. It must not read design notes, plans, remark drafts or hypotheses. |
+| Method | Each agent drives the page in a real browser at its persona's language and viewport, follows the session script as the participant, and keeps a think-aloud log with screenshots. At the end it steps out of the persona and lists defects in the page and in the moderator script. |
+| Report | Per persona: think-aloud timeline; where it got stuck or confused; its offer decision and why; what it recalls about the Mitsui corner; friction per arm; wording problems in its language; accessibility problems; protocol problems. |
+| Triage | The delivery lead classifies every finding as must-fix (blocks K7), should-fix or note, and records what was done. |
+| Records | `experience/evidence/realism-01/agent-walkthrough/` with a README stating that these are simulated walkthroughs, not participant data. |
+| Limits | Agents share a model family and can't represent real people's taste, fatigue or emotion; agreement among them is not validation. A finding is a hypothesis about a defect, confirmed by reproducing it. |
