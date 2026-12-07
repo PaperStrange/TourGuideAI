@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "lossy candidate measurement only; nothing here is a release output",
+  "baseline": "released model, lossless WebP atlas",
+  "geometry": "16-bit indices (lossless), zopfli gzip",
+  "rows": [
+    {
+      "webpQuality": 98,
+      "textureBytes": 1132296,
+      "compressedModelBytes": 2080791,
+      "projectedFirstViewBytes": 2537980,
+      "marginBelowFourMiB": 1656324,
+      "fourMiBGate": "pass",
+      "psnrDb": 41.65,
+      "meanAbsoluteError255": 0.83,
+      "p99ChannelError255": 3,
+      "maxChannelError255": 132,
+      "pixelsChanged": 0.9859
+    },
+    {
+      "webpQuality": 95,
+      "textureBytes": 909782,
+      "compressedModelBytes": 1862235,
+      "projectedFirstViewBytes": 2319424,
+      "marginBelowFourMiB": 1874880,
+      "fourMiBGate": "pass",
+      "psnrDb": 41.4,
+      "meanAbsoluteError255": 0.89,
+      "p99ChannelError255": 4,
+      "maxChannelError255": 135,
+      "pixelsChanged": 0.9896
+    },
+    {
+      "webpQuality": 92,
+      "textureBytes": 685566,
+      "compressedModelBytes": 1636723,
+      "projectedFirstViewBytes": 2093912,
+      "marginBelowFourMiB": 2100392,
+      "fourMiBGate": "pass",
+      "psnrDb": 41.12,
+      "meanAbsoluteError255": 0.943,
+      "p99ChannelError255": 5,
+      "maxChannelError255": 131,
+      "pixelsChanged": 0.9918
+    },
+    {
+      "webpQuality": 90,
+      "textureBytes": 608580,
+      "compressedModelBytes": 1559368,
+      "projectedFirstViewBytes": 2016557,
+      "marginBelowFourMiB": 2177747,
+      "fourMiBGate": "pass",
+      "psnrDb": 40.95,
+      "meanAbsoluteError255": 0.972,
+      "p99ChannelError255": 6,
+      "maxChannelError255": 136,
+      "pixelsChanged": 0.9927
+    },
+    {
+      "webpQuality": 85,
+      "textureBytes": 450814,
+      "compressedModelBytes": 1399802,
+      "projectedFirstViewBytes": 1856991,
+      "marginBelowFourMiB": 2337313,
+      "fourMiBGate": "pass",
+      "psnrDb": 40.31,
+      "meanAbsoluteError255": 1.071,
+      "p99ChannelError255": 7,
+      "maxChannelError255": 133,
+      "pixelsChanged": 0.9944
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "source": "surface.glb.gz",
+  "sourceBytes": 4036563,
+  "sourceSha256": "181d06fd9259a2769b6b732b1d1b7da6ac61e8ee63c4d10dd0a5b234a0e3dd67",
+  "firstViewHostedBytes": 4493752,
+  "fourMiB": 4194304,
+  "vertexCount": 37299,
+  "checks": "Every accessor decodes to identical values and every texture pixel is identical in every variant; every compressed file round-trips.",
+  "projection": "Projected first view replaces only the model response in the measured hosted ledger; headers and other requests unchanged. A hosted measurement is still required.",
+  "rows": [
+    {
+      "variant": "released",
+      "compression": "gzip-9",
+      "glbBytes": 4600940,
+      "compressedBytes": 4022804,
+      "savedVsReleased": 13759,
+      "projectedFirstViewBytes": 4479993,
+      "fourMiBGate": "fail",
+      "sha256": "af176afacc04f3a4acf21fd3eda677797dbc7bcdb0224fbe8dce5b368c2118a1"
+    },
+    {
+      "variant": "released",
+      "compression": "zopfli",
+      "glbBytes": 4600940,
+      "compressedBytes": 3987760,
+      "savedVsReleased": 48803,
+      "projectedFirstViewBytes": 4444949,
+      "fourMiBGate": "fail",
+      "sha256": "b708918f132b410b203095464ae17da22c9d2800a22191553f7e795aea4702d6"
+    },
+    {
+      "variant": "uint16-indices",
+      "compression": "gzip-9",
+      "glbBytes": 4200412,
+      "compressedBytes": 3999693,
+      "savedVsReleased": 36870,
+      "projectedFirstViewBytes": 4456882,
+      "fourMiBGate": "fail",
+      "sha256": "a64a727fe3762bcb77d383843943e169f50efc182535ec6843c2a0ba49c662a2"
+    },
+    {
+      "variant": "uint16-indices",
+      "compression": "zopfli",
+      "glbBytes": 4200412,
+      "compressedBytes": 3985102,
+      "savedVsReleased": 51461,
+      "projectedFirstViewBytes": 4442291,
+      "fourMiBGate": "fail",
+      "sha256": "48e8c11d0882e7ab0716d39443fada9844dd540b50a63ccc60328db014564c4e"
+    },
+    {
+      "variant": "webp-max-effort",
+      "compression": "gzip-9",
+      "glbBytes": 4600940,
+      "compressedBytes": 4022112,
+      "savedVsReleased": 14451,
+      "projectedFirstViewBytes": 4479301,
+      "fourMiBGate": "fail",
+      "sha256": "7313ad787a70d0975e8d52859f493c872df626a98d315aee4a6a1387d21e1602"
+    },
+    {
+      "variant": "webp-max-effort",
+      "compression": "zopfli",
+      "glbBytes": 4600940,
+      "compressedBytes": 3988086,
+      "savedVsReleased": 48477,
+      "projectedFirstViewBytes": 4445275,
+      "fourMiBGate": "fail",
+      "sha256": "235706dd3ad09c665fdb0ef7df3ea4a9b08b66e4221d586b88beb11507d06060"
+    },
+    {
+      "variant": "uint16-and-webp",
+      "compression": "gzip-9",
+      "glbBytes": 4200412,
+      "compressedBytes": 3999693,
+      "savedVsReleased": 36870,
+      "projectedFirstViewBytes": 4456882,
+      "fourMiBGate": "fail",
+      "sha256": "a64a727fe3762bcb77d383843943e169f50efc182535ec6843c2a0ba49c662a2"
+    },
+    {
+      "variant": "uint16-and-webp",
+      "compression": "zopfli",
+      "glbBytes": 4200412,
+      "compressedBytes": 3985102,
+      "savedVsReleased": 51461,
+      "projectedFirstViewBytes": 4442291,
+      "fourMiBGate": "fail",
+      "sha256": "48e8c11d0882e7ab0716d39443fada9844dd540b50a63ccc60328db014564c4e"
+    }
+  ]
+}

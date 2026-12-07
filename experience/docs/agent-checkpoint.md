@@ -1,5 +1,22 @@
 # Agent checkpoint · Explore and Together homepage
 
+7 December 2026 · R27 day 1: K0 and K1 done, K2 day 1 measured.
+
+- **K0:** the readiness check repeated and matched §8 of the increment (238/238 unit
+  tests, 17/17 gates, verifier, build, 88/88 browser checks, live site unchanged).
+- **K1** (`22659cf`): the test page opens on the Mitsui corner with remark A, then
+  the crossing (AR-2) and the Daiya building (D-1), word for word as approved. It
+  has honest "AI guide" labels, checked sources, and map pins taken from the moment
+  data. A new content-contract test compares the shipped remarks with the approved
+  drafts. 242/242 unit tests and 88/88 browser checks pass. Not yet published.
+- **K2 day 1:** [the trial](../evidence/realism-01/connector-surface-lossless/README.md)
+  shows the 4 MiB gate cannot close losslessly. The best lossless saving is 51,461
+  bytes (16-bit indices plus zopfli), 17% of the 299,448-byte gap. Lossy WebP is
+  measured at qualities 85–98: all pass, but each changes about 99% of pixels, with
+  peak errors near 130/255. Near-lossless WebP was not measured: installing `sharp`
+  was blocked by the session's permission checks. **Day 2 (Tue 8):** prepare one
+  candidate with before/after views for the user (D3), then K3.
+
 4 December 2026 · R27 ready; execution starts Monday 7 December.
 
 At the user's request, work waits for the official start. A readiness check on a
