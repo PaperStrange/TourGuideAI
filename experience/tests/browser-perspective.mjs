@@ -8,6 +8,8 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { MOMENTS } from '../src/content/perspectives.js';
 import { createRecord } from '../src/perspective/state.js';
+// 按 id 查找时刻序号，避免测试依赖章节内的排列顺序
+const momentIndex = id => MOMENTS.findIndex(item => item.id === id);
 
 if (!process.argv[2]) {
   console.error('Usage: npm run test:perspective -- <built-dist-directory>');
@@ -208,14 +210,14 @@ try {
     }
     check('story-does-not-request-3d-assets', !record.requests.some(path => /\.(glb|hdr)$/.test(path))
       && await page.evaluate(() => window.__QA_PERSPECTIVE__.webglContexts === 0), { requests: record.requests });
-    await page.locator('[data-moment="0"]').click();
+    await page.locator(`[data-moment="${momentIndex('arrive')}"]`).click();
     await page.locator('#story-zoom').focus(); await page.keyboard.press('ArrowRight');
     await page.locator('#story-x').focus(); await page.keyboard.press('ArrowRight');
     await page.locator('#note').fill(note); await page.locator('#frame-view').click(); await page.locator('#save-moment').click();
     const original = (await stored(page)).moments.find(item => item.momentId === 'arrive');
     check('story-keyboard-framing-and-private-save', original.note === note && original.view.kind === 'story'
       && original.view.scale > 1 && original.view.x > 0.5, original);
-    await page.locator('[data-moment="1"]').click();
+    await page.locator(`[data-moment="${momentIndex('mitsui-rhythm')}"]`).click();
     check('switching-moment-clears-previous-framing-indicator', (await snapshot(page)).selectedFrame === null
       && await page.locator('#frame-status').innerText() === '', {});
     await page.locator('#note').fill(secondNote);
@@ -481,7 +483,8 @@ try {
     let release;
     const barrier = new Promise(resolve => { release = resolve; });
     const saved = createRecord({ mode: 'walk' });
-    saved.moments = [{ momentId: 'arrive', note: 'Saved before delayed loading', view: { kind: 'walk', pose: {
+    // 预存的时刻须是章节开场的那一个，分享按钮才可用
+    saved.moments = [{ momentId: MOMENTS[0].id, note: 'Saved before delayed loading', view: { kind: 'walk', pose: {
       version: 1, player: { x: 23.8, y: 2.1 }, camera: { azimuth: 0.22, polar: 0.88, distance: 24,
         targetOffset: { x: 1.2, y: -2.2, height: 0.9 } },
     } } }];

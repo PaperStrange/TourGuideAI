@@ -58,7 +58,7 @@ function mapHTML() {
     <path d="M10 82H290" class="map-road"/><path d="M70 56V110" class="map-crossing"/>
     <path d="M70 56V109H119M119 109H70V56H109" class="map-route"/>
     <text x="182" y="35" text-anchor="middle">MITSUI</text><text x="176" y="136" text-anchor="middle">DAIYA</text><text x="200" y="86">SHIJŌ</text>
-    ${[[70,56],[119,109],[109,56]].map(([x,y], index) => `<g class="map-pin ${record.index === index ? 'active' : ''}"><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y+3.5}" text-anchor="middle">${index+1}</text></g>`).join('')}
+    ${MOMENTS.map(({mapPin:{x,y}}, index) => `<g class="map-pin ${record.index === index ? 'active' : ''}"><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y+3.5}" text-anchor="middle">${index+1}</text></g>`).join('')}
   </svg>`;
 }
 
