@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "method": "Canvas screenshots at 1280x900, DPR 1, software WebGL; same browser and camera per view",
+  "layout": "compare-view-*.png: lossless | candidate | absolute difference x8",
+  "rows": [
+    {
+      "viewId": "45",
+      "referenceImage": "surface/source/rank-68.jpg",
+      "width": 758,
+      "height": 759,
+      "psnrDb": 55.43,
+      "meanAbsoluteError255": 0.107,
+      "p99ChannelError255": 2,
+      "maxChannelError255": 17,
+      "pixelsChanged": 0.1457,
+      "pixelsChangedOver8": 0.0003
+    },
+    {
+      "viewId": "48",
+      "referenceImage": "surface/source/rank-69.jpg",
+      "width": 758,
+      "height": 759,
+      "psnrDb": 55.68,
+      "meanAbsoluteError255": 0.101,
+      "p99ChannelError255": 2,
+      "maxChannelError255": 17,
+      "pixelsChanged": 0.1393,
+      "pixelsChangedOver8": 0.0002
+    },
+    {
+      "viewId": "47",
+      "referenceImage": "surface/source/rank-70.jpg",
+      "width": 758,
+      "height": 759,
+      "psnrDb": 58.9,
+      "meanAbsoluteError255": 0.056,
+      "p99ChannelError255": 1,
+      "maxChannelError255": 17,
+      "pixelsChanged": 0.0882,
+      "pixelsChangedOver8": 0.0001
+    },
+    {
+      "viewId": "46",
+      "referenceImage": "surface/source/rank-71.jpg",
+      "width": 758,
+      "height": 759,
+      "psnrDb": 59.44,
+      "meanAbsoluteError255": 0.058,
+      "p99ChannelError255": 1,
+      "maxChannelError255": 10,
+      "pixelsChanged": 0.094,
+      "pixelsChangedOver8": 0.0
+    },
+    {
+      "viewId": "closeup-47",
+      "referenceImage": "surface/source/rank-70.jpg",
+      "width": 758,
+      "height": 759,
+      "psnrDb": 53.45,
+      "meanAbsoluteError255": 0.199,
+      "p99ChannelError255": 2,
+      "maxChannelError255": 17,
+      "pixelsChanged": 0.259,
+      "pixelsChangedOver8": 0.0001
+    }
+  ]
+}

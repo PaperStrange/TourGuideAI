@@ -1,4 +1,4 @@
-# R27-D first-view trial · day 1 · 7 December 2026
+# R27-D first-view trial · 7–8 December 2026
 
 Task K2 of the [R27 value-test increment](../../../sprints/realism-01/value-test-increment.md):
 one lossless reduction of the Kyoto surface's first view, time-boxed to two days,
@@ -66,12 +66,52 @@ visual change. Pillow does not expose it. Installing `sharp`, which does, was
 blocked by the session's permission checks on 7 Dec, so it awaits the user's
 decision.
 
-## Day 2 plan (Tue 8 Dec)
+## Day 2 · the candidate for the user's decision (8 Dec)
 
-Prepare one candidate for the user, with before/after views at the four capture
-positions, the full byte ledger and the error statistics above. Every lossy level
-also needs the renderer's opaque-source certificate regenerated for the new model
-hash. Until the user accepts, the lossless release stays published.
+The user did not allow the `sharp` install, so the candidate is the gentlest
+measured lossy setting: **WebP quality 98** for the atlas, with the lossless 16-bit
+indices and zopfli. It was built as a **review package in ignored artifacts only**
+(`candidate.py`), from the K-fixed release package.
+
+| Byte ledger | Released (lossless) | Candidate q98 |
+| --- | ---: | ---: |
+| Model `surface.glb.gz` | 4,036,563 | **2,080,791** |
+| Atlas inside the model | 3,052,288 | 1,132,296 |
+| Projected hosted first view | 4,493,752 (fail) | **2,537,980 (pass, 1,656,324 below 4 MiB)** |
+
+Certificate regenerated for the candidate: container
+`5173a3cbc9cf4d7511a05757690f3d5309a1935f16f25fdef60a02c59b460109`, decoded RGBA
+`e47b01b811981eec9a6562a32732c863b8fa65d756f86175cd25b1fa2056e552`. The packaged
+runtime binds the original atlas hash as a constant, so in the candidate copy only
+that constant was replaced; the source is unchanged. Both packages loaded without
+page errors.
+
+**Rendered before/after** (`capture-views.mjs` and `compare-views.py`): same browser,
+1280×900, DPR 1, software WebGL, same camera per view.
+
+| View | PSNR | Mean error | p99 / max channel error | Pixels changed | Changed by more than 8 |
+| --- | ---: | ---: | --- | ---: | ---: |
+| Position 68 | 55.43 dB | 0.107 | 2 / 17 | 14.6% | 0.03% |
+| Position 69 | 55.68 dB | 0.101 | 2 / 17 | 13.9% | 0.02% |
+| Position 70 | 58.90 dB | 0.056 | 1 / 17 | 8.8% | 0.01% |
+| Position 71 | 59.44 dB | 0.058 | 1 / 10 | 9.4% | 0.00% |
+| Close-up at position 70 (zoomed in 10 steps) | 53.45 dB | 0.199 | 2 / 17 | 25.9% | 0.01% |
+
+Each `compare-view-*.png` shows lossless | candidate | absolute difference ×8.
+Texture-level peak errors near 130/255 largely disappear on screen, because texture
+filtering averages them; the largest visible difference is a faint shift on a small
+orange sign at a sharp colour edge.
+
+**Decision needed from the user (D3): accept or reject the q98 candidate.** If
+accepted, integration needs:
+- the atlas hash constant updated in `connector-surface-residency/external-srgb.mjs`;
+- the release package rebuilt with the lossy atlas, including the external glTF fallback;
+- the release QA's original-appearance baseline replaced by these measured differences;
+- a hosted measurement, before the 4 MiB gate is claimed.
+
+Until then the lossless release stays published. Limits: software rendering at one
+resolution; no high-DPR or physical-device views; screenshots were not
+interpreted for human acceptance.
 
 ## Retained files
 
@@ -84,3 +124,10 @@ derived surface: Irvin Chen / Panoramax Taiwan, CC BY-SA 4.0.
 | --- | ---: | --- |
 | `trial.json` | 3,194 | `23a4a1d0e8f02c98fb0227f22f4d78d66aa8dad7a06f3c39b15f3b591b774b4e` |
 | `lossy-sweep.json` | 2,072 | `248c8413eefc47017fc1f22af7548bee9971ed0962b2d6b68eb8a609200d0622` |
+| `candidate-q98.json` | 845 | `755bebbbb26e8a104a4fc39cdc29a4fb9c96ffc8ba68f0a2a4f86caba65aa5c2` |
+| `view-comparison.json` | 1,821 | `27b4f1433335ab650c262de90e1ba0369b012206f1fd30bcd6b1f02ea186e3c7` |
+| `compare-view-45.png` | 492,422 | `e882c0c210b545aa09d3883d6c2f5764d99d70582693513b327045fe0b372e51` |
+| `compare-view-46.png` | 310,247 | `1fedb2ab4c5bd460d256f382afa6493809ae1bd29f8e442d56a7009efe2173e1` |
+| `compare-view-47.png` | 297,395 | `544013a5b6b17d106daf6e80802d995731157108651ddfccac00fdd7b02f5b83` |
+| `compare-view-48.png` | 467,063 | `bb14384cfa43b3db1f62167e4edfe996ecd9a6ef1f07c19bd2bd2cedd4b6277a` |
+| `compare-view-closeup-47.png` | 605,386 | `f429da7388b4a80873e610015a85ad99a4a91045c7b294c24c4cfb936cfc31a6` |
