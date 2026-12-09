@@ -1,5 +1,23 @@
 # Agent checkpoint · Explore and Together homepage
 
+8–9 December 2026 · R27 day 2: K2 and K3 done; walkthrough round 1 running.
+
+Day 2 stopped partway on 8 Dec and resumed at the user's request early on 9 Dec.
+
+- **K2 day 2** (`47b5e24`): the [q98 lossy candidate](../evidence/realism-01/connector-surface-lossless/README.md)
+  was built as a review package in ignored artifacts, with a regenerated opaque-source
+  certificate. The model goes from 4,036,563 to 2,080,791 bytes, and the projected
+  hosted first view is 2,537,980 bytes. Rendered at the four capture positions and one
+  close-up: PSNR 53.5–59.4 dB, maximum error 17/255. **Awaiting the user's decision
+  (D3).** Nothing lossy is published.
+- **K3** (`40cdb49`): single-moment start and a neutral offer to continue (D14), with
+  the answer recorded in the trial record and the export (`borrow-eyes-r27`).
+  `continue=0` shows the single moment and leaves the first answer untouched. 243/243
+  unit tests and 100/100 browser checks pass.
+- **W1:** five independent persona agents walk through the K3 build, served locally at
+  `127.0.0.1:4193` from `artifacts/realism-01/agent-walkthrough/site-r1`. Reports go to
+  `artifacts/.../agent-walkthrough/r1/<persona>/`; triage follows when they finish.
+
 7 December 2026 · R27 day 1: K0 and K1 done, K2 day 1 measured.
 
 - **K0:** the readiness check repeated and matched §8 of the increment (238/238 unit
