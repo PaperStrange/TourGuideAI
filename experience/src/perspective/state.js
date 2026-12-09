@@ -29,7 +29,17 @@ export function normalizeMoment(value) {
 export function createRecord({ mode = 'walk', locale = 'en' } = {}) {
   return { version: 1, chapter: PERSPECTIVE_CHAPTER.id, mode: mode === 'story' ? 'story' : 'walk',
     locale: locale === 'zh' ? 'zh' : 'en', index: 0, revealedIds: [], moments: [],
-    trial: { assignment: mode === 'story' ? 'story' : 'walk', source: 'random', crossover: false }, feedback: null };
+    trial: { assignment: mode === 'story' ? 'story' : 'walk', source: 'random', crossover: false }, feedback: null,
+    continuation: null };
+}
+
+// “继续看看”提议的记录（决定 D14）：是否启用、提出时间、回答与回答时间；旧记录没有此字段时为 null
+const isoTime = value => typeof value === 'string' && value.length <= 40 && !Number.isNaN(Date.parse(value)) ? value : null;
+export function normalizeContinuation(value) {
+  if (!object(value)) return null;
+  const response = ['continue', 'finish'].includes(value.response) ? value.response : null;
+  return { enabled: value.enabled !== false, offeredAt: isoTime(value.offeredAt),
+    response, respondedAt: response ? isoTime(value.respondedAt) : null };
 }
 
 export function normalizeRecord(raw) {
@@ -48,6 +58,7 @@ export function normalizeRecord(raw) {
     source: ['random', 'link', 'choice'].includes(raw.trial.source) ? raw.trial.source : 'choice',
     crossover: raw.trial.crossover === true,
   };
+  record.continuation = normalizeContinuation(raw.continuation);
   if (object(raw.feedback) && Number.isInteger(raw.feedback.score) && raw.feedback.score >= 1 && raw.feedback.score <= 5) {
     record.feedback = { score: raw.feedback.score,
       note: typeof raw.feedback.note === 'string' ? raw.feedback.note.slice(0, MAX_NOTE_LENGTH) : '',
@@ -81,8 +92,8 @@ export function removeMoment(record, id) {
 export function feedbackReport(record) {
   const value = normalizeRecord(record);
   if (!value || !value.feedback) return null;
-  return { version: 1, experiment: 'borrow-eyes-formative-1', chapter: value.chapter,
-    locale: value.locale, trial: value.trial, viewedMoments: value.revealedIds,
+  return { version: 1, experiment: 'borrow-eyes-r27', chapter: value.chapter,
+    locale: value.locale, trial: value.trial, continuation: value.continuation, viewedMoments: value.revealedIds,
     savedMomentCount: value.moments.length, feedback: value.feedback,
     notice: 'One local self-report. Not a controlled study result. Personal saved notes and camera positions are excluded.' };
 }

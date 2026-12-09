@@ -19,6 +19,13 @@ let record = previous ?? createRecord({ mode: requested ?? (crypto.getRandomValu
 if (!previous) record.trial.source = requested ? 'link' : 'random';
 if (requested && record.mode !== requested) { record.mode = requested; record.trial.crossover = true; }
 if (['en', 'zh'].includes(params.get('lang'))) record.locale = params.get('lang');
+// 单一时刻开场与“继续看看”提议（决定 D14）。continue=0 用于第二种形式：只显示开场时刻，不提议，
+// 也不改动第一种形式已记录的回答；同一浏览器内第二种形式总是回到开场时刻
+const offerEnabled = params.get('continue') !== '0';
+if (!offerEnabled) record.index = 0;
+const sequenceOpen = () => offerEnabled && record.continuation?.response === 'continue';
+const visibleIndexes = () => sequenceOpen() ? MOMENTS.map((_, index) => index) : [0];
+let offerVisible = false;
 let locale = record.locale, begun = false, live = null, liveSequence = 0, sceneStatus = 'idle';
 let position = null, approaching = false, focusOnArrival = false, feedbackOpen = false;
 let storageOK = true, shared = null, shareError = null, activeShare = null;
@@ -58,7 +65,7 @@ function mapHTML() {
     <path d="M10 82H290" class="map-road"/><path d="M70 56V110" class="map-crossing"/>
     <path d="M70 56V109H119M119 109H70V56H109" class="map-route"/>
     <text x="182" y="35" text-anchor="middle">MITSUI</text><text x="176" y="136" text-anchor="middle">DAIYA</text><text x="200" y="86">SHIJŌ</text>
-    ${MOMENTS.map(({mapPin:{x,y}}, index) => `<g class="map-pin ${record.index === index ? 'active' : ''}"><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y+3.5}" text-anchor="middle">${index+1}</text></g>`).join('')}
+    ${MOMENTS.map(({mapPin:{x,y}}, index) => visibleIndexes().includes(index) ? `<g class="map-pin ${record.index === index ? 'active' : ''}"><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y+3.5}" text-anchor="middle">${index+1}</text></g>` : '').join('')}
   </svg>`;
 }
 
@@ -90,7 +97,7 @@ function applyCopy() {
 }
 
 function landing() {
-  $('#content').innerHTML = `<section class="welcome"><div class="welcome-copy"><span class="eyebrow" data-copy="chapterEyebrow"></span><h1 data-copy="title"></h1><p class="welcome-subtitle" data-copy="subtitle"></p><p class="welcome-intro" data-copy="intro"></p><button id="begin" class="primary large"><span data-copy="begin"></span><span aria-hidden="true">↗</span></button><p class="small" data-copy="remaining"></p><a class="text-link" href="./walk.html" data-copy="existingWalk"></a></div><div class="welcome-visual"><img src="${asset(MOMENTS[2].image)}" alt="${escape(local(MOMENTS[2].imageAlt))}"><div class="plate-caption"><span>SHIJŌ–KARASUMA</span><span>01—03</span></div><div class="welcome-map">${mapHTML()}</div></div></section><section class="chapter-intro"><span class="chapter-number">01</span><div><h2>${escape(local(PERSPECTIVE_CHAPTER.title))}</h2><p>${escape(local(PERSPECTIVE_CHAPTER.intro))}</p><span class="author-label" data-copy="sampleAuthor"></span></div><div class="format-choice"><span data-copy="modeLabel"></span><div class="mode-switch"><button id="mode-walk" data-mode="walk" data-copy="modeWalk"></button><button id="mode-story" data-mode="story" data-copy="modeStory"></button></div></div></section>`;
+  $('#content').innerHTML = `<section class="welcome"><div class="welcome-copy"><span class="eyebrow" data-copy="chapterEyebrow"></span><h1 data-copy="title"></h1><p class="welcome-subtitle" data-copy="subtitle"></p><p class="welcome-intro" data-copy="intro"></p><button id="begin" class="primary large"><span data-copy="begin"></span><span aria-hidden="true">↗</span></button><p class="small" data-copy="remaining"></p><a class="text-link" href="./walk.html" data-copy="existingWalk"></a></div><div class="welcome-visual"><img src="${asset(MOMENTS[0].image)}" alt="${escape(local(MOMENTS[0].imageAlt))}"><div class="plate-caption"><span>SHIJŌ–KARASUMA</span><span>01</span></div><div class="welcome-map">${mapHTML()}</div></div></section><section class="chapter-intro"><span class="chapter-number">01</span><div><h2>${escape(local(PERSPECTIVE_CHAPTER.title))}</h2><p>${escape(local(PERSPECTIVE_CHAPTER.intro))}</p><span class="author-label" data-copy="sampleAuthor"></span></div><div class="format-choice"><span data-copy="modeLabel"></span><div class="mode-switch"><button id="mode-walk" data-mode="walk" data-copy="modeWalk"></button><button id="mode-story" data-mode="story" data-copy="modeStory"></button></div></div></section>`;
   $('#begin').addEventListener('click', begin);
   bindModes(); applyCopy(); markMode();
 }
@@ -100,7 +107,7 @@ function shell() {
   $('#content').innerHTML = `<section class="journey-heading"><div><span class="eyebrow" data-copy="chapterPlace"></span><h1>${escape(local(PERSPECTIVE_CHAPTER.title))}</h1></div><div class="mode-switch"><button id="mode-walk" data-mode="walk" data-copy="modeWalk"></button><button id="mode-story" data-mode="story" data-copy="modeStory"></button></div></section>
   <ol class="moment-tabs">${MOMENTS.map((item,index)=>`<li><button data-moment="${index}"><span>0${index+1}</span><span>${escape(local(item.title))}</span></button></li>`).join('')}</ol>
   <div class="experience-grid"><section class="visual-column"><div class="scene-frame"><div id="live-stage" tabindex="0" role="region" aria-label="${escape(ct('modeWalk'))}"></div><div id="story-stage"><img id="story-image" alt="" draggable="false"></div><div class="scene-badge" id="scene-badge"></div><div class="scene-state" id="scene-state" role="status"></div><div class="recovery" id="recovery" hidden><button id="retry-live" class="secondary" data-copy="retry"></button><button id="use-story" class="primary" data-copy="useStory"></button></div></div><div class="view-controls"><span id="view-help"></span><div id="walk-controls"><button id="reset-camera" data-copy="resetView"></button><button id="look-here" data-copy="lookHere"></button></div><div id="story-controls"><label for="story-zoom">${locale === 'zh' ? '缩放' : 'Zoom'}</label><input type="range" id="story-zoom" min="1" max="2" step="0.05" value="1"><label for="story-x">${locale === 'zh' ? '左右' : 'Across'}</label><input type="range" id="story-x" min="0" max="1" step="0.05" value="0.5"><label for="story-y">${locale === 'zh' ? '上下' : 'Up / down'}</label><input type="range" id="story-y" min="0" max="1" step="0.05" value="0.5"></div></div><div class="wayfinding"><div id="route-map">${mapHTML()}</div><div><span class="eyebrow">SHIJŌ–KARASUMA</span><p id="travel-status" role="status"></p><button id="walk-here" class="text-link" data-copy="walkHere"></button></div></div></section>
-  <aside class="story-panel"><span class="eyebrow" id="moment-number"></span><h2 id="moment-title"></h2><p id="moment-invitation" class="invitation"></p><button id="reveal" class="primary" data-copy="reveal"></button><section id="remark" hidden><span class="author-label" data-copy="sampleAuthor"></span><blockquote id="moment-remark"></blockquote><details><summary data-copy="sourceLabel"></summary><p id="moment-fact"></p><div id="moment-sources" class="source-links"></div></details></section><div class="next-row"><button id="next" class="text-link"><span></span><span aria-hidden="true">→</span></button></div>
+  <aside class="story-panel"><span class="eyebrow" id="moment-number"></span><h2 id="moment-title"></h2><p id="moment-invitation" class="invitation"></p><button id="reveal" class="primary" data-copy="reveal"></button><section id="remark" hidden><span class="author-label" data-copy="sampleAuthor"></span><blockquote id="moment-remark"></blockquote><details><summary data-copy="sourceLabel"></summary><p id="moment-fact"></p><div id="moment-sources" class="source-links"></div></details></section><div class="next-row"><button id="next" class="text-link"><span></span><span aria-hidden="true">→</span></button></div><section id="continue-offer" class="continue-offer" hidden aria-labelledby="continue-offer-title"><p id="continue-offer-title" data-copy="offerTitle"></p><div class="button-row"><button id="offer-continue" class="secondary" data-copy="offerContinue"></button><button id="offer-finish" class="secondary" data-copy="offerFinish"></button></div></section>
   <section class="personal-moment"><span class="eyebrow" data-copy="endingTitle"></span><label for="note" data-copy="noteLabel"></label><textarea id="note" maxlength="500" rows="3"></textarea><div class="note-meta"><span data-copy="noteHelp"></span><span id="note-count"></span></div><div class="button-row"><button id="frame-view" class="secondary" data-copy="frameView"></button><button id="save-moment" class="primary" data-copy="saveNote"></button></div><p id="frame-status" class="small"></p><button id="share-moment" class="text-link" data-copy="shareOpen"></button></section></aside></div>
   <section class="notebook"><div><span class="eyebrow" data-copy="notebookEyebrow"></span><h2 data-copy="savedMoments"></h2><p data-copy="notePrivate"></p></div><div id="saved-moments"></div></section>
   <section id="reflection" class="reflection" hidden><div><span class="eyebrow" data-copy="reflectionTitle"></span><h2 data-copy="reflectionQuestion"></h2><p data-copy="feedbackLocal"></p></div><div><label for="feedback-score" class="sr-only" data-copy="reflectionQuestion"></label><select id="feedback-score"><option value="" data-copy="chooseScore"></option>${[1,2,3,4,5].map(n=>`<option value="${n}">${n}</option>`).join('')}</select><div class="rating-labels"><span data-copy="reflectionLow"></span><span data-copy="reflectionHigh"></span></div><label for="feedback-note" data-copy="reflectionReasonLabel"></label><textarea id="feedback-note" maxlength="500" rows="2"></textarea><div class="button-row"><button id="save-feedback" class="primary">${locale==='zh'?'保存反馈':'Save reflection'}</button><button id="export-feedback" class="secondary" data-copy="exportFeedback"></button><button id="skip-feedback" class="text-link" data-copy="reflectionSkip"></button></div><p id="feedback-status" role="status"></p></div></section>
@@ -114,7 +121,16 @@ function shell() {
     if (!record.revealedIds.includes(moment().id)) record.revealedIds.push(moment().id);
     live?.focusMoment(moment()); persist(); renderMoment();
   });
-  $('#next').addEventListener('click',()=>record.index < MOMENTS.length-1 ? selectMoment(record.index+1) : finish());
+  $('#next').addEventListener('click',()=>{
+    // 开场时刻之后：未回答时先提议；已选“到此结束”或 continue=0 时直接结束
+    if(record.index===0&&!sequenceOpen()){
+      if(offerEnabled&&!record.continuation?.response){showOffer();return;}
+      finish();return;
+    }
+    record.index < MOMENTS.length-1 ? selectMoment(record.index+1) : finish();
+  });
+  $('#offer-continue').addEventListener('click',()=>answerOffer('continue'));
+  $('#offer-finish').addEventListener('click',()=>answerOffer('finish'));
   $('#note').addEventListener('input',()=>{ preserveDraft(); countNote(); });
   $('#frame-view').addEventListener('click',()=>{
     selectedFrame = captureFrame();
@@ -126,6 +142,8 @@ function shell() {
     record = saveMoment(record,{momentId:moment().id,note:$('#note').value,view});
     // 保存后清除取景：再次保存时记录当前画面，除非参与者重新点击“保留此视角”
     selectedFrame = null; persist(); renderSaved(); renderMoment(); toast(ct(storageOK?'momentSaved':'storageUnavailable'));
+    // 读过短评 A 并保存后，同样提出“继续看看”
+    if(record.index===0&&offerEnabled&&!record.continuation?.response&&record.revealedIds.includes(moment().id))showOffer();
   });
   $('#share-moment').addEventListener('click',()=>openShare(currentSaved()));
   $('#saved-moments').addEventListener('click',event=>{
@@ -172,12 +190,14 @@ function renderStoryFrame() {
 function renderMoment() {
   if(!begun)return;
   const item=moment(), revealed=record.revealedIds.includes(item.id);
-  $('#moment-number').textContent=`0${record.index+1} / 03`;
+  // 只显示已开放的时刻数量，未接受“继续看看”前不透露还有其他时刻
+  $('#moment-number').textContent=`0${record.index+1} / 0${visibleIndexes().length}`;
   $('#moment-title').textContent=local(item.title);$('#moment-invitation').textContent=local(item.invitation);
   $('#remark').hidden=!revealed;$('#reveal').hidden=revealed;
   $('#moment-remark').textContent=local(item.remark);$('#moment-fact').textContent=local(item.fact);
   $('#moment-sources').innerHTML=sourcesHTML(item);
-  $('#next span').textContent=ct(record.index===MOMENTS.length-1?'finishWalk':'continueWalk');
+  const lastOpen=record.index===MOMENTS.length-1||(!sequenceOpen()&&(!offerEnabled||record.continuation?.response==='finish'));
+  $('#next span').textContent=ct(lastOpen?'finishWalk':'continueWalk');
   $('#story-image').src=asset(item.image);$('#story-image').alt=local(item.imageAlt);
   $('#story-image').onerror=()=>{ if(record.mode==='story')$('#scene-state').textContent=ct('loadError'); };
   $('#note').placeholder=ct('notePlaceholder');
@@ -185,8 +205,28 @@ function renderMoment() {
   $('#frame-status').textContent=selectedFrame?ct('viewFramed'):'';
   $('#share-moment').disabled=!currentSaved();
   $('#route-map').innerHTML=mapHTML();countNote();
-  document.querySelectorAll('[data-moment]').forEach(button=>button.setAttribute('aria-current',Number(button.dataset.moment)===record.index?'step':'false'));
-  renderStoryFrame();renderSceneStatus();
+  document.querySelectorAll('[data-moment]').forEach(button=>{
+    button.setAttribute('aria-current',Number(button.dataset.moment)===record.index?'step':'false');
+    button.closest('li').hidden=!visibleIndexes().includes(Number(button.dataset.moment));
+  });
+  renderOffer();renderStoryFrame();renderSceneStatus();
+}
+function renderOffer() {
+  const offer=$('#continue-offer');if(!offer)return;
+  offer.hidden=!(offerVisible&&offerEnabled&&!record.continuation?.response);
+}
+function showOffer() {
+  // 首次提出时记录时间；提议只出现一次，回答后不再显示
+  if(!record.continuation)record.continuation={enabled:true,offeredAt:new Date().toISOString(),response:null,respondedAt:null};
+  offerVisible=true;persist();renderOffer();
+  $('#continue-offer').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  $('#offer-continue').focus({preventScroll:true});
+}
+function answerOffer(response) {
+  if(!record.continuation||record.continuation.response)return;
+  record.continuation={...record.continuation,response,respondedAt:new Date().toISOString()};
+  offerVisible=false;persist();
+  if(response==='continue')selectMoment(1);else{renderMoment();finish();}
 }
 function renderSaved() {
   $('#saved-moments').innerHTML=record.moments.length?record.moments.map(saved=>{
@@ -255,6 +295,7 @@ function changeMode(mode) {
   renderSceneStatus();
 }
 function selectMoment(index) {
+  if(!visibleIndexes().includes(index))return;
   preserveDraft();record.index=index;selectedFrame=null;storyFrame={kind:'story',scale:1,x:.5,y:.5};persist();renderMoment();
   if(record.mode==='walk')approach();
 }

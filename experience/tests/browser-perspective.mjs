@@ -200,7 +200,8 @@ try {
     await page.locator('#begin').focus(); await page.keyboard.press('Enter');
     await page.locator('#note').waitFor();
     for (let index = 0; index < MOMENTS.length; index++) {
-      if (index) await page.locator('#next').click();
+      // 开场时刻之后先经过“继续看看”提议
+      if (index) { await page.locator('#next').click(); if (index === 1) await page.locator('#offer-continue').click(); }
       await waitImage(page);
       await page.locator('#reveal').click();
       await contentMatches(page, MOMENTS[index], 'en', 'story');
@@ -331,7 +332,11 @@ try {
       && (await snapshot(page)).record.index === priorMoment, await snapshot(page));
     await page.locator('#mode-walk').click(); await arrive(page, 'live-return-after-mode-change');
     for (let index = 0; index < MOMENTS.length; index++) {
-      if (index) { await page.locator('#next').click(); await arrive(page, `live-${MOMENTS[index].id}`); }
+      if (index) {
+        await page.locator('#next').click();
+        if (index === 1 && await page.locator('#offer-continue').isVisible()) await page.locator('#offer-continue').click();
+        await arrive(page, `live-${MOMENTS[index].id}`);
+      }
       await page.locator('#reveal').click(); await waitLive(page);
       await contentMatches(page, MOMENTS[index], 'zh', 'live');
       await setLocale(page, 'en'); await contentMatches(page, MOMENTS[index], 'en', 'live');
@@ -452,6 +457,52 @@ try {
     await close(context);
   });
 
+  await runCase('continue-offer', async () => {
+    const visibleTabs = page => page.locator('.moment-tabs li:not([hidden])').count();
+    const pins = page => page.locator('#route-map .map-pin').count();
+    // 继续：开场只显示一个时刻；提议只出现一次；接受后打开其余时刻并记录时间
+    const accept = await scenario('continue-offer-accept', { url: `${entry}&mode=story&lang=en` });
+    await begin(accept.page);
+    check('single-moment-start-hides-other-moments', await visibleTabs(accept.page) === 1 && await pins(accept.page) === 1
+      && await accept.page.locator('#moment-number').innerText() === '01 / 01'
+      && await accept.page.locator('#continue-offer').isHidden(), {});
+    await accept.page.locator('#reveal').click(); await accept.page.locator('#next').click();
+    const offered = (await stored(accept.page)).continuation;
+    check('offer-appears-after-moving-on-and-records-its-time', await accept.page.locator('#continue-offer').isVisible()
+      && /Two more moments nearby/.test(await accept.page.locator('#continue-offer').innerText())
+      && offered?.offeredAt && offered.response === null, offered);
+    await accept.page.locator('#offer-continue').click();
+    const continued = (await stored(accept.page)).continuation;
+    check('continue-opens-the-sequence-and-records-the-answer', continued.response === 'continue' && continued.respondedAt
+      && Date.parse(continued.respondedAt) >= Date.parse(continued.offeredAt) && (await snapshot(accept.page)).record.index === 1
+      && await visibleTabs(accept.page) === 3 && await pins(accept.page) === 3
+      && await accept.page.locator('#moment-number').innerText() === '02 / 03' && await accept.page.locator('#continue-offer').isHidden(), continued);
+    await accept.page.reload(); await begin(accept.page);
+    check('returning-participant-keeps-the-answer-and-is-not-asked-again', await visibleTabs(accept.page) === 3
+      && JSON.stringify((await stored(accept.page)).continuation) === JSON.stringify(continued), {});
+    // 第二种形式（continue=0）：同一浏览器内只显示开场时刻，不提议，也不改动已记录的回答
+    await accept.page.goto(`${entry}&mode=walk&lang=en&continue=0`); await begin(accept.page);
+    check('second-version-shows-the-single-moment-without-an-offer', await visibleTabs(accept.page) === 1
+      && (await snapshot(accept.page)).record.index === 0
+      && await accept.page.locator('#next span').first().innerText() === 'Finish this little walk', {});
+    await accept.page.locator('#next').click();
+    check('second-version-finishes-and-keeps-the-first-answer', await accept.page.locator('#reflection').isVisible()
+      && await accept.page.locator('#continue-offer').isHidden()
+      && JSON.stringify((await stored(accept.page)).continuation) === JSON.stringify(continued), (await stored(accept.page)).continuation);
+    await close(accept.context);
+    // 到此结束：打开回顾，其余时刻保持隐藏
+    const decline = await scenario('continue-offer-finish', { url: `${entry}&mode=story&lang=zh` });
+    await begin(decline.page); await decline.page.locator('#next').click();
+    check('offer-text-is-chinese-in-the-chinese-ui', /附近还有两个视角/.test(await decline.page.locator('#continue-offer').innerText())
+      && /继续看看/.test(await decline.page.locator('#offer-continue').innerText()) && /到此结束/.test(await decline.page.locator('#offer-finish').innerText()), {});
+    await decline.page.locator('#offer-finish').click();
+    const finished = (await stored(decline.page)).continuation;
+    check('finish-here-opens-the-reflection-and-keeps-other-moments-hidden', finished.response === 'finish'
+      && await decline.page.locator('#reflection').isVisible() && await visibleTabs(decline.page) === 1
+      && await decline.page.locator('#continue-offer').isHidden(), finished);
+    await close(decline.context);
+  });
+
   await runCase('returning-trial-record', async () => {
     // 回访者在开始前点选另一种形式：原分组与来源必须保留，并记为 crossover
     const returning = createRecord({ mode: 'walk', locale: 'en' });
@@ -530,7 +581,7 @@ try {
     await begin(imageCase.page);
     await imageCase.page.waitForFunction(() => document.querySelector('#story-image').complete && document.querySelector('#story-image').naturalWidth === 0);
     check('missing-story-image-is-not-silently-presented-as-loaded', (await imageCase.page.locator('#scene-state').innerText()).length > 0, {});
-    await imageCase.page.locator('[data-moment="1"]').click(); await waitImage(imageCase.page);
+    await imageCase.page.locator('#next').click(); await imageCase.page.locator('#offer-continue').click(); await waitImage(imageCase.page);
     check('missing-image-does-not-trap-story-navigation', await imageCase.page.locator('#moment-title').innerText() === MOMENTS[1].title.zh, {});
     await close(imageCase.context);
   });

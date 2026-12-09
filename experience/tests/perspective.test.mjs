@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { normalizeCameraPose, normalizePerspectiveView } from '../src/runtime/view-state.js';
 import { STORAGE_KEY, createRecord, normalizeRecord, readRecord, writeRecord, saveMoment,
-  removeMoment, normalizeView, feedbackReport } from '../src/perspective/state.js';
+  removeMoment, normalizeView, feedbackReport, normalizeContinuation } from '../src/perspective/state.js';
 import { createShareURL, readSharedMoment, MAX_SHARE_URL_LENGTH } from '../src/perspective/share.js';
 
 const pose = () => ({ version: 1, player: { x: 23.8, y: 2.1 }, camera: {
@@ -180,4 +180,21 @@ test('optional feedback export is one local report and excludes private notes, c
   assert.equal(Object.hasOwn(result, 'moments'), false);
   assert.equal(Object.hasOwn(result, 'participants'), false);
   assert.equal(Object.hasOwn(result, 'successRate'), false);
+});
+
+test('the continue offer is recorded once, survives normalization and is exported (D14)', () => {
+  // 旧记录没有 continuation 字段，读取后为 null
+  const legacy = createRecord();
+  delete legacy.continuation;
+  assert.equal(normalizeRecord(legacy).continuation, null);
+  // 无效值被丢弃；回答为空时不保留回答时间
+  assert.deepEqual(normalizeContinuation({ enabled: true, offeredAt: 'not a date', response: 'maybe', respondedAt: '2026-12-08T10:00:00.000Z' }),
+    { enabled: true, offeredAt: null, response: null, respondedAt: null });
+  const answered = { enabled: true, offeredAt: '2026-12-08T10:00:00.000Z', response: 'continue', respondedAt: '2026-12-08T10:00:04.500Z' };
+  assert.deepEqual(normalizeContinuation(answered), answered);
+  assert.equal(normalizeContinuation({ ...answered, offeredAt: 'x'.repeat(41) }).offeredAt, null);
+  const record = { ...createRecord({ mode: 'story' }), continuation: answered, feedback: { score: 4, note: '', mode: 'story' } };
+  const report = feedbackReport(record);
+  assert.equal(report.experiment, 'borrow-eyes-r27');
+  assert.deepEqual(report.continuation, answered);
 });
