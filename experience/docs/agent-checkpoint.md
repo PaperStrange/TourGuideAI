@@ -1,5 +1,25 @@
 # Agent checkpoint · Explore and Together homepage
 
+10 December 2026 · Usage-window rules adopted; the sprint is one day behind.
+
+All five round-1 walkthrough agents hit the 5-hour usage limit before writing reports.
+The day-3 start arrived about 15 hours late, so K4 and K5 have not started. The user
+decided D20–D23 ([§8 of the increment](../sprints/realism-01/value-test-increment.md#operating-within-the-5-hour-usage-window-decided-10-december-d20d23)):
+fresh sessions for each daily start, resume starts at about 14:05 UTC, round 1 re-run
+with three personas one at a time, and Friday publishing kept with a trimmed round 2.
+
+**Next session (Thu 10, 09:00 UTC):**
+1. K0.
+2. W1 reports for W-A, W-B and W-C, in `artifacts/realism-01/agent-walkthrough/r1-rerun/<persona>/report.md`.
+   They are being run in the planning session from 00:40 UTC; any persona without a
+   report still needs running, one at a time.
+3. Triage every finding into must-fix / should-fix / note, reproduce each must-fix, fix
+   it, and record everything in `experience/evidence/realism-01/agent-walkthrough/`.
+4. K4.
+5. K5.
+
+The q98 lossy candidate still awaits the user's decision (D3).
+
 8–9 December 2026 · R27 day 2: K2 and K3 done; walkthrough round 1 running.
 
 Day 2 stopped partway on 8 Dec and resumed at the user's request early on 9 Dec.

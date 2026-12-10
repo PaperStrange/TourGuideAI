@@ -242,11 +242,11 @@ Environment notes for any session that executes R27:
 | Mon 7 | **K1 · Content (R27-B/C).** In `src/content/perspectives.js`: start the chapter on `mitsui-rhythm`; replace the three remarks with A, AR-2 and D-1 (final EN/ZH); rewrite invitation and fact lines to match; update source lists (AIJ 1998 request, Kyoto City machiya booklet, building managers' pages, OSM); author label "Written by an AI guide" / "由 AI 导览撰写"; reveal button "Read the guide's note" / "读读导览的话" | Unit and browser checks updated; EN/ZH copy reviewed against the remark drafts |
 | Mon 7 – Tue 8 | **K2 · First-view trial (R27-D).** One lossless reduction against the complete ledger, time-boxed to two days | Gate passed losslessly, or one lossy candidate with before/after views and the byte ledger, prepared for the user's review (D3) |
 | Tue 8 | **K3 · Offer to continue (D14).** Single-moment start; neutral "Two more moments nearby" offer; `continue=0`; continuation fields in the trial record and the feedback export, compatible with existing saved records | Browser checks: offer appears once, both answers recorded, `continue=0` hides it, returning participant keeps the record |
-| Tue 8 | **W1 · Agent walkthrough, round 1** (see below), on the build with K1 and K3 | Five persona reports; findings triaged into must-fix / should-fix / note |
-| Tue 8 – Wed 9 | **K4 · Photo arm (R27-C).** A reproducible, tracked tool that produces perspective views from `rank-70` and `c76c8058` at the chosen viewpoints, replacing the synthetic "illustrated view" images, with "Photograph · Irvin Chen / Panoramax Taiwan · CC BY-SA 4.0" attribution | Tool README; output hashes; the three views checked against the remarks |
-| Wed 9 | **K5 · 3D arm (R27-B, D7, D18).** Fixed cameras at the photo viewpoints for all three moments (see the registration risk above); the captured surface as the "look closer" moment for remark A | Browser checks; one recorded frame per shared look |
-| Thu 10 | **K6 · Full verification.** Perspective suite in EN/ZH on desktop and phone layouts; surface race checks; gates; verifier. Create `experience/evidence/realism-01/value-test-sessions/` with its README and note template | All pass |
-| Thu 10 | **W2 · Agent walkthrough, round 2**, on the complete build, with first arms swapped; confirms round-1 fixes | No open must-fix finding |
+| Tue 8 → Thu 10 | **W1 · Agent walkthrough, round 1** (see below), on the build with K1 and K3. Re-run 10 Dec with three personas, one at a time (D22) | Three persona reports; findings triaged into must-fix / should-fix / note |
+| Wed 9 → Thu 10 | **K4 · Photo arm (R27-C).** A reproducible, tracked tool that produces perspective views from `rank-70` and `c76c8058` at the chosen viewpoints, replacing the synthetic "illustrated view" images, with "Photograph · Irvin Chen / Panoramax Taiwan · CC BY-SA 4.0" attribution | Tool README; output hashes; the three views checked against the remarks |
+| Wed 9 → Thu 10 | **K5 · 3D arm (R27-B, D7, D18).** Fixed cameras at the photo viewpoints for all three moments (see the registration risk above); the captured surface as the "look closer" moment for remark A | Browser checks; one recorded frame per shared look |
+| Thu 10 → Fri 11 | **K6 · Full verification.** Perspective suite in EN/ZH on desktop and phone layouts; surface race checks; gates; verifier. Create `experience/evidence/realism-01/value-test-sessions/` with its README and note template | All pass |
+| Fri 11 | **W2 · Round 2, trimmed (D23):** re-check each must-fix finding from round 1 on the complete build | No open must-fix finding |
 | Fri 11 | **K7 · Publish.** Package, publish to Pages, verify every served byte and the ordinary HTTPS journey, update the checkpoint, send the user the participant links | Hosted checks pass |
 | 14–17 Dec | Sessions (user's participants; protocol as approved) | Notes `p1.md`…`p4.md` |
 | Fri 18 | Synthesis and R28 recommendation; fold the market review into the competitor board (R27-E) | Synthesis page committed |
@@ -279,3 +279,24 @@ kept apart from session results and never counted in the R27 synthesis.
 | Triage | The delivery lead classifies every finding as must-fix (blocks K7), should-fix or note, and records what was done. |
 | Records | `experience/evidence/realism-01/agent-walkthrough/` with a README stating that these are simulated walkthroughs, not participant data. |
 | Limits | Agents share a model family and can't represent real people's taste, fatigue or emotion; agreement among them is not validation. A finding is a hypothesis about a defect, confirmed by reproducing it. |
+
+**What happened in round 1 (9 Dec):** five agents ran in parallel and all five hit the
+subscription's 5-hour usage limit before writing their reports. They left 45–116
+screenshots and logs each, but no reports. The parallel run also used up the window,
+so the day-3 start arrived about 15 hours late.
+
+### Operating within the 5-hour usage window (decided 10 December, D20–D23)
+
+| # | Decision | Rule |
+| --- | --- | --- |
+| D20 | Fresh session for each daily start | Each scheduled start opens a new session that rebuilds the workspace (K0) and reads this plan and the agent checkpoint. Every decision is recorded here, so no chat context is needed. Progress is reported in the checkpoint, because the app task list belongs to the planning conversation. |
+| D21 | Resume start about 5 hours later | A second start at about 14:05 UTC on each working day finishes only what the checkpoint shows as unfinished, and stops if nothing is left. |
+| D22 | Round 1 re-run with 3 personas, one at a time | W-A (first trip abroad), W-B (Kyoto repeat visitor) and W-C (Chinese, phone), run sequentially. At most 15 screenshots each. Each agent writes its report incrementally from the start, so a cut-off still leaves a report. W-D and W-E are dropped from round 1. |
+| D23 | Keep Fri 11 publishing, trim scope | Thu 10: round-1 reports and triage, must-fixes, K4, K5. Fri 11: K6, re-checking must-fix findings (round 2 shrinks to this), K7. |
+
+Working rules within a window:
+- Run long jobs in the background with one-line summaries.
+- Read files in parts.
+- View images only when a decision depends on them.
+- Never run more than one subagent at a time.
+- Commit, push and update the checkpoint after every task.
