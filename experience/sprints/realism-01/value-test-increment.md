@@ -286,6 +286,11 @@ subscription's 5-hour usage limit before writing their reports. They left 45–1
 screenshots and logs each, but no reports. The parallel run also used up the window,
 so the day-3 start arrived about 15 hours late.
 
+**Re-run (10 Dec, D22):** W-A finished first, using 15 screenshots. It reported 17 defects
+(2 suggested must-fix) and 7 moderator-script problems. Its report is in the
+[agent walkthrough records](../../evidence/realism-01/agent-walkthrough/README.md).
+W-B and W-C follow one at a time; triage comes after all three.
+
 ### Operating within the 5-hour usage window (decided 10 December, D20–D23)
 
 | # | Decision | Rule |
