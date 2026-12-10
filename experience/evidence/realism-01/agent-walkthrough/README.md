@@ -19,7 +19,7 @@ people take part. They are not human data and are not counted in the value test.
 | --- | --- | --- | --- | --- |
 | W-A | First trip abroad; plans with maps and blogs | EN · desktop 1440×900 | walk / story (`continue=0`) | Report below |
 | W-B | Kyoto repeat visitor; sceptical of AI-written content | EN · laptop 1280×800, trackpad | story / walk (`continue=0`) | Report below |
-| W-C | Armchair traveller in mainland China; social feeds | ZH · phone (Pixel 7) | walk / story (`continue=0`) | Stopped at the usage limit; resumed 06:25 UTC |
+| W-C | Armchair traveller in mainland China; social feeds | ZH · phone (Pixel 7) | walk / story (`continue=0`) | Report below |
 
 The first attempt on 9 December ran five agents in parallel; all five hit the usage limit
 before writing a report. Their partial files stay in `artifacts/realism-01/agent-walkthrough/r1/`.
@@ -66,6 +66,30 @@ Both agents also reported, independently:
 - the ambiguous corner-building recall question;
 - a part 2 that is not comparable with part 1.
 
+## W-C results
+
+W-C hit the usage limit after 4 screenshots and was resumed after the 05:30 UTC reset.
+Its report write was refused in the same way as W-B's, and the returned text is saved
+unchanged in `w-c-report.md`.
+
+W-C stopped after the first moment ("save it and move on, like a good feed post"): its
+script pressed **Finish for now** (先到这里) rather than either offer button. It gave the
+reflection a 4 and said it would come back to Map & story, because the sliders let it zoom
+into the columns. The report lists 20 defects (11 should-fix, 9 notes) and 6 script
+problems. None is suggested must-fix, but its D1 becomes must-fix if it reproduces on a
+real phone: touch drag, tapping the road and "Walk to this viewpoint" gave no visible
+change on the emulated phone.
+
+Its findings that the other two did not report:
+- romanised and English labels on the Chinese page (MITSUI, DAIYA, SHIJŌ–KARASUMA);
+- Chinese wording that reads as translated (for example 「0/500 字符」, 「你有多享受这段体验？」);
+- touch targets as small as 20 px;
+- letter-spacing meant for English capitals applied to Chinese;
+- a share link unsuited to WeChat.
+
+For the English-speaking moderator it asked for a glossary of the Chinese button names,
+now in the protocol (D24).
+
 Agreement between agents shares a model family and is not validation. Each finding is
 reproduced before it is fixed.
 
@@ -82,10 +106,14 @@ Triage into must-fix / should-fix / note is still to do (Thursday 10 December se
 | `w-b-report.md` | 16,487 | `45cb71b27bf71e605b3cbf3ef3c49826ce7aec7fe7bf30c6aa16afb4353722e3` |
 | `w-b-p1-04-guide-note.png` | 406,772 | `a0bca7357c964851318271ba565d3f84ffb451615657fb959b4e7528855ed576` |
 | `w-b-p2-04-walk-finished.png` | 70,279 | `e0f60c28da2a5c05a2ca22e86cdc12d349c28555fb75d98c4faab7cf9e0e33bf` |
+| `w-c-report.md` | 15,032 | `cf11b33887edba63e5a8a167781bde96371a1b9763589ba901a60609826352a7` |
+| `w-c-p1-01-landing.png` | 703,527 | `90ec989885b28923a23659afb286c335fc0c68fb6bca55255d3015f455157a9e` |
+| `w-c-p1-05-after-save.png` | 176,985 | `bece7c50e977b131b4b714000a4c17c68ee680a9539a26e92ebf3ece7d797e79` |
 
 W-A's three screenshots show its D2 (disabled note button), D1 (the photograph wording) and
 D1/D14 (the "not a photograph" label and the story sliders). W-B's two show its D6 (a "pale"
-note beside a dark model) and D2 (the pre-filled part-2 reflection). The other screenshots,
-logs and step scripts stay in the ignored folders
-`artifacts/realism-01/agent-walkthrough/r1-rerun/W-A/` and `…/W-B/`, which exist only in
-this container.
+note beside a dark model) and D2 (the pre-filled part-2 reflection). W-C's two show its D3
+and D4 (romanised labels on the Chinese landing page) and D8 (competing controls after
+saving). The other screenshots, logs and step scripts stay in the ignored folders
+`artifacts/realism-01/agent-walkthrough/r1-rerun/W-A/`, `…/W-B/` and `…/W-C/`, which exist
+only in this container.

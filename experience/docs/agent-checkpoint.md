@@ -13,16 +13,25 @@ with three personas one at a time, and Friday publishing kept with a trimmed rou
 2. W1 reports are committed to `experience/evidence/realism-01/agent-walkthrough/` as each
    persona finishes, because a fresh container does not have the planning session's ignored
    `artifacts/`. W-A was committed at about 01:00 UTC (17 defects, 2 suggested must-fix).
-   W-B was committed at about 06:30 UTC (26 defects, 2 suggested must-fix). W-C hit the
-   usage limit before the 05:30 UTC reset and was resumed in the planning session at
-   06:25 UTC. If a persona's report is
-   not committed, run it here, one at a time, with
-   `experience/evidence/realism-01/agent-walkthrough/persona-prompt-template.md`.
-   First build the page and serve the build at `127.0.0.1:4193`. No app code has changed since `40cdb49`.
+   W-B was committed at about 06:30 UTC (26 defects, 2 suggested must-fix) and W-C at
+   about 06:55 UTC (20 defects). All three reports are in; no persona needs running.
+   Subagents may not write report files, so save any returned report yourself.
 3. Triage every finding into must-fix / should-fix / note, reproduce each must-fix, fix
    it, and record everything in `experience/evidence/realism-01/agent-walkthrough/`.
+   Must-fix candidates so far:
+   - the "photograph" text beside the 3D model;
+   - the second arm's reflection opening pre-filled with the first arm's answers (G9);
+   - the grey "Read the guide's note" button that gives no hint.
+
+   The moderator-script problems are already fixed in the protocol (D24, approved by the
+   user); triage does not need to repeat them.
 4. K4.
 5. K5.
+
+**Every session, at its end:** update the Status column of the delivery risk watch
+(§8 of the increment) and start the status message to the user with any red risk.
+Check-ins with a phone notification to the user run at 19:43 UTC on Thu 10 and Fri 11,
+and at 06:17 UTC on Mon 14 before the first participant session.
 
 **User decisions, 10 Dec:**
 - **D3:** the q98 lossy candidate is rejected. K7 ships the lossless model, and the
@@ -33,6 +42,10 @@ with three personas one at a time, and Friday publishing kept with a trimmed rou
   listed at the end of `value-test-protocol.md` and checked at the K7 go/no-go (D13c).
 - The user added `PaperStrange/TourGuideAI` to the environment's repositories, so
   fresh scheduled sessions start with the code.
+- **D24:** the moderator script is revised from the walkthroughs' findings, with a
+  bilingual button glossary.
+- The user asked for delivery risks to be monitored: see the delivery risk watch in
+  §8 of the increment.
 
 8–9 December 2026 · R27 day 2: K2 and K3 done; walkthrough round 1 running.
 

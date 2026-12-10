@@ -3,7 +3,9 @@
 2 December 2026 · **Approved by the user on 10 December 2026 (D13)**, with three
 decisions: raw notes stay private and only the synthesis is public (D13a); the user
 moderates every session in English (D13b); and items not yet verified stay open as
-checks at the release gate (D13c, see the end of this file). Sessions run 14–17 Dec.
+checks at the release gate (D13c, see the end of this file). On 10 December the user
+also approved revising the session script after the simulated walkthroughs (D24); the
+revised steps are marked "revised 10 Dec". Sessions run 14–17 Dec.
 Owner: product / QA. Part of the [R27 value-test increment](value-test-increment.md),
 item R27-A.
 
@@ -75,14 +77,40 @@ offers two more (decision D14; see "Structure contrast" in the
 
 | Step | Moderator says / does | Observe |
 | --- | --- | --- |
-| 0 · Copy check | Before the first session: the reveal button currently reads **"Read the studio's thought"** (读读团队的感想). With a remark labeled "Written by an AI guide" that wording is untrue; R27-B/C must change it (for example "Read the guide's note" / 读读导览的话) and the "Studio sample" author label to match the remark's real author. | — |
+| 0 · Copy check | Done in K1: the reveal button reads **"Read the guide's note"** (读读导览的话) and the author label **"Written by an AI guide"** (由 AI 导览撰写). Before the first session, confirm both on the published site. | — |
 | 1 · Intro (2 min) | Consent lines. "Explore this the way you would if a friend sent you the link. Think aloud if you like. Stop whenever you would normally stop." Do **not** say which version is new or preferred. | — |
-| 2 · First arm, free (≤15 min) | Silence. Help **only** if they are stuck for 60 s, and record every hint. Do **not** ask them to save or write. When the page offers "Two more moments nearby", **say nothing**; if asked, answer "Whatever you'd normally do." | Time to first meaningful action; whether they reveal remark A; what they look at; spontaneous "keep this view" or notes; **the offer: Continue or Finish here, at what time, any reason spoken, which moments they then view**; load or control failures (kept separate from loss of interest); quotes |
-| 3 · Recall (2 min) | Open first: "What do you remember noticing?" "Did anything make you want to look again?" Then specific: "What do you remember about the corner building across the crossing?" | Concrete details named, first unprompted, then for the Mitsui corner (window grid, curved columns), to see whether attention on remark A holds when it was one of three |
-| 4 · Reflection (1 min) | Point to the optional in-page reflection; they may skip. | Enjoyment 1–5 and their reason, exactly as given |
-| 5 · Second arm (≤8 min) | "Here is another way to see the same place." Open the other arm with `continue=0`: the single moment only, no offer. | Same observations, marked "second arm" |
-| 6 · Comparison (3 min) | "If you came back tomorrow, which way would you choose to continue, and why?" "What got in the way in each?" | Preference and reasons; friction per arm |
-| 7 · Close (1 min) | Thank them. Optional: "Would you leave a sentence for the next visitor?" (counts as **instructed**, kept apart from spontaneous saving) | — |
+| 2 · First arm, free (≤15 min) | Silence. Help **only** if they are stuck for 60 s. *Revised 10 Dec:* the first hint is "What would you try next?"; only if they are still stuck 60 s later, name the control they need. Record every hint with its time. Do **not** ask them to save or write. When the page offers "Two more moments nearby", **say nothing**; if asked, answer "Whatever you'd normally do." | Time to first meaningful action; whether they reveal remark A; what they look at; spontaneous "keep this view" or notes; **the offer: Continue or Finish here, at what time, any reason spoken, which moments they then view**; load or control failures (kept separate from loss of interest); quotes |
+| 3 · Recall (2 min) | *Revised 10 Dec:* ask them to look away from the screen, or put the phone face down. Open first: "What do you remember noticing?" "Did anything make you want to look again?" Then specific: "What do you remember about the building at the first stop?" | Concrete details named, first unprompted, then for the Mitsui corner (window grid, curved columns), to see whether attention on remark A holds when it was one of three |
+| 4 · Reflection (1 min) | *Revised 10 Dec:* they may look at the page again. Point to the optional in-page reflection; they may skip. If it isn't showing because they stopped before the end, ask them to press **Finish for now** (先到这里) at the bottom of the page, which opens it. | Enjoyment 1–5 and their reason, exactly as given |
+| 5 · Second arm (≤8 min) | *Revised 10 Dec:* "Here is a second, shorter way to see the first stop." Open the other arm with `continue=0` in the same browser: the first moment only, no offer. The page keeps the first arm's state, so the guide's note may already be open; record that and don't explain it. | Same observations, marked "second arm" |
+| 6 · Comparison (3 min) | *Revised 10 Dec:* "If you came back tomorrow, which would you choose: Walk & look, Map & story, or neither? Why?" "What got in the way in each?" | Preference and reasons; friction per arm |
+| 7 · Close (1 min) | *Revised 10 Dec:* thank them. Ask whether they are willing to press **Download my feedback** (下载我的反馈) and send you the file; it's fine to say no. Optional: "If a friend were about to open this link, what one sentence would you tell them?" (spoken; counts as **instructed**, kept apart from spontaneous saving) | Feedback file: sent or declined |
+
+The revisions come from the simulated walkthroughs W-A and W-B
+([agent walkthrough records](../../evidence/realism-01/agent-walkthrough/README.md)):
+- the old recall question, "the corner building across the crossing", fitted two stops;
+- the recall step said not to reopen the page, but the reflection step pointed to it;
+- "the same place" promised more than the one-stop second arm shows;
+- "choose to continue" assumed an answer;
+- "a sentence for the next visitor" described a feature the page doesn't have;
+- the consent lines didn't say the moderator would ask for the feedback file.
+
+**Button names for the moderator (added 10 Dec, from W-C).** The moderator speaks
+English while some participants see the Chinese interface. Use these names, taken from
+the page's own labels:
+
+| English | 中文 | What it does |
+| --- | --- | --- |
+| Walk & look / Map & story | 边走边看 / 地图与故事 | The two arms (mode toggle on the landing page) |
+| Begin this little journey | 开始这段小小的旅程 | Starts the first moment |
+| Walk to this viewpoint · Look here · Reset view | 走到这个观察点 · 看向这里 · 重置视角 | 3D arm camera controls |
+| Read the guide's note | 读读导览的话 | Reveals the AI guide's note |
+| Keep this view · Save this moment | 留下这个视角 · 保存这一刻 | Keeps a framing; saves it with a note |
+| Keep exploring · Finish this little walk | 继续探索 · 结束这段漫步 | Moves on; at the last moment, opens the reflection |
+| Two more moments nearby: Continue / Finish here | 附近还有两个视角：继续看看 / 到此结束 | The offer after the first moment |
+| Finish for now | 先到这里 | Opens the reflection at any time |
+| Download my feedback | 下载我的反馈 | Saves the feedback file |
+| Begin again | 重新开始 | Clears this device's walk, after a confirmation |
 
 If the 3D arm fails to load or becomes unusable, record it, offer the page's own
 **Continue with map & story** (继续浏览地图与故事), and keep observing. That is a load failure, not a
@@ -129,8 +157,11 @@ Enjoyment: <1–5 | skipped> · Reason: "<…>"
 <same fields, shorter>
 
 ## Comparison
-Would continue with: <walk|story|either|neither> · Because: "<…>"
+Would choose: <walk|story|either|neither> · Because: "<…>"
 Friction 3D: <…> · Friction story: <…>
+
+## Close
+Feedback file: <sent | declined> · Sentence for a friend: "<…>"
 ```
 
 The page's **Download my feedback** (下载我的反馈) file, where the participant agrees, is kept
@@ -165,10 +196,11 @@ user with its effect on the sessions.
 | # | Protocol line that depends on it | Check at the release gate | Status 10 Dec |
 | --- | --- | --- | --- |
 | G1 | First-arm links `?mode=walk` / `?mode=story`, second-arm links `continue=0` | Open each link on the **published** site in EN and ZH; the second arm shows one moment, no offer, and keeps the first answer | Verified locally (K3 browser checks); hosted check pending |
-| G2 | "Another way to see the same place": the photo version shows the real place | The story arm shows the licensed Panoramax photographs with attribution, not the synthetic illustration (K4) | Pending K4 |
-| G3 | The 3D arm's shared look and the recall question "the corner building across the crossing" | The 3D arm frames the same corner as the photograph (K5), so the recall question fits both arms | Pending K5 |
+| G2 | "A second, shorter way to see the first stop": the photo version shows the real place | The story arm shows the licensed Panoramax photographs with attribution, not the synthetic illustration (K4) | Pending K4 |
+| G3 | The 3D arm's shared look and the recall question "the building at the first stop" | The 3D arm frames the same corner as the photograph (K5), so the recall question fits both arms | Pending K5 |
 | G4 | Step 0 copy check | Labels name the AI guide in both languages | Verified (K1 content test) |
 | G5 | "Begin again" or a fresh private window between participants | On the published site, "Begin again" clears notes, trial record and the continuation answer | Verified locally; hosted check pending |
 | G6 | "Download my feedback" | The export works on a real phone and a real desktop browser, and includes the continuation fields | Browser suite only; real-device check pending |
 | G7 | ~35-minute session | The full script fits in about 35 minutes on an ordinary connection, in a timed dry run by the moderator or an agent walkthrough | Unverified |
 | G8 | Moderator in English with Chinese-UI participants (D13b) | The English prompts make sense against the Chinese interface: the offer, the button names and the recall question | Unverified |
+| G9 | Step 5's second arm in the same browser (added 10 Dec) | The second arm's reflection starts empty, so each arm's score is its own (walkthrough finding W-B D2) | Pending W1 triage |

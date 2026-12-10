@@ -180,6 +180,7 @@ part of the decision.
 | D17 | Remark for moment 03 (Daiya) | D-1, D-2, D-3 | **Decided 3 Dec: D-1** (1925 bank, 1998 preservation request, 2007 building, two columns again) |
 | D18 | 3D camera for moments 01 and 03 | Match the photo's viewpoint, or keep the current 3D spots | **Decided 3 Dec: match the photo** (`c76c8058`), as for remark A |
 | D19 | Organisation names in Chinese | Simplified or Japanese form | **Decided 3 Dec: Simplified** (三菱银行, 日本建筑学会); place names quoted from addresses keep their written form |
+| D24 | Moderator script after the walkthroughs | Keep the approved script, or revise it from the agents' findings | **Approved 10 Dec: revise.** Recall asks about "the building at the first stop"; recall happens away from the screen; the reflection step says how to open it; the second arm is introduced as "a second, shorter way to see the first stop"; the comparison offers "neither"; the close asks for the feedback file and replaces "a sentence for the next visitor" with a spoken sentence for a friend; a bilingual button glossary is added. See the [protocol](value-test-protocol.md). |
 
 ## 7 · Risks
 
@@ -291,7 +292,9 @@ so the day-3 start arrived about 15 hours late.
 [agent walkthrough records](../../evidence/realism-01/agent-walkthrough/README.md).
 W-B followed: 26 defects (2 suggested must-fix, one of them the same as W-A's) and 5
 script problems. W-C hit the usage limit before the 05:30 UTC reset and was resumed at
-06:25 UTC. Triage comes after all three.
+06:25 UTC and finished with 20 defects (none suggested must-fix; touch control of the 3D
+view is must-fix if it fails on a real phone) and 6 script problems. All three reports
+are in; triage starts in the Thursday 09:00 session. The script problems led to D24.
 
 ### Operating within the 5-hour usage window (decided 10 December, D20–D23)
 
@@ -308,3 +311,24 @@ Working rules within a window:
 - View images only when a decision depends on them.
 - Never run more than one subagent at a time.
 - Commit, push and update the checkpoint after every task.
+- Subagents may not write report files. The main session saves a subagent's returned
+  report unchanged, with a provenance note (user approval, 10 Dec).
+
+### Delivery risk watch (from 10 December, at the user's request)
+
+Every scheduled session updates the **Status** column at its end and starts its status
+message to the user with any risk marked **red**. A check-in at the end of each working
+day reads the repository, compares progress with this plan and reports to the user (see
+the agent checkpoint for the schedule). A red status needs a decision from the user, so
+the session reports it rather than working around it.
+
+| # | Risk to Fri 11 publishing and the 14–17 Dec sessions | Signal | Action if it turns red | Status 10 Dec 06:50 UTC |
+| --- | --- | --- | --- | --- |
+| RW1 | Thursday overload: triage of about 63 findings, the must-fixes, K4 and K5 in one day | K4 not committed by the end of the 14:05 session, or K5 not started | Report to the user with two options: publish Fri 11 with the K5 part finished so far, or publish by Mon 14 morning before the first session | Amber: one day behind the original plan |
+| RW2 | K5 cannot frame the photo's corner in 3D (registration, §7) | Remaining offset too large for the recall question to fit both arms (G3) | Report G3 as unresolved at the K7 go/no-go, with the offset | Open: not started |
+| RW3 | A must-fix stays open | W2 re-check fails on Fri 11 | K7 does not publish; report which finding and what blocks it | Open: 3 must-fix candidates (the "photograph" text, the pre-filled second-arm reflection, the grey note button) |
+| RW4 | Usage window cuts a session short | A session ends without a checkpoint entry or push | The next start resumes from the checkpoint; never run agents in parallel | Amber: W-C hit the limit once on 10 Dec |
+| RW5 | A scheduled start arrives late (day 3 came 15.5 h late) | No new commit on the branch by about 11:00 UTC on a working day | The evening check-in tells the user; the next start picks up | Green since the fresh-session schedule |
+| RW6 | Phone touch in the 3D arm (W-C D1) is unconfirmed on real hardware | Only an emulated phone with software rendering was tested | Ask the user, or a participant before their session, to try the published link on a real phone; if touch fails, phone participants get the story arm first | Open |
+| RW7 | Participants not booked | Fewer than 2 booked by Fri 11 | Remind the user in the Fri 11 check-in; sessions run with whoever is available (§7) | Open: the user's item |
+| RW8 | Hosted site differs from the local build | A G1 or G5 hosted check fails after publishing | Do not send the links; fix and re-publish | Open: the live site is still the older `bbd87fb` |
