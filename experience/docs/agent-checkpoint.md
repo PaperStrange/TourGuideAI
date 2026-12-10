@@ -18,7 +18,15 @@ with three personas one at a time, and Friday publishing kept with a trimmed rou
 4. K4.
 5. K5.
 
-The q98 lossy candidate still awaits the user's decision (D3).
+**User decisions, 10 Dec:**
+- **D3:** the q98 lossy candidate is rejected. K7 ships the lossless model, and the
+  4 MiB gate stays open as a known exception.
+- **D13:** the protocol is approved. Raw session notes stay private outside the
+  (public) repository, and only the synthesis is committed (D13a). The user moderates
+  in English (D13b). Unverified protocol lines stay open as release-gate checks G1–G8,
+  listed at the end of `value-test-protocol.md` and checked at the K7 go/no-go (D13c).
+- The user added `PaperStrange/TourGuideAI` to the environment's repositories, so
+  fresh scheduled sessions start with the code.
 
 8–9 December 2026 · R27 day 2: K2 and K3 done; walkthrough round 1 running.
 

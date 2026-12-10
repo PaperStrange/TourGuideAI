@@ -1,6 +1,9 @@
 # R27 value-test session protocol
 
-2 December 2026 · Draft for the user's review before sessions start (14–17 Dec).
+2 December 2026 · **Approved by the user on 10 December 2026 (D13)**, with three
+decisions: raw notes stay private and only the synthesis is public (D13a); the user
+moderates every session in English (D13b); and items not yet verified stay open as
+checks at the release gate (D13c, see the end of this file). Sessions run 14–17 Dec.
 Owner: product / QA. Part of the [R27 value-test increment](value-test-increment.md),
 item R27-A.
 
@@ -22,7 +25,8 @@ result feeds the R28 decision in §5 of the increment.
 | Identity | Pseudonymous IDs **P1–P4** only. No names, contacts or faces in the repository. |
 | Background recorded | Been to Kyoto (never / once / more); plays 3D games (rarely / sometimes / often); preferred language (EN / ZH); relationship to the remark's author (none for the AI remark; for the stage-2 contributor: stranger / acquaintance / friend). |
 | Device recorded | Device model, OS, browser and version, input (mouse / touch / trackpad), connection (Wi-Fi / mobile). These also serve R27-F. |
-| Consent | Before starting, read the consent lines below and record a yes. Notes describe actions and quotes; **no audio, video or screen recording** unless the participant separately agrees, and even then it stays outside the repository. |
+| Consent | Before starting, read the consent lines below and record two answers: consent to the session, and separately whether short quotes may appear in the public summary. Notes describe actions and quotes; **no audio, video or screen recording** unless the participant separately agrees, and even then it stays outside the repository. |
+| Moderator and language (D13b) | The user moderates every session **in English**. Participants who use the Chinese interface hear the English prompts and may answer in either language; note the language of each answer. |
 
 Consent lines to read aloud:
 
@@ -30,6 +34,9 @@ Consent lines to read aloud:
 > stop at any time. I'll take written notes on what you do and say, under a code
 > like P1, without your name. Anything you type stays in this browser unless you
 > choose to share it. Is that OK?"
+>
+> "Afterwards we write a short public summary. May I quote a sentence or two of what
+> you say, without your name? It's fine to say no."
 
 ## Assignment and order
 
@@ -83,15 +90,23 @@ preference.
 
 ## Records
 
-Per participant, a note file `p<N>.md` in
-`experience/evidence/realism-01/value-test-sessions/` with this template:
+**Privacy (D13a).** The repository is public, so participants' raw notes are **never
+committed**. The moderator keeps one private note file per participant (`p<N>.md`)
+outside the repository, in the moderator's own private storage. The repository's
+`experience/evidence/realism-01/value-test-sessions/` holds only:
+- its README;
+- this template;
+- the synthesis, which uses P-codes and quotes only participants who agreed to be quoted.
+
+Template for the private note files:
 
 ```markdown
 # P<N> · <date> · <EN|ZH> · first arm <walk|story>
 Background: Kyoto <…> · 3D games <…> · relationship to author <…>
 Device: <model> · <OS> · <browser + version> · <input> · <connection>
 Remark shown: <remark A, stage-1 AI | stage-2 contributor> · continuation remarks: <01 id, 03 id>
-Consent: yes, notes only
+Consent: yes, notes only · public quotes: <yes | no>
+Answer language: <EN | ZH | mixed>
 
 ## First arm
 - First meaningful action at <m:ss>: <…>
@@ -118,12 +133,12 @@ Would continue with: <walk|story|either|neither> · Because: "<…>"
 Friction 3D: <…> · Friction story: <…>
 ```
 
-The page's **Download my feedback** (下载我的反馈) file, where the participant agrees, is saved as
-`p<N>-feedback.json` beside the note. It holds the trial record (including the
-continuation offer and response) and the 1–5 score, not notes or camera positions.
-The export passes in the browser suite; confirm it once on a real device before
-the first session. The folder README lists
-every file with its byte count and SHA-256, as for other evidence.
+The page's **Download my feedback** (下载我的反馈) file, where the participant agrees, is kept
+privately as `p<N>-feedback.json` beside the private note. It holds the trial record
+(including the continuation offer and response) and the 1–5 score, not notes or camera
+positions. The synthesis may cite counts from these files; the files themselves stay
+private. The repository folder's README lists its own files with byte counts and
+SHA-256, as for other evidence.
 
 ## Synthesis (18 Dec)
 
@@ -139,3 +154,21 @@ Mitsui corner's details. Write it as counts with reasons ("3 of 4 continued: …
 never as a rate. This shows whether people want more after one borrowed look. It
 does not show that three moments are better than one: the sequence is always seen
 second.
+
+## Release-gate checks still open (D13c)
+
+The user approved this protocol with every line that is not yet verified left open,
+to be checked at the K7 go/no-go on Friday 11 December. K7 does not publish while any
+line below is unresolved; each is either verified, with evidence, or reported to the
+user with its effect on the sessions.
+
+| # | Protocol line that depends on it | Check at the release gate | Status 10 Dec |
+| --- | --- | --- | --- |
+| G1 | First-arm links `?mode=walk` / `?mode=story`, second-arm links `continue=0` | Open each link on the **published** site in EN and ZH; the second arm shows one moment, no offer, and keeps the first answer | Verified locally (K3 browser checks); hosted check pending |
+| G2 | "Another way to see the same place": the photo version shows the real place | The story arm shows the licensed Panoramax photographs with attribution, not the synthetic illustration (K4) | Pending K4 |
+| G3 | The 3D arm's shared look and the recall question "the corner building across the crossing" | The 3D arm frames the same corner as the photograph (K5), so the recall question fits both arms | Pending K5 |
+| G4 | Step 0 copy check | Labels name the AI guide in both languages | Verified (K1 content test) |
+| G5 | "Begin again" or a fresh private window between participants | On the published site, "Begin again" clears notes, trial record and the continuation answer | Verified locally; hosted check pending |
+| G6 | "Download my feedback" | The export works on a real phone and a real desktop browser, and includes the continuation fields | Browser suite only; real-device check pending |
+| G7 | ~35-minute session | The full script fits in about 35 minutes on an ordinary connection, in a timed dry run by the moderator or an agent walkthrough | Unverified |
+| G8 | Moderator in English with Chinese-UI participants (D13b) | The English prompts make sense against the Chinese interface: the offer, the button names and the recall question | Unverified |

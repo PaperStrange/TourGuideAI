@@ -163,7 +163,7 @@ part of the decision.
 | --- | --- | --- | --- |
 | D1 | Sprint focus | (a) value test + bounded perf; (b) continue the handover's engineering order (payload, then route); (c) pivot now to story-first | **Decided: (a)** |
 | D2 | Participants | Who can join sessions in 14–17 Dec, remote or in person | **Decided: 2–4 people** |
-| D3 | 4 MiB gate if the lossless trial does not close it | (i) accept a stated, reviewed lossy trade-off; (ii) count the initial photograph separately and document it; (iii) keep the gate open and move on | **Decided: (i)**, reviewed by the user before release |
+| D3 | 4 MiB gate if the lossless trial does not close it | (i) accept a stated, reviewed lossy trade-off; (ii) count the initial photograph separately and document it; (iii) keep the gate open and move on | **Decided: (i)**, reviewed by the user before release. **Outcome 10 Dec:** after reviewing the [q98 candidate](../../evidence/realism-01/connector-surface-lossless/README.md), the user **rejected it**. The release stays lossless, and the 4 MiB first-view gate stays open as a known exception (4,493,752 bytes hosted). |
 | D4 | Author of the shared remark | Real contributor, or a labeled team-authored example | **Decided: both, in stages.** AI agent first (labeled), then a real contributor from the DC community |
 | D5 | Chinese script | Simplified only, or also Traditional (Taiwan/HK arrivals to Japan grew in 2026 while mainland arrivals fell ~56%) | **Decided: EN + Simplified Chinese for now.** Revisit if participants or community members read Traditional Chinese |
 | D6 | Sprint length and dates | 1 week or 2 weeks | **Decided: 2 weeks, Mon 7 – Fri 18 Dec 2026** |
@@ -173,7 +173,7 @@ part of the decision.
 | D10 | How a DC community contributor submits | Via the site or by message | **Decided: Discord, via the site.** The contributor uses the perspective page's "keep a view + sentence" and share link, then posts the link in the Discord server with consent to show it |
 | D11 | Stage-1 remark | Candidates A, B, C in the [drafts](research/remark-drafts-20261202.md) | **Decided: A** ("first look", position 70, the Mitsui corner) |
 | D12 | Chinese spelling of the crossing | 烏丸 or 乌丸 | **Decided: 乌丸** in Chinese UI text, matching the existing UI; Japanese proper names keep 烏丸. English uses "Shijō–Karasuma" (lesson L07) |
-| D13 | Session protocol | Approve or change the [protocol](value-test-protocol.md) | **Open:** the user is holding this for now; sessions are 14–17 Dec |
+| D13 | Session protocol | Approve or change the [protocol](value-test-protocol.md) | **Approved 10 Dec**, with: raw notes private and only the synthesis public, because the repository is public (D13a); the user moderates every session in English (D13b); unverified lines kept open as release-gate checks G1–G8 at the K7 go/no-go (D13c) |
 | D14 | One moment or three | Offer to continue; random split via Discord; both in stages; full 2×2 | **Decided 3 Dec: offer to continue** (see "Structure contrast") |
 | D15 | Authorship of moments 01 and 03 | All AI-written, or keep the studio remarks | **Decided 3 Dec: all AI-written**, with the same checks and user approval as remark A |
 | D16 | Remark for moment 01 (crossing) | AR-1, AR-2, AR-3 in the [continuation drafts](research/remark-drafts-continuation-20261203.md) | **Decided 3 Dec: AR-2** (both buildings share 長刀鉾町; the street as the middle of a 両側町) |
@@ -245,14 +245,15 @@ Environment notes for any session that executes R27:
 | Tue 8 → Thu 10 | **W1 · Agent walkthrough, round 1** (see below), on the build with K1 and K3. Re-run 10 Dec with three personas, one at a time (D22) | Three persona reports; findings triaged into must-fix / should-fix / note |
 | Wed 9 → Thu 10 | **K4 · Photo arm (R27-C).** A reproducible, tracked tool that produces perspective views from `rank-70` and `c76c8058` at the chosen viewpoints, replacing the synthetic "illustrated view" images, with "Photograph · Irvin Chen / Panoramax Taiwan · CC BY-SA 4.0" attribution | Tool README; output hashes; the three views checked against the remarks |
 | Wed 9 → Thu 10 | **K5 · 3D arm (R27-B, D7, D18).** Fixed cameras at the photo viewpoints for all three moments (see the registration risk above); the captured surface as the "look closer" moment for remark A | Browser checks; one recorded frame per shared look |
-| Thu 10 → Fri 11 | **K6 · Full verification.** Perspective suite in EN/ZH on desktop and phone layouts; surface race checks; gates; verifier. Create `experience/evidence/realism-01/value-test-sessions/` with its README and note template | All pass |
+| Thu 10 → Fri 11 | **K6 · Full verification.** Perspective suite in EN/ZH on desktop and phone layouts; surface race checks; gates; verifier. Create `experience/evidence/realism-01/value-test-sessions/` with its README and note template; the README states that raw notes stay private (D13a) | All pass |
 | Fri 11 | **W2 · Round 2, trimmed (D23):** re-check each must-fix finding from round 1 on the complete build | No open must-fix finding |
-| Fri 11 | **K7 · Publish.** Package, publish to Pages, verify every served byte and the ordinary HTTPS journey, update the checkpoint, send the user the participant links | Hosted checks pass |
-| 14–17 Dec | Sessions (user's participants; protocol as approved) | Notes `p1.md`…`p4.md` |
+| Fri 11 | **K7 · Publish.** Go/no-go includes the protocol's release-gate checks G1–G8 (D13c). Package (lossless model, D3), publish to Pages, verify every served byte and the ordinary HTTPS journey, update the checkpoint, send the user the participant links | Hosted checks pass; G1–G8 each verified or reported |
+| 14–17 Dec | Sessions (user's participants, moderated by the user in English; protocol as approved) | Private notes `p1.md`…`p4.md`, outside the repository |
 | Fri 18 | Synthesis and R28 recommendation; fold the market review into the competitor board (R27-E) | Synthesis page committed |
 
-Publishing (K7) waits until K1–K6 pass and no must-fix walkthrough finding is open.
-If K2 produces a lossy candidate, nothing lossy ships before the user accepts it.
+Publishing (K7) waits until K1–K6 pass, no must-fix walkthrough finding is open, and
+each of the protocol's release-gate checks G1–G8 is verified or reported to the user.
+The user rejected the lossy candidate (D3), so K7 ships the lossless model.
 
 ### Agent walkthrough pilot (added 7 December at the user's request)
 

@@ -1,5 +1,12 @@
 # R27-D first-view trial · 7–8 December 2026
 
+**Decision 10 December 2026 (D3): the user rejected the q98 lossy candidate.** The
+release stays lossless, and the 4 MiB first-view gate stays open as a known
+exception (4,493,752 bytes hosted). The candidate and its measurements below are kept
+as the record of what was offered; nothing lossy was published. The lossless 16-bit
+index and zopfli savings (51,461 bytes) are also not shipped in R27, because they
+don't close the gate and would need a new release QA baseline.
+
 Task K2 of the [R27 value-test increment](../../../sprints/realism-01/value-test-increment.md):
 one lossless reduction of the Kyoto surface's first view, time-boxed to two days,
 then (decision D3) one explicit lossy candidate for the user's review if the gap
