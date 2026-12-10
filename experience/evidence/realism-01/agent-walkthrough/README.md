@@ -18,8 +18,8 @@ people take part. They are not human data and are not counted in the value test.
 | Persona | Experience | Language · device | Part 1 / part 2 | Status |
 | --- | --- | --- | --- | --- |
 | W-A | First trip abroad; plans with maps and blogs | EN · desktop 1440×900 | walk / story (`continue=0`) | Report below |
-| W-B | Kyoto repeat visitor; sceptical of AI-written content | EN · laptop 1280×800, trackpad | story / walk (`continue=0`) | Running |
-| W-C | Armchair traveller in mainland China; social feeds | ZH · phone | walk / story (`continue=0`) | Next |
+| W-B | Kyoto repeat visitor; sceptical of AI-written content | EN · laptop 1280×800, trackpad | story / walk (`continue=0`) | Report below |
+| W-C | Armchair traveller in mainland China; social feeds | ZH · phone (Pixel 7) | walk / story (`continue=0`) | Stopped at the usage limit; resumed 06:25 UTC |
 
 The first attempt on 9 December ran five agents in parallel; all five hit the usage limit
 before writing a report. Their partial files stay in `artifacts/realism-01/agent-walkthrough/r1/`.
@@ -42,6 +42,33 @@ The two suggested must-fix findings:
 D7 (silent resume and a skipped stop 2) may come from the agent reopening the page at every
 step, which it reported in section 9. Triage should check D7 with a scripted single visit.
 
+## W-B results
+
+W-B chose **Continue** at the offer ("one hedged note is not enough to judge"), gave the
+reflection a 3, and said they would come back to Map & story. The report lists 26 defects
+(2 must-fix, 10 should-fix, 14 notes) and 5 problems with the moderator's script.
+
+W-B's attempt to write its report file was refused by the permission check (W-A's was
+not), so it returned the report in its final message. The planning session saved that text
+unchanged in `w-b-report.md` at the user's request, with a provenance note at the top.
+
+The two suggested must-fix findings:
+
+1. **D1:** the same "The photograph shows…" contradiction that W-A reported (W-A's D1).
+2. **D2 (study):** the part-2 reflection opens pre-filled with the part-1 score and
+   sentence, because both parts share browser storage. Feedback on the two arms mixes.
+
+Both agents also reported, independently:
+- "01 / 01" hiding the other two stops;
+- the scroll wheel zooming the 3D view in walk mode;
+- notes that never say whether the columns are original;
+- a map without Karasuma or a north arrow, and "Daiya" left unexplained;
+- the ambiguous corner-building recall question;
+- a part 2 that is not comparable with part 1.
+
+Agreement between agents shares a model family and is not validation. Each finding is
+reproduced before it is fixed.
+
 Triage into must-fix / should-fix / note is still to do (Thursday 10 December session).
 
 ## Files
@@ -52,8 +79,13 @@ Triage into must-fix / should-fix / note is still to do (Thursday 10 December se
 | `w-a-p1-02-after-begin.png` | 666,350 | `ed675f54ab5997c04275b1a41db2c6283114767846d96e6e358cc8b17dd4ac42` |
 | `w-a-p1-08-about-this-place.png` | 471,241 | `e7a1f7fce578e0d4abca2b81cc15b3282fe2039bff7694676d2e2299352ca53b` |
 | `w-a-p2-03-story-sliders.png` | 569,827 | `72e0414610b8e58a40a230474f843670db35c49c929c5c94db8c6acb1340f585` |
+| `w-b-report.md` | 16,487 | `45cb71b27bf71e605b3cbf3ef3c49826ce7aec7fe7bf30c6aa16afb4353722e3` |
+| `w-b-p1-04-guide-note.png` | 406,772 | `a0bca7357c964851318271ba565d3f84ffb451615657fb959b4e7528855ed576` |
+| `w-b-p2-04-walk-finished.png` | 70,279 | `e0f60c28da2a5c05a2ca22e86cdc12d349c28555fb75d98c4faab7cf9e0e33bf` |
 
-The three screenshots show D2 (disabled note button), D1 (the photograph wording) and D1/D14
-(the "not a photograph" label and the story sliders). W-A's other 12 screenshots and its step
-scripts stay in the ignored folder `artifacts/realism-01/agent-walkthrough/r1-rerun/W-A/`,
-which exists only in this container.
+W-A's three screenshots show its D2 (disabled note button), D1 (the photograph wording) and
+D1/D14 (the "not a photograph" label and the story sliders). W-B's two show its D6 (a "pale"
+note beside a dark model) and D2 (the pre-filled part-2 reflection). The other screenshots,
+logs and step scripts stay in the ignored folders
+`artifacts/realism-01/agent-walkthrough/r1-rerun/W-A/` and `…/W-B/`, which exist only in
+this container.

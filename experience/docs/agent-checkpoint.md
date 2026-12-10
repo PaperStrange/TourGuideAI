@@ -13,7 +13,9 @@ with three personas one at a time, and Friday publishing kept with a trimmed rou
 2. W1 reports are committed to `experience/evidence/realism-01/agent-walkthrough/` as each
    persona finishes, because a fresh container does not have the planning session's ignored
    `artifacts/`. W-A was committed at about 01:00 UTC (17 defects, 2 suggested must-fix).
-   W-B started at about 01:00 UTC and W-C follows it. If a persona's report is
+   W-B was committed at about 06:30 UTC (26 defects, 2 suggested must-fix). W-C hit the
+   usage limit before the 05:30 UTC reset and was resumed in the planning session at
+   06:25 UTC. If a persona's report is
    not committed, run it here, one at a time, with
    `experience/evidence/realism-01/agent-walkthrough/persona-prompt-template.md`.
    First build the page and serve the build at `127.0.0.1:4193`. No app code has changed since `40cdb49`.
