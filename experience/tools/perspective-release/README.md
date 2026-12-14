@@ -5,7 +5,10 @@
 releases only added preview folders. This tool keeps that site intact.
 - It replaces `perspective.html`.
 - It adds only the new hashed files that page needs: the static and dynamic imports from the
-  Vite manifest, their CSS and assets, and their source maps.
+  Vite manifest, their CSS and assets, and the source maps of the new scripts.
+- Scripts already published with identical bytes keep their published source maps. A source
+  map records source paths relative to the build folder, so a build under `artifacts/`
+  differs from the original `experience/dist` build in those paths only.
 - Every other published path keeps its bytes.
 - If any file the page needs already exists on `gh-pages` with different bytes, the tool
   stops: it never overwrites a file that other pages share.

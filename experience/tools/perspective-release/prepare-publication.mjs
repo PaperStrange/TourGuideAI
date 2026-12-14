@@ -47,13 +47,14 @@ for (const key of seen) {
   paths.add(entry.file);
   for (const extra of [...(entry.css ?? []), ...(entry.assets ?? [])]) paths.add(extra);
 }
-for (const file of [...paths]) {
-  if (!file.endsWith('.js')) continue;
-  try { await access(path.join(dist, `${file}.map`)); paths.add(`${file}.map`); } catch { /* 没有 source map 的文件不补 */ }
-}
-
 await git(['read-tree', parent]);
 const live = new Set((await git(['ls-files', '-z'])).toString().split('\0').filter(Boolean));
+// 只为新增的脚本附上 source map。已发布且字节相同的脚本保留原有的 map：
+// map 里记录的源文件相对路径取决于构建目录，内容相同的脚本不应因此改动
+for (const file of [...paths]) {
+  if (!file.endsWith('.js') || live.has(file)) continue;
+  try { await access(path.join(dist, `${file}.map`)); paths.add(`${file}.map`); } catch { /* 没有 source map 的文件不补 */ }
+}
 const files = [];
 for (const file of [...paths].sort()) {
   const filename = path.resolve(dist, file);
