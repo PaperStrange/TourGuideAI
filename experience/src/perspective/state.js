@@ -29,8 +29,14 @@ export function normalizeMoment(value) {
 export function createRecord({ mode = 'walk', locale = 'en' } = {}) {
   return { version: 1, chapter: PERSPECTIVE_CHAPTER.id, mode: mode === 'story' ? 'story' : 'walk',
     locale: locale === 'zh' ? 'zh' : 'en', index: 0, revealedIds: [], moments: [],
-    trial: { assignment: mode === 'story' ? 'story' : 'walk', source: 'random', crossover: false }, feedback: null,
-    continuation: null };
+    trial: { assignment: mode === 'story' ? 'story' : 'walk', source: 'random', crossover: false },
+    reflections: { walk: null, story: null }, continuation: null };
+}
+
+// 每种形式各有一份感受（走查 W-B D2，发布检查 G9）：第二种形式不会带出第一种形式的分数与理由
+export function normalizeReflection(value) {
+  if (!object(value) || !Number.isInteger(value.score) || value.score < 1 || value.score > 5) return null;
+  return { score: value.score, note: typeof value.note === 'string' ? value.note.slice(0, MAX_NOTE_LENGTH) : '' };
 }
 
 // “继续看看”提议的记录（决定 D14）：是否启用、提出时间、回答与回答时间；旧记录没有此字段时为 null
@@ -59,10 +65,11 @@ export function normalizeRecord(raw) {
     crossover: raw.trial.crossover === true,
   };
   record.continuation = normalizeContinuation(raw.continuation);
-  if (object(raw.feedback) && Number.isInteger(raw.feedback.score) && raw.feedback.score >= 1 && raw.feedback.score <= 5) {
-    record.feedback = { score: raw.feedback.score,
-      note: typeof raw.feedback.note === 'string' ? raw.feedback.note.slice(0, MAX_NOTE_LENGTH) : '',
-      mode: raw.feedback.mode === 'story' ? 'story' : 'walk' };
+  if (object(raw.reflections)) {
+    for (const mode of ['walk', 'story']) record.reflections[mode] = normalizeReflection(raw.reflections[mode]);
+  } else if (object(raw.feedback)) {
+    // 旧记录只有一份 feedback：按保存时的形式放回对应位置
+    record.reflections[raw.feedback.mode === 'story' ? 'story' : 'walk'] = normalizeReflection(raw.feedback);
   }
   return record;
 }
@@ -91,9 +98,9 @@ export function removeMoment(record, id) {
 
 export function feedbackReport(record) {
   const value = normalizeRecord(record);
-  if (!value || !value.feedback) return null;
-  return { version: 1, experiment: 'borrow-eyes-r27', chapter: value.chapter,
+  if (!value || (!value.reflections.walk && !value.reflections.story)) return null;
+  return { version: 2, experiment: 'borrow-eyes-r27', chapter: value.chapter,
     locale: value.locale, trial: value.trial, continuation: value.continuation, viewedMoments: value.revealedIds,
-    savedMomentCount: value.moments.length, feedback: value.feedback,
+    savedMomentCount: value.moments.length, reflections: value.reflections,
     notice: 'One local self-report. Not a controlled study result. Personal saved notes and camera positions are excluded.' };
 }

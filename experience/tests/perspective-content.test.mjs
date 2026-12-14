@@ -67,3 +67,16 @@ test('author labels name the AI guide in both languages and no studio wording re
     }
   }
 });
+
+// 走查 W-A D1 / W-B D1：页面只显示三维模型或插画，任何文字都不能说画面就是照片
+test('no moment text claims that the view on the page is a photograph', () => {
+  for (const moment of MOMENTS) {
+    for (const field of ['invitation', 'remark', 'fact', 'imageAlt']) {
+      assert.ok(!/photograph shows|photo shows|in the photograph|in the photo\b/i.test(moment[field].en), `${moment.id}.${field} EN`);
+      assert.ok(!/照片中|照片里|照片上可以/.test(moment[field].zh), `${moment.id}.${field} ZH`);
+    }
+  }
+  const first = MOMENTS[0].fact;
+  assert.match(first.en, /the view on this page is not that photograph/);
+  assert.match(first.zh, /本页的画面并不是那张照片/);
+});

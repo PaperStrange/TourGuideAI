@@ -8,6 +8,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { MOMENTS } from '../src/content/perspectives.js';
 import { createRecord } from '../src/perspective/state.js';
+import { text } from '../src/perspective/copy.js';
 // 按 id 查找时刻序号，避免测试依赖章节内的排列顺序
 const momentIndex = id => MOMENTS.findIndex(item => item.id === id);
 
@@ -276,21 +277,36 @@ try {
     await download.saveAs(downloadPath);
     const feedback = JSON.parse(readFileSync(downloadPath));
     report.outputs.push({ name: 'automated-feedback-fixture.json', path: downloadPath, sha256: sha(readFileSync(downloadPath)) });
-    check('feedback-export-is-explicit-local-and-excludes-personal-content', feedback.feedback.score === 4
-      && feedback.feedback.note.includes('AUTOMATED QA FIXTURE') && !JSON.stringify(feedback).includes(secondNote)
+    check('feedback-export-is-explicit-local-and-excludes-personal-content', feedback.reflections.story.score === 4
+      && feedback.reflections.story.note.includes('AUTOMATED QA FIXTURE') && feedback.reflections.walk === null
+      && !JSON.stringify(feedback).includes(secondNote)
       && !Object.hasOwn(feedback, 'moments') && !Object.hasOwn(feedback, 'successRate'), feedback);
     await page.locator('#reset-button').click(); await page.locator('#cancel-reset').click();
     check('cancel-reset-retains-private-record', (await stored(page)).moments.length === 1, {});
     await page.locator('#reset-button').click(); await page.locator('#confirm-reset').click();
     check('reset-clears-only-this-experience', (await stored(page)).moments.length === 0
-      && (await stored(page)).feedback === null, await stored(page));
+      && (await stored(page)).reflections.walk === null && (await stored(page)).reflections.story === null, await stored(page));
     await isolation(page, 'story-keeps-kyoto-save-and-appearance-unchanged');
     await close(context);
   });
 
   await runCase('live-experience', async () => {
     const { page, context } = await scenario('live-experience', { url: `${entry}&mode=walk&lang=en` });
-    await begin(page); await arrive(page, 'live-arrive');
+    await begin(page);
+    // 走查 W-A D2/D3：短评未开放时要说明原因，到达观察点时要用状态提示告知
+    await page.evaluate(() => {
+      window.__statusLog = [];
+      const status = document.querySelector('#status');
+      new MutationObserver(() => { if (status.textContent) window.__statusLog.push(status.textContent); })
+        .observe(status, { childList: true, characterData: true, subtree: true });
+    });
+    const lockedHint = { disabled: await page.locator('#reveal').isDisabled(), visible: await page.locator('#reveal-hint').isVisible(),
+      text: await page.locator('#reveal-hint').innerText(), describedBy: await page.locator('#reveal').getAttribute('aria-describedby') };
+    check('locked-note-explains-what-opens-it', lockedHint.disabled && lockedHint.visible && lockedHint.describedBy === 'reveal-hint'
+      && ['revealLoading', 'revealOnTheWay', 'revealAway'].some(name => text('en', name) === lockedHint.text), lockedHint);
+    await arrive(page, 'live-arrive');
+    const unlocked = { hintHidden: await page.locator('#reveal-hint').isHidden(), log: await page.evaluate(() => window.__statusLog) };
+    check('arrival-announces-that-the-note-is-ready', unlocked.hintHidden && unlocked.log.includes(text('en', 'revealReady')), unlocked);
     await capture(page, 'perspective-live-opening-en');
     const beforeFocus = await liveState(page);
     await page.locator('#look-here').click(); await waitLive(page);
@@ -480,6 +496,11 @@ try {
     await accept.page.reload(); await begin(accept.page);
     check('returning-participant-keeps-the-answer-and-is-not-asked-again', await visibleTabs(accept.page) === 3
       && JSON.stringify((await stored(accept.page)).continuation) === JSON.stringify(continued), {});
+    // 第一种形式先留下一份感受，用于检查第二种形式不会带出它（G9）
+    await accept.page.locator('#finish').click();
+    await accept.page.locator('#feedback-score').selectOption('2');
+    await accept.page.locator('#feedback-note').fill('AUTOMATED QA FIXTURE — first version.');
+    await accept.page.locator('#save-feedback').click();
     // 第二种形式（continue=0）：同一浏览器内只显示开场时刻，不提议，也不改动已记录的回答
     await accept.page.goto(`${entry}&mode=walk&lang=en&continue=0`); await begin(accept.page);
     check('second-version-shows-the-single-moment-without-an-offer', await visibleTabs(accept.page) === 1
@@ -489,6 +510,15 @@ try {
     check('second-version-finishes-and-keeps-the-first-answer', await accept.page.locator('#reflection').isVisible()
       && await accept.page.locator('#continue-offer').isHidden()
       && JSON.stringify((await stored(accept.page)).continuation) === JSON.stringify(continued), (await stored(accept.page)).continuation);
+    const secondForm = { score: await accept.page.locator('#feedback-score').inputValue(), note: await accept.page.locator('#feedback-note').inputValue(),
+      arm: await accept.page.locator('#reflection-arm').innerText(), stored: (await stored(accept.page)).reflections };
+    check('second-version-reflection-starts-empty-and-names-its-version', secondForm.score === '' && secondForm.note === ''
+      && secondForm.arm === text('en', 'reflectionFor', { mode: text('en', 'modeWalk') })
+      && secondForm.stored.story?.score === 2 && secondForm.stored.walk === null, secondForm);
+    await accept.page.locator('#feedback-score').selectOption('5'); await accept.page.locator('#save-feedback').click();
+    const bothArms = (await stored(accept.page)).reflections;
+    check('each-version-keeps-its-own-reflection', bothArms.story.score === 2 && bothArms.story.note.includes('first version')
+      && bothArms.walk.score === 5 && bothArms.walk.note === '', bothArms);
     await close(accept.context);
     // 到此结束：打开回顾，其余时刻保持隐藏
     const decline = await scenario('continue-offer-finish', { url: `${entry}&mode=story&lang=zh` });

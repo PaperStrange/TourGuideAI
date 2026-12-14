@@ -1,5 +1,27 @@
 # Agent checkpoint · Explore and Together homepage
 
+14 December 2026 · Must-fixes fixed and walked through; nothing published.
+
+None of the six scheduled sessions for 10–11 December ran. The server stopped each one
+before it started because the run needed usage credits on the user's plan, then turned it
+off. So no work happened between 10 Dec 06:36 UTC and 14 Dec, and Fri 11 publishing was
+missed. The live site is still `bbd87fb`, which shows the old "Read the studio's thought" and
+"Studio sample" labels. Work now happens in live sessions.
+
+The user brings Discord community members in on Tue 15 Dec. On 14 Dec, in the planning
+session:
+- the three round-1 must-fix findings were fixed: the "photograph" text, separate
+  reflections per version (G9), and a hint plus an arrival notice for the locked note button;
+- the revised moderator script was walked end to end for three simulated setups
+  ([session walkthrough](../evidence/realism-01/session-walkthrough/README.md)).
+
+Results: unit tests 245/245, browser suite 104/104, walkthrough 78/78, gates 17/17,
+verifier passed.
+
+**Publishing waits for the user's explicit yes** (14 Dec instruction). K4 (photo version)
+and K5 (matched 3D cameras) are not built, so a publish now is a pilot of the experience,
+not the 3D-versus-photo comparison (G2 and G3 not met).
+
 10 December 2026 · Usage-window rules adopted; the sprint is one day behind.
 
 All five round-1 walkthrough agents hit the 5-hour usage limit before writing reports.

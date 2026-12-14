@@ -166,8 +166,8 @@ Feedback file: <sent | declined> · Sentence for a friend: "<…>"
 
 The page's **Download my feedback** (下载我的反馈) file, where the participant agrees, is kept
 privately as `p<N>-feedback.json` beside the private note. It holds the trial record
-(including the continuation offer and response) and the 1–5 score, not notes or camera
-positions. The synthesis may cite counts from these files; the files themselves stay
+(including the continuation offer and response) and a separate 1–5 score and reason for
+each version the participant rated (since 14 Dec, G9), not notes or camera positions. The synthesis may cite counts from these files; the files themselves stay
 private. The repository folder's README lists its own files with byte counts and
 SHA-256, as for other evidence.
 
@@ -202,5 +202,5 @@ user with its effect on the sessions.
 | G5 | "Begin again" or a fresh private window between participants | On the published site, "Begin again" clears notes, trial record and the continuation answer | Verified locally; hosted check pending |
 | G6 | "Download my feedback" | The export works on a real phone and a real desktop browser, and includes the continuation fields | Browser suite only; real-device check pending |
 | G7 | ~35-minute session | The full script fits in about 35 minutes on an ordinary connection, in a timed dry run by the moderator or an agent walkthrough | Unverified |
-| G8 | Moderator in English with Chinese-UI participants (D13b) | The English prompts make sense against the Chinese interface: the offer, the button names and the recall question | Unverified |
-| G9 | Step 5's second arm in the same browser (added 10 Dec) | The second arm's reflection starts empty, so each arm's score is its own (walkthrough finding W-B D2) | Pending W1 triage |
+| G8 | Moderator in English with Chinese-UI participants (D13b) | The English prompts make sense against the Chinese interface: the offer, the button names and the recall question | Button names match the glossary on the local build (14 Dec walkthrough); a person checking the prompts against the Chinese page is still pending |
+| G9 | Step 5's second arm in the same browser (added 10 Dec) | The second arm's reflection starts empty, so each arm's score is its own (walkthrough finding W-B D2) | Fixed and verified locally, 14 Dec ([session walkthrough](../../evidence/realism-01/session-walkthrough/README.md)); hosted check pending |

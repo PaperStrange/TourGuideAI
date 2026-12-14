@@ -322,13 +322,19 @@ day reads the repository, compares progress with this plan and reports to the us
 the agent checkpoint for the schedule). A red status needs a decision from the user, so
 the session reports it rather than working around it.
 
-| # | Risk to Fri 11 publishing and the 14–17 Dec sessions | Signal | Action if it turns red | Status 10 Dec 06:50 UTC |
+**14 December:** none of the six scheduled sessions for 10–11 December ran. The server
+stopped each one before it started, because the run needed usage credits on the user's plan,
+and then turned it off. The evening check-ins were stopped the same way, so no warning went
+out. Nothing was built between 10 Dec 06:36 UTC and 14 Dec; Fri 11 publishing was missed.
+Until credits are enabled, this table is updated in live sessions.
+
+| # | Risk to Fri 11 publishing and the 14–17 Dec sessions | Signal | Action if it turns red | Status 14 Dec 04:15 UTC |
 | --- | --- | --- | --- | --- |
-| RW1 | Thursday overload: triage of about 63 findings, the must-fixes, K4 and K5 in one day | K4 not committed by the end of the 14:05 session, or K5 not started | Report to the user with two options: publish Fri 11 with the K5 part finished so far, or publish by Mon 14 morning before the first session | Amber: one day behind the original plan |
-| RW2 | K5 cannot frame the photo's corner in 3D (registration, §7) | Remaining offset too large for the recall question to fit both arms (G3) | Report G3 as unresolved at the K7 go/no-go, with the offset | Open: not started |
-| RW3 | A must-fix stays open | W2 re-check fails on Fri 11 | K7 does not publish; report which finding and what blocks it | Open: 3 must-fix candidates (the "photograph" text, the pre-filled second-arm reflection, the grey note button) |
+| RW1 | Thursday overload: triage of about 63 findings, the must-fixes, K4 and K5 in one day | K4 not committed by the end of the 14:05 session, or K5 not started | Report to the user with two options: publish Fri 11 with the K5 part finished so far, or publish by Mon 14 morning before the first session | **Red:** no work ran on Thu 10 or Fri 11; K4 and K5 not built. The user chose to fix the must-fixes and walk through the build first, and to publish only on their yes |
+| RW2 | K5 cannot frame the photo's corner in 3D (registration, §7) | Remaining offset too large for the recall question to fit both arms (G3) | Report G3 as unresolved at the K7 go/no-go, with the offset | Open: K5 not started; G2 and G3 not met, so the 3D-versus-photo comparison cannot run yet |
+| RW3 | A must-fix stays open | W2 re-check fails on Fri 11 | K7 does not publish; report which finding and what blocks it | Green: all three fixed and re-checked locally on 14 Dec ([session walkthrough](../../evidence/realism-01/session-walkthrough/README.md)) |
 | RW4 | Usage window cuts a session short | A session ends without a checkpoint entry or push | The next start resumes from the checkpoint; never run agents in parallel | Amber: W-C hit the limit once on 10 Dec |
-| RW5 | A scheduled start arrives late (day 3 came 15.5 h late) | No new commit on the branch by about 11:00 UTC on a working day | The evening check-in tells the user; the next start picks up | Green since the fresh-session schedule |
+| RW5 | A scheduled start arrives late (day 3 came 15.5 h late) | No new commit on the branch by about 11:00 UTC on a working day | The evening check-in tells the user; the next start picks up | **Red:** scheduled runs need usage credits on the plan; work moves to live sessions until credits are enabled |
 | RW6 | Phone touch in the 3D arm (W-C D1) is unconfirmed on real hardware | Only an emulated phone with software rendering was tested | Ask the user, or a participant before their session, to try the published link on a real phone; if touch fails, phone participants get the story arm first | Open |
-| RW7 | Participants not booked | Fewer than 2 booked by Fri 11 | Remind the user in the Fri 11 check-in; sessions run with whoever is available (§7) | Open: the user's item |
-| RW8 | Hosted site differs from the local build | A G1 or G5 hosted check fails after publishing | Do not send the links; fix and re-publish | Open: the live site is still the older `bbd87fb` |
+| RW7 | Participants not booked | Fewer than 2 booked by Fri 11 | Remind the user in the Fri 11 check-in; sessions run with whoever is available (§7) | Open: the user is bringing Discord members in on Tue 15 Dec |
+| RW8 | Hosted site differs from the local build | A G1 or G5 hosted check fails after publishing | Do not send the links; fix and re-publish | Open: the live site is still `bbd87fb` and shows the old studio labels; publishing waits for the user's yes |

@@ -93,7 +93,13 @@ now in the protocol (D24).
 Agreement between agents shares a model family and is not validation. Each finding is
 reproduced before it is fixed.
 
-Triage into must-fix / should-fix / note is still to do (Thursday 10 December session).
+**14 December:** the three must-fix findings were fixed and re-checked on a local build:
+- the "photograph" text (W-A D1, W-B D1);
+- the pre-filled second reflection (W-B D2);
+- the grey note button (W-A D2, D3).
+
+See the [session walkthrough](../session-walkthrough/README.md). The should-fix findings and
+notes are not yet triaged one by one.
 
 ## Files
 

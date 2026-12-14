@@ -37,8 +37,8 @@ export const MOMENTS = [
       '隔着四条乌丸望向对面的街角：浅色的墙面被划成一格一格，嵌满小小的深色窗，排得整整齐齐。可到了底下几层，格子忽然断开，换成一段弧形的立面，几根高高的柱子立在那里——像是有一栋更小、更老的房子，被塞进了墙角。',
     ),
     fact: l(
-      'The Kyoto Mitsui Building was completed in September 1984, according to its building manager and OpenStreetMap. The photograph shows the window grid and the curved, columned corner.',
-      '据物业管理方与 OpenStreetMap，京都三井大厦于 1984 年 9 月竣工。照片中可以看到窗格与弧形列柱转角。',
+      'The Kyoto Mitsui Building was completed in September 1984, according to its building manager and OpenStreetMap. The guide wrote the note from the licensed street photograph credited below; the view on this page is not that photograph.',
+      '据物业管理方与 OpenStreetMap，京都三井大厦于 1984 年 9 月竣工。导览根据下方署名的授权街景照片写下这段短评；本页的画面并不是那张照片。',
     ),
     position: { x: 24.7, y: -18.5 },
     lookAt: { x: 20, y: 6.5, height: 11 },
