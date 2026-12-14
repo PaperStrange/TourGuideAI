@@ -16,7 +16,8 @@ offer is accepted. Hosted checks: 20/20 files, 8/8 links, walkthrough 79/79 on t
 The session folder `experience/evidence/realism-01/value-test-sessions/` now exists with its
 README and note template. Next:
 - the user's Discord pilot on Tue 15 Dec;
-- the user tries the published link on a real phone (G6, RW6);
+- real-phone touch is confirmed: the user tried the published pilot on their own phone on
+  14 Dec and touch works (RW6); export on a real phone (G6) is still unchecked;
 - K4 and K5 for a later comparison round;
 - triage of the round-1 should-fix findings.
 

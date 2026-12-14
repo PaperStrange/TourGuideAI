@@ -76,7 +76,8 @@ W-C stopped after the first moment ("save it and move on, like a good feed post"
 script pressed **Finish for now** (先到这里) rather than either offer button. It gave the
 reflection a 4 and said it would come back to Map & story, because the sliders let it zoom
 into the columns. The report lists 20 defects (11 should-fix, 9 notes) and 6 script
-problems. None is suggested must-fix, but its D1 becomes must-fix if it reproduces on a
+problems. (14 Dec: D1 did not reproduce. The user confirmed touch works on their own phone
+on the published pilot.) None is suggested must-fix, but its D1 becomes must-fix if it reproduces on a
 real phone: touch drag, tapping the road and "Walk to this viewpoint" gave no visible
 change on the emulated phone.
 
