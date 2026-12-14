@@ -1,6 +1,22 @@
 # Agent checkpoint · Explore and Together homepage
 
-14 December 2026 · Must-fixes fixed and walked through; nothing published.
+14 December 2026 · Pilot published (`e185fa5`) after the must-fixes and walkthrough.
+
+**Published 14 Dec, 04:12 UTC, with the user's yes (D25).** Only the test page changed on
+`gh-pages`:
+- `perspective.html` was replaced and 16 new files were added under `assets/`;
+- all 812 other paths are byte-identical;
+- over HTTPS, 24/24 files and 8/8 participant links checked out, and the walkthrough passed
+  78/78 on the live site ([release record](../evidence/realism-01/perspective-release/README.md)).
+
+The session folder `experience/evidence/realism-01/value-test-sessions/` now exists with its
+README and note template. Next:
+- the user's Discord pilot on Tue 15 Dec;
+- the user tries the published link on a real phone (G6, RW6);
+- K4 and K5 for a later comparison round;
+- triage of the round-1 should-fix findings.
+
+Earlier on 14 Dec:
 
 None of the six scheduled sessions for 10–11 December ran. The server stopped each one
 before it started because the run needed usage credits on the user's plan, then turned it
@@ -18,9 +34,8 @@ session:
 Results: unit tests 245/245, browser suite 104/104, walkthrough 78/78, gates 17/17,
 verifier passed.
 
-**Publishing waits for the user's explicit yes** (14 Dec instruction). K4 (photo version)
-and K5 (matched 3D cameras) are not built, so a publish now is a pilot of the experience,
-not the 3D-versus-photo comparison (G2 and G3 not met).
+K4 (photo version) and K5 (matched 3D cameras) are not built, so the published page is a
+pilot of the experience, not the 3D-versus-photo comparison (G2 and G3 not met).
 
 10 December 2026 · Usage-window rules adopted; the sprint is one day behind.
 

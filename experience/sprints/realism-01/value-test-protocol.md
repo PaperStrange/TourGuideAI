@@ -6,6 +6,13 @@ moderates every session in English (D13b); and items not yet verified stay open 
 checks at the release gate (D13c, see the end of this file). On 10 December the user
 also approved revising the session script after the simulated walkthroughs (D24); the
 revised steps are marked "revised 10 Dec". Sessions run 14–17 Dec.
+
+**Pilot from 15 December (D25).** The published build `e185fa5` has no photo version
+(K4) and no photo-matched 3D cameras (K5). Its "Map & story" arm shows an illustration
+labelled "not a photograph", so where this protocol says "photo" or "matched photo/story
+version", the pilot has an illustrated story version instead. The pilot shows how people
+use the page, the offer, recall and friction; it does not answer the 3D-versus-photo
+question. Release-gate checks G2 and G3 are not met and were reported to the user.
 Owner: product / QA. Part of the [R27 value-test increment](value-test-increment.md),
 item R27-A.
 
@@ -193,14 +200,14 @@ to be checked at the K7 go/no-go on Friday 11 December. K7 does not publish whil
 line below is unresolved; each is either verified, with evidence, or reported to the
 user with its effect on the sessions.
 
-| # | Protocol line that depends on it | Check at the release gate | Status 10 Dec |
+| # | Protocol line that depends on it | Check at the release gate | Status 14 Dec (pilot release `e185fa5`) |
 | --- | --- | --- | --- |
-| G1 | First-arm links `?mode=walk` / `?mode=story`, second-arm links `continue=0` | Open each link on the **published** site in EN and ZH; the second arm shows one moment, no offer, and keeps the first answer | Verified locally (K3 browser checks); hosted check pending |
-| G2 | "A second, shorter way to see the first stop": the photo version shows the real place | The story arm shows the licensed Panoramax photographs with attribution, not the synthetic illustration (K4) | Pending K4 |
-| G3 | The 3D arm's shared look and the recall question "the building at the first stop" | The 3D arm frames the same corner as the photograph (K5), so the recall question fits both arms | Pending K5 |
+| G1 | First-arm links `?mode=walk` / `?mode=story`, second-arm links `continue=0` | Open each link on the **published** site in EN and ZH; the second arm shows one moment, no offer, and keeps the first answer | Verified on the published site: 8/8 links serve the new page, and the walkthrough checks one moment and no offer in the second arm ([release record](../../evidence/realism-01/perspective-release/README.md)) |
+| G2 | "A second, shorter way to see the first stop": the photo version shows the real place | The story arm shows the licensed Panoramax photographs with attribution, not the synthetic illustration (K4) | **Not met; reported to the user**, who approved the pilot without it (D25) |
+| G3 | The 3D arm's shared look and the recall question "the building at the first stop" | The 3D arm frames the same corner as the photograph (K5), so the recall question fits both arms | **Not met; reported to the user** (D25). The recall question still names the first stop unambiguously |
 | G4 | Step 0 copy check | Labels name the AI guide in both languages | Verified (K1 content test) |
-| G5 | "Begin again" or a fresh private window between participants | On the published site, "Begin again" clears notes, trial record and the continuation answer | Verified locally; hosted check pending |
+| G5 | "Begin again" or a fresh private window between participants | On the published site, "Begin again" clears notes, trial record and the continuation answer | Verified on the published site (walkthrough, three setups) |
 | G6 | "Download my feedback" | The export works on a real phone and a real desktop browser, and includes the continuation fields | Browser suite only; real-device check pending |
 | G7 | ~35-minute session | The full script fits in about 35 minutes on an ordinary connection, in a timed dry run by the moderator or an agent walkthrough | Unverified |
-| G8 | Moderator in English with Chinese-UI participants (D13b) | The English prompts make sense against the Chinese interface: the offer, the button names and the recall question | Button names match the glossary on the local build (14 Dec walkthrough); a person checking the prompts against the Chinese page is still pending |
-| G9 | Step 5's second arm in the same browser (added 10 Dec) | The second arm's reflection starts empty, so each arm's score is its own (walkthrough finding W-B D2) | Fixed and verified locally, 14 Dec ([session walkthrough](../../evidence/realism-01/session-walkthrough/README.md)); hosted check pending |
+| G8 | Moderator in English with Chinese-UI participants (D13b) | The English prompts make sense against the Chinese interface: the offer, the button names and the recall question | Button names match the glossary on the published site (14 Dec walkthrough); a person checking the prompts against the Chinese page is still pending |
+| G9 | Step 5's second arm in the same browser (added 10 Dec) | The second arm's reflection starts empty, so each arm's score is its own (walkthrough finding W-B D2) | Fixed, and verified locally and on the published site, 14 Dec ([session walkthrough](../../evidence/realism-01/session-walkthrough/README.md)) |

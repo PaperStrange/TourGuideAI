@@ -28,6 +28,15 @@ git push origin <commit from the receipt>:refs/heads/gh-pages
 ```
 
 Use a new publication folder each time. Publish only with the user's approval. After
-GitHub Pages deploys, fetch every published file over HTTPS and compare it with the receipt.
+GitHub Pages deploys, `verify-hosted.mjs` fetches every file in the receipt over HTTPS
+with curl and compares its size and SHA-256. It also opens the eight participant links
+(EN/ZH × walk/story × with and without `continue=0`):
+
+```sh
+node experience/tools/perspective-release/verify-hosted.mjs \
+  artifacts/realism-01/perspective-release/publication-N/receipt.json \
+  https://paperstrange.github.io/TourGuideAI artifacts/realism-01/perspective-release/hosted-check.json
+```
+
 Then run the [session walkthrough](../session-walkthrough/README.md) against the public
 origin before sending participant links.

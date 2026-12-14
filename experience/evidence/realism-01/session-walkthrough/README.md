@@ -4,7 +4,9 @@ This is the trimmed round 2 (W2, D23): the three must-fix findings from the simu
 walkthroughs ([round 1](../agent-walkthrough/README.md)) were fixed and re-checked. Then the
 revised moderator script (D24) was walked end to end on a local build for three simulated
 participant setups. It is a scripted walkthrough, not participant data, and **nothing was
-published**: the live site is still `bbd87fb` (2 December).
+published** at that point: the live site was still `bbd87fb` (2 December). Later the same
+day the user approved a pilot, and this build was published as `e185fa5`; the same
+walkthrough then passed 78/78 on the live site ([release record](../perspective-release/README.md)).
 
 ## Fixes
 

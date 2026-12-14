@@ -181,6 +181,7 @@ part of the decision.
 | D18 | 3D camera for moments 01 and 03 | Match the photo's viewpoint, or keep the current 3D spots | **Decided 3 Dec: match the photo** (`c76c8058`), as for remark A |
 | D19 | Organisation names in Chinese | Simplified or Japanese form | **Decided 3 Dec: Simplified** (三菱银行, 日本建筑学会); place names quoted from addresses keep their written form |
 | D24 | Moderator script after the walkthroughs | Keep the approved script, or revise it from the agents' findings | **Approved 10 Dec: revise.** Recall asks about "the building at the first stop"; recall happens away from the screen; the reflection step says how to open it; the second arm is introduced as "a second, shorter way to see the first stop"; the comparison offers "neither"; the close asks for the feedback file and replaces "a sentence for the next visitor" with a spoken sentence for a friend; a bilingual button glossary is added. See the [protocol](value-test-protocol.md). |
+| D25 | Publishing without K4 and K5 | Publish the fixed test page for a pilot on 15 Dec, or wait for the photo version and matched cameras | **Approved 14 Dec: publish for a pilot.** The scheduled sessions for 10–11 Dec never ran, so K4 and K5 were not built. The user brings Discord members in on 15 Dec. Published as `e185fa5` ([release record](../../evidence/realism-01/perspective-release/README.md)); G2 and G3 not met; the pilot does not answer the 3D-versus-photo question |
 
 ## 7 · Risks
 
@@ -256,6 +257,16 @@ Publishing (K7) waits until K1–K6 pass, no must-fix walkthrough finding is ope
 each of the protocol's release-gate checks G1–G8 is verified or reported to the user.
 The user rejected the lossy candidate (D3), so K7 ships the lossless model.
 
+**What happened (14 Dec):** the scheduled sessions for 10–11 Dec never ran, so K4 and K5
+were not built and Fri 11 passed without publishing. On 14 Dec, in a live session:
+- the three round-1 must-fixes were fixed;
+- W2 re-checked them with a full session walkthrough;
+- the session folder for K6 was created.
+
+At the user's approval (D25) the test page was then published as a pilot
+(`e185fa5`). G1, G5 and G9 are verified on the published site. G2 and G3 are not met; that
+was reported to the user. The test page's release did not touch the rest of the site.
+
 ### Agent walkthrough pilot (added 7 December at the user's request)
 
 Before real participants arrive, **independent AI agents walk through the test as
@@ -328,13 +339,13 @@ and then turned it off. The evening check-ins were stopped the same way, so no w
 out. Nothing was built between 10 Dec 06:36 UTC and 14 Dec; Fri 11 publishing was missed.
 Until credits are enabled, this table is updated in live sessions.
 
-| # | Risk to Fri 11 publishing and the 14–17 Dec sessions | Signal | Action if it turns red | Status 14 Dec 04:15 UTC |
+| # | Risk to Fri 11 publishing and the 14–17 Dec sessions | Signal | Action if it turns red | Status 14 Dec 05:00 UTC |
 | --- | --- | --- | --- | --- |
-| RW1 | Thursday overload: triage of about 63 findings, the must-fixes, K4 and K5 in one day | K4 not committed by the end of the 14:05 session, or K5 not started | Report to the user with two options: publish Fri 11 with the K5 part finished so far, or publish by Mon 14 morning before the first session | **Red:** no work ran on Thu 10 or Fri 11; K4 and K5 not built. The user chose to fix the must-fixes and walk through the build first, and to publish only on their yes |
+| RW1 | Thursday overload: triage of about 63 findings, the must-fixes, K4 and K5 in one day | K4 not committed by the end of the 14:05 session, or K5 not started | Report to the user with two options: publish Fri 11 with the K5 part finished so far, or publish by Mon 14 morning before the first session | **Red:** no work ran on Thu 10 or Fri 11; K4 and K5 not built. The user chose a pilot instead (D25): must-fixes fixed, walkthrough passed, pilot published 14 Dec |
 | RW2 | K5 cannot frame the photo's corner in 3D (registration, §7) | Remaining offset too large for the recall question to fit both arms (G3) | Report G3 as unresolved at the K7 go/no-go, with the offset | Open: K5 not started; G2 and G3 not met, so the 3D-versus-photo comparison cannot run yet |
 | RW3 | A must-fix stays open | W2 re-check fails on Fri 11 | K7 does not publish; report which finding and what blocks it | Green: all three fixed and re-checked locally on 14 Dec ([session walkthrough](../../evidence/realism-01/session-walkthrough/README.md)) |
 | RW4 | Usage window cuts a session short | A session ends without a checkpoint entry or push | The next start resumes from the checkpoint; never run agents in parallel | Amber: W-C hit the limit once on 10 Dec |
 | RW5 | A scheduled start arrives late (day 3 came 15.5 h late) | No new commit on the branch by about 11:00 UTC on a working day | The evening check-in tells the user; the next start picks up | **Red:** scheduled runs need usage credits on the plan; work moves to live sessions until credits are enabled |
 | RW6 | Phone touch in the 3D arm (W-C D1) is unconfirmed on real hardware | Only an emulated phone with software rendering was tested | Ask the user, or a participant before their session, to try the published link on a real phone; if touch fails, phone participants get the story arm first | Open |
 | RW7 | Participants not booked | Fewer than 2 booked by Fri 11 | Remind the user in the Fri 11 check-in; sessions run with whoever is available (§7) | Open: the user is bringing Discord members in on Tue 15 Dec |
-| RW8 | Hosted site differs from the local build | A G1 or G5 hosted check fails after publishing | Do not send the links; fix and re-publish | Open: the live site is still `bbd87fb` and shows the old studio labels; publishing waits for the user's yes |
+| RW8 | Hosted site differs from the local build | A G1 or G5 hosted check fails after publishing | Do not send the links; fix and re-publish | Green: pilot published 14 Dec as `e185fa5` with the user's yes; 24/24 files match over HTTPS, 8/8 participant links, and the walkthrough passes 78/78 on the live site |

@@ -69,6 +69,11 @@ These fixes are in source on `chore-sow-delivery-plan`. They are **not yet publi
 to Pages: the perspective fixes ship with the R27-B/C package, and the viewer fixes
 with the next surface release. All outputs stayed in ignored `artifacts/` paths.
 
+**Update 14 December:** the perspective fixes (findings 1–3) went live with the pilot
+release `e185fa5` ([release record](../perspective-release/README.md)). The viewer,
+home-page, room-client and nearby-places fixes are still in source only; the live home page
+is the 19 October build and the live surface viewer is the 2 December build.
+
 ## Process note for R27 sessions
 
 The page keeps one record per browser. On a shared device, the moderator must use
