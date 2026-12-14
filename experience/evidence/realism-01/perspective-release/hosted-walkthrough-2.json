@@ -1,0 +1,909 @@
+{
+  "origin": "https://paperstrange.github.io/TourGuideAI",
+  "startedAt": "2026-12-14T04:26:14.823Z",
+  "finishedAt": "2026-12-14T04:27:35.447Z",
+  "browser": "158.0.8127.36",
+  "profiles": [
+    {
+      "id": "p-sim1",
+      "label": "EN desktop, walk first, continues",
+      "arms": {
+        "first": {
+          "arm": "walk",
+          "offer": "continue",
+          "arrivalMs": 16795,
+          "totalMs": 50033
+        },
+        "second": {
+          "arm": "story",
+          "arrivalMs": null,
+          "totalMs": 272
+        }
+      },
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "failedRequests": []
+    },
+    {
+      "id": "p-sim2",
+      "label": "EN laptop, story first, finishes here",
+      "arms": {
+        "first": {
+          "arm": "story",
+          "offer": "finish",
+          "arrivalMs": null,
+          "totalMs": 382
+        },
+        "second": {
+          "arm": "walk",
+          "arrivalMs": null,
+          "totalMs": 238
+        }
+      },
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "id": "p-sim3",
+      "label": "ZH phone (Pixel 7), walk first, continues",
+      "arms": {
+        "first": {
+          "arm": "walk",
+          "offer": "continue",
+          "arrivalMs": 8599,
+          "totalMs": 26145
+        },
+        "second": {
+          "arm": "story",
+          "arrivalMs": null,
+          "totalMs": 283
+        }
+      },
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "checks": [
+    {
+      "profile": "p-sim1",
+      "id": "first-landing-names-the-ai-guide",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-landing-preselects-walk",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-starts-with-one-moment",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-mf3-locked-note-has-a-visible-reason",
+      "pass": true,
+      "detail": {
+        "disabled": true,
+        "hint": "The note opens once the street view has loaded."
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-mf3-arrival-is-announced-and-hint-clears",
+      "pass": true,
+      "detail": {
+        "log": [
+          "You’re at the viewpoint. The guide’s note is ready."
+        ],
+        "arrivalMs": 16795
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-scroll-over-the-3d-view-moves-the-page",
+      "pass": true,
+      "detail": {
+        "scrollY": 400,
+        "log": [
+          "You’re at the viewpoint. The guide’s note is ready.",
+          "To zoom the street, hold Ctrl while you scroll, or pinch."
+        ],
+        "before": "[\"Kyoto Shijo street. Walk with WASD or arrow keys, drag to look around, and hold Ctrl and scroll, or pinch, to zoom.\"]"
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-mf1-about-this-place-makes-no-photograph-claim",
+      "pass": true,
+      "detail": {
+        "fact": "The Kyoto Mitsui Building was completed in September 1984, according to its building manager and OpenStreetMap. The guide wrote the note from the licensed street photograph credited below; the view on this page is not that photograph."
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-no-horizontal-overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "glossary-button-names-match-the-page",
+      "pass": true,
+      "detail": {
+        "glossaryMissing": []
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "offer-wording-matches-the-glossary",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "continue-opens-three-moments",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "moment-2-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "moment-3-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "last-moment-offers-finish-this-little-walk",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "first-mf2-reflection-starts-empty-and-names-its-version",
+      "pass": true,
+      "detail": {
+        "visible": true,
+        "score": "",
+        "note": "",
+        "arm": "This reflection is about Walk & look only."
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-landing-names-the-ai-guide",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-landing-preselects-story",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-starts-with-one-moment",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-story-note-is-available-at-once-and-labelled-illustration",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-observed-note-already-open-from-the-first-version",
+      "pass": true,
+      "detail": {
+        "note": "Protocol step 5: record it, do not explain it."
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-mf1-about-this-place-makes-no-photograph-claim",
+      "pass": true,
+      "detail": {
+        "fact": "The Kyoto Mitsui Building was completed in September 1984, according to its building manager and OpenStreetMap. The guide wrote the note from the licensed street photograph credited below; the view on this page is not that photograph."
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-no-horizontal-overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-version-ends-without-an-offer",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-version-shows-no-offer",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim1",
+      "id": "second-mf2-reflection-starts-empty-and-names-its-version",
+      "pass": true,
+      "detail": {
+        "visible": true,
+        "score": "",
+        "note": "",
+        "arm": "This reflection is about Map & story only."
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "mf2-feedback-file-keeps-both-versions-separately",
+      "pass": true,
+      "detail": {
+        "version": 2,
+        "experiment": "borrow-eyes-r27",
+        "chapter": "kyoto-looking-closer",
+        "locale": "en",
+        "trial": {
+          "assignment": "walk",
+          "source": "link",
+          "crossover": true
+        },
+        "continuation": {
+          "enabled": true,
+          "offeredAt": "2026-12-14T04:26:36.583Z",
+          "response": "continue",
+          "respondedAt": "2026-12-14T04:26:36.800Z"
+        },
+        "viewedMoments": [
+          "mitsui-rhythm",
+          "arrive",
+          "daiya-rhythm"
+        ],
+        "savedMomentCount": 0,
+        "reflections": {
+          "walk": {
+            "score": 3,
+            "note": "AUTOMATED WALKTHROUGH FIXTURE · p-sim1 · walk · not a human answer"
+          },
+          "story": {
+            "score": 4,
+            "note": "AUTOMATED WALKTHROUGH FIXTURE · p-sim1 · story · not a human answer"
+          }
+        },
+        "notice": "One local self-report. Not a controlled study result. Personal saved notes and camera positions are excluded."
+      }
+    },
+    {
+      "profile": "p-sim1",
+      "id": "begin-again-clears-reflections-and-the-offer-answer",
+      "pass": true,
+      "detail": {
+        "version": 1,
+        "chapter": "kyoto-looking-closer",
+        "mode": "story",
+        "locale": "en",
+        "index": 0,
+        "revealedIds": [],
+        "moments": [],
+        "trial": {
+          "assignment": "story",
+          "source": "choice",
+          "crossover": false
+        },
+        "reflections": {
+          "walk": null,
+          "story": null
+        },
+        "continuation": null
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-landing-names-the-ai-guide",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-landing-preselects-story",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-starts-with-one-moment",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-story-note-is-available-at-once-and-labelled-illustration",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-mf1-about-this-place-makes-no-photograph-claim",
+      "pass": true,
+      "detail": {
+        "fact": "The Kyoto Mitsui Building was completed in September 1984, according to its building manager and OpenStreetMap. The guide wrote the note from the licensed street photograph credited below; the view on this page is not that photograph."
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-no-horizontal-overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "glossary-button-names-match-the-page",
+      "pass": true,
+      "detail": {
+        "glossaryMissing": []
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "offer-wording-matches-the-glossary",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "first-mf2-reflection-starts-empty-and-names-its-version",
+      "pass": true,
+      "detail": {
+        "visible": true,
+        "score": "",
+        "note": "",
+        "arm": "This reflection is about Map & story only."
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-landing-names-the-ai-guide",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-landing-preselects-walk",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-starts-with-one-moment",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-observed-note-already-open-from-the-first-version",
+      "pass": true,
+      "detail": {
+        "note": "Protocol step 5: record it, do not explain it."
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-mf1-about-this-place-makes-no-photograph-claim",
+      "pass": true,
+      "detail": {
+        "fact": "The Kyoto Mitsui Building was completed in September 1984, according to its building manager and OpenStreetMap. The guide wrote the note from the licensed street photograph credited below; the view on this page is not that photograph."
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-no-horizontal-overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-version-ends-without-an-offer",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-version-shows-no-offer",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim2",
+      "id": "second-mf2-reflection-starts-empty-and-names-its-version",
+      "pass": true,
+      "detail": {
+        "visible": true,
+        "score": "",
+        "note": "",
+        "arm": "This reflection is about Walk & look only."
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "mf2-feedback-file-keeps-both-versions-separately",
+      "pass": true,
+      "detail": {
+        "version": 2,
+        "experiment": "borrow-eyes-r27",
+        "chapter": "kyoto-looking-closer",
+        "locale": "en",
+        "trial": {
+          "assignment": "story",
+          "source": "link",
+          "crossover": true
+        },
+        "continuation": {
+          "enabled": true,
+          "offeredAt": "2026-12-14T04:27:06.831Z",
+          "response": "finish",
+          "respondedAt": "2026-12-14T04:27:06.946Z"
+        },
+        "viewedMoments": [
+          "mitsui-rhythm"
+        ],
+        "savedMomentCount": 0,
+        "reflections": {
+          "walk": {
+            "score": 4,
+            "note": "AUTOMATED WALKTHROUGH FIXTURE · p-sim2 · walk · not a human answer"
+          },
+          "story": {
+            "score": 3,
+            "note": "AUTOMATED WALKTHROUGH FIXTURE · p-sim2 · story · not a human answer"
+          }
+        },
+        "notice": "One local self-report. Not a controlled study result. Personal saved notes and camera positions are excluded."
+      }
+    },
+    {
+      "profile": "p-sim2",
+      "id": "begin-again-clears-reflections-and-the-offer-answer",
+      "pass": true,
+      "detail": {
+        "version": 1,
+        "chapter": "kyoto-looking-closer",
+        "mode": "walk",
+        "locale": "en",
+        "index": 0,
+        "revealedIds": [],
+        "moments": [],
+        "trial": {
+          "assignment": "walk",
+          "source": "choice",
+          "crossover": false
+        },
+        "reflections": {
+          "walk": null,
+          "story": null
+        },
+        "continuation": null
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-landing-names-the-ai-guide",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-landing-preselects-walk",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-starts-with-one-moment",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-mf3-locked-note-has-a-visible-reason",
+      "pass": true,
+      "detail": {
+        "disabled": true,
+        "hint": "街景加载完成后，就能读这段短评。"
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-mf3-arrival-is-announced-and-hint-clears",
+      "pass": true,
+      "detail": {
+        "log": [
+          "已经到观察点了，可以读导览的话了。"
+        ],
+        "arrivalMs": 8599
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-mf1-about-this-place-makes-no-photograph-claim",
+      "pass": true,
+      "detail": {
+        "fact": "据物业管理方与 OpenStreetMap，京都三井大厦于 1984 年 9 月竣工。导览根据下方署名的授权街景照片写下这段短评；本页的画面并不是那张照片。"
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-no-horizontal-overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "glossary-button-names-match-the-page",
+      "pass": true,
+      "detail": {
+        "glossaryMissing": []
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "offer-wording-matches-the-glossary",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "continue-opens-three-moments",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "moment-2-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "moment-3-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "last-moment-offers-finish-this-little-walk",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "first-mf2-reflection-starts-empty-and-names-its-version",
+      "pass": true,
+      "detail": {
+        "visible": true,
+        "score": "",
+        "note": "",
+        "arm": "这份感受只针对“边走边看”。"
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-landing-names-the-ai-guide",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-landing-preselects-story",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-starts-with-one-moment",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-story-note-is-available-at-once-and-labelled-illustration",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-observed-note-already-open-from-the-first-version",
+      "pass": true,
+      "detail": {
+        "note": "Protocol step 5: record it, do not explain it."
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-mf1-about-this-place-makes-no-photograph-claim",
+      "pass": true,
+      "detail": {
+        "fact": "据物业管理方与 OpenStreetMap，京都三井大厦于 1984 年 9 月竣工。导览根据下方署名的授权街景照片写下这段短评；本页的画面并不是那张照片。"
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-remark-is-the-approved-text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-no-horizontal-overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-version-ends-without-an-offer",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-version-shows-no-offer",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "profile": "p-sim3",
+      "id": "second-mf2-reflection-starts-empty-and-names-its-version",
+      "pass": true,
+      "detail": {
+        "visible": true,
+        "score": "",
+        "note": "",
+        "arm": "这份感受只针对“地图与故事”。"
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "mf2-feedback-file-keeps-both-versions-separately",
+      "pass": true,
+      "detail": {
+        "version": 2,
+        "experiment": "borrow-eyes-r27",
+        "chapter": "kyoto-looking-closer",
+        "locale": "zh",
+        "trial": {
+          "assignment": "walk",
+          "source": "link",
+          "crossover": true
+        },
+        "continuation": {
+          "enabled": true,
+          "offeredAt": "2026-12-14T04:27:19.831Z",
+          "response": "continue",
+          "respondedAt": "2026-12-14T04:27:20.011Z"
+        },
+        "viewedMoments": [
+          "mitsui-rhythm",
+          "arrive",
+          "daiya-rhythm"
+        ],
+        "savedMomentCount": 0,
+        "reflections": {
+          "walk": {
+            "score": 3,
+            "note": "AUTOMATED WALKTHROUGH FIXTURE · p-sim3 · walk · not a human answer"
+          },
+          "story": {
+            "score": 4,
+            "note": "AUTOMATED WALKTHROUGH FIXTURE · p-sim3 · story · not a human answer"
+          }
+        },
+        "notice": "One local self-report. Not a controlled study result. Personal saved notes and camera positions are excluded."
+      }
+    },
+    {
+      "profile": "p-sim3",
+      "id": "begin-again-clears-reflections-and-the-offer-answer",
+      "pass": true,
+      "detail": {
+        "version": 1,
+        "chapter": "kyoto-looking-closer",
+        "mode": "story",
+        "locale": "zh",
+        "index": 0,
+        "revealedIds": [],
+        "moments": [],
+        "trial": {
+          "assignment": "story",
+          "source": "choice",
+          "crossover": false
+        },
+        "reflections": {
+          "walk": null,
+          "story": null
+        },
+        "continuation": null
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "profile": "p-sim1",
+      "name": "first-locked-note",
+      "file": "p-sim1-first-locked-note.png",
+      "bytes": 71227,
+      "sha256": "4f17d6153d11f23e68c6972dd79b728b9f04f22d0b6ef51a341cf9a62f6d3ac8"
+    },
+    {
+      "profile": "p-sim1",
+      "name": "first-note-and-sources",
+      "file": "p-sim1-first-note-and-sources.png",
+      "bytes": 815406,
+      "sha256": "f2689d2bf00d7db7b6cfd6ecb851792227daeea9181109d9965ab1e577604f06"
+    },
+    {
+      "profile": "p-sim1",
+      "name": "first-offer",
+      "file": "p-sim1-first-offer.png",
+      "bytes": 815339,
+      "sha256": "2d3c9b07434402da79602cc210c21d83cf811e6cd0db79134932846261a18dce"
+    },
+    {
+      "profile": "p-sim1",
+      "name": "first-reflection",
+      "file": "p-sim1-first-reflection.png",
+      "bytes": 78896,
+      "sha256": "0b630cecfe2b250be109a68d46a5e779ca3c1dbff210fd2f0fefda6984ef9295"
+    },
+    {
+      "profile": "p-sim1",
+      "name": "second-note-and-sources",
+      "file": "p-sim1-second-note-and-sources.png",
+      "bytes": 630753,
+      "sha256": "9d796015450344f47d966de9a0b7b1d497a49c86bd041b005bb7f65ae439b747"
+    },
+    {
+      "profile": "p-sim1",
+      "name": "second-reflection",
+      "file": "p-sim1-second-reflection.png",
+      "bytes": 85039,
+      "sha256": "eb57e7a9c978eac15df2398f689352f429e8795a0aa6eca34b1a999a3a4d970b"
+    },
+    {
+      "profile": "p-sim2",
+      "name": "first-note-and-sources",
+      "file": "p-sim2-first-note-and-sources.png",
+      "bytes": 513478,
+      "sha256": "14ebc547330c6cd3805744c2085e36373f62d5d14896636aea34136e83be5fce"
+    },
+    {
+      "profile": "p-sim2",
+      "name": "first-offer",
+      "file": "p-sim2-first-offer.png",
+      "bytes": 267214,
+      "sha256": "4eaa82f652793cd63c54eb19853756248c2b30e2bdd508b8f060c0eba4ebc726"
+    },
+    {
+      "profile": "p-sim2",
+      "name": "first-reflection",
+      "file": "p-sim2-first-reflection.png",
+      "bytes": 71083,
+      "sha256": "539c943e88cdcf829c3b54af979966aac89d0f5a0f49d687702d1add730687ab"
+    },
+    {
+      "profile": "p-sim2",
+      "name": "second-note-and-sources",
+      "file": "p-sim2-second-note-and-sources.png",
+      "bytes": 95503,
+      "sha256": "fb94155cf6d81823f9fe0fb3dc817edf46f25dd27ddee756e8a5ea76339adf23"
+    },
+    {
+      "profile": "p-sim2",
+      "name": "second-reflection",
+      "file": "p-sim2-second-reflection.png",
+      "bytes": 70690,
+      "sha256": "47bd75eea5265c7bdf63919cca19d1bc2ceea0fab283cae65d9887f29a82f89b"
+    },
+    {
+      "profile": "p-sim3",
+      "name": "first-locked-note",
+      "file": "p-sim3-first-locked-note.png",
+      "bytes": 129883,
+      "sha256": "ea18d0cd125ef798255e2398a6ca7bf9236ed76e2234343a689ca373d4b7e1e4"
+    },
+    {
+      "profile": "p-sim3",
+      "name": "first-note-and-sources",
+      "file": "p-sim3-first-note-and-sources.png",
+      "bytes": 416879,
+      "sha256": "79bdb8375631054c76ff9d0bc22d701019f54ef2dde5f1a97400eb18b5e6994b"
+    },
+    {
+      "profile": "p-sim3",
+      "name": "first-offer",
+      "file": "p-sim3-first-offer.png",
+      "bytes": 256616,
+      "sha256": "554416f4814cc27f4e6d9261bdee500fc51e0a49ceee0e92ff517c1c7a19e7d6"
+    },
+    {
+      "profile": "p-sim3",
+      "name": "first-reflection",
+      "file": "p-sim3-first-reflection.png",
+      "bytes": 199052,
+      "sha256": "6e22b1a4ddd431d67d846e67369254243958c1198570ecbcc85e85eaf444f01f"
+    },
+    {
+      "profile": "p-sim3",
+      "name": "second-note-and-sources",
+      "file": "p-sim3-second-note-and-sources.png",
+      "bytes": 258573,
+      "sha256": "25934e2333d77d20d362b40398e26150df8ebf53a3809c161d6abb6b0f265675"
+    },
+    {
+      "profile": "p-sim3",
+      "name": "second-reflection",
+      "file": "p-sim3-second-reflection.png",
+      "bytes": 186635,
+      "sha256": "6d726195d90678331a0733a0456840f3ae32b244976da61ab1aaa141a798f122"
+    }
+  ],
+  "downloads": [
+    {
+      "profile": "p-sim1",
+      "file": "p-sim1-feedback-fixture.json",
+      "sha256": "33ea5d37d6b8f77a6e3da64d1bbf93c68f9770b3dc2a85fc2278b0b8980f7d09"
+    },
+    {
+      "profile": "p-sim2",
+      "file": "p-sim2-feedback-fixture.json",
+      "sha256": "bfceac724580b6858094ec5bbfe104573d5191749dd53278b2495ecf1d799ac1"
+    },
+    {
+      "profile": "p-sim3",
+      "file": "p-sim3-feedback-fixture.json",
+      "sha256": "7c1472dce6639de0fbce62b27759da9365499ee0fdfea026519b0f3bacd9b3a8"
+    }
+  ]
+}

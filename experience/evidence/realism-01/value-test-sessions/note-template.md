@@ -1,7 +1,7 @@
 # P<N> · <date> · <EN|ZH> · first arm <walk|story>
 Background: Kyoto <…> · 3D games <…> · relationship to author <…>
 Device: <model> · <OS> · <browser + version> · <input> · <connection>
-Build: pilot `e185fa5` (story version shows an illustration, not photographs; D25)
+Build: pilot `68cc9e7` (story version shows an illustration, not photographs; D25)
 Remark shown: <remark A, stage-1 AI | stage-2 contributor> · continuation remarks: <01 id, 03 id>
 Consent: yes, notes only · public quotes: <yes | no>
 Answer language: <EN | ZH | mixed>

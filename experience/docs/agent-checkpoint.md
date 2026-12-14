@@ -9,6 +9,10 @@
 - over HTTPS, 24/24 files and 8/8 participant links checked out, and the walkthrough passed
   78/78 on the live site ([release record](../evidence/realism-01/perspective-release/README.md)).
 
+**Updated 14 Dec, about 05:40 UTC, with the user's yes:** `68cc9e7` fixes scrolling over the
+3D view (plain scroll moves the page; Ctrl+scroll or pinch zooms) and shows "01" until the
+offer is accepted. Hosted checks: 20/20 files, 8/8 links, walkthrough 79/79 on the live site.
+
 The session folder `experience/evidence/realism-01/value-test-sessions/` now exists with its
 README and note template. Next:
 - the user's Discord pilot on Tue 15 Dec;

@@ -48,6 +48,29 @@ W-A D17). There were no failed requests from the page's own files.
 - **Not a real-device check.** Touch, export and session length on real phones (G6, G7)
   are still unverified.
 
+## Update, 14 December: scrolling and the counter
+
+At the user's request, two round-1 should-fix findings were fixed before the pilot, and the
+user approved publishing them.
+- **Scrolling over the 3D view (W-A D4, W-B D5).** A plain scroll over the 3D view now moves
+  the page. Ctrl+scroll or a trackpad pinch zooms, and a short notice says so. The help text
+  and the canvas label say the same.
+  - The change is on the test page only: `zoomGesture: 'ctrl'`, an opt-in option of the
+    shared runtime. Other pages keep their behaviour.
+- **Counter (W-A D5, W-B D3, W-C D8).** It shows "01" until the offer is accepted, then
+  "02 / 03". The other moments stay hidden before the offer (D14).
+
+| Item | Value |
+| --- | --- |
+| Source commit | `c7c34d6` |
+| Published commit | `68cc9e7` on `gh-pages`, parent `e185fa5` |
+| Scope | `perspective.html` replaced; 6 files added (new `perspective`, `live-view` and `create-game` scripts with their source maps); 13 files the page needs already live and unchanged |
+| Local checks | Unit tests 245/245; browser suite 106/106 (2 new scroll checks); session walkthrough 79/79; gates 17/17; verifier passed |
+| Pages workflow for `68cc9e7` | Completed, success |
+| Published files fetched over HTTPS against the receipt | 20/20 |
+| Participant links | 8/8 |
+| Session walkthrough on the live site | 79/79, including plain scrolling over the 3D view moving the page |
+
 ## Files
 
 | File | Bytes | SHA-256 |
@@ -55,3 +78,6 @@ W-A D17). There were no failed requests from the page's own files.
 | `publication-receipt.json` | 5,178 | `7357623c0615781d4451d334004fb5ac26429389bc4dcfe56ee24b212c0c8295` |
 | `hosted-check.json` | 3,773 | `2240c13f73bc59b99c6e759ac4c73568872a45cef10c218f46d6c62086330911` |
 | `hosted-walkthrough.json` | 23,956 | `a63fb25ca1968d4ff38ccade7b1a8f854b79d153f0f959fa9d6d5f2c8a9df110` |
+| `publication-receipt-2.json` | 4,409 | `f2e5b5a4b8cd5afd9817c05a07e380489ef6b08d74e8bfc6ca0b975cff357868` |
+| `hosted-check-2.json` | 3,336 | `9f32bdb22b54c176e830cc1d0bb3321980c5c7b874a0bdcf8b47bdf2f546d0e1` |
+| `hosted-walkthrough-2.json` | 24,435 | `d6a8051d78b28687fa5cad4eedaa5f0b6b363050dd04f4079a5eb741bc2b3bd6` |

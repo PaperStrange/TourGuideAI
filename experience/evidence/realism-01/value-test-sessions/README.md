@@ -14,7 +14,7 @@ This folder holds only:
 
 ## What is being tested
 
-The sessions from 15 December are a **pilot** (D25) on the published build `e185fa5`
+The sessions from 15 December are a **pilot** (D25) on the published build `68cc9e7`
 ([release record](../perspective-release/README.md)). The story version shows an
 illustration labelled "not a photograph", and the 3D cameras are not matched to the
 photographs (K4 and K5 are not built). So the pilot can show:
@@ -30,4 +30,4 @@ reasons, never rates, and keeps the simulated agent walkthroughs out of the huma
 
 | File | Purpose | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `note-template.md` | Template for the moderator's private per-participant notes | 1,386 | `6e910a629bd8c8efd546bd2ca26c6d586cc41d0b28ea0ffe1be8dc955961be37` |
+| `note-template.md` | Template for the moderator's private per-participant notes | 1,386 | `7f554aac822ac93b2bbe76fc19eb848031f77f5b5a73d6978bd42e6a69ad7bf5` |

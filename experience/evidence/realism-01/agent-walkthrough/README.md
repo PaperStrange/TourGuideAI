@@ -98,8 +98,14 @@ reproduced before it is fixed.
 - the pre-filled second reflection (W-B D2);
 - the grey note button (W-A D2, D3).
 
-See the [session walkthrough](../session-walkthrough/README.md). The should-fix findings and
-notes are not yet triaged one by one.
+See the [session walkthrough](../session-walkthrough/README.md).
+
+Two should-fix findings were then fixed at the user's request and published to the pilot
+(`68cc9e7`, [release record](../perspective-release/README.md)):
+- scrolling over the 3D view now moves the page (W-A D4, W-B D5);
+- the counter shows "01" until the offer is accepted (W-A D5, W-B D3, W-C D8).
+
+The other should-fix findings and notes are not yet triaged one by one.
 
 ## Files
 
