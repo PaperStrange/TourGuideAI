@@ -80,7 +80,8 @@ async function openFirstMoment(page, profile, arm, label) {
   await watchStatus(page);
   await press(page, '#begin');
   await page.locator('#note').waitFor();
-  check(profile.id, `${label}-starts-with-one-moment`, await page.locator('#moment-number').innerText() === '01 / 01'
+  // 未接受提议前只显示序号“01”，不显示总数
+  check(profile.id, `${label}-starts-with-one-moment`, await page.locator('#moment-number').innerText() === '01'
     && await page.locator('.moment-tabs li:not([hidden])').count() === 1);
   const alreadyRevealed = await page.locator('#reveal').isHidden();
   if (arm === 'walk' && !alreadyRevealed) {
@@ -92,6 +93,17 @@ async function openFirstMoment(page, profile, arm, label) {
     const log = await page.evaluate(() => window.__walkthroughStatus);
     check(profile.id, `${label}-mf3-arrival-is-announced-and-hint-clears`, log.includes(ct('revealReady'))
       && await page.locator('#reveal-hint').isHidden(), { log, arrivalMs: timing.arrivalMs });
+    if (!page.__touch) {
+      // 鼠标滚轮停在三维画面上：页面应当滚动，街景不缩放
+      await page.evaluate(() => window.scrollTo(0, 0));
+      const box = await page.locator('#live-stage canvas').boundingBox();
+      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+      const before = await page.evaluate(() => JSON.stringify([...document.querySelectorAll('#live-stage canvas')].map(node => node.getAttribute('aria-label'))));
+      await page.mouse.wheel(0, 400); await page.waitForTimeout(800);
+      const scrolled = { scrollY: await page.evaluate(() => scrollY), log: await page.evaluate(() => window.__walkthroughStatus) };
+      check(profile.id, `${label}-scroll-over-the-3d-view-moves-the-page`, scrolled.scrollY > 0 && scrolled.log.includes(ct('zoomHint')), { ...scrolled, before });
+      await page.evaluate(() => window.scrollTo(0, 0));
+    }
   } else if (arm === 'story') {
     check(profile.id, `${label}-story-note-is-available-at-once-and-labelled-illustration`, (alreadyRevealed || await page.locator('#reveal').isEnabled())
       && await page.locator('#reveal-hint').isHidden() && await page.locator('#scene-badge').innerText() === ct('illustrated'));

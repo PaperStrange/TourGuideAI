@@ -307,6 +307,31 @@ try {
     await arrive(page, 'live-arrive');
     const unlocked = { hintHidden: await page.locator('#reveal-hint').isHidden(), log: await page.evaluate(() => window.__statusLog) };
     check('arrival-announces-that-the-note-is-ready', unlocked.hintHidden && unlocked.log.includes(text('en', 'revealReady')), unlocked);
+    // 走查 W-A D4 / W-B D5：在三维画面上直接滚动只滚动页面并提示缩放方法；按住 Ctrl 滚动才缩放
+    const cameraDistance = () => page.evaluate(() => {
+      const { position, target } = window.__PERSPECTIVE_VIEW__.camera();
+      return Math.hypot(position[0] - target[0], position[1] - target[1], position[2] - target[2]);
+    });
+    const overView = async () => {
+      await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(200);
+      const box = await page.locator('#live-stage canvas').boundingBox();
+      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    };
+    await overView(); const beforePlain = await cameraDistance();
+    await page.mouse.wheel(0, 400); await page.waitForTimeout(800); await waitLive(page);
+    const plain = { scrollY: await page.evaluate(() => scrollY), before: beforePlain, after: await cameraDistance(),
+      log: await page.evaluate(() => window.__statusLog) };
+    check('plain-scroll-over-the-3d-view-scrolls-the-page-and-explains-zoom', plain.scrollY > 0
+      && Math.abs(plain.after - plain.before) < 1e-6 && plain.log.includes(text('en', 'zoomHint'))
+      && (await page.locator('#view-help').innerText()).includes(text('en', 'controlsZoom')), plain);
+    await overView(); const beforeCtrl = await cameraDistance();
+    await page.keyboard.down('Control'); await page.mouse.wheel(0, -400); await page.keyboard.up('Control');
+    await page.waitForTimeout(800); await waitLive(page);
+    const ctrl = { scrollY: await page.evaluate(() => scrollY), before: beforeCtrl, after: await cameraDistance(),
+      label: await page.locator('#live-stage canvas').getAttribute('aria-label') };
+    check('ctrl-scroll-over-the-3d-view-zooms-without-scrolling-and-the-label-says-so', ctrl.scrollY === 0
+      && Math.abs(ctrl.after - ctrl.before) > 0.05 && ctrl.label.includes('hold Ctrl and scroll, or pinch, to zoom'), ctrl);
+    await page.evaluate(() => window.scrollTo(0, 0));
     await capture(page, 'perspective-live-opening-en');
     const beforeFocus = await liveState(page);
     await page.locator('#look-here').click(); await waitLive(page);
@@ -480,7 +505,7 @@ try {
     const accept = await scenario('continue-offer-accept', { url: `${entry}&mode=story&lang=en` });
     await begin(accept.page);
     check('single-moment-start-hides-other-moments', await visibleTabs(accept.page) === 1 && await pins(accept.page) === 1
-      && await accept.page.locator('#moment-number').innerText() === '01 / 01'
+      && await accept.page.locator('#moment-number').innerText() === '01'
       && await accept.page.locator('#continue-offer').isHidden(), {});
     await accept.page.locator('#reveal').click(); await accept.page.locator('#next').click();
     const offered = (await stored(accept.page)).continuation;

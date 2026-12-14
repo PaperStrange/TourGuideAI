@@ -113,6 +113,7 @@ function shell() {
   <section id="reflection" class="reflection" hidden><div><span class="eyebrow" data-copy="reflectionTitle"></span><h2 data-copy="reflectionQuestion"></h2><p id="reflection-arm" class="reflection-arm"></p><p data-copy="feedbackLocal"></p></div><div><label for="feedback-score" class="sr-only" data-copy="reflectionQuestion"></label><select id="feedback-score"><option value="" data-copy="chooseScore"></option>${[1,2,3,4,5].map(n=>`<option value="${n}">${n}</option>`).join('')}</select><div class="rating-labels"><span data-copy="reflectionLow"></span><span data-copy="reflectionHigh"></span></div><label for="feedback-note" data-copy="reflectionReasonLabel"></label><textarea id="feedback-note" maxlength="500" rows="2"></textarea><div class="button-row"><button id="save-feedback" class="primary">${locale==='zh'?'保存反馈':'Save reflection'}</button><button id="export-feedback" class="secondary" data-copy="exportFeedback"></button><button id="skip-feedback" class="text-link" data-copy="reflectionSkip"></button></div><p id="feedback-status" role="status"></p></div></section>
   <div class="journey-footer"><button id="finish" class="text-link" data-copy="stop"></button><button id="reset-button" class="text-link" data-copy="reset"></button></div>`;
   bindModes();
+  $('#live-stage').addEventListener('wheel',guardWheel,{capture:true,passive:true});
   document.querySelectorAll('[data-moment]').forEach(button => button.addEventListener('click',()=>selectMoment(Number(button.dataset.moment))));
   $('#walk-here').addEventListener('click', approach);
   $('#look-here').addEventListener('click',()=>live?.focusMoment(moment()));
@@ -185,6 +186,15 @@ function renderReflection() {
   $('#export-feedback').disabled=!feedbackReport(record);
 }
 
+// 走查 W-A D4 / W-B D5：在三维画面上直接滚动应当滚动页面，而不是缩放街景。
+// 按住 Ctrl（或 ⌘）滚动、或触控板双指捏合（浏览器以带 ctrlKey 的 wheel 事件送达）时才交给相机缩放。
+// 在外层容器的捕获阶段拦下事件，相机与 OrbitControls 收不到它，页面照常滚动；只改测试页，不改共用相机
+let zoomHintAt=0, zoomHints=0;
+function guardWheel(event) {
+  if(event.ctrlKey||event.metaKey)return;
+  event.stopPropagation();
+  if(zoomHints<3&&Date.now()-zoomHintAt>8000){zoomHintAt=Date.now();zoomHints++;toast(ct('zoomHint'));}
+}
 function bindModes() { document.querySelectorAll('[data-mode]').forEach(button=>button.addEventListener('click',()=>changeMode(button.dataset.mode))); }
 function markMode() { document.querySelectorAll('[data-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.mode===record.mode))); }
 function countNote() { $('#note-count').textContent=ct('noteLimit',{count:$('#note').value.length,max:MAX_NOTE_LENGTH}); }
@@ -196,8 +206,9 @@ function renderStoryFrame() {
 function renderMoment() {
   if(!begun)return;
   const item=moment(), revealed=record.revealedIds.includes(item.id);
-  // 只显示已开放的时刻数量，未接受“继续看看”前不透露还有其他时刻
-  $('#moment-number').textContent=`0${record.index+1} / 0${visibleIndexes().length}`;
+  // 未接受“继续看看”前只显示序号、不显示总数：既不暗示“只有一个”（三位走查都误读了“01 / 01”），
+  // 也不提前透露其余时刻（D14）；接受后显示“02 / 03”
+  $('#moment-number').textContent=sequenceOpen()?`0${record.index+1} / 0${MOMENTS.length}`:`0${record.index+1}`;
   $('#moment-title').textContent=local(item.title);$('#moment-invitation').textContent=local(item.invitation);
   $('#remark').hidden=!revealed;$('#reveal').hidden=revealed;
   $('#moment-remark').textContent=local(item.remark);$('#moment-fact').textContent=local(item.fact);
@@ -360,6 +371,7 @@ async function recipient() {
   const item=MOMENTS.find(value=>value.id===shared.momentId);
   $('#content').innerHTML=`<section class="recipient-heading"><span class="eyebrow" data-copy="recipientReadOnly"></span><h1>${escape(local(item.title))}</h1></section><div class="recipient-grid"><section><div class="scene-frame" id="recipient-view"><img id="recipient-image" src="${asset(item.image)}" alt="${escape(local(item.imageAlt))}"><div id="recipient-live"></div></div><p id="recipient-status" class="small" role="status"></p></section><aside><span class="author-label" data-copy="sampleAuthor"></span><blockquote>${escape(local(item.remark))}</blockquote>${shared.note?`<span class="eyebrow">${escape(ct('sharedNoteLabel'))}</span><p class="recipient-note">${escape(shared.note)}</p>`:''}<details><summary data-copy="sourceLabel"></summary><p>${escape(local(item.fact))}</p><div class="source-links">${sourcesHTML(item)}</div></details><a href="./perspective.html?lang=${locale}" class="primary recipient-start" data-copy="recipientStartOwn"></a></aside></div>`;
   applyCopy();
+  $('#recipient-live').addEventListener('wheel',guardWheel,{capture:true,passive:true});
   if(shared.view.kind==='story'){
     const v=shared.view;$('#recipient-image').style.transform=`scale(${v.scale})`;$('#recipient-image').style.transformOrigin=`${v.x*100}% ${v.y*100}%`;
     $('#recipient-status').textContent=ct('illustrated');return;

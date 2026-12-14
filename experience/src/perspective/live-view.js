@@ -14,7 +14,7 @@ export async function createPerspectiveView(host, { locale = 'en', onState, onSt
   });
   const publish = () => { if (!destroyed && !signal?.aborted) onState?.(snapshot()); };
   game = await createGame(host, {
-    locale, solo, packId, signal, qualityTier, encounters: false, lightingMode: initialLighting,
+    locale, solo, packId, signal, qualityTier, encounters: false, lightingMode: initialLighting, zoomGesture: 'ctrl',
     initialView,
     onState(value) { latest = value; if (game) currentView = game.captureView(); publish(); },
     onViewChange(value) {

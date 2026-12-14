@@ -113,17 +113,21 @@ export async function createGame(host, options = {}) {
     rig?.faceTarget(target, player);
     options.onInteract?.(id); publish();
   };
+  // 选项 zoomGesture: 'ctrl' 时（R27 测试页），滚轮留给页面滚动，只有按住 Ctrl 或双指捏合才缩放；默认保持原文
+  const zoomText = () => options.zoomGesture === 'ctrl'
+    ? (locale === 'zh' ? '按住 Ctrl 滚动或双指捏合缩放' : 'hold Ctrl and scroll, or pinch, to zoom')
+    : (locale === 'zh' ? '滚动缩放' : 'scroll to zoom');
   function localize() {
     const title = pack.title[locale];
     if (solo) {
       canvas?.setAttribute('aria-label', locale === 'zh'
-        ? `${title}。WASD 或方向键行走，拖动环视，滚动缩放。近看模式中，右键拖动或双指移动构图；J/L 左右环视，I/K 调整俯仰，按住 Shift 配合这些键平移构图，+/- 缩放，E 查看中央细节，Esc 退出近看。`
-        : `${title}. Walk with WASD or arrow keys, drag to look around, and scroll to zoom. In Look closer mode, right-drag or use two fingers to frame; J/L orbit, I/K tilt, hold Shift with these keys to pan, +/- zoom, E inspects the center, and Escape leaves Look closer.`);
+        ? `${title}。WASD 或方向键行走，拖动环视，${zoomText()}。近看模式中，右键拖动或双指移动构图；J/L 左右环视，I/K 调整俯仰，按住 Shift 配合这些键平移构图，+/- 缩放，E 查看中央细节，Esc 退出近看。`
+        : `${title}. Walk with WASD or arrow keys, drag to look around, and ${zoomText()}. In Look closer mode, right-drag or use two fingers to frame; J/L orbit, I/K tilt, hold Shift with these keys to pan, +/- zoom, E inspects the center, and Escape leaves Look closer.`);
       return;
     }
     canvas?.setAttribute('aria-label', locale === 'zh'
-      ? `京都四条街景。WASD 或方向键行走，拖动环视，滚动缩放${encounters ? '，靠近后按 E 互动' : ''}。`
-      : `Kyoto Shijo street. Walk with WASD or arrow keys, drag to look around, and scroll to zoom${encounters ? '. Press E nearby to interact' : ''}.`);
+      ? `京都四条街景。WASD 或方向键行走，拖动环视，${zoomText()}${encounters ? '，靠近后按 E 互动' : ''}。`
+      : `Kyoto Shijo street. Walk with WASD or arrow keys, drag to look around, and ${zoomText()}${encounters ? '. Press E nearby to interact' : ''}.`);
   }
   const api = {
     getPackInfo: () => ({ packId: pack.id, revision: pack.revision }),
