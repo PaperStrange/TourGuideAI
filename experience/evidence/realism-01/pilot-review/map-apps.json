@@ -1,0 +1,241 @@
+{
+ "products": [
+  {
+   "name": "Google Maps Immersive View for places",
+   "first_30_seconds": "You search a landmark or city in the mobile app and tap an 'Immersive View' card on the place sheet (entry step from a Yahoo how-to surfaced in search, not from Google's help page). The camera opens above the building: Google's own example is 'virtually soar over' the Rijksmuseum to find its entrances. A 'Time & weather' control is offered straight away.",
+   "how_the_place_is_shown": "A textured 3D model fused from 'billions of Street View and aerial images'. Aerial/oblique viewpoint first; you can 'glide down to street level', and for some restaurants look inside via NeRF reconstructions built from ordinary photos. It is a model, not a photo: lighting, weather and time of day are rendered on top. Kyoto is covered: Google's 31 Oct 2024 post says Immersive View for places expands to 150 cities 'including in places like Brussels, Kyoto and Frankfurt'.",
+   "interaction_and_agency": "Free pan, zoom and tilt around the model; a time slider scrubs the scene through the day and through forecast weather; tap highlighted nearby places to descend. A 2023 9to5Google commentary (written before hands-on) objected that it 'seems to involve a lot of swiping and zooming in/out' and that curated highlights do most of the guiding.",
+   "guide_voice_and_content": "No narrator. Content is labels and data: place names, where it tends to be crowded, weather. Since Oct 2024 (US first) Gemini summarises reviews and answers questions about a place such as outdoor seating or atmosphere; since Mar 2026 'Ask Maps' answers conversational questions over 300M+ places and reviews from 500M+ contributors (US and India first).",
+   "usefulness_and_trust": "It sits on the normal place sheet, so hours, rating, reviews, photos, directions, save and booking are one tap away. The slider answers 'when should I go' using forecast weather and typical busyness. Trust comes from Google's place data and review volume, not from the 3D itself. I found no independent 2025-2026 hands-on review of Kyoto in Immersive View and could not open a Google help page for it.",
+   "source_urls": [
+    "https://blog.google/products-and-platforms/products/maps/sustainable-immersive-maps-announcements/",
+    "https://blog.google/products-and-platforms/products/maps/gemini-google-maps-navigation-updates/",
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/",
+    "https://jetstream.blog/2024/11/01/google-maps-immersive-view-expands-to-kyoto-150-cities/",
+    "https://9to5google.com/2023/02/20/google-maps-immersive-view-comment/"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "name": "Google Maps Immersive View for routes and Immersive Navigation (2026)",
+   "first_30_seconds": "After asking for directions you tap the Immersive View preview and 'see your route in a stunning, multidimensional view from start to finish' (Google, 26 Oct 2023). In the March 2026 Immersive Navigation, the live navigation screen itself becomes a 3D view of buildings, overpasses and terrain.",
+   "how_the_place_is_shown": "Same fused aerial + Street View 3D model, seen from a moving elevated camera that zooms, pans and tilts along a smoothed (B-spline) path. A blue route line is occluded where it passes behind buildings, under bridges or around trees. Cars are simulated from historical driving trends, not live. Immersive Navigation adds lanes, crosswalks, traffic lights and stop signs, with Gemini analysing Street View and aerial imagery to show landmarks and medians, and transparent buildings so you can see the turn ahead.",
+   "interaction_and_agency": "You scrub or play the route, step through visual turn-by-turn, and use the time slider to pick a departure time with simulated traffic and weather. Walking, cycling and driving. Launch cities (2023) were 15, including Tokyo; no Kyoto listing found for routes. Immersive Navigation started in the US on 12 Mar 2026 and one August 2026 report in search results said it was still limited to selected US accounts (snippet only, not opened).",
+   "guide_voice_and_content": "Spoken navigation guidance was made more natural in 2026 (for example advance notice of the exit to take). Maps now explains trade-offs between alternate routes (longer with less traffic vs faster with a toll). Oct 2024 update: tells you where to park and flags complex turns.",
+   "usefulness_and_trust": "This is the strongest 'connects to actually going' example: preview flows directly into navigation, then into arrival help (Street View preview of the destination, building entrance highlighted, which side of the street, nearby parking, walking directions from the car). Fed by live traffic ('over 5 million traffic updates every second', Google's figure).",
+   "source_urls": [
+    "https://blog.google/products-and-platforms/products/maps/google-maps-october-2023-update/",
+    "https://blog.google/products/maps/google-maps-immersive-view-routes/",
+    "https://blog.google/products-and-platforms/products/maps/gemini-google-maps-navigation-updates/",
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "name": "Google Street View",
+   "first_30_seconds": "Desktop: drag Pegman onto a blue line or dot, or click the photo with a Street View icon on a place. Android: Layers > Street View, tap any blue line; or long-press to drop a pin and tap the Street View thumbnail. You are immediately standing in a real photograph at eye level.",
+   "how_the_place_is_shown": "Stitched 360-degree photographs taken from a car roof or Trekker backpack; Google calls it 'billions of panoramic images', and TechCrunch (May 2026) cites 280 billion images across 110 countries collected over about 20 years. Completely real but frozen at capture time. Faces and plates are blurred (from memory, not re-read today). Capture-date display in the corner is also from memory.",
+   "interaction_and_agency": "Desktop: point where you want to go and click once to travel to the X; drag to look; scroll to zoom; compass arrows; click blue lines in the mini-map to jump streets. Android: tap arrows or double-tap in a direction; swipe to look or 'Tilt to look'; a split-screen mode shows panorama plus a small map. 'See more dates' opens a thumbnail gallery of older captures, though 'Historic imagery isn't available for every place'.",
+   "guide_voice_and_content": "None. Street names and place labels are overlaid on the photo; the place card supplies everything else.",
+   "usefulness_and_trust": "The universal reference for 'what does it really look like from the pavement'. Trust comes from it being an unedited photograph with visible coverage lines and (where available) multiple dates. Used as the arrival preview in 2026 Immersive Navigation and as the visual anchor for Live View positioning. Coverage of specific Kyoto streets was not checked today.",
+   "source_urls": [
+    "https://support.google.com/maps/answer/3093484?hl=en",
+    "https://support.google.com/maps/answer/3093484?hl=en&co=GENIE.Platform%3DAndroid",
+    "https://www.google.com/streetview/",
+    "https://techcrunch.com/2026/05/19/googles-genie-world-model-can-now-simulate-real-streets-with-street-view/"
+   ],
+   "basis": "mixed"
+  },
+  {
+   "name": "Google Maps Live View / Lens in Maps (AR, on site)",
+   "first_30_seconds": "While on the street: choose walking directions, tap Navigate, lift the phone. Maps asks you to point the camera at buildings and signs across the street ('not trees and people') to work out where you are, then draws directions over the camera image. Or tap the Lens icon in the search bar and lift the phone to see nearby places.",
+   "how_the_place_is_shown": "The real street through your own camera, with directions and place markers overlaid. Works only where there is good Street View coverage (it localises against that imagery) and on ARCore/ARKit devices, in select countries.",
+   "interaction_and_agency": "Tilt the phone up for the camera view, down for the 2D map. Phone vibrates at each navigation step. Google itself says to use it only when needed (start, turns, near the destination) and then put the phone away.",
+   "guide_voice_and_content": "Overlay labels only. Search with Live View shows for each place whether it is open, how busy it is and its rating (Google, Feb 2023). Indoor Live View uses AR arrows to restrooms, taxi stands and so on in 1,000+ airports, stations and malls.",
+   "usefulness_and_trust": "It is the bridge from preview to presence: the same place data, pinned to what is physically in front of you. Lens in Maps was in 50+ additional cities by Oct 2023; Tokyo was a launch city for Search with Live View. Kyoto availability not verified today.",
+   "source_urls": [
+    "https://support.google.com/maps/answer/9332056?hl=en",
+    "https://blog.google/products-and-platforms/products/maps/sustainable-immersive-maps-announcements/",
+    "https://blog.google/products-and-platforms/products/maps/google-maps-october-2023-update/"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "name": "Google Earth and Photorealistic 3D Tiles",
+   "first_30_seconds": "From memory (not re-read today): Earth on the web opens on a spinning globe; you search a place, the camera flies down and tilts into a textured 3D city mesh you can orbit, with Pegman available to drop to Street View. Read today: the same 3D geodata is sold to developers as Photorealistic 3D Tiles, so third-party sites can show the identical mesh.",
+   "how_the_place_is_shown": "Aerial photogrammetry mesh: real textures on real shapes, convincing from rooftop height. Google's docs: 'Photorealistic 3D Tiles are map tiles that contain Google's 3D geodata in the OGC 3D Tiles format'; '3D terrain data is available worldwide' but '3D surface data is limited to the areas highlighted in blue' on a coverage map updated daily; Google's Map Tiles page claims 49+ countries. From memory: at eye level the mesh turns soft and smeared; shopfronts, signs, lanterns and narrow lanes do not survive. I could not confirm Kyoto surface coverage because the coverage map is interactive.",
+   "interaction_and_agency": "Free 6-degree camera (orbit, tilt, zoom, fly) in Earth (from memory). 2026 direction read today: 'Ask Google Earth' natural-language search over satellite and Street View imagery, and Gemini image generation on top of satellite, aerial and 3D data in Earth on the web.",
+   "guide_voice_and_content": "Mostly none. Gemini can generate a visual explainer with key facts, dates or historical highlights (search snippet of Google's 2026 posts; the roadmap post I opened confirms the Gemini focus but not that detail).",
+   "usefulness_and_trust": "Sets the baseline for what 'a city in 3D' looks like to the general public: the whole city, real textures, free flight, free of charge. It is an explore-and-understand tool, weak on booking or visit planning. Developer terms (attribution, caching limits) were not on the page I read.",
+   "source_urls": [
+    "https://developers.google.com/maps/documentation/tile/3d-tiles-overview",
+    "https://developers.google.com/maps/documentation/javascript/3d/coverage",
+    "https://mapsplatform.google.com/resources/blog/from-the-product-lead-whats-coming-to-google-earth-in-2026/"
+   ],
+   "basis": "mixed"
+  },
+  {
+   "name": "Google Project Genie with Street View (experimental, May 2026)",
+   "first_30_seconds": "Announced at I/O on 19 May 2026: pick a real street and get an interactive generated simulation of it, with changeable conditions such as weather. Limited to some US Ultra subscribers at launch.",
+   "how_the_place_is_shown": "AI-generated world anchored on Street View imagery. TechCrunch: output is video-game quality, Genie 'can't yet create a faithful reconstruction of a street', models are 'not yet physics-aware' (a simulated runner passed through cacti). A DeepMind researcher put it 6 to 12 months behind video models.",
+   "interaction_and_agency": "Free movement and viewpoint changes, including other agents' viewpoints; 'If you turn 360 degrees, the AI correctly remembers and simulates the environment behind you.'",
+   "guide_voice_and_content": "None described.",
+   "usefulness_and_trust": "No visit-planning link. Relevant only as a signal: by late 2026 users have been told that generated, walkable versions of real streets exist, and the press coverage has already taught them to ask whether it is faithful.",
+   "source_urls": [
+    "https://techcrunch.com/2026/05/19/googles-genie-world-model-can-now-simulate-real-streets-with-street-view/"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "name": "Apple Maps Look Around",
+   "first_30_seconds": "In a covered city a Look Around (binoculars) button appears near the bottom of the map; tap it and a street-level view opens in a card above the map, expandable to full screen. Also on the web version of Apple Maps since December 2024.",
+   "how_the_place_is_shown": "Eye-level 360-degree photography from Apple's camera-and-lidar cars and, in pedestrian areas, backpacks; faces and plates blurred. Its signature is motion: 'smooth transitions as the scene is navigated', so moving forward feels like gliding rather than jumping between photos. No historical imagery, unlike Street View. Kyoto has been covered since 4 Aug 2020 (with Tokyo, Osaka, Nagoya); about 87 areas worldwide as of Nov 2026 per Wikipedia.",
+   "interaction_and_agency": "Drag to pan, tap the scene to move forward, pinch to zoom, tap elsewhere on the map to jump; full-screen toggle; labels can be hidden from the place card (Apple iPhone User Guide, iOS 16 edition, which is the version I could open).",
+   "guide_voice_and_content": "None. Place and street labels float in the scene; tapping goes to the place card.",
+   "usefulness_and_trust": "Tied to Apple's place cards (hours, ratings, directions; card details from memory). The same imagery powers Refine Location and AR walking directions, and Wikipedia's coverage lists include Kyoto for both. Coverage inside a city is thinner than Google's in Japan (search snippet, not verified).",
+   "source_urls": [
+    "https://support.apple.com/en-kz/guide/iphone/iph65703a702/16.0/ios",
+    "https://en.wikipedia.org/wiki/Look_Around_(Apple)",
+    "https://www.macrumors.com/2020/08/04/apple-maps-look-around-japan/"
+   ],
+   "basis": "mixed"
+  },
+  {
+   "name": "Apple Maps Flyover and Detailed City Experience",
+   "first_30_seconds": "Search a city and switch to the 3D/satellite view to get a photoreal aerial model you can tilt and rotate. The automated Flyover city tours that used to play from a button on the city card were removed around the iOS 26 launch (MacRumors, 18 Dec 2025); the imagery remains.",
+   "how_the_place_is_shown": "Aerial only. Flyover is plane-captured photoreal 3D for 350+ cities. Kyoto was on a 2015 list of new Flyover locations (search snippet; current status not verified). Apple said at WWDC 2026 that iOS 27 Flyover would combine new aerial imagery with Visual Intelligence models for detail down to 'shapes of individual trees to the way light reflects off the glass of skyscrapers'; MacRumors found it not yet in the iOS 27 beta in June 2026 and I found nothing confirming it shipped. Detailed City Experience is a separate hand-modelled stylised 3D map with custom landmark models, road markings and a night mode (from memory; I could not open Apple's page and do not know whether any Japanese city has it).",
+   "interaction_and_agency": "Pan, zoom, tilt, rotate; Apple's guide text also describes moving the device through space to look around a city from above (search snippet of Apple's guide site).",
+   "guide_voice_and_content": "None now that tours are gone. Apple publishes curated Guides separately.",
+   "usefulness_and_trust": "Good for orientation and wow, weak for deciding anything about a specific street. The quiet removal of the guided tours is a data point: an automated aerial tour was not valued enough to keep.",
+   "source_urls": [
+    "https://www.macrumors.com/2025/12/18/apple-maps-flyover-tours-discontinued/",
+    "https://www.macrumors.com/2026/06/08/apple-maps-flyover-ios-27/"
+   ],
+   "basis": "mixed"
+  },
+  {
+   "name": "Amap (Gaode): Flying Street View, ABot-Earth and Navigation Live",
+   "first_30_seconds": "From a merchant or venue on the Street Stars ranking (扫街榜) you open Flying Street View. Version 1.0 (Jan 2026) flies you first-person over the block, down the street, picks out the shop sign and goes 'through the door' into the interior. Version 2.0 (10 Sep 2026) turns the destination into a 3D space you explore freely. Exact entry buttons are not described in the press I could read.",
+   "how_the_place_is_shown": "Generated 3D from Amap's own world model (ABot-Earth 0.7, billed as a '3D-native city world model'), described as keeping 'spatial consistency across viewpoint changes'. Merchant interiors are built from a short phone walk-through video, 'without specialized equipment'; Alibaba said it would be free for the first one million businesses. Both aerial and eye-level, inside and outside. I found no evidence today of a classic car-captured street panorama in Amap, and no independent review of how accurate the generated views are; every source was launch press.",
+   "interaction_and_agency": "2.0: 'users can adjust viewing position, angle and height' to check the real view from a venue before going. On site, Navigation Live (Amap 2026, 16 Sep 2026): raise the phone and the camera becomes 'a search box for the real world', recognising buildings and junctions to fix your position and direction.",
+   "guide_voice_and_content": "The most guide-like of the set. Navigation Live at scenic spots recognises relics and landmarks through the camera and immediately narrates historical background and cultural stories; it also generates a personalised podcast for the trip. Amap AI chat plans multi-step outings and exports notes as a document or map web page.",
+   "usefulness_and_trust": "Trust is built on behaviour, not stars: the ranking is based on people actually navigating to a place, with repeat and deliberate trips weighted higher (2026). A 'pitfall guide' (避雷指南) checks a plan on 15 dimensions including opening hours, pacing, parking and crowding to flag closures and time conflicts. Preview is wired to navigation and ride-hailing. Coverage of Flying Street View by city is not stated anywhere I read, and nothing indicates Kyoto.",
+   "source_urls": [
+    "https://www.alibabagroup.com/en-US/document-1945578421555822592",
+    "https://tech.ifeng.com/c/8wIngvnUVzf",
+    "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002nvni",
+    "https://tech.ifeng.com/c/8wUI4rwRcLA"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "name": "Baidu Maps: panorama (全景), 3D view and V22 AI features",
+   "first_30_seconds": "Search a place and look for a small 'panorama' or 'street view' icon on the place page or map; tap it to switch to the photo view. A '3D' button on the home map gives a tilted 3D overview instead. (From a March 2026 app-store tutorial and an August 2026 article snippet, both low-authority; I found no official Baidu help page.)",
+   "how_the_place_is_shown": "Two separate things the Chinese press both calls 'real scene': car-captured 360-degree street photos at eye level, and a 3D top-down map. Panorama covers mainly the built-up areas of large and mid-size mainland cities plus Hong Kong and Macau; the tutorial warns the photos 'may not be the latest'. An older desktop 'time machine' let you compare a spot in 2013 with the latest capture (search snippet of an old report; current status unknown). V22 (Sept 2026) lane-level navigation 4.0 renders seven landforms and two seasons around the road and uses 'AI generative rendering' for selectable visual styles.",
+   "interaction_and_agency": "Drag to look around, step forward and back 'like walking down the street'. AR walking navigation is a separate feature.",
+   "guide_voice_and_content": "The app-store listing mentions an AI tour guide that follows you with commentary and AR scenic tours (snippet; possibly an older description). V22 'AI出游' plans multi-day trips and answers follow-ups such as opening hours and same-day crowd levels, with 'map verification' so answers can be checked against map data.",
+   "usefulness_and_trust": "'AI此刻' shows before you leave the expected duration and how conditions differ by departure time, combining live traffic and weather. Lane-level guidance now runs from the road into compounds and over a million car parks, down to the space. No Japan relevance found.",
+   "source_urls": [
+    "https://tech.ifeng.com/c/8wprPW3kqxm",
+    "https://sj.qq.com/blog/1774609300134"
+   ],
+   "basis": "mixed"
+  },
+  {
+   "name": "Naver Map: Street View 3D and Flying View 3D",
+   "first_30_seconds": "Flying View 3D: tap an image marker on a major Seoul destination (63 Square, Jamsil Sports Complex, National Assembly) and you are in the air over a photoreal 3D scene you move 'with a swipe of [your] fingers'. Street View 3D: open street view in a covered district and get ground-level panoramas with tappable 3D building and shop information.",
+   "how_the_place_is_shown": "Both viewpoints, and Naver says it is working to let users move 'between the air and the ground'. Flying View uses 3D Gaussian Splatting and novel view synthesis over drone imagery and the S-MAP digital twin; it launched Oct 2025 with 10 sites and covered all of Seoul in May 2026. Street View 3D (Dec 2024) uses a vehicle rig with LiDAR so panoramas carry depth and connect more smoothly than 2D street view; initial coverage was seven Seoul districts plus Bundang.",
+   "interaction_and_agency": "Flying View: examine 'from various angles'. Street View 3D: a 'Follow the Road' mode moves you automatically along a street as if walking or driving; on PC selecting a building highlights it against its surroundings; 'tap on buildings or shops shown on the screen to view detailed information'.",
+   "guide_voice_and_content": "No narration. In-scene data: entrances and car-park entrances marked separately, list of stores inside a building, direction cues based on signboards and landmarks at junctions. Seasonal dressing such as cherry-blossom effects on Street View, and virtual billboards for a concert.",
+   "usefulness_and_trust": "Stated plan (Dec 2024) was to show popular menu items, discount coupons and real-time congestion inside Street View 3D; I did not find confirmation that these shipped. Korea only.",
+   "source_urls": [
+    "https://en.sedaily.com/news/2026/05/16/naver-expands-flying-view-3d-to-reshape-maps-as-spatial",
+    "https://www.koreatimes.co.kr/business/companies/20260515/naver-turns-all-of-seoul-into-3d-digital-map-experience",
+    "https://view.asiae.co.kr/en/article/2024121609012737494"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "name": "KakaoMap Road View",
+   "first_30_seconds": "Not established from anything I could read today beyond the basics: Road View is a 360-degree car-captured street panorama, and the app listing advertises a 3D Sky View and a rotatable, tiltable vector map (search snippet).",
+   "how_the_place_is_shown": "Eye-level 360 photos plus aerial Sky View. Older press describes a selector showing the capture month and a list of past captures for the same point, at least for Seoul and the big cities (search snippet of Daum-era releases).",
+   "interaction_and_agency": "A 2016 'Road View auto-drive' feature on PC stitched panoramas along a computed route into a drive-through video with the route playing on a map alongside, shareable by URL. Whether it still exists is unverified.",
+   "guide_voice_and_content": "None found.",
+   "usefulness_and_trust": "I found no 2026 Road View or 3D launch from Kakao; the only 2026 trace was a developer-forum thread showing new captures from June-July 2026 being served. Treat as a conventional street-view product, not a bar-setter.",
+   "source_urls": [
+    "https://www.kakaocorp.com/page/detail/7668?lang=ENG"
+   ],
+   "basis": "mixed"
+  },
+  {
+   "name": "Mapillary",
+   "first_30_seconds": "From memory: mapillary.com/app opens on a world map with green lines where imagery exists; click a line and a photo opens in a viewer beside the map with forward/back arrows and a play button for the sequence. Read today: Mapillary describes it as 'All images combined as views you can explore and compare across time'.",
+   "how_the_place_is_shown": "Eye-level photos contributed by anyone 'from any kind of device' (phones, dashcams, action and 360 cameras, pro rigs), so quality, height, lens and season vary street by street; many are flat frames, not full panoramas. Faces and plates are blurred automatically. Owned by Meta since June 2020. Image total of 'more than 3 billion' is from a search snippet of a June 2026 Esri post that I did not open.",
+   "interaction_and_agency": "Step along a capture sequence, jump via the map, compare the same spot across dates. Filtering by date, user and 360-only is from memory. The viewer can be embedded in other apps.",
+   "guide_voice_and_content": "None. Machine-detected map features such as traffic signs can be shown and exported.",
+   "usefulness_and_trust": "A mapping tool, not a travel product: no reviews, hours or booking. Its trust model is provenance: every image has a contributor, a capture date and an open licence (CC-BY-SA 4.0 per the OSM wiki). Kyoto coverage not checked.",
+   "source_urls": [
+    "https://www.mapillary.com/platform",
+    "https://wiki.openstreetmap.org/wiki/Mapillary"
+   ],
+   "basis": "mixed"
+  },
+  {
+   "name": "Panoramax",
+   "first_30_seconds": "A map with a coverage layer and a photo viewer; pick a spot and view the picture, then 'travel between pictures in sequences' and 'find pictures by location with a mini-map' (viewer docs). The project calls itself 'a digital resource for sharing and using street pictures' and 'like a self-hosted Street View'.",
+   "how_the_place_is_shown": "Eye-level contributed photos, both 360 and flat, with the same uneven quality as any crowd-sourced set. Federated: separate instances (IGN and OSM France in France, plus Belgium, Croatia, Wales, Taiwan, Spain, Argentina and others) joined by a meta-catalogue at api.panoramax.xyz. No Japanese instance appeared in the OSM wiki table I read, so Kyoto coverage is unlikely but unverified.",
+   "interaction_and_agency": "Sequence navigation and nearby-picture navigation; embeddable web components (full viewer, photo-only viewer, coverage map). Specific controls, filters and keyboard shortcuts were on sub-pages I did not open.",
+   "guide_voice_and_content": "None.",
+   "usefulness_and_trust": "Fully open: MIT software, pictures mostly CC-BY-SA 4.0, self-hostable, positioned as the open alternative to Street View, Mapillary and KartaView. No place information layer at all. Relevant to the team mainly as a reusable open viewer and as a model of honest provenance.",
+   "source_urls": [
+    "https://docs.panoramax.fr/",
+    "https://docs.panoramax.fr/web-viewer/",
+    "https://wiki.openstreetmap.org/wiki/Panoramax"
+   ],
+   "basis": "read_today"
+  }
+ ],
+ "patterns_that_make_it_compelling": [
+  "Two representations, never one. Every serious product pairs an aerial 3D model (for 'where am I, what is around') with eye-level photography (for 'what will I actually see'). Google has Immersive View plus Street View, Apple has Flyover plus Look Around, Naver has Flying View 3D plus Street View 3D, Baidu has 3D plus panorama. None of them asks a mesh to carry street-level realism.",
+  "Eye level is photographic, and that is where trust comes from. Street View, Look Around, Baidu panorama, Road View, Mapillary and Panoramax all show unedited photos from roughly head height with blurring and a capture date. Aerial meshes look real from above and fall apart at shopfront distance (my recollection for Google Earth; TechCrunch says outright that Genie's generated streets are 'video-game quality' and not 'a faithful reconstruction').",
+  "Entry is one tap from a place the user already chose. Pegman or a thumbnail on a place card, a binoculars button, an 'Immersive View' card, an image marker on the map. Nobody lands in 3D cold; they arrive from a search or a pin and the scene opens already aimed at that place.",
+  "Movement is cheap and forgiving. Click or tap where you want to go, drag to look. Look Around's smooth glide between captures and Naver's LiDAR-backed 'more seamlessly connected' panoramas are the stated upgrade over photo-to-photo jumps. An auto-advance mode exists where it matters: Naver 'Follow the Road', Google's route preview on a smoothed camera path, Kakao's 2016 auto-drive.",
+  "A mini-map is always in view. Street View split-screen, Look Around's card above the map, Kakao's route map playing beside the drive, Panoramax's mini-map. Users are never asked to hold their position in their head.",
+  "Information sits on the scene, not beside it. Street and place names in the image; Naver marks entrances and car-park entrances and lists the shops inside a building; Google occludes the route line behind buildings; Live View pins open/closed, busyness and rating onto the camera view.",
+  "Time is a control. Google's slider changes light, weather and crowding to answer 'when should I go'; Street View's 'See more dates' goes backwards; Baidu's 'AI此刻' compares departure times; Naver adds seasonal effects. The scene is expected to respond to when, not only where.",
+  "The preview ends in an action. Directions, save, share, book from the same sheet (Ask Maps books restaurant tables); Immersive View for routes hands straight into navigation; Immersive Navigation ends with the entrance, the side of the street and parking; Amap ties the 3D tour to a ranking built from real trips and to navigation.",
+  "Preview and on-site use share one dataset. Street View imagery localises Live View; Look Around imagery powers Apple's AR walking directions and location refinement (Kyoto is on both lists per Wikipedia); Amap's camera recognises buildings to fix your heading. The street you previewed is the street the phone recognises when you arrive.",
+  "Narration is new and comes from Asia first. Western map apps have no guide voice; Apple removed its automated Flyover tours. Amap's Navigation Live narrates the history of relics the camera recognises and generates a trip podcast; Baidu advertises an AI guide that follows you. Google's equivalent is question-answering (Gemini review summaries, Ask Maps), not storytelling.",
+  "Risk reduction is a feature in its own right. Amap's 'pitfall guide' checks opening hours, pacing, parking and crowding on 15 dimensions; Google flags complex turns and parking; Baidu offers 'map verification' of AI answers. Usefulness is framed as 'will this go wrong', not only 'is this pretty'.",
+  "Generated 3D is shipping, and the press is already asking if it is faithful. Amap builds merchant interiors from a phone video with a world model, Naver uses Gaussian splatting for aerial scenes, Google fuses imagery with NeRF and has Genie simulating streets. I found only launch press for Amap's version and explicit accuracy caveats for Google's, so fidelity is an open question users have been primed to ask.",
+  "Scale and price are part of the bar. All of this is free, inside an app the user already has, covers a whole city rather than one street, and for Google and Apple already includes Kyoto (Immersive View for places since Oct 2024, Look Around since Aug 2020)."
+ ],
+ "what_a_user_of_these_products_expects": [
+  "That 'a Kyoto street in 3D' means they can move, not watch. The minimum they know is tap-to-advance and drag-to-look; a fixed camera path or a turntable reads as a video with extra steps.",
+  "Photographic truth at eye level. They have seen this exact city in Street View and Look Around. Soft, melted or game-like facades, lanterns and noren will be compared against a real photo they can open in another tab in ten seconds.",
+  "A one-tap way in and an immediate sense of where they are: the street's name, where it sits in Kyoto, which way they are facing, and a small map that stays visible.",
+  "Names on things. Shops, temples and side streets labelled in the scene, tappable for more, with entrances identifiable. A beautiful unlabelled street is below what Naver and Google already show.",
+  "To be told when the picture was made and whether it is a photograph, a reconstruction or generated. Street View shows capture dates and lets them go back in time; open viewers attach contributor, date and licence to every image; 2026 coverage of generated streets has made 'is this real' a normal question.",
+  "Some answer to 'what is it like at the time I would go': light, season, weather, crowding. Google's time slider set that expectation; for Kyoto, season and crowding are the obvious questions.",
+  "A next step toward going: open in their own map app, how to get there, opening hours, whether it is crowded now, where the entrance is. Every product in this set ends in directions or booking, so a dead end feels unfinished.",
+  "It works on the phone, loads fast and does not burn data. These features live in mobile apps; one user report quoted in search results put Immersive View at about 2 GB in half an hour, which is the kind of cost people notice and resent.",
+  "Smooth motion between positions. Look Around and Naver Street View 3D have made gliding the reference; hard cuts between viewpoints feel a generation old.",
+  "If there is a guide voice, that it is tied to what is on screen and can be checked. The only shipping models are Amap's camera-triggered narration of the specific relic in front of you and Google's Q&A grounded in reviews and place data; generic narration over a scene has no precedent they would recognise as normal, and Apple dropped its unattended tours.",
+  "They do not expect a small site to cover all of Kyoto, but they will expect it to be clearly better than the free incumbents on the one street it does cover: closer, sharper, better explained, or showing something the Street View car and backpack could not. Matching the incumbents on a single street is not a reason to visit."
+ ],
+ "could_not_access": [
+  "Google Maps Help page for Immersive View: the URL I tried (support.google.com/maps/answer/13590041) was my guess and returned 404; searches did not surface an official help page. Immersive View entry steps therefore rest on a Yahoo how-to snippet and Google blog posts.",
+  "Apple iPhone User Guide, iOS 27 edition, 'Explore maps with immersive views' and the current Look Around page: both URLs returned only the guide's table of contents. Look Around steps come from the iOS 16 edition. Apple's Detailed City Experience page (guides.apple.com) was seen only as a search snippet.",
+  "Apple's iOS Feature Availability list: not opened, so current Flyover and Detailed City Experience status for Kyoto is unverified.",
+  "Google's 3D surface coverage for Kyoto: the coverage page is an interactive map with no text list; not confirmed either way.",
+  "Google Earth Help navigation pages: the page I opened returned only a link list. The Earth first-run experience and eye-level mesh quality are from memory.",
+  "help.mapillary.com (HTTP 403): Mapillary viewer controls and filters are from memory. The '3 billion images' figure is from a search snippet of a June 2026 Esri blog post that I did not open.",
+  "panoramax.fr home page returned only its title; Panoramax picture counts and current instance list (api.panoramax.xyz) not retrieved; viewer shortcut and filter sub-pages not opened.",
+  "donews.com article on Amap Flying Street View 2.0 (HTTP 503); the same release was read via ifeng and Sina. abot-earth.amap.com (the stated public demo) was not opened.",
+  "newsbytesapp.com article on Google Maps AI scenes (HTTP 403); the related Cloud Next 'Maps Imagery Grounding' item was read via Geo Week News instead.",
+  "Any official Baidu Maps help or press page on panorama; Baidu panorama details rest on an app-store blog tutorial and search snippets. The Baidu 'time machine' and 'AI tour guide' items are snippets only.",
+  "Any 2026 Kakao Map announcement on Road View or 3D: none found. Kakao content is a 2016 press release plus snippets.",
+  "Independent hands-on reviews: none found for Immersive View in Kyoto, for Amap Flying Street View 2.0, or for Naver Street View 3D. Claims about those are vendor or launch-press claims.",
+  "Scope note: I did not use any of these products hands-on; everything is from pages read on 15 Dec 2026 or marked from memory. Coverage of specific Kyoto streets was not checked in any product. No stored memory notes were used (the one indexed note concerns scheduled tasks and is unrelated)."
+ ]
+}

@@ -1,5 +1,28 @@
 # Agent checkpoint · Explore and Together homepage
 
+15 December 2026 · **The user rejected the R27 pilot as lacklustre. Read this first.**
+
+After trying the published pilot (`68cc9e7`), the user said it is "way too much lackluster,
+even worse than the point when this chat session is started", and that review of the agent's
+work is badly needed. An independent review confirmed it:
+[pilot review](../evidence/realism-01/pilot-review/README.md). The lessons are L14–L18 in
+[lessons.md](../sprints/realism-01/lessons.md).
+
+Before any further work:
+- Read `lessons.md` (L01–L18), `journey-review-20261027.md` and decision D21 in full. R27
+  repeated L01, L04, L06 and L12 because the plan was built on the old block-model page
+  without checking it against them.
+- Do not put the block model in front of the user or their community as "the place". The
+  approved captured look and real photographs of the place come first.
+- Do not add study mechanics, gates or forms to the product.
+- Show the user a visible change (link or screenshot) every working day. Do not report pass
+  counts as progress.
+- Scheduled fresh sessions do not run without usage credits on the user's plan; work
+  happens in live sessions.
+
+No direction for the next sprint is approved yet. The entries below describe R27 as it was
+delivered; their "next" lists are superseded by the user's decision on this review.
+
 14 December 2026 · Pilot published (`e185fa5`) after the must-fixes and walkthrough.
 
 **Published 14 Dec, 04:12 UTC, with the user's yes (D25).** Only the test page changed on

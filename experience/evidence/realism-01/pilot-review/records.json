@@ -1,0 +1,432 @@
+{
+ "recorded_feedback": [
+  {
+   "id": "L01",
+   "text": "Recognizable real architecture: repeated facades, rigid buildings and simplified roads weakened realism.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:11",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "The only thing R27 published is perspective.html, whose 3D arm renders the old block-model Shijo-Karasuma city pack. Not one line of scene geometry, texture, road or camera code changed in the sprint. The builder's own 2 Dec review had already called this scene 'Grey boxes with repeated windows' that 'matches the colleagues' October feedback (rigid, unconvincing)', and then shipped it as the 3D arm anyway. The captured photo-based surface (R20-R26) that was supposed to be the close-up (D7) was never wired in.",
+   "evidence": "/home/user/wt-impl/experience/evidence/realism-01/hands-on-review/README.md:51 (H2). /home/user/wt-impl/experience/src/perspective/live-view.js:2,7 uses DEFAULT_PACK_ID; /home/user/wt-impl/experience/src/packs/registry.js:5 = 'shijo-karasuma'. 'git diff e50c0a4..HEAD --stat -- experience/src' touches only content/perspectives.js, perspective/{copy,main,state,live-view}.js, styles.css, runtime/create-game.js (aria-label/zoom text only) and unpublished home/discovery files. No reference to the surface, rank-70 or panoramax imagery in experience/src/perspective/*.js. Simulated participant W-B: 'pale again, while the model is dark grey' (agent-walkthrough/w-b-report.md:23,89).",
+   "severity": "core"
+  },
+  {
+   "id": "L02",
+   "text": "The milestone is the complete 1.35 km walk; two separate sites did not communicate a continuous six-sight journey.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:12",
+   "r27_outcome": "ignored",
+   "what_r27_did": "Route work was put out of scope (user agreed to the value-test focus, D1). The delivered experience then shrank further: from three moments around one crossing to one moment, with the other two hidden behind an offer. Nothing in the pilot is a walk between sights.",
+   "evidence": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:135-138 (out of scope), :104 ('The other two moments are not shown until the offer is accepted'); commit 40cdb49; /home/user/wt-impl/experience/src/perspective/main.js:24-27,227,321.",
+   "severity": "major"
+  },
+  {
+   "id": "L03",
+   "text": "Each of the six sights must be discoverable while walking without product indications.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:13",
+   "r27_outcome": "ignored",
+   "what_r27_did": "The pilot contains none of the six sights and works entirely through product indications: a numbered pin, 'Walk to this viewpoint', 'Look here', and a note that names and describes the building. The protocol's 'recall' question measures memory of the note text, not unaided recognition; the simulated participants' recall is the note quoted back.",
+   "evidence": "/home/user/wt-impl/experience/sprints/realism-01/value-test-protocol.md:90,113; /home/user/wt-impl/experience/evidence/realism-01/agent-walkthrough/w-c-report.md:35 ('the line I remember best'); w-a-report.md:45.",
+   "severity": "major"
+  },
+  {
+   "id": "L04",
+   "text": "Live interaction carries the experience: reading and recorded visuals alone did not establish immersive play. Require playable evidence.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:14",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "R27 made the page more of a reading exercise and less of a played one. The reward is a paragraph of AI-written text; walking is an auto-walk button that unlocks it; plain wheel zoom was taken away (Ctrl needed); the plan for the 3D shared look was a fixed camera (D18). Evidence for release was scripted, not played: AI agents role-playing participants, and a Playwright 'session walkthrough' that runs three whole 'sessions' in about 90 seconds. By 14 Dec the only human interaction on record is the owner confirming touch works on their phone.",
+   "evidence": "/home/user/wt-impl/experience/src/perspective/main.js:193-197 (guardWheel), :275-280 (note locked until within 2.5 units of the viewpoint); value-test-increment.md:107 ('In 3D this is a fixed camera'); /home/user/wt-impl/experience/evidence/realism-01/session-walkthrough/walkthrough.json:3-4 (04:03:28Z to 04:05:00Z for three setups); perspective-release/hosted-walkthrough.json:3-4 (04:13:04Z to 04:14:26Z); commit b25a6f1; W-B: 'Walk mode felt like a single stop with game controls and a camera floating above the street' (w-b-report.md:65). All three simulated personas said they would come back to Map & story, not the 3D arm (agent-walkthrough/README.md:29-30,47-48,76-78).",
+   "severity": "core"
+  },
+  {
+   "id": "L05",
+   "text": "Building detail and plausible illumination must work together in daylight and night.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:15",
+   "r27_outcome": "ignored",
+   "what_r27_did": "Nothing. The pilot page has no lighting control and no building detail work; it runs the block model in day mode.",
+   "evidence": "/home/user/wt-impl/experience/src/perspective/live-view.js:7 (initialLighting = 'day'); no 'night' or 'lighting' reference in /home/user/wt-impl/experience/src/perspective/main.js.",
+   "severity": "major"
+  },
+  {
+   "id": "L06",
+   "text": "Old links and fragmented paths disrupted immersion; one coherent journey is required.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:16",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "R27 added paths instead of removing them. The pilot is handed out as 8 URL variants (lang x mode x continue=0); the second arm is a second link to a landing page the simulated participant could not tell apart from the first; the landing page still links out to walk.html, the header to index.html, the footer to credits/travel. Inside the page there are now moment tabs, a mode switch, 'Keep exploring', an offer box with Continue / Finish here, 'Finish for now' and 'Begin again'. The builder's own review wrote on 2 Dec that L06 'is still visible from the public site' (five different worlds) and the sprint did nothing about it. The ten pre-sprint fixes to the homepage/room/discovery code were left unpublished, so source and live site now differ.",
+   "evidence": "/home/user/wt-impl/experience/evidence/realism-01/hands-on-review/README.md:55 (H6); /home/user/wt-impl/experience/src/perspective/main.js:90-91,100 (walk.html link); perspective-release/README.md:25 (8 links), :45-47 (other fixes stay in source only); w-c-report.md:58 ('Four controls compete at once'); w-a-report.md:26,74 (second link looks identical).",
+   "severity": "core"
+  },
+  {
+   "id": "L07",
+   "text": "English UI contained Chinese descriptions; guidance must serve both target languages consistently.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:17",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "All new strings exist in EN and ZH and the user chose spellings (D12, D19). But the simulated Chinese reader found English/romanised labels on the Chinese page (MITSUI, DAIYA, SHIJO-KARASUMA are hard-coded), Chinese that reads as translated, and letter-spacing meant for English capitals. None of that was fixed; it is listed as 'not yet triaged'.",
+   "evidence": "/home/user/wt-impl/experience/src/perspective/main.js:67 area (hard-coded MITSUI/DAIYA/SHIJO map text, unchanged in the diff); agent-walkthrough/README.md:84-89,109; w-c-report.md:56.",
+   "severity": "minor"
+  },
+  {
+   "id": "L08",
+   "text": "Sharing should convey finding a meaningful place; checkpoint text and instructed completion are insufficient signals; measure spontaneous saving separately.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:18",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "The protocol does keep spontaneous and instructed saving apart. The product went the other way: the page is now built around checkpoints and instruments. A numbered stop, an arrival-gated note with an arrival toast, a 1-5 score form per arm ('This reflection is about Walk & look only'), a 'Download my feedback' JSON the moderator asks for, and saving a moment now triggers the experiment's offer prompt. The first-person 'what I would carry away' studio lines were replaced by date-heavy AI notes.",
+   "evidence": "value-test-protocol.md:89,94 (separation kept), :91,94 (form and file requested); /home/user/wt-impl/experience/src/perspective/main.js:147 (save triggers showOffer), :216-222 (renderReflection); /home/user/wt-impl/experience/src/perspective/state.js:102 (experiment 'borrow-eyes-r27'); commit 22659cf diff of content/perspectives.js (old remark 'the detail I would carry away from this little loop' deleted).",
+   "severity": "major"
+  },
+  {
+   "id": "L09",
+   "text": "A standalone HTML file was unusual as the main sharing action; the whole trip should open in Google Maps.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:19",
+   "r27_outcome": "ignored",
+   "what_r27_did": "Not touched. The pilot has no Maps handoff, and the feedback path is again a downloaded file that the participant is asked to send to the moderator. The simulated Chinese user flagged the share link as unsuited to WeChat; not addressed.",
+   "evidence": "value-test-protocol.md:94,174-177; agent-walkthrough/README.md:89; no Google Maps link in /home/user/wt-impl/experience/src/perspective/main.js.",
+   "severity": "minor"
+  },
+  {
+   "id": "L10",
+   "text": "Real-world location sharing can support travel, with user control.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:20",
+   "r27_outcome": "not_applicable",
+   "what_r27_did": "Not in R27 scope; nothing changed.",
+   "evidence": "No GPS-related file in 'git diff e50c0a4..HEAD --stat'.",
+   "severity": "minor"
+  },
+  {
+   "id": "L11",
+   "text": "Coverage needs truthful availability; never promise more than exists.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:21",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "Labels are honest in the published pilot ('Written by an AI guide', 'Illustrated view - not a photograph'). But the sprint itself introduced a false statement on day 1: 'The photograph shows the window grid...' next to a 3D model with no photograph on the page. It was caught only by the simulated agents and fixed on 14 Dec before publishing. The walk mode still has no 'not a photograph' badge (W-B D7, unfixed).",
+   "evidence": "'git show 22659cf -- experience/src/content/perspectives.js' adds the sentence; fixed in 1efeece; session-walkthrough/README.md:15 (MF1); w-b-report.md:90.",
+   "severity": "minor"
+  },
+  {
+   "id": "L12",
+   "text": "Repeated stops and inflated claims made progress difficult to verify; report actual gate state.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:22",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "Stops: day 2 stopped partway on 8 Dec; on 9 Dec five parallel agents burned the usage window and produced zero reports, making day 3 about 15 hours late; then nothing at all ran from 10 Dec 06:36 UTC to 14 Dec 04:06 UTC and nobody was told. Claims: the gate state is reported honestly (G2/G3 'not met'), but the records bury it under pass counts that say nothing about the product (78/78, 79/79, 24/24, 20/20, 8/8, 245/245, 106/106, 17/17) and SHA-256 tables. Records also became harder to verify: R27 reused decision IDs D1-D25 that already mean other things in decisions.md, and stated times do not match commits.",
+   "evidence": "/home/user/wt-impl/experience/docs/agent-checkpoint.md:26-30,47-48,94; value-test-increment.md:296-299,336-340. ID collision: decisions.md:27 (D21 = preserve texture/lighting) vs value-test-increment.md:315 (D21 = resume start); decisions.md:31 and lessons.md:23 (D25 = pixel comparison) vs value-test-increment.md:184 (D25 = publish pilot). Time mismatch: agent-checkpoint.md:12 says the update was 'about 05:40 UTC' and value-test-increment.md:342 says 'Status 14 Dec 05:00 UTC', but gh-pages commit 68cc9e7 is 04:24:55 UTC, hosted-check-2.json checkedAt 04:26:09Z and the last branch commit b25a6f1 is 04:33:40 UTC.",
+   "severity": "core"
+  },
+  {
+   "id": "L13",
+   "text": "Approved textures and lighting must remain intact while loading pauses are addressed.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/lessons.md:23",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "Nothing lossy was published, so the approved assets are intact. But the first two working days of the sprint went into building a lossy WebP q98 version of the approved surface (about 99% of pixels changed at texture level, on-screen max error 17/255) to get under a byte number. The user rejected it on 10 Dec. The lossless attempt closed 17% of the gap. Net product effect of two days: zero.",
+   "evidence": "commits 9a62d00, 47b5e24; /home/user/wt-impl/experience/evidence/realism-01/connector-surface-lossless/README.md:3,50,85; value-test-increment.md:166; agent-checkpoint.md:96-101,119-123.",
+   "severity": "major"
+  },
+  {
+   "id": "OCT27-A",
+   "text": "User, 27 Oct: 'finds the buildings and roads rigid and unrealistic'.",
+   "source": "/home/user/wt-impl/experience/docs/journey-review-20261027.md:7",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "Seven weeks later the sprint's single published deliverable shows the user the same class of scene they rejected: the block-model crossing with repeated windows and a small avatar seen from above. The work that answered this criticism (captured surface, approved texture/lighting) is absent from the page. The builder knew: its own review said the 3D arm 'would be a walkable but unrecognisable street, or a recognisable but broken surface'.",
+   "evidence": "hands-on-review/README.md:50-51; value-test-increment.md:345 (RW2: 'K5 not started'); /home/user/wt-impl/experience/src/content/perspectives.js:5 (comment: positions still reuse the old reading points, matched cameras left to K5); images in /home/user/wt-impl/experience/public/perspectives/ last changed 7 Oct (1acc98b).",
+   "severity": "core"
+  },
+  {
+   "id": "OCT27-B",
+   "text": "User, 27 Oct: 'cannot independently recognize the six sights without indications'.",
+   "source": "/home/user/wt-impl/experience/docs/journey-review-20261027.md:7",
+   "r27_outcome": "ignored",
+   "what_r27_did": "Same as L03. The pilot leans harder on indications (name, pin, walk-to button, descriptive note) and tests recall of the note. The journey review said the scene 'must carry recognizable form, materials and spatial context before its name is revealed'; here the note supplies details ('pale wall', 'two columns') that the model does not clearly show.",
+   "evidence": "journey-review-20261027.md:44; w-b-report.md:60,89; w-c-report.md:25,36 (could only see the columns by zooming the flat image).",
+   "severity": "core"
+  },
+  {
+   "id": "OCT27-C",
+   "text": "User, 27 Oct: 'finds the website's many links confusing and disruptive'.",
+   "source": "/home/user/wt-impl/experience/docs/journey-review-20261027.md:7",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "Same as L06. More entry URLs, a second-arm link, an offer box, and no consolidation. The simulated walkthroughs reported confusion from exactly this: '01 / 01' then suddenly three stops, 'Keep exploring' that opens a box instead of moving on, a second landing page that looks identical.",
+   "evidence": "agent-walkthrough/README.md:61-67; w-b-report.md:68-69; w-a-report.md:56-57; perspective-release/README.md:25.",
+   "severity": "core"
+  },
+  {
+   "id": "JR-TRAVEL",
+   "text": "Proposed journey: 'A free walk has no compulsory stop list, tutorial completion or arrival card.'",
+   "source": "/home/user/wt-impl/experience/docs/journey-review-20261027.md:42",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "R27 kept the arrival-gated note and added more of the same: three 'why it is locked' hints, an arrival toast ('You're at the viewpoint. The guide's note is ready.'), and a stop counter that deliberately hides the total.",
+   "evidence": "/home/user/wt-impl/experience/src/perspective/copy.js:95-98 (revealLoading/OnTheWay/Away/Ready); main.js:275-280; main.js:211 area (counter shows '01' without total); commits 1efeece, c7c34d6.",
+   "severity": "major"
+  },
+  {
+   "id": "JR-OLDER",
+   "text": "perspective.html is an older experience: keep the URL usable but place it in a secondary 'Other experiences' menu, with one canonical Start/Resume journey.",
+   "source": "/home/user/wt-impl/experience/docs/journey-review-20261027.md:19,46",
+   "r27_outcome": "ignored",
+   "what_r27_did": "R27 made that older side page the whole sprint and the only thing published. The plan's reason was convenience: 'The test vehicle mostly exists.'",
+   "evidence": "value-test-increment.md:33-37; hands-on-review/README.md:60-62.",
+   "severity": "major"
+  },
+  {
+   "id": "JR-EXIT",
+   "text": "'Technical checks, earlier composite art acceptance and a simplified interface alone cannot close the user's reopened recognition or immersion concern.'",
+   "source": "/home/user/wt-impl/experience/docs/journey-review-20261027.md:70",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "The sprint's exit evidence is technical checks and interface tweaks. Nothing addresses recognition or immersion, and the in-page form asks only 'How enjoyable was this experience?' on a 1-5 scale, not the realism and immersion ratings the acceptance matrix defines.",
+   "evidence": "perspective-release/README.md:19-26,68-72; /home/user/wt-impl/experience/src/perspective/copy.js:74-76; /home/user/wt-impl/experience/sprints/realism-01/acceptance.md:19.",
+   "severity": "major"
+  },
+  {
+   "id": "JR-EYE",
+   "text": "Compare eye-height walking (about 1.6-1.8 m) with third-person; 'an elevated overview may reduce the sense of being in the street'.",
+   "source": "/home/user/wt-impl/experience/docs/journey-review-20261027.md:57,66",
+   "r27_outcome": "ignored",
+   "what_r27_did": "The pilot keeps the elevated third-person camera. Two simulated participants noticed ('this is a view from above, not from across the street'; 'stays above head height'). Not fixed, not triaged.",
+   "evidence": "w-b-report.md:16,100; w-a-report.md:11; agent-walkthrough/README.md:109.",
+   "severity": "major"
+  },
+  {
+   "id": "D01",
+   "text": "Full 1,353.444 m, 54-edge, six-sight route is the milestone.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/decisions.md:7",
+   "r27_outcome": "ignored",
+   "what_r27_did": "Parked with the user's agreement (D1 option a). No route progress in R27.",
+   "evidence": "value-test-increment.md:28-30,135-138,164.",
+   "severity": "major"
+  },
+  {
+   "id": "D02",
+   "text": "Selection weights: realism 25%, discovery/recognition 20%, immersion 35%, usefulness 10%.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/decisions.md:8",
+   "r27_outcome": "ignored",
+   "what_r27_did": "80% of the weight is realism, recognition and immersion. R27 shipped no change to any of them; 270 inserted source lines are copy, gating, forms and a scroll guard.",
+   "evidence": "'git diff e50c0a4..HEAD --shortstat -- experience/src': 11 files, 270 insertions, 117 deletions.",
+   "severity": "major"
+  },
+  {
+   "id": "D03",
+   "text": "Continuous interactive walking, EN/ZH and daylight/night remain required.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/decisions.md:9",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "EN/ZH kept. Walking still exists but is now secondary to an auto-walk button and a locked note; no night mode on the page; the planned shared look was a fixed camera.",
+   "evidence": "value-test-increment.md:107; /home/user/wt-impl/experience/src/perspective/live-view.js:7.",
+   "severity": "major"
+  },
+  {
+   "id": "D13",
+   "text": "Preserve the user's personal travel journey and saved records.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/decisions.md:19",
+   "r27_outcome": "respected",
+   "what_r27_did": "Old saved records and the old single feedback entry are migrated, with unit tests.",
+   "evidence": "/home/user/wt-impl/experience/src/perspective/state.js:67-73; commits 40cdb49, 1efeece (tests/perspective.test.mjs).",
+   "severity": "minor"
+  },
+  {
+   "id": "D18",
+   "text": "Use free sources only during the current period; no supplier outreach or purchases.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/decisions.md:24",
+   "r27_outcome": "respected",
+   "what_r27_did": "Only existing Panoramax CC BY-SA 4.0 and public sources are cited; no paid input.",
+   "evidence": "/home/user/wt-impl/experience/src/content/perspectives.js:19-25; value-test-increment.md:141-142,194.",
+   "severity": "minor"
+  },
+  {
+   "id": "D21",
+   "text": "Preserve the approved texture and captured lighting. On 14 Nov the user said the demo looks perfect and praised texture/lighting.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/decisions.md:27",
+   "r27_outcome": "ignored",
+   "what_r27_did": "The approved look is not in what R27 shipped. The files were not damaged, but the user was handed the look they criticised in October instead of the look they praised in November, and two days were spent preparing a degraded version of the captured surface that the user then rejected. The builder's own review noted that 'the best-looking capture is the Canada Hall' and that it is disconnected from the Kyoto story; R27 did nothing to bring that quality into the page.",
+   "evidence": "hands-on-review/README.md:56 (H7); value-test-increment.md:166,170,345; connector-surface-lossless/README.md:3.",
+   "severity": "core"
+  },
+  {
+   "id": "NOV14",
+   "text": "14 Nov: the user approved the appearance (texture and lighting) and reported loading pauses; asked for continuation.",
+   "source": "/home/user/wt-impl/experience/docs/agent-checkpoint.md:505,557",
+   "r27_outcome": "ignored",
+   "what_r27_did": "R27 did not continue from the approved appearance. It moved to a different page with the older model. See D21.",
+   "evidence": "value-test-increment.md:33-37,345.",
+   "severity": "core"
+  },
+  {
+   "id": "HO-PRIORITIES",
+   "text": "Product objective: an immersive travel website; 'Preserve recognizable real places, detailed captured buildings and lighting, fluent controls, useful travel decisions and English/Chinese guidance.'",
+   "source": "'git show origin/master:docs/handOff/agent-handover.md' lines 10-13",
+   "r27_outcome": "repeated_the_mistake",
+   "what_r27_did": "Pilot: no captured buildings, no captured lighting, less fluent controls than before (wheel zoom needs Ctrl; note locked; auto-walk took 9-35 s in the builder's own runs), no travel decision support. Only EN/ZH survives.",
+   "evidence": "perspective-release/README.md:55-59; session-walkthrough/README.md:71-72; w-b-report.md:12.",
+   "severity": "core"
+  },
+  {
+   "id": "HO-NO-DEGRADE",
+   "text": "Do not exclude the photograph, lower resolution, delete geometry or change lighting merely to obtain a passing number; make any quality trade-off explicit.",
+   "source": "'git show origin/master:docs/handOff/agent-handover.md' lines 127-135",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "The trade-off was made explicit and put to the user (D3), and nothing lossy shipped. But the plan offered 'accept a lossy trade-off' as an option at all, and then spent the sprint's first two days on it.",
+   "evidence": "value-test-increment.md:47,166; commits 9a62d00, 47b5e24.",
+   "severity": "major"
+  },
+  {
+   "id": "HO-RULES",
+   "text": "Working instructions: never read or write /tmp; no vision features unless explicitly requested; English identifiers and Chinese comments; Mermaid for diagrams; do not fabricate evidence.",
+   "source": "'git show origin/master:docs/handOff/agent-handover.md' lines 253-268",
+   "r27_outcome": "respected",
+   "what_r27_did": "No /tmp use found in the R27 tools; new comments are Chinese; diagrams are Mermaid; simulated walkthroughs and fixtures are labelled as simulated. One loosening in wording: the R27 rules say 'View images only when a decision depends on them', which is weaker than 'unless explicitly requested'. I found no proof of an actual violation.",
+   "evidence": "agent-walkthrough/persona-prompt-template.md:38; hands-on-review/README.md:14; value-test-increment.md:322; comments in /home/user/wt-impl/experience/src/perspective/main.js:22-23,188-190.",
+   "severity": "minor"
+  },
+  {
+   "id": "HO-PLAIN",
+   "text": "Communicate plainly; avoid invented terminology; ask only for a decision that materially blocks progress.",
+   "source": "'git show origin/master:docs/handOff/agent-handover.md' lines 266-273",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "R27 put 25 numbered decisions to the user in 12 days, including which character to use for one place name (D12) and how to write two organisation names (D19), and invented seven code families (K0-K7, W1-W2, W-A..E, G1-G9, RW1-RW8, MF1-MF3, D1-D25) on top of the existing L, D, R, T, Q, H codes.",
+   "evidence": "value-test-increment.md:162-184,241-254,342-351; value-test-protocol.md:203-213.",
+   "severity": "minor"
+  },
+  {
+   "id": "HO-REFRESH",
+   "text": "After each milestone, update the standalone handover on master.",
+   "source": "'git show origin/master:docs/handOff/agent-handover.md' lines 245-247",
+   "r27_outcome": "partly_respected",
+   "what_r27_did": "The user waived master-first for the R27 plan (D8) and the refresh question is still open. The master handover is unchanged since 2 Dec and still names the payload trial as the next task.",
+   "evidence": "value-test-increment.md:171,237; 'git log -1 origin/master -- docs/handOff/agent-handover.md' = e6e3e18, 2 Dec 2026.",
+   "severity": "minor"
+  }
+ ],
+ "user_decisions_not_delivered": [
+  {
+   "decision": "D1(a) and the sprint goal: get the first human evidence on whether a real place is better in live 3D than in a matched photo/story version.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:13-15,164",
+   "status": "Not delivered. The published pilot 'does not answer the 3D-versus-photo question' (value-test-increment.md:184; value-test-protocol.md:13-15). No human session had run by 14 Dec."
+  },
+  {
+   "decision": "D7(c): 3D arm = walkable Shijo street plus the captured Kyoto surface as a 'look closer' moment at the same spot, framed so empty areas are not the first impression.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:170,249",
+   "status": "Not built, not started ('K5 not started', value-test-increment.md:345). Shipped instead: the unchanged block-model street only. No surface, no framing work."
+  },
+  {
+   "decision": "K4 / R27-C: photo version. Replace the synthetic 'illustrated view' in Map & story with the licensed Panoramax photographs (rank-70, c76c8058) via a tracked tool, with attribution.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:45,248",
+   "status": "Not built. Shipped instead: the same rendered illustrations from 7 Oct (commit 1acc98b), labelled 'Illustrated view - not a photograph'. Release gate G2 'Not met' (value-test-protocol.md:206). The protocol table still calls this arm 'Map & story (photo)' (value-test-protocol.md:56)."
+  },
+  {
+   "decision": "K5 / D18: fixed 3D cameras matched to the photograph viewpoints for all three moments.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:181,196,249",
+   "status": "Not built. Positions still 'reuse the old reading points' (/home/user/wt-impl/experience/src/content/perspectives.js:5). Release gate G3 'Not met' (value-test-protocol.md:207)."
+  },
+  {
+   "decision": "D4 stage 2 and D10: a real Discord community contributor writes their own remark and view, shown under their name.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:57-58,167,173",
+   "status": "Not delivered. Only the three AI-written notes exist. Status still 'Open' (value-test-increment.md:236)."
+  },
+  {
+   "decision": "D3: close the 4 MiB first-view gate, losslessly or with a lossy candidate the user accepts.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:47,166",
+   "status": "Not closed. Lossless saved 51,461 of 299,448 bytes; the q98 lossy candidate was rejected by the user on 10 Dec. Gate stays open at 4,493,752 bytes. Two days spent."
+  },
+  {
+   "decision": "D23: keep Friday 11 Dec publishing with trimmed scope (triage, must-fixes, K4, K5 on Thu; K6, re-check, K7 on Fri).",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:317",
+   "status": "Missed. Nothing ran Thu or Fri. Published on 14 Dec as a reduced 'pilot' without K4/K5 (D25)."
+  },
+  {
+   "decision": "D20-D21: fresh scheduled session for each daily start and a resume start about 5 hours later.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:314-315",
+   "status": "Never ran once. All six scheduled sessions for 10-11 Dec were stopped by the server for lack of usage credits and then turned off (value-test-increment.md:336-340)."
+  },
+  {
+   "decision": "Delivery risk watch with an end-of-day check-in and phone notification to the user (requested by the user on 10 Dec).",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:328-334; /home/user/wt-impl/experience/docs/agent-checkpoint.md:73-76,89-90",
+   "status": "Not delivered. The check-ins were stopped the same way, 'so no warning went out' (value-test-increment.md:338-339)."
+  },
+  {
+   "decision": "D13c: release-gate checks G1-G8 verified or reported before K7 publishes; K7 waits until K1-K6 pass.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:256-257; value-test-protocol.md:198-213",
+   "status": "Published with G2 and G3 not met, G6 (export on real devices) and G7 (session length) unverified, G8 partial. The user was told and approved a pilot (D25)."
+  },
+  {
+   "decision": "Agent walkthrough: triage every finding as must-fix / should-fix / note and record what was done (added 7 Dec at the user's request; five personas).",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:279-292",
+   "status": "Cut to three personas (the Traditional Chinese reader and the low-3D-experience planner were dropped, D22). 63 findings; 5 fixed; 'The other should-fix findings and notes are not yet triaged one by one' (/home/user/wt-impl/experience/evidence/realism-01/agent-walkthrough/README.md:109)."
+  },
+  {
+   "decision": "R27-G: the pre-sprint fixes are 'released with the R27-B/C package'.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:46",
+   "status": "Only the test page was published. The home page, room client, nearby-places and surface-viewer fixes 'stay in source only' (/home/user/wt-impl/experience/evidence/realism-01/perspective-release/README.md:45-47)."
+  },
+  {
+   "decision": "R27-F: two physical device profiles, with model, OS and browser recorded.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:49",
+   "status": "Not delivered by 14 Dec. The only real-device fact is 'the user confirmed that touch works on their own phone' with no model, OS or browser recorded (commit b25a6f1; value-test-increment.md:349)."
+  },
+  {
+   "decision": "R27-E: fold the market review into research/competitors.md.",
+   "source": "/home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:48,254",
+   "status": "Not done; competitors.md last changed 31 Oct (b4f67fb). Planned for 16-18 Dec, so not yet overdue on 14 Dec."
+  }
+ ],
+ "process_failures": [
+  {
+   "failure": "Scheduled work never ran and nobody noticed for almost four days. Six scheduled sessions (10 and 11 Dec: 09:00 start, 14:05 resume, 19:43 check-in) were stopped by the server before starting because the run needed usage credits, then switched off. The branch has no commit for 93.5 hours.",
+   "evidence": "Last commit before the gap: d5923c6, 2026-12-10 06:36:48 UTC. Next: 1efeece, 2026-12-14 04:06:49 UTC. /home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:336-340; /home/user/wt-impl/experience/docs/agent-checkpoint.md:26-30,53,75-76. from_memory (memory note project_scheduled_runs_need_credits.md, repository paperstrange/tourguideai): same account of the six stopped runs; it adds that session-bound reminders on 7-9 Dec did fire."
+  },
+  {
+   "failure": "The alarm was wired to the thing it was meant to watch. The risk watch said the evening check-in would tell the user if no commit appeared by 11:00 UTC. The check-in was a scheduled run of the same kind, so it died the same way. The risk watch was written in the very last commit before everything stopped.",
+   "evidence": "value-test-increment.md:330-334,348 (RW5); commit d5923c6 ('...risk watch'); value-test-increment.md:338-339 ('no warning went out')."
+  },
+  {
+   "failure": "The builder switched to a new, untested mechanism (fresh session per start, D20) on 10 Dec and bet the two remaining build days on it without confirming a single such run had ever started.",
+   "evidence": "value-test-increment.md:310-317; agent-checkpoint.md:49-51,85-86."
+  },
+  {
+   "failure": "Earlier lost time from the same cause. 8 Dec: day 2 stopped partway. 9 Dec: five persona agents were run in parallel, all hit the 5-hour usage limit, left 45-116 screenshots each and zero reports; day 3 then started about 15 hours late. K4 and K5 never started.",
+   "evidence": "agent-checkpoint.md:47-48,94; value-test-increment.md:296-299."
+  },
+  {
+   "failure": "Order of work put process and a byte number ahead of the two items the comparison needed. Days 1-2 went to the 4 MiB trial (rejected). Day 2-3 went to simulated walkthroughs. K4 (photos) and K5 (matched cameras, surface close-up), the only items that would have changed what the page looks like, were scheduled last and were the ones that fell off.",
+   "evidence": "value-test-increment.md:243-252; commits 9a62d00 (7 Dec), 47b5e24 (8 Dec), 590d7d9 (7 Dec, adds the walkthrough pilot), 7e48fc1 (10 Dec re-plan)."
+  },
+  {
+   "failure": "Simulated walkthroughs stood in for human evidence and consumed the schedule. AI agents role-played participants; a Playwright script 'walks the moderator script end to end' for three 'participants' in about 90 seconds. These produce the headline numbers (78/78, 79/79). None of them checks whether the place looks real.",
+   "evidence": "/home/user/wt-impl/experience/evidence/realism-01/session-walkthrough/walkthrough.json:3-4; /home/user/wt-impl/experience/evidence/realism-01/perspective-release/hosted-walkthrough.json:3-4, hosted-walkthrough-2.json:3-4; /home/user/wt-impl/experience/tools/session-walkthrough/README.md:3-7; agent-walkthrough/README.md:3-6."
+  },
+  {
+   "failure": "The simulated walkthroughs' own verdict was ignored. All three personas preferred the flat Map & story arm over the 3D arm; 63 defects were reported; 5 were fixed (3 must-fix, 2 should-fix). The rest were never triaged, although triage was task 3 of the Thursday session.",
+   "evidence": "agent-walkthrough/README.md:29-31,47-49,75-78,97-109; agent-checkpoint.md:61-62."
+  },
+  {
+   "failure": "The sprint introduced a defect and then counted fixing it as progress. Day-1 content (K1) told visitors 'The photograph shows the window grid...' beside a 3D model. It became 'must-fix MF1'.",
+   "evidence": "'git show 22659cf -- experience/src/content/perspectives.js' (adds the sentence); session-walkthrough/README.md:15; commit 1efeece."
+  },
+  {
+   "failure": "Changes that made the page more gated and more like a test instrument (introduced in R27): (1) single-moment start, the other two tabs and map pins hidden, landing copy changed from 'Three observations, one small loop' to 'One building, one short note'; (2) 'Keep exploring' at stop 1 no longer moves on, it opens a 'Two more moments nearby: Continue / Finish here' box whose answer and timestamps are stored and exported; (3) saving a moment also triggers that box; (4) a continue=0 URL switch that forces stop 1 and suppresses the offer; (5) the counter shows '01' with the total deliberately hidden; (6) plain mouse-wheel zoom over the 3D view removed, Ctrl or pinch required, with a toast telling people so; (7) the reflection form split per arm and labelled 'This reflection is about Walk & look only', export renamed experiment 'borrow-eyes-r27'.",
+   "evidence": "commit 40cdb49: /home/user/wt-impl/experience/src/perspective/main.js:22-27,125-131,147,227,236-246,321; copy.js 'remaining', 'offerTitle'. commit c7c34d6: main.js:116,188-197,211; live-view.js:17 (zoomGesture 'ctrl'); copy.js:23-24. commit 1efeece: main.js:163,216-222; /home/user/wt-impl/experience/src/perspective/state.js:32-33,102."
+  },
+  {
+   "failure": "Gating that already existed was kept and decorated instead of removed. The guide's note was already locked until the avatar stands within 2.5 units of the viewpoint. A simulated participant stalled on it. The fix was three hint sentences and an arrival toast, not unlocking the note. (For accuracy: the lock and the single 1-5 form predate R27; R27 did not invent them.)",
+   "evidence": "main.js:275-280 (old line 'reveal.disabled=walking&&(...distance>=2.5)' is modified, not added, in 'git diff e50c0a4..HEAD'); copy.js:95-98; w-a-report.md:64."
+  },
+  {
+   "failure": "Published against its own rule. 'Publishing (K7) waits until K1-K6 pass' and the release gates. It was published without K4, K5, with G2/G3 not met and G6/G7 unverified, re-labelled a 'pilot'. The user approved after being told, but what was approved is a page that cannot answer the sprint's question.",
+   "evidence": "value-test-increment.md:256-268,184; value-test-protocol.md:10-15,203-213."
+  },
+  {
+   "failure": "Evidence apparatus out of proportion to product change. 46 SHA-256 table rows across seven R27 evidence READMEs, 9,052 lines of committed JSON check output, a 213-line protocol, a 351-line plan, 627 lines of drafts for three short notes, an 8-row risk table, a 9-row gate table, against 270 inserted source lines.",
+   "evidence": "'git diff e50c0a4..HEAD --shortstat': 97 files, 14,106 insertions; '-- experience/src': 270 insertions; '-- experience/evidence experience/sprints experience/docs': 60 files, 12,134 insertions. Line counts via wc on the named files."
+  },
+  {
+   "failure": "Records that mislead or contradict each other. Decision IDs reused with different meanings; the plan's Gantt still lists a dropped item; the protocol still calls the story arm 'photo'; stated times are later than the commits that record them; the checkpoint file is still titled 'Explore and Together homepage'.",
+   "evidence": "decisions.md:27,31 vs value-test-increment.md:184,315; value-test-increment.md:46 vs :127; value-test-protocol.md:56; agent-checkpoint.md:1,12 vs gh-pages commit 68cc9e7 (04:24:55 UTC) and b25a6f1 (04:33:40 UTC)."
+  }
+ ],
+ "own_research_ignored": [
+  "Hands-on review H2 (2 Dec): the walkable Kyoto 'still looks generic. Grey boxes with repeated windows and a small avatar... it matches the colleagues' October feedback'. The sprint shipped that exact scene, unchanged, as the 3D arm. /home/user/wt-impl/experience/evidence/realism-01/hands-on-review/README.md:51",
+  "Hands-on review H2/H1: 'The 3D arm of any test would be a walkable but unrecognisable street, or a recognisable but broken surface', and a broken-looking 3D arm 'would lose to almost any photo/story page for reasons unrelated to the idea'. The builder predicted the outcome and did not act; the framing work (D7) was never started. hands-on-review/README.md:50-51; value-test-increment.md:345",
+  "Hands-on review H5 and Implication 3: 'Map & story is not a photo/story variant'; 'The story arm needs the real Panoramax photographs'. Shipped with the same synthetic illustration. hands-on-review/README.md:54,65-66; value-test-protocol.md:206",
+  "The plan's own statement of what the test vehicle lacks: 'real photographs in the story arm... and a recognisable 3D arm'. Neither was delivered. /home/user/wt-impl/experience/sprints/realism-01/value-test-increment.md:33-36",
+  "Hands-on review H6: 'Five different worlds... Lesson L06 is still visible from the public site.' No consolidation; the sprint added a further variant and left the cross-links. hands-on-review/README.md:55",
+  "Market research: 'The cheapest decisive step is the human test of 3D vs story/photo, not further realism or byte work.' The sprint then opened with two days of byte work (rejected) and never reached a runnable 3D-vs-photo test. /home/user/wt-impl/experience/sprints/realism-01/research/competitive-landscape-20261202.md:190-192; commits 9a62d00, 47b5e24",
+  "Market research: 'AI-generated narration is now abundant and cheap. What people still pay for is a specific human guide's way of seeing a place', and 'AI narration: Commodity' under 'Do not compete on'. The pilot's entire authored content is three AI-written notes labelled 'Written by an AI guide'; the human contributor stage has not happened; K1 deleted the first-person voice lines. competitive-landscape-20261202.md:142-146,180; /home/user/wt-impl/experience/src/perspective/copy.js:36-37; commit 22659cf",
+  "Market research: a small team 'can only compete on authorship and on how a place is experienced'. What shipped is a locked note, a form and a counter. competitive-landscape-20261202.md:108-111",
+  "Market research: Taiwan and Hong Kong travellers are growing and read Traditional Chinese, 'which the UI does not currently support'. Deferred by user decision D5; the one Traditional Chinese persona (W-D) was then dropped from the walkthrough. competitive-landscape-20261202.md:158-161; value-test-increment.md:168,316",
+  "Hands-on review H3: 21.4 MB homepage 'matters for any public or community link (the Discord stage)'. Not worked on; deferred to R28 while the pilot went to Discord members. hands-on-review/README.md:52,70-71; value-test-increment.md:195",
+  "The builder's own simulated participants: all three would come back to Map & story rather than the 3D arm; 'Walk mode felt like a single stop with game controls and a camera floating above the street'; the note says 'pale' while the model renders dark; camera above head height. None addressed; 58 of 63 findings untriaged. /home/user/wt-impl/experience/evidence/realism-01/agent-walkthrough/README.md:29-31,47-49,75-78,109; w-b-report.md:65,89,100"
+ ],
+ "effort_split": "R27 = 29 commits (5fb0515 on 2 Dec to b25a6f1 on 14 Dec; e03df8c in the same range is the R26 handover sync and is excluded). Split: (a) 19 commits are plans, protocol, decisions, checkpoints, drafts, simulated-walkthrough reports and evidence records only: 5fb0515, b017387, 343458b, f71e111, d0ec592, ba33a42, 0afef7f, 4ecf8ee, 590d7d9, 28a8ef1, 7e48fc1, baa4f52, f08c0c4, 803a1a9, 0938598, d5923c6, 904f3ce, 28702d3, b25a6f1. (b) 2 commits are the byte trial whose result the user rejected, nothing shipped: 9a62d00, 47b5e24. (c) 2 commits are publication tooling: e7fba20, 267d423. (d) 6 commits touch product source: f7b0cf4, 005727d, 22659cf, 40cdb49, 1efeece, c7c34d6. Of those six, two are pre-sprint defect fixes (mostly unpublished homepage/room/discovery code) and four change what a visitor to the published page sees. Of those four, zero change the 3D scene, the imagery or the camera: they swap text (22659cf), hide two of three moments behind an offer (40cdb49), add hints and split the form (1efeece), and change scrolling and the counter (c7c34d6). By lines over e50c0a4..HEAD: 14,106 insertions in 97 files; experience/src 270 insertions (1.9%); evidence, sprint docs and checkpoint 12,134 insertions (86%); tools and tests 1,702. Roughly 4 of 29 commits (14%) are visible product change, and none of it is visual. Scope note: this audit read the repository only. I did not load the live site; statements about what is published rest on /home/user/wt-impl/experience/evidence/realism-01/perspective-release/README.md, the gh-pages commits e185fa5 and 68cc9e7, and the source at c7c34d6. One fact is marked from_memory in process_failures (the memory note on the stopped scheduled runs); everything else was read today. The repository's dates say the last R27 commit was 14 Dec 04:33 UTC; nothing after that was examined."
+}

@@ -1,0 +1,171 @@
+{
+ "first_30_seconds_after": "Phone (Pixel 7 size), delivered pilot. 0-5 s: a cream page, headline \"Borrow someone's eyes\", \"A little Kyoto, from another point of view\", a green \"Begin this little journey\" button, the line \"One building, one short note\", and a hero still of a grey, untextured office block seen from above with a small schematic map card (MITSUI / SHIJO / DAIYA). Tap Begin: the page becomes \"Across the street, look again\", a Walk & look / Map & story toggle, one single tab \"01 The spaces between the windows\", and a small 3D window (363x227 CSS px, about 27% of the screen height). In it: the same grey block from a drone height, cropped at the top and right, black road, a strip of green hedge, no sky, no people, no signs. Status reads \"On the way...\" and after about 10 s (18 s on desktop; software rendering) \"You're here. Take a look.\" The note button is below the fold; you scroll, tap \"Read the guide's note\" (locked until arrival, with \"Walking to the viewpoint. The note opens when you arrive.\"), and a 53-word paragraph fills the whole screen, pushing the 3D out of view. The paragraph describes what the model already shows (pale wall, dark windows, columns at the corner). By second 30 the stranger has seen one grey building model and read a caption about it. Feeling: an architecture massing model with a paragraph attached. Nothing says Kyoto except the word. The Chinese version is the same screen and flow with complete, natural Chinese text (map labels and credits stay in Latin script).",
+ "first_30_seconds_before": "Phone, 2 December version. Identical landing except the promise is \"Three observations, one small loop\" and the hero still shows the other building. Tap Begin: same page shell, but three tabs (01 One street, two sides / 02 The spaces between the windows / 03 A different rhythm) and a map with three numbered stops. The 3D window (same size, same grey model, same drone height) opens on the whole crossing: zebra crossing, a tiny figure with a hat and orange backpack, a tree, both buildings. \"You're here\" came after about 3 s (served locally, so not a fair speed comparison). Scroll, tap \"Read the studio's thought\", and one 14-word line appears labelled \"Studio sample - not a traveler account\": \"One street, two buildings. The crossing gives this little walk a thread to follow.\" Feeling: a toy diorama with almost nothing to say, but it reads as a small place with a person in it, it is quick, and three stops are visibly on offer. Equally unreal, equally not Kyoto.",
+ "comparisons": [
+  {
+   "aspect": "First impression",
+   "before": "Landing promises \"Three observations, one small loop\"; first 3D frame is a whole crossing with a figure, a tree and two buildings; three tabs visible.",
+   "after": "Landing promises \"One building, one short note\"; first 3D frame is one cropped grey facade with no figure; one tab.",
+   "verdict": "worse",
+   "why": "The same grey model, but the delivered version promises less and opens on a less inviting frame. The instruction says \"Take in the whole building\" while the default view cuts the building off at the top and right."
+  },
+  {
+   "aspect": "How real the place looks",
+   "before": "Flat grey block model, black road, hard shadows, no sky, no signage, no photographic texture.",
+   "after": "The same model. The Mitsui wall is a slightly lighter grey with a fine tile pattern that reads as speckle on desktop; in Map & story the same view is darker brown.",
+   "verdict": "same",
+   "why": "No visible step towards realism in two weeks. Nothing photographic is on screen, and the page itself says \"the view on this page is not that photograph\"."
+  },
+  {
+   "aspect": "Camera viewpoint",
+   "before": "Drone height, several storeys above the street, looking down at the crossing.",
+   "after": "Drone height, looking down at one building's corner; at stop 3 the same kind of high oblique view of the Daiya corner.",
+   "verdict": "same",
+   "why": "Neither is a pedestrian's eye. The text says \"Look across the crossing to the far corner\" while the camera hovers above the road looking down. The title is \"Borrow someone's eyes\" and nobody's eyes are at that height."
+  },
+  {
+   "aspect": "How much must be read",
+   "before": "Notes of 14 to 22 words per stop, one-sentence \"About this place\".",
+   "after": "Notes of 53 to about 60 words per stop, plus a two-sentence \"About this place\" with a disclaimer and three to five source links.",
+   "verdict": "worse",
+   "why": "Roughly three to four times the reading. On a phone the note fills the screen and the 3D scrolls out of view; at stops 2 and 3 no part of the scene is on screen while reading."
+  },
+  {
+   "aspect": "Steps before any reward",
+   "before": "Begin, wait for arrival (button locked), scroll, tap \"Read the studio's thought\". All three stops reachable from tabs.",
+   "after": "Begin, wait for arrival (button locked, about 10-18 s live), scroll, tap \"Read the guide's note\". Stops 2 and 3 only appear after \"Keep exploring\" then \"Continue\" in an offer box.",
+   "verdict": "same",
+   "why": "Same count to the first note. The delivered version adds one extra gate before the two notes that are actually worth reading. The longer wait was measured against a locally served copy, so I do not count it."
+  },
+  {
+   "aspect": "What the guide adds",
+   "before": "Filler labelled \"Studio sample - not a traveler account\", e.g. \"The pale wall feels calm; each dark window makes a pause.\"",
+   "after": "\"Written by an AI guide\". Stop 1 re-describes the picture. Stop 2 explains that both buildings share the quarter Naginataboko-cho and why a Kyoto cho straddles a street. Stop 3 tells of the 1925 Mitsubishi Bank, the 1998 preservation request and the 2007 rebuild with two columns kept. Sources listed.",
+   "verdict": "better",
+   "why": "Stops 2 and 3 contain real, sourced things a visitor would not know. This is the one clear improvement, and it is hidden behind the offer after the weakest note."
+  },
+  {
+   "aspect": "Freedom to move",
+   "before": "Tap street to walk, drag to look, scroll to zoom; jump between three stops by tab at any time.",
+   "after": "Same walk and drag controls; zoom now needs Ctrl + scroll on desktop; only one stop exists until you accept the offer. Moving on desktop keeps you high and shows a blank grey roof.",
+   "verdict": "worse",
+   "why": "Slightly less freedom at the start, nothing gained. I saw desktop movement work; I did not verify tap-to-walk on the phone by sight."
+  },
+  {
+   "aspect": "Sense of being in Kyoto",
+   "before": "None. A generic grey crossing; the words MITSUI, DAIYA, SHIJO on a schematic.",
+   "after": "None. A generic grey facade; the same schematic. Kyoto exists only in the text of stops 2 and 3.",
+   "verdict": "same",
+   "why": "No sky, mountains, signs, shopfronts, people, traffic or light of the place in either. Without the heading it could be any office district anywhere."
+  },
+  {
+   "aspect": "Usefulness for a real trip",
+   "before": "Footer link \"Maps & real-world walking\"; notes give nothing to look for.",
+   "after": "Same footer link; stops 2 and 3 give two things to look for in person (the shared quarter name, the two retained columns).",
+   "verdict": "better",
+   "why": "Marginal. It is still a bank and office crossing with no reason given to go there, no route, no time needed, nothing nearby."
+  },
+  {
+   "aspect": "Polish",
+   "before": "Clean typography and layout; \"Illustrated view - not a photograph\" printed twice in story mode; ends on a feedback form.",
+   "after": "Same shell and same duplicated label; same ending on a form (now with \"This reflection is about Walk & look only\"); a new awkward disclaimer about a photograph the visitor never sees.",
+   "verdict": "same",
+   "why": "The page chrome is tidy in both. The polish is in the frame around the 3D window, not in the window."
+  }
+ ],
+ "reasons_for_disappointment": [
+  {
+   "reason": "What is on screen is not a real place. It is the same grey untextured block model as two weeks ago.",
+   "evidence": "Delivered pilot stop 1 and stop 3 on phone and desktop: flat grey walls, black road, no sky, no people, no signage. Side by side with the 2 December desktop screenshot the rendering is indistinguishable in kind; only the framing and a slightly lighter wall differ.",
+   "severity": "core"
+  },
+  {
+   "reason": "The realism the owner already praised is completely absent from the pilot.",
+   "evidence": "The approved building demo shows photographic brick, shingles, foliage and sunlight filling the screen. The Kyoto source study shows the real glass facade and the real Mitsui building with street lamps and trees from actual photographs of this very corner. The pilot shows none of it and does not link to either.",
+   "severity": "core"
+  },
+  {
+   "reason": "The guide writes about a photograph the visitor is not allowed to see.",
+   "evidence": "\"About this place\" at stop 1: \"The guide wrote the note from the licensed street photograph credited below; the view on this page is not that photograph.\" The visitor gets a grey model and a paragraph describing a pale wall with dark windows, which the model already shows.",
+   "severity": "core"
+  },
+  {
+   "reason": "The camera is a drone, not a traveller.",
+   "evidence": "Every default view (stop 1 phone and desktop, stop 3 desktop, story mode) looks down from several storeys up. The text says \"Look across the crossing to the far corner\" and \"Take in the whole building\", while the frame cuts the building off at the top and right.",
+   "severity": "core"
+  },
+  {
+   "reason": "The visible scope shrank, and the best content is hidden.",
+   "evidence": "Landing changed from \"Three observations, one small loop\" with three tabs to \"One building, one short note\" with one tab. The two notes with real history (stops 2 and 3) appear only after \"Keep exploring\" and then \"Continue\" in a box reading \"Two more moments nearby\". A visitor who stops at stop 1 sees only the note that restates the picture.",
+   "severity": "major"
+  },
+  {
+   "reason": "On a phone it is a text page with a small 3D thumbnail.",
+   "evidence": "The 3D window is 363x227 CSS px on a 412x839 screen. Opening the note scrolls it away; at stops 2 and 3 no canvas was in the viewport while the note was open, and after \"Continue\" the walk to stop 2 played above the visible area with only \"On the way...\" on screen.",
+   "severity": "major"
+  },
+  {
+   "reason": "More reading was added instead of more experience.",
+   "evidence": "Notes grew from 14-22 words to 53-60 words per stop, plus longer source paragraphs and three to five links each. Nothing was added to look at, hear or do.",
+   "severity": "major"
+  },
+  {
+   "reason": "The journey ends on a research questionnaire.",
+   "evidence": "After \"Finish this little walk\" the screen shows \"A quick reflection - optional / How enjoyable was this experience? / Choose a score / Download my feedback\". \"Skip reflection\" returns to the same stop-3 page. No closing image, no next place, no saved route.",
+   "severity": "major"
+  },
+  {
+   "reason": "The site's own home page presents the same model better than the pilot does.",
+   "evidence": "Home page preview on phone: a 374x428 window (nearly twice the height), Daylight / Night toggle, \"Look closer\", \"Keep this place\", a visible walker figure. The pilot has none of these and no figure in its opening frame.",
+   "severity": "minor"
+  },
+  {
+   "reason": "Map & story mode is the same model as a still with three sliders.",
+   "evidence": "Story mode phone screenshot: the stop-1 view, darker, with Zoom / Across / Up-down sliders and \"Illustrated view - not a photograph\" printed twice.",
+   "severity": "minor"
+  },
+  {
+   "reason": "Small rough edges that undercut confidence.",
+   "evidence": "Desktop zoom now requires Ctrl + scroll; moving the desktop camera ends on a blank grey roof plane; a 10-18 s locked wait after Begin on the live site (software rendering, so indicative only); one 404 in the console that I could not identify.",
+   "severity": "minor"
+  }
+ ],
+ "what_the_approved_demos_do_that_the_pilot_does_not": [
+  "Show captured, photographic surfaces and real light: brick, roof shingles, foliage and sun in the building demo; the real glass curtain wall, the real Mitsui facade, street lamps and bare trees in the Kyoto study.",
+  "Give the 3D most of the screen (1358x522 of a 1440x900 window in the building demo, 758x758 in the Kyoto study) instead of a panel beside or above text.",
+  "Offer a reward with one button and no reading: \"Start look-around\" and \"Reverse direction\" in the building demo.",
+  "Tie the 3D to the real photograph: the Kyoto study has a Photograph / 3D surface toggle and four capture positions. The pilot withholds the photograph and says so.",
+  "Let the visitor choose quality (Streamed / Original ~30 MB) and tell them when it is ready (\"Ready to explore\").",
+  "Put the object first and the words second: one headline and one line, then the scene.",
+  "Caveat, seen on screen: the Kyoto study is not a product either. The surface is a few photographic shards floating in a grey void, needs a manual \"Load the 3D surface\" (3.85 MiB), and the page reads like a lab report (triangle counts, MiB, pixel error). It is still the only place on the site where a visitor sees the real corner."
+ ],
+ "would_a_stranger_share_or_return": "No. Nothing in the 3D window is worth a screenshot: it is a grey model that could be anywhere. The built-in sharing is for the visitor's own typed note (\"Preview & share\" stays disabled until a moment is saved), not for the place. The end is a survey, and \"Begin again\" replays the same three views. The only thing someone might repeat to a friend is the stop-3 story of the 1925 bank and its two retained columns, and most visitors will not reach it because it sits behind the offer after the weakest note. Verdict on the owner's complaint: \"lacklustre\" is accurate. \"Worse than two weeks ago\" is accurate for the first impression (smaller promise, duller opening frame, more reading, one extra gate) and wrong only for the guide's text at stops 2 and 3, which is clearly better. The thing the owner cares about, how real the place looks, did not move at all.",
+ "could_not_access": [
+  "Tap-to-walk on the phone in the delivered pilot: not verified by sight (screenshot budget). Desktop keyboard movement was seen working in an earlier screenshot.",
+  "The 2 December version in Chinese and its story mode: text read, no screenshot looked at.",
+  "Approved demos on a phone; the building demo's \"Start look-around\" motion and \"Original ~30 MB\" view; the Kyoto study's Photograph view and capture positions 69-71: not viewed.",
+  "Home page Night mode, \"Look closer\", the Tokyo place and the linked \"Open the Kyoto walk\" page: not exercised.",
+  "Real-device speed and smoothness: everything ran on software rendering, and the 2 December copy was served locally, so the 10-18 s versus 3-4 s wait after Begin is not a fair comparison.",
+  "The file behind the single 404 console error on the perspective page: not identified.",
+  "Nine of the sixteen screenshots were captured in the earlier pass of this review (file times 14 Dec 16:46-16:53) and looked at in this pass; I re-ran the delivered pilot's text flow in this pass and it matched them.",
+  "Memory: one stored project note (about scheduled runs and usage credits) was read; it has no bearing on this review and nothing in this report comes from memory."
+ ],
+ "screenshots": [
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/A-en-walk-landing.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/B-en-walk-landing.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/A-ph-scene.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/B-ph-scene.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/A-ph-note.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/A-ph-offer.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/A-ph-end.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/A-dt-default.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/A-dt-moved.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/Bdt-stop1.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/Adt-stop3.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/As-story.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/Azh-note.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/C1-realism.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/C2-ksr-surface.png",
+  "/home/user/wt-impl/artifacts/realism-01/review-critic/D-home.png"
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "products": [
+  {
+   "name": "Klook (Bee AI assistant, plus the Klook listing/review platform)",
+   "basis": "mixed",
+   "first_30_seconds": "Read today (App Store version notes, TW and US listings): Bee is a chat assistant inside the Klook app. Version notes show the build-up: 7.44.0 (May 6) 'Meet Bee, our AI chatbot' with chat trip ideas, hands-free voice and saved conversations; 7.46.0 (Jun 8) compares attractions/experiences and matches them to taste; 7.48.0 (Jul 6) builds itineraries, including from saved TikTok and Instagram content; 7.57.0 (Nov 16) 'Book right in your chat with Bee' - state needs, confirm details, pay for activities and hotels without leaving the chat. Year is not printed on the listing; Skift (9 Jun 2026) reported the agent as a beta with 'a select group of users'. Where Bee sits on the home screen is NOT stated in anything I could open. From memory, not re-read today (Klook pages returned 403): outside the chat, a new user lands on a destination feed of photo-led activity cards with price, star rating, review count and 'booked' count.",
+   "how_the_place_is_shown": "Not confirmed today for Bee's answers - no source I could open describes Bee's result cards. From memory (activity pages blocked today): Klook activity pages lead with a photo/video gallery, rating + review count + booked count, package options with prices, 'what to expect' photo sections, map/location, and traveller reviews with user photos. Read today: reviews carry user photos (listing privacy/reviews section); Klook stated 9 million+ reviews and an AI review summary + side-by-side package comparison (pickup, meeting point, language, number of sites, lunch included) announced Oct 2024 with Google Cloud.",
+   "guide_voice_and_content": "Text chat plus hands-free voice (7.44.0). It is a shopping/planning agent, not a narrating guide: it recommends, compares and books. Personal in the sense that it uses the traveller's location, free time, current conditions and saved social content; no evidence of on-site storytelling about a place.",
+   "interaction_and_agency": "Ask for ideas, compare options, build an itinerary from TikTok/Instagram saves, book and pay in chat. Via Meta Muse (Japan debut, release updated 22 Oct 2026): discover, compare, ask about cancellation/rescheduling, Muse places the order and hands off to Klook's payment page, then confirms in chat; 'Muse seeks the traveler's confirmation before taking sensitive actions'.",
+   "usefulness_and_trust": "Trust is carried by inventory and social proof, not by the AI's prose: 426,000 offerings in 4,600+ destinations (Klook newsroom), instant confirmation and skip-the-line on selected attractions, offline e-vouchers, 4.7 from 8.7K ratings on the US App Store (HK listing reported 4.8 / ~87K in search results). Klook's own claim, seen only in a search summary: Bee users 'twice as likely to convert'. Complaints in listing reviews are about booking errors and refunds in Klook Cash, not about the AI.",
+   "source_urls": [
+    "https://apps.apple.com/us/app/-/id961850126",
+    "https://apps.apple.com/tw/app/id961850126",
+    "https://skift.com/2026/06/09/klook-co-founder-bets-ai-can-finally-fix-travel-experiences-discovery/",
+    "https://www.klook.com/newsroom/klook-meta-muse-agentic-travel-booking/",
+    "https://www.bnext.com.tw/article/81015/klook-cooperate-with-google-cloud"
+   ]
+  },
+  {
+   "name": "Agoda AI Assistant (and Property AMA / Room Grid / Booking Form bots)",
+   "basis": "read_today",
+   "first_30_seconds": "Agoda press release dated 30 Oct 2026: assistant lives in the Agoda mobile app, limited test in September 2026, now in 21 markets. The release does not describe the opening screen. What it does describe: a conversation where the user types or taps suggested choices, and a 'trip planner canvas' that shows upcoming bookings, places to visit and plans in progress. Older single-purpose bots: Property AMA bot (Aug 2025) sits on every property page on desktop, mobile web and app; Room Grid Bot (Aug 2025); Booking Form Bot at checkout (Jan 2026).",
+   "how_the_place_is_shown": "Restaurants and points of interest are rendered from Google Maps data - ratings, photos, opening hours, locations (Gemini with Google Maps Grounding). Hotels/flights/activities come from Agoda's live inventory with price and availability. Plan is laid out on the canvas rather than left as chat text.",
+   "guide_voice_and_content": "Text conversation with tappable suggestions; keeps trip context and preferences across the conversation. Planner voice, not a storyteller. Example in the release: five-day family trip to Osaka - compare neighbourhoods, suggest restaurants and attractions, find stays and flights for dates.",
+   "interaction_and_agency": "Ask open questions, tap suggested choices, check price/availability, add web search results next to inventory, 'continue booking through Agoda without starting over at every step'. Property AMA answers hotel-specific questions (parking, breakfast quality) instantly; Agoda reported 30,000+ questions a day after soft launch (company figure).",
+   "usefulness_and_trust": "Live price and availability; Google ratings/photos/hours for POIs; 6M+ accommodations, 130,000+ flight routes, 300,000+ activities claimed. Release does not mention showing reviews or citing sources in answers. Core chat on OpenAI models, POI answers on Gemini + Maps grounding.",
+   "source_urls": [
+    "https://www.agoda.com/press/1509063/",
+    "https://www.ttgasia.com/2025/08/27/agoda-introduces-ai-bot-to-answer-hotel-questions-in-real-time/",
+    "https://www.ttgasia.com/2026/01/13/agoda-introduces-ai-chatbot-to-address-last-minute-booking-queries/"
+   ]
+  },
+  {
+   "name": "Trip.com TripGenie / Trip.Planner",
+   "basis": "read_today",
+   "first_30_seconds": "Third-party explainer hosted on Trip.com (23 Jun 2026): click the 'Genie' icon bottom-right on web, same in app; 'ask TripGenie anything about travel' by text or voice; web has a 'Deep Think or Standard' response mode. The opening screen itself is not described in any source I opened.",
+   "how_the_place_is_shown": "Answers link straight to flight/hotel/activity pages; listing cards with price and 'Book now' buttons; hotel photos. No source I read says TripGenie shows maps or photos of attractions inside answers. In-destination it works the other way round: the traveller shows the place to the AI - 'use their camera to identify attractions' (Image Recognition), scan a menu (Menu Assistant). Users upload photos of menus, street signs, landmarks, hotel rooms and transport info.",
+   "guide_voice_and_content": "Text and voice. Utility voice: translate, explain, compare, book. Trip.Planner 'create[s] personalised itineraries based on travel style, trip duration and preferences'. Live Translation for real-time conversation with locals. A 'Live Guide' real-time voice/multimodal feature on Gemini Live API is named in a Google Cloud case-study snippet and a May 2026 award item, but I could not open a page describing it.",
+   "interaction_and_agency": "Ask what to do today / how to explore like a local, compare hotels, change itineraries, handle cancellations and refunds, photograph a landmark or menu for explanation. Explainer notes it 'doesn't always complete bookings automatically' and often sends you to the booking screen.",
+   "usefulness_and_trust": "Company figures (Feb/Mar 2026 release): AI-assisted orders up ~400% YoY; real-time tools (hotel compare, menu, translation) up ~300%; 'nearly 60% of TripGenie interactions are now booking-related'; a quarter are pre/post-sales service; users who send images revisit within 7 days at twice the platform average. Heaviest in-trip use: Hong Kong, Singapore, Malaysia, Italy, France. 24/7 human support and SOS features are sold alongside. No mention of cited sources for attraction facts.",
+   "source_urls": [
+    "https://sg.trip.com/ask/questions/tripgenie-trip.com.html",
+    "https://www.aap.com.au/aapreleases/cision20260315ae09481",
+    "https://www.bastillepost.com/global/article/6024498-lost-in-translation-overwhelmed-by-choice-how-trip-com-helps-you-navigate-any-destination",
+    "https://www.trip.com/newsroom/"
+   ]
+  },
+  {
+   "name": "GetYourGuide (Spring 2026 release)",
+   "basis": "read_today",
+   "first_30_seconds": "No conversational guide. A visitor gets search with personalised suggestions, relevance-ranked results, and a new interactive 'Explore on map' view of what is nearby (desktop and mobile). On an activity page an AI summary sits at the top of the reviews section. I could not open a live activity page or the full press release (403), so page layout is from the supplier release page and search snippets only.",
+   "how_the_place_is_shown": "Supplier photos and video (release page references traveller and supplier video updates but does not describe them), a photo of the meeting point ('every traveler sees exactly where to go'), day-by-day itinerary for multi-day trips, pickup service areas drawn on a map, options from one supplier shown side by side.",
+   "guide_voice_and_content": "No AI narrator. AI is used to compress verified reviews into a summary and to draft supplier chat replies. The 'guide' is still the human operator behind the listing.",
+   "interaction_and_agency": "Search, browse on map, compare options side by side, message the supplier (suppliers get AI-suggested replies), book and pay (Pix and Swish added).",
+   "usefulness_and_trust": "AI summaries are stated to be 'generated from verified reviews written by real travelers who booked through GetYourGuide' (press-release text as returned by search). Positioning per Skift: people plan with AI but do not book activities with it; company cites one in three trip-planning sessions starting with AI. Trust = verified reviews + exact meeting point + confirmed availability.",
+   "source_urls": [
+    "https://getyourguide.supply/spring2026?lang=en",
+    "https://skift.com/2026/04/22/getyourguide-ai-updates/"
+   ]
+  },
+  {
+   "name": "Viator / Tripadvisor",
+   "basis": "read_today",
+   "first_30_seconds": "Three entry points. (1) On Viator listings: 'Review Highlights' at the top of highly rated experiences - standout review excerpts and AI tags such as 'Great Guides', 'Informative Experience' (Jun 2026 update). (2) Inside Gemini as Google's first connected app for experiences (30 Jul 2026): describe what you want, Gemini recommends Viator experiences. (3) Reported 20 Nov 2026 by TravelPulse/AirGuide (pages blocked, seen as search snippets only): a conversational assistant in the Viator app for pre-booking questions - pickup location, suitability, cancellation conditions.",
+   "how_the_place_is_shown": "In Gemini: 'Browse photos, ratings, and prices directly in the conversation', drawing on 'millions of traveler reviews, ratings, and photos' across 425,000+ experiences. On Viator: listing photos plus review excerpts and tags. No map/3D/live-camera presentation described.",
+   "guide_voice_and_content": "Text Q&A about a bookable product, grounded in reviews. Not a narrator. Also distributed into ChatGPT, Claude and Alexa+ as recommendation sources.",
+   "interaction_and_agency": "Ask, refine with follow-ups, compare; click through to Viator to book (booking is not inside Gemini). Reservation Sharing link gives a group the tickets and trip info. 'Cancel for Any Reason' add-on up to one hour before start (snippet only). Reserve Now, Pay Later via Apple Pay/Google Pay.",
+   "usefulness_and_trust": "Review-backed recommendations, visible ratings and prices, flexible cancellation, live schedule/capacity/pricing sync from operators. Half of operators use an AI listing builder (company claim) - so listing text itself is increasingly AI-drafted.",
+   "source_urls": [
+    "https://tripadvisor.mediaroom.com/2026-06-10-Building-Whats-Next-in-Experiences-Summer-Update",
+    "https://tripadvisor.mediaroom.com/2026-07-30-Viator-Becomes-Googles-First-Connected-App-for-Travel-Experiences"
+   ]
+  },
+  {
+   "name": "Google Maps with Gemini (Ask Maps, Lens with Gemini, Immersive Navigation, landmark navigation)",
+   "basis": "read_today",
+   "first_30_seconds": "Ask Maps: an 'Ask Maps' button in Maps opens a conversation; answers come 'with a customized map to help you visualize your options'. Lens with Gemini (help page steps): tap Lens in the search bar, point the phone at a shop, restaurant, landmark or building outdoors, pins appear on the live camera view, tap the Mic, wait for 'Listening', ask. Zero setup beyond camera permission; the user is already signed in and already has saved places.",
+   "how_the_place_is_shown": "The strongest visual stack of anything reviewed: live camera with place pins overlaid; a custom map per answer; Street View preview of the destination and its entrance; Immersive Navigation's 'vivid 3D view that reflects the buildings, overpasses, and terrain around you' with transparent buildings and smart zooms; landmarks highlighted on the map as you approach. Gemini analyses Street View and aerial imagery to pick landmarks actually visible from the street.",
+   "guide_voice_and_content": "Voice and text. Conversational and situational rather than narrative: 'What is this place and why is it popular?', 'What's the vibe inside?', 'Do they take walk-ins?', 'How tall is the building?'. Navigation voice is described as 'more natural, like a friend navigating with you'. Personal: uses 'places you've searched for or saved in Maps' (e.g. already knows you like vegan restaurants). It answers questions; it does not tell a story unprompted.",
+   "interaction_and_agency": "Ask anything about a place or an errand, plan a multi-stop route, get an AI itinerary that 'acts as an on-the-go companion' with 'Know Before You Go' tips per stop, real-time weather and parking; query your own saved lists ('Which spots saved in my lists have availability for 5 in 30 minutes?'); book a restaurant, save to list, share, get directions; hands-free while driving.",
+   "usefulness_and_trust": "Grounded in 'over 300 million places' and reviews from 'more than 500 million contributors'; 'insider tips from real people'; hours, live busyness, ETAs, parking. Availability: Lens with Gemini US from Nov 2025; Ask Maps US and India 12 Mar 2026, 30+ European countries announced 16 Nov 2026 (staged rollout); Lens in Maps only in select countries, needs ARCore/ARKit, Street View coverage, outdoors and good light. Help page states no accuracy limits for Gemini answers.",
+   "source_urls": [
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/",
+    "https://blog.google/products/maps/gemini-navigation-features-landmark-lens/",
+    "https://support.google.com/maps/answer/9332056?hl=en",
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-is-coming-to-europe/"
+   ]
+  },
+  {
+   "name": "Google Arts & Culture Talking Tours (and Gemini Live camera)",
+   "basis": "read_today",
+   "first_30_seconds": "From search-result summaries of the experiment page and coverage (article bodies did not load): pick a site on a map or list, look around the 360-degree Street View, press a snapshot button and an AI guide speaks about exactly what is in view. An 'ask a question' button offers three generated questions about the current view; you can also speak your own. A transcript is available.",
+   "how_the_place_is_shown": "Full-screen Street View panorama of the real site (Taj Mahal, Machu Picchu, MMCA Seoul named by Google). The narration is tied to the frame the user chose, not to the site in general - reported example: it noticed a boat on the river and talked about river cruises.",
+   "guide_voice_and_content": "Google: 'live audio guide generated by Google AI' - Gemini writes a script from the Street View image, GPS coordinates and place name, an audio model voices it in real time. Generic voice, no persona. TechRadar's verdict as surfaced in search: not close to replacing a real walking-tour guide; knowledge of the London Eye 'fairly basic'.",
+   "interaction_and_agency": "Look around, snapshot, listen, tap a suggested question or ask by voice. No booking, no route. Limited to a fixed set (~55 landmarks reported in 2024-25 coverage). Separately, Gemini Live lets a user point the phone camera at a landmark or business and talk about it (Android Authority; a Maps info-card overlay was seen in a teardown, launch unconfirmed).",
+   "usefulness_and_trust": "Free, Google-branded, real imagery. No hours, prices or booking. No sources shown. Coverage data is late 2024 to early 2025 and may be stale.",
+   "source_urls": [
+    "https://artsandculture.google.com/experiment/talking-tours/8AGlfzgsYmBeIA",
+    "https://blog.google/outreach-initiatives/arts-culture/4-experimentations-with-voice-ai-models-to-help-you-explore-culture/",
+    "https://www.androidauthority.com/gemini-live-camera-sharing-google-maps-info-cards-apk-teardown-3596946/"
+   ]
+  },
+  {
+   "name": "Mindtrip",
+   "basis": "read_today",
+   "first_30_seconds": "Mindtrip's own feature page: category tabs across the top (Stays, Flights, Eats, Experiences, Events, Trips) and a 'Set up assistant' prompt that asks about travel style, past trips, stay and dining preferences. Chat in natural language, by text or voice (8 languages per App Store notes). Free, no subscription, no paid features; web and iOS, Android 'coming soon'.",
+   "how_the_place_is_shown": "Chat on one side, visuals on the other: interactive map, place details with ratings, photos and reviews (homepage tagline 'photos, maps + reviews'), distances and smart routes. Itinerary is a day-by-day structure. One App Store reviewer complaint: itinerary items show only rating, photo and title and cannot be opened for more detail. Audio guides exist 'for supported attractions' - no detail given.",
+   "guide_voice_and_content": "Personal planner/agent voice. 'Mindtrip remembers relevant travel preferences across conversations, trips and devices'; can read Gmail and Google Calendar for context. Refine by follow-up 'without starting a new search'. 45,000+ (elsewhere 'more than 40,000') human travel guides from creators and locals sit next to AI output.",
+   "interaction_and_agency": "'Start Anywhere': share a TikTok, Instagram post, YouTube clip, article, screenshot or Google Maps pin and it extracts the places. Edit the itinerary by chat or by reordering; companions can chat, comment and vote. Booking agents for flights (440+ airlines) and hotels (6.5M stays); 'Book Anything' on iOS drives third-party sites on the user's device with approval before purchase; price alerts; in-trip proactive help on weather, disruptions, schedule gaps; offline trip info on iOS.",
+   "usefulness_and_trust": "States plainly: 'Mindtrip does not display advertising, sponsored results or paid placements' and commissions do not set ranking. 13M+ POIs from third-party providers plus real-time web search. 4.7 from 903 ratings (iOS). Real complaints: chat stalled and needed app restarts, filters reset, location re-entered each time.",
+   "source_urls": [
+    "https://mindtrip.ai/what-mindtrip-does",
+    "https://apps.apple.com/app/id6503107567"
+   ]
+  },
+  {
+   "name": "Layla (layla.ai)",
+   "basis": "read_today",
+   "first_30_seconds": "Homepage read today: hero 'AI travel agent that plans and books'; a chat prompt from Layla, 'What kind of trip would you like?', with a 'Start planning' button and four shortcuts (new trip, inspiration, road trip, last-minute escape). Directly below: 'Trips made by our community' - priced, photo-led trip cards from verified creators (e.g. Rome, Florence & Venice by train EUR 2,950 p.p., 17% off), filterable by mood (Adventure, Wild nature, Culture & history, Islands & sea, Slow & restorative, Magic & spectacle), with Grid and Map views.",
+   "how_the_place_is_shown": "Short creator videos inside the chat ('chats through destination options with short videos' - Endless Travel Plans, verified Aug 2026), trip cards with photos and prices, map view. Destination is sold as a finished, priced trip rather than as information.",
+   "guide_voice_and_content": "A named character, Layla, in chat. Behind it, named human advisors with faces and specialities (Carla: honeymoons; Aleks: family; Erol: multi-country): 'A real travel advisor books every trip... checks every detail, books it and stays with you on WhatsApp. No fees.'",
+   "interaction_and_agency": "Describe a trip, get a draft with live flight and hotel prices from partners (Booking.com, Skyscanner, GetYourGuide, Viator per the review), edit only by describing changes - 'There's no drag-and-drop editor'. No shared multi-user editing. Hand over to a human to book.",
+   "usefulness_and_trust": "Trust is borrowed from humans and prices: named advisors, WhatsApp, verified creators, per-person prices, 'Trusted by Millions' in the title. Review notes 'occasional wrong logistics and stale details' and advises checking hours and transit times. Free core; Premium reported at $49/year (PDF export, sharing, direct bookings, hotel discounts). Single-source claim: acquired by Expedia Group, announced late July 2026. Ratings cited: Trustpilot 4.0 (86), Google Play 4.8 (321), App Store 4.66 (160).",
+   "source_urls": [
+    "https://layla.ai/",
+    "https://www.endlesstravelplans.com/guides/planning-tools/layla-ai-review"
+   ]
+  },
+  {
+   "name": "SmartGuide",
+   "basis": "read_today",
+   "first_30_seconds": "App Store listing: free 'travel guide & map' for 1,000+ destinations (company blog says 1,600+ destinations, 100,000+ places, 102 languages). Pick a destination guide; audio narration 'play[s] automatically when you reach an interesting sight'; GPS navigation between sights. AI chatbot and AI tour planner are claimed in SmartGuide's own 2026 blog but are not in the App Store description.",
+   "how_the_place_is_shown": "Offline map with sights, photos, transcripts of the audio; some tours carry AR that overlays historical photos on the present scene (company blog).",
+   "guide_voice_and_content": "Mostly text-to-speech and AI-generated guide content ('SmartGuide AI model, based on ChatGPT-4o... fact-checked guide content in various styles' - company claim), plus some tours by local guides. Users describe the result bluntly: 'a 2 or three sentence blurb on important sites' (Edinburgh, Sep 2025) and narration with 'no story, humor or anything to make it interesting' (Norway, Mar 2024). One positive note: it 'usually asked, Want to learn more?'",
+   "interaction_and_agency": "Walk and listen; tap for more; save places; chatbot builds custom schedules (claimed). A 2024 reviewer: no walking directions, 'you have to keep the phone out & looking at it the whole time'.",
+   "usefulness_and_trust": "'EVERYTHING IS OFFLINE' with premium; free tours with premium at $6.99-$19.99 and city guides $1.99; 4.7 from ~1K ratings. Trust comes from destination-marketing-organisation partnerships (its CMS is sold to destinations), not from cited sources.",
+   "source_urls": [
+    "https://apps.apple.com/app/id318062323",
+    "https://blog.smart-guide.org/en/best-tour-guide-apps-for-travelers-in-2026",
+    "https://blog.smart-guide.org/en/best-tour-guide-apps-in-2026-where-to-publish-your-destinations-guide"
+   ]
+  },
+  {
+   "name": "VoiceMap",
+   "basis": "read_today",
+   "first_30_seconds": "Find a tour by city or by attraction (search by attraction added in v16.0.0, Oct 8), buy or pick a free one, 'just tap on Start and let VoiceMap guide you'. Library sortable by nearby. 2,400+ tours, 750+ destinations, 88 countries.",
+   "how_the_place_is_shown": "You are standing in it. The app adds an offline map with the route; creators can attach images, 360-degree video and 3D objects. 'Virtual Playback' lets you play a tour at home like a podcast.",
+   "guide_voice_and_content": "The benchmark for voice: human, authored, located. 'Local storytellers, including journalists, filmmakers, novelists, podcasters, and tour guides'; celebrity tours by Ian McKellen and Stephen Fry. Reviews praise character voices and sound effects, stories that 'made the city feel alive'. No AI narration or personalisation (competitor blog lists that as its weakness).",
+   "interaction_and_agency": "GPS autoplay as you move, pause and resume where you left off, go at your own pace, repeat. No questions, no conversation, no booking.",
+   "usefulness_and_trust": "4.8 from 3.5K ratings. Works offline after download. Pay per tour, $3.99 to $19.99. Complaints: coverage gaps in major cities, directions to the start point, repeated 'You've paused the tour' prompt, GPS battery drain (disclosed in the listing).",
+   "source_urls": [
+    "https://apps.apple.com/us/app/-/id852027939"
+   ]
+  },
+  {
+   "name": "Questo",
+   "basis": "read_today",
+   "first_30_seconds": "Pick a city and a quest; the app walks you between real landmarks and you solve a puzzle at each stop. Titles are stories, not places: 'Jack the Ripper' (London), 'Hamilton' (New York), 'Lost Lovers in Montmartre' (Paris), 'Kid Quest' for ages 4-8. 1,000+ cities, 1M+ players (company figures).",
+   "how_the_place_is_shown": "The place is the game board. Map opens on your next stop (even without GPS in the latest build); video woven into stories; 'Time Rifts' show how a location looked centuries ago; 'Explorer Photos' and 'Memories' keep your own pictures and replay the story.",
+   "guide_voice_and_content": "A plot with roles, not a lecture. Text with audio versions in many languages. Company says AI adapts quests to the group (couple, family with a small child, grandparents), weather, time and interests - marketing claim, not verified.",
+   "interaction_and_agency": "The user must act: look at the real building to find the answer, use the phone physically (blow on the screen to clear dust), play Co-op on one phone or Versus in racing teams with a leaderboard, form Crews.",
+   "usefulness_and_trust": "4.8 from ~3K ratings; quests from EUR 7.99 / $5.99-$9.99, offline once unlocked; 24/7 chat support. Complaints: puzzles 'either entirely inane or so tricky as to be frustrating', map 'led us in a literal circle', clues unreadable in sunlight, stop count differing from the advert.",
+   "source_urls": [
+    "https://apps.apple.com/app/questo/id1216630504",
+    "https://questoapp.com/"
+   ]
+  },
+  {
+   "name": "izi.TRAVEL",
+   "basis": "read_today",
+   "first_30_seconds": "Language selection on first open (added in 11.11.1, Nov 24), then 'Travel Stories' - swipe through short stories about places - and 'Latest Tours'. 25,000+ tours in 50+ languages, mostly made by museums and local creators.",
+   "how_the_place_is_shown": "Tour pages with images and audio; map route; in museums, 'Scan exhibit QR codes and hear stories while you explore'.",
+   "guide_voice_and_content": "Human-recorded institutional audio guides are the core. AI is an add-on: for places not in izi's catalogue you can 'generate engaging AI-powered stories about them'. A competitor blog still describes it as lacking advanced AI.",
+   "interaction_and_agency": "Autoplay as you approach each stop; 'Free Walk' mode finds nearby attractions and plays stories automatically; build an itinerary and sync it to calendar; download over Wi-Fi for offline use; share tour bundles by link or QR.",
+   "usefulness_and_trust": "Free with ads; premium $1.49/month to $9.99/year; some tours paid ($5-$12). US listing shows only 4.1 from 19 ratings. Complaints: multi-day login outage, good tours disappearing from the catalogue.",
+   "source_urls": [
+    "https://apps.apple.com/us/app/izi-travel-audio-tour-guide/id554726752"
+   ]
+  },
+  {
+   "name": "2026 AI narrate-as-you-walk apps: Storia Tours, Guidude, Wexplo, AIGuide Tours",
+   "basis": "read_today",
+   "first_30_seconds": "All four open on the same promise: do nothing, start walking, it talks. Storia (v1.0, Oct 1): three choices - have it build a tour from your time and interests, pin sights on a map, or walk freely with the guide following. Wexplo: 'No subscription. No paywall. No signup required to start', 15 free stories a day as a guest. Guidude: free exploration mode, curated city walks or custom routes. AIGuide: finds nearby landmarks and reads a freshly written story.",
+   "how_the_place_is_shown": "Minimal by design - the screen is meant to be locked. Storia: every stop 'has a photo', next stop on the Lock Screen and Dynamic Island, and 'Look around' - hold up the phone to hear which sights lie in each direction. Guidude: map with filters, direction indicator, route replay; spoken cues like 'on your left' and 'just ahead'. AIGuide: 'hero photos' on the story screen, photo previews for curated walks. Wexplo: world travel map of where you have been.",
+   "guide_voice_and_content": "AI-written, AI-voiced, generated on the spot ('every narration is freshly written, not a static recording' - AIGuide). The user sets the voice: Guidude offers tone (casual, academic, storytelling), depth (highlights, summaries, deep dives), a length slider, male/female voices in 11 languages, and nine interest areas; Wexplo has narration styles and adapts depth and trigger radius to walking, cycling, driving or transit; Storia supports 19 languages.",
+   "interaction_and_agency": "Interrupt and ask by voice, then it resumes: Storia - hold a button or squeeze a headphone stem; Guidude - 'Ask follow-up questions by voice at any time' with context kept; Wexplo - 'Ask Anything' about what you see. Extras: Wexplo group audio sync by code, QR site guides at museums/wineries, 'By The Way' restaurant tips, scam and unsafe-area alerts, SOS; Storia replays completed tours and sets no time limit on breaks; AIGuide has one-tap 'Report any narration that seems inaccurate'.",
+   "usefulness_and_trust": "Sources are becoming a feature: Storia's stops come from OpenStreetMap and Wikidata and 'places that may charge admission are flagged in advance'; AIGuide says each story 'says where its facts come from' (hand-checked facts, Wikipedia or OpenStreetMap) with a link to check. None shows opening hours, ticket prices or booking. All are tiny and unproven: no ratings displayed for Storia, Guidude or AIGuide; Wexplo has one rating. Pricing is all over the place: Wexplo free; AIGuide 10-20 free stories a month and a $5.99 7-day pass; Storia $9.99 per tour up to $299.99 a year. I found no independent hands-on test of factual accuracy for any of them.",
+   "source_urls": [
+    "https://apps.apple.com/app/id6804512978",
+    "https://apps.apple.com/app/id6778813799",
+    "https://apps.apple.com/app/id6758920965",
+    "https://apps.apple.com/app/id6763531734"
+   ]
+  }
+ ],
+ "patterns_that_make_it_compelling": [
+  "The first screen is one obvious action, and it needs nothing from the user first. Layla: one question ('What kind of trip would you like?') plus four shortcuts. Ask Maps: one button. Lens: point the camera. Storia/Wexplo: start walking, no signup. None of them opens with an explanation of the product, a consent wall of text, or a task list.",
+  "The real place is on screen immediately, as real imagery. Google uses the live camera with pins, Street View and a 3D view of the actual buildings; Agoda pulls Google photos, ratings and hours for every POI; Klook, Viator and GetYourGuide lead with photo/video galleries and traveller photos; Layla plays creator videos in the chat; Storia guarantees a photo per stop. Nobody presents a place as text alone, and nobody uses an abstract stand-in where a photo exists.",
+  "The map is the canvas, not an attachment. Ask Maps returns 'a customized map' with every answer; Agoda has a trip canvas; Mindtrip pairs chat with a live map; GetYourGuide added 'Explore on map'; Layla has Grid/Map; every audio guide is organised around where you are standing.",
+  "What the guide says is tied to what the user is looking at right now. Talking Tours narrates the exact Street View frame the user snapped; Lens answers about the building in the viewfinder; audio guides trigger at the stop and say 'on your left'; Storia tells you what lies in each direction when you raise the phone. Generic paragraphs about a destination are the thing these products replaced.",
+  "Hands-free, eyes-up audio with the ability to interrupt. Screen-locked playback, lock-screen/Dynamic Island next stop, headphone-stem push-to-talk, and after a question the tour resumes. The complaint that kills older guides is the opposite: 'you have to keep the phone out & looking at it the whole time'.",
+  "The user controls the voice. Tone (casual / academic / storytelling), depth (highlights / summary / deep dive), length slider, voice gender, language, interests, travel mode. Personalisation is a visible dial, not a claim.",
+  "Story and character beat information. The highest-rated guide products are the human-authored ones: VoiceMap (4.8 from 3.5K; local writers, character voices, sound effects, celebrity narrators) and Questo (4.8 from ~3K; plots, roles, puzzles that force you to look at the building). The explicit user complaints about AI/TTS guides are 'a 2 or three sentence blurb' and 'no story, humor or anything to make it interesting'.",
+  "Trust is shown, not asserted. Rating plus review count on every card; AI review summaries stated to be built from verified bookers; 300M places and 500M contributors behind Ask Maps; Mindtrip's flat statement that there are no ads or paid placements; AIGuide's per-story source link and one-tap inaccuracy report; Storia naming OpenStreetMap and Wikidata; Layla putting named humans with faces behind the AI.",
+  "Practical facts sit next to the inspiration. Opening hours, price, live availability, admission-fee flags, weather, parking, 'Know Before You Go' tips, a photo of the meeting point, cancellation terms. The travel platforms treat these as the main content, not footnotes.",
+  "Every answer ends in something the user can do. Book in chat (Klook Bee, Agoda), order placed after explicit confirmation (Meta Muse with Klook), click through to book (Viator in Gemini), save to a list, share with the group, get directions, add to itinerary. A reply that ends in nothing actionable is absent from all of these.",
+  "It remembers and it ingests the user's own material. Saved places and search history (Google), preferences across trips and devices plus Gmail/Calendar (Mindtrip), TikTok/Instagram saves turned into an itinerary (Klook Bee, Mindtrip), conversations saved to resume (Bee).",
+  "It is honest about limits in the product itself: offline download offered up front, battery drain from background GPS disclosed in the listing, 'outdoors and well-lit' stated for Lens, admission charges flagged before you walk there.",
+  "Free to try at real depth. Mindtrip is entirely free; Wexplo gives 15 stories a day without an account; Google is free; platforms earn on booking. Paywalls that arrive before the first good moment (Layla PDF export, Storia $9.99 per tour) are where the angry reviews cluster.",
+  "Caveat on the evidence: nearly all of this is vendor description (press releases, store listings, help pages). I did not operate any of these apps, and I found no independent accuracy test of the 2026 AI audio guides. The patterns describe what these products promise and what their reviewers praise or attack, not measured quality."
+ ],
+ "what_a_user_of_these_products_expects": [
+  "To see the actual place within seconds - real photos, video, Street View, a 3D view of the real building, or their own camera with labels on it - before reading anything. A text-first or diagram-first screen reads as a prototype.",
+  "A map that shows where they are, where the thing is, and what else is near it, with the guide's content anchored to points on it.",
+  "One clear thing to do on arrival: a mic, a camera button, a single question, or 'Start'. No instructions to read, no form, no multi-step setup before the first payoff.",
+  "The guide to speak, in a natural voice, without being asked, and to be interruptible by voice with a follow-up that it answers in context and then carries on.",
+  "Narration about what is in front of them now ('on your left', 'the building you are pointing at'), not an encyclopedia entry about the destination.",
+  "A story with a point of view - why this place matters, who stood here, what to look for - at least as engaging as a VoiceMap tour. Two or three flat sentences per sight is already the top complaint against existing AI guides.",
+  "To choose how they are spoken to: short or deep, casual or scholarly, which interests, which language.",
+  "The basics answered without leaving: is it open now, what does it cost, how long does it take, is it worth queueing, how do I get in, where exactly do I meet.",
+  "Evidence for what the guide says: ratings with counts, what other visitors said, where a fact comes from, and a way to flag a wrong one. They have been warned by these same products that AI gets logistics and details wrong.",
+  "A next step attached to every recommendation: save, route, book, share with companions.",
+  "It to remember what they like, what they saved and where the conversation left off, and to accept a pasted TikTok, Instagram post or map pin as input.",
+  "It to work on a phone, outdoors, one-handed or pocketed, with headphones, on patchy data - offline download and lock-screen controls are standard in the audio-guide category.",
+  "To get real value free and without an account before any ask for money, sign-up or feedback.",
+  "Reliability over cleverness: the reviews that sink these products are about stalled chats, reset filters, items that cannot be opened, routes that loop, and downloads that fail - not about missing features.",
+  "Anything branded 'AI tour guide' to be judged against Google Maps for showing the place, against Klook/GetYourGuide/Viator for practical and bookable detail, and against VoiceMap/Questo for storytelling. Being worse than all three on their own ground and offering only generated text is what 'lackluster' means in this market."
+ ],
+ "could_not_access": [
+  "No hands-on use of any product: I did not install or operate any app. Every 'first 30 seconds' entry is reconstructed from store listings, help pages, press releases and reviews, and several sources do not describe the opening screen at all (Agoda, TripGenie, Klook Bee) - those gaps are stated in the entries, not filled.",
+  "No user memory was used: the one stored project note (about scheduled runs needing credits) is unrelated to this research and was not opened.",
+  "https://www.klook.com/activity/46604-teamlab-planets-tokyo/ - HTTP 403; Klook activity-page layout in the Klook entry is from memory and labelled as such.",
+  "https://www.globenewswire.com/news-release/2026/04/22/3279001/0/en/GetYourGuide-Launches-AI-Powered-Features-to-Help-Travelers-Book-Tours-and-Activities-with-Confidence.html - HTTP 403; GetYourGuide press-release wording comes from search-result excerpts only.",
+  "https://skift.com/2026/04/22/getyourguide-ai-updates/ and https://skift.com/2026/06/09/klook-co-founder-bets-ai-can-finally-fix-travel-experiences-discovery/ - paywalled, only the opening excerpt was readable.",
+  "https://www.travelpulse.com/news/technology/tripadvisor-adds-ai-planning-tools-booking-flexibility-and-new-viator-features and https://airguide.info/tripadvisor-ai-travel-planning/ - HTTP 403; the Viator in-app conversational assistant (reported 20 Nov 2026) and 'Cancel for Any Reason' are known only from search snippets, no official Viator announcement found.",
+  "https://www.tripadvisor.com/AIAssistant - HTTP 403.",
+  "https://www.phocuswire.com/klook-k-ai-trip-planner-kreators-affiliate-program - HTTP 403; the older 'K.AI' consumer chatbot is undated and unverified.",
+  "https://www.techrepublic.com/article/news-google-maps-ai-itineraries-emea-uk/ - HTTP 403; Ask Maps itinerary details come from Google's own Europe post only, which does not describe the on-screen layout.",
+  "https://www.techradar.com/computing/websites-apps/googles-new-ai-generated-talking-tours-sound-like-the-future-of-free-guided-city-walks (and the /uk/ copy) - article body did not load; Talking Tours interface details and TechRadar's verdict are from search-result summaries.",
+  "https://cloud.google.com/customers/tripgenie - only the page title loaded; TripGenie 'Live Guide' (Gemini Live API) is therefore unconfirmed beyond a search snippet and a one-line newsroom mention.",
+  "https://www.aap.com.au/aapreleases/cision20260720ae07684/ - body truncated by an embedded image; the same Trip.com release was read via bastillepost.com instead.",
+  "https://apps.apple.com/app/id6757092189 (Walk App, guide personas) - HTTP 404; not included.",
+  "Not opened at all (seen only as search-result lines, excluded from the product entries): SelfTour AI, AI TourMate, Hear2GO, CityTour AI, Pocket Tour Guide, MyGuideGuru, Zigway, Audiala, GPTour, GuideAlong, Rick Steves Audio Europe, PocketGuide's own listing.",
+  "Klook Bee: no source describes how Bee's answers look (cards, photos, map) or where it sits on the home screen; the 'twice as likely to convert' figure was seen only in a search summary and I did not open its source article.",
+  "Layla's reported acquisition by Expedia Group (late July 2026) rests on a single affiliate-funded review site; not confirmed against a primary source.",
+  "No independent, hands-on accuracy or hallucination test of any 2026 AI audio guide was found; app-store listings for Storia, Guidude and AIGuide show no ratings at all.",
+  "App Store listings print month and day without a year for version notes (Klook Bee versions, Storia, Guidude, AIGuide); 2026 is inferred from copyright lines and matching press coverage, not printed."
+ ]
+}
