@@ -1,5 +1,23 @@
 # Agent checkpoint · Explore and Together homepage
 
+17 December 2026 · **Release and demo cancelled by the user. Gathering decision materials;
+no planning or building until they are complete.**
+
+- The Discord pilot sessions and the release are cancelled. The Fri 18 write-up sessions are
+  turned off (disabled, not deleted). The pilot page `68cc9e7` is still live: whether to take
+  it down is the user's call.
+- The user asked for two things from the review's limits: restart the verification passes
+  that did not run, and reach blocked sources by other means. No proxies, reader services or
+  workarounds for sites that block automated visitors. Allowed channels include official
+  pages, app-store screenshots, publicly viewable videos watched in a browser, public community
+  posts, and the user's own Drive.
+- The user's Drive holds first-hand player research from October ("AiTourGuide Player
+  Research": feedback report, visual gameplay log, gameplay captures, "Japan tour guide"
+  deck). It is private: do not copy its content into this public repository without the
+  user's approval.
+- Third-party screenshots (maps, apps, videos) stay in ignored
+  `artifacts/realism-01/decision-materials/`.
+
 15 December 2026 · **The user rejected the R27 pilot as lacklustre. Read this first.**
 
 After trying the published pilot (`68cc9e7`), the user said it is "way too much lackluster,
