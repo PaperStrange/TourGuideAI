@@ -1,0 +1,471 @@
+{
+ "corner_views": [
+  {
+   "source": "Google Maps web: map",
+   "url": "https://www.google.com/maps/@35.0037,135.7597,18z?hl=en",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/g1-gmaps-map.png",
+   "eye_level": false,
+   "capture_date_shown": "None. Footer reads 'Map data ©2026'.",
+   "looks_like": "Seen today. A flat vector map with Shijo-dori running east-west and Karasuma-dori running north-south. The station area at the junction is shaded pink, and subway exits are numbered 1, 2, 19 and 20. Labels: LAQUE Shijo Karasuma on the north-west block, マイナビエージェント京都支社 on the north-east block, 三井住友信託銀行 京都住宅ローンセンター on the south-west block, and the Hankyu 'Karasuma' station marker. A 'Heavy traffic in this area' card opens by default. At zoom 18 neither the Mitsui building nor the Daiya/MUFG building is named.",
+   "terms_note": "Google Geo Guidelines (read today): Maps screenshots are allowed in business documents (reports, proposals, presentations) and in non-commercial print. The Google and data-provider attribution must stay on the image, uncropped, and the map must not be significantly altered, though adding labels or graphics is allowed."
+  },
+  {
+   "source": "Google Maps web: satellite",
+   "url": "https://www.google.com/maps/@35.0037,135.7597,120m/data=!3m1!1e3?hl=en",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/g3-gmaps-satellite.png",
+   "eye_level": false,
+   "capture_date_shown": "None. Footer reads 'Imagery ©2026 Airbus, Maxar Technologies'.",
+   "looks_like": "Seen today. A straight-down satellite photo with place labels on top. Flat roofs of mid-rise office blocks with rooftop machinery, zebra crossings on all four arms, and buses on Shijo-dori. Sharp enough to count crossings and cars, but no facade is visible. The footer also says '3D Earth view is not available'.",
+   "terms_note": "Same as the Google map view: allowed for business documents with Google, Airbus and Maxar attribution kept intact."
+  },
+  {
+   "source": "Google Maps web: 3D (globe/tilt)",
+   "url": "https://www.google.com/maps/@35.00255,135.75905,180a,35y,30h,62t/data=!3m1!1e3?hl=en",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/g4-gmaps-3d.png",
+   "eye_level": false,
+   "capture_date_shown": "n/a",
+   "looks_like": "Not available here. Google Maps rewrote the tilted 3D URL to a flat satellite URL and showed '3D Earth view is not available'. This is very likely because this container renders in software (SwiftShader); it is not a judgement on the product. I did not review the screenshot itself. Google's 3D for this corner was captured through Google Earth on the web instead (see below).",
+   "terms_note": "n/a"
+  },
+  {
+   "source": "Google Street View (Google-car imagery) at the crossing",
+   "url": "https://www.google.com/maps/@35.0035419,135.7595987,3a,75y,330h,92t/data=!3m4!1e1!3m2!1s-4-n65P2PzfZbmHZC0huOg!2e0",
+   "screenshot": "",
+   "eye_level": true,
+   "capture_date_shown": "Not shown; the image never loaded.",
+   "looks_like": "Could not see the imagery. The Pegman coverage overlay (seen today in /home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/x-pegman-drag.png) shows solid blue Google-car Street View lines along both Shijo-dori and Karasuma-dori through the crossing, plus dozens of user photo-sphere dots, with the legend 'Images: Street View / Photo Path / Photo Sphere'. Dropping Pegman opened Google-car panorama -4-n65P2PzfZbmHZC0huOg about 18 m south of the crossing on Karasuma-dori. The viewer chrome loaded (search box, mini-map with Pegman on Karasuma, compass, zoom), but the panorama stayed black. Google's tile server answered 403 'The caller does not have permission' (PERMISSION_DENIED) and the photometa endpoint answered 500. I deleted the black-frame screenshot (see terms_note).",
+   "terms_note": "Google Geo Guidelines (read today): 'You may not screenshot Street View imagery or remove it from embedded sources for any purpose'. Street View may not be used in print, and stitching multiple Street View images is prohibited. Street View use in film or video needs a request to Google."
+  },
+  {
+   "source": "Google Maps: user-contributed photo sphere attached to 'MUFG Bank Kyōto Branch'",
+   "url": "https://www.google.com/maps/@35.003556,135.7598698,3a,90y,300h,95t/data=!3m7!1e1!3m5!1sCIHM0ogKEICAgIDUhpO8CQ!2e10",
+   "screenshot": "",
+   "eye_level": true,
+   "capture_date_shown": "'Image capture: Jul 2019', with the card dated 'Aug 2019' and the contributor's name shown.",
+   "looks_like": "Seen today, screenshot then deleted. A night 360 at the crossing. The roadway is closed to traffic and packed wall to wall with pedestrians; stalls with lights stand on the right, so it looks like a festival night. The lit MUFG building (red MUFG logo, vertical light panel) rises behind the crowd. Faces are not blurred, only motion-blurred, unlike Google-car imagery. This loaded because user photo spheres come from a different image host than the blocked car panoramas. A second user photo sphere nearby (Apr 2024, taken 37 m up, with 'See more dates') was listed but not viewed. Lesson: Google's 'Street View' at this corner mixes official car imagery with crowd-sourced spheres of very different character.",
+   "terms_note": "Google's Street View policy (read today): 'Imagery captured by an external party and published to Google Maps is owned by that contributor'. The Geo Guidelines bar Street View screenshots for any purpose, so I deleted it and kept only this description."
+  },
+  {
+   "source": "Google Earth web: oblique 3D",
+   "url": "https://earth.google.com/web/@35.0037,135.7597,40a,260d,35y,30h,58t,0r",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/e2-earth-oblique.png",
+   "eye_level": false,
+   "capture_date_shown": "'2/13/2024' in the footer (3D imagery date). Camera at 178 m.",
+   "looks_like": "Seen today. A photoreal 3D mesh of the north-east quadrant of the crossing, seen from about rooftop-plus-100 m. Rooftop air-conditioning units, window grids, a stone-faced corner building with arched ground floor, and street-level zebra crossings all read convincingly. Labels sit in 3D space (阪急京都観光案内所・烏丸 Tourist information center, URADEYAMACHO, Naginataboko Ryokuchi Park). Slight softness on vertical faces. On first load a 'New from Google Earth' modal advertises paid data layers ('Included with Professional and Professional Advanced plans'). The toolbar has 'Ask Google Earth', Pegman and a 2D toggle, and the account badge reads 'Standard / Upgrade now'.",
+   "terms_note": "Google Geo Guidelines: Google Earth content 'may not be used for any commercial or promotional purposes'; static images may be used for non-commercial purposes with attribution; Earth may not be embedded online or in apps; imagery may not be significantly altered without clear context."
+  },
+  {
+   "source": "Google Earth web: near street level",
+   "url": "https://earth.google.com/web/@35.0037,135.7597,42a,65d,60y,0h,86t,0r",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/e3-earth-streetlevel.png",
+   "eye_level": false,
+   "capture_date_shown": "'2/13/2024' in the footer.",
+   "looks_like": "Seen today. I asked for about 5 m above the road looking north up Karasuma-dori. Earth pulled the camera back to 52 m absolute altitude, roughly 12 to 16 m above the road (ground about 36 to 40 m), so it is near street level rather than eye level. The mesh collapses here: facades are smeared and wavy, lower storeys look melted, and parked or moving cars have become jagged floating grey shards across the carriageway. Road paint (zebra crossings, lane kanji) stays crisp because it comes from aerial texture. The distant street and the hills at the end read fine. This confirms the earlier from-memory claim that the aerial mesh does not hold up at street level.",
+   "terms_note": "As above for Google Earth."
+  },
+  {
+   "source": "Apple Maps web (beta): standard map",
+   "url": "https://maps.apple.com/?ll=35.0037,135.7597&z=18",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/a1-apple-map.png",
+   "eye_level": false,
+   "capture_date_shown": "None",
+   "looks_like": "Seen today. A clean pastel vector map marked 'Maps BETA'. 京都三井ビルディング is labelled on the north-east block, LAQUE Shijo Karasuma on the north-west block and 四条烏丸ビル on the south-west block, with the Karasuma station marker, Arc'teryx and Hands to the south-east, and many restaurant pins. A binoculars (Look Around) button sits at the bottom left of the map. The map-type control offers only Standard, Hybrid and Satellite: no 3D or Flyover on the web.",
+   "terms_note": "Apple Maps Terms of Use (last updated 24 Jul 2024, read today): s.1.3(vi) forbids users to 'copy, extract, scrape or reutilize any portion of the Service'; s.1.3(iii) forbids creating 'derivative works, copy, or modify'; s.1.3(xiii) forbids storing any part of the Service 'in any unauthorized manner'. Screenshots are not named and no personal-use allowance is stated. The Apple screenshots here are a risk for the main session to decide on; I suggest deleting them after review."
+  },
+  {
+   "source": "Apple Maps web: Look Around preview card",
+   "url": "https://maps.apple.com/?ll=35.0037,135.7597&z=18",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/a2-apple-lookaround-entry.png",
+   "eye_level": true,
+   "capture_date_shown": "None",
+   "looks_like": "Seen today. One click on the binoculars opened a photo card at the bottom left (Expand and Done buttons), already placed at the crossing and facing south down Karasuma-dori. It shows a wide road with white taxis and a stone-clad building on the left. The map re-centred, and a blue view cone on the crossing shows which way the camera faces. Clicking elsewhere on the map moved the viewpoint: my second click landed it a block west at Shijo/Muromachi (a3-apple-lookaround.png). A black empty rectangle stayed at the top left of the map, a rendering glitch in this browser.",
+   "terms_note": "As for the Apple standard map."
+  },
+  {
+   "source": "Apple Look Around (web), full screen at the crossing",
+   "url": "https://maps.apple.com/look-around?z=18&coordinate=35.003707%2C135.759722&name=Karasuma-dori+Street",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/a4-apple-lookaround-full.png",
+   "eye_level": true,
+   "capture_date_shown": "None, in the viewer, the place panel or the Options menu. No historic dates either.",
+   "looks_like": "Seen today. A full-screen eye-level photo facing east along Shijo-dori (compass reads E) on a bright summer day. In the right foreground is the heavy granite neoclassical bank building: columns, arched doorway, MUFG sign, and a floating label 'MUFG Bank Kyoto-Branch Shop'. Covered arcades run along both pavements, A.P.C. KYOTO is labelled further along, and a blue 四条烏丸 street sign and traffic lights stand at the junction. Cars wait at the stop line, and the Higashiyama hills close the vista. Sharp, well exposed and convincing. Faces and number plates are pixelated. Controls are drag to turn, Done, Exit Fullscreen, an Options (…) menu and a compass. The URL is shareable. The point resolves to the address 8 Naginatabokocho with '18 Places at This Address', including the KYOTO Mitsui Office Building and shops in 1F 京都三井ビル.",
+   "terms_note": "As for the Apple standard map. Apple's image-collection page says faces and licence plates are blurred and that blurred imagery is also used to train image recognition, creation and enhancement models."
+  },
+  {
+   "source": "Apple Maps web: satellite",
+   "url": "https://maps.apple.com/?ll=35.0037,135.7597&z=18 (map type: Satellite)",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/a5-apple-satellite.png",
+   "eye_level": false,
+   "capture_date_shown": "None",
+   "looks_like": "Seen today. A straight-down photo with no labels in Satellite mode. Very sharp, with autumn-yellow street trees along Karasuma-dori and long low-sun shadows to the north-west, which suggests a late-autumn capture. My right-drag did not tilt the view (compass stayed at 0°). The web app has no 3D or Flyover.",
+   "terms_note": "As for the Apple standard map."
+  },
+  {
+   "source": "Mapillary web app: coverage map",
+   "url": "https://www.mapillary.com/app/?lat=35.0037&lng=135.7597&z=18.5",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/m0-mapillary-check.png",
+   "eye_level": false,
+   "capture_date_shown": "n/a",
+   "looks_like": "Seen today. Dozens of green capture sequences, dots one per image, cross the junction in every direction along both streets, on pavements and into side lanes. This is the densest crowd coverage of the four products. Login and sign-up buttons are shown, but no login is needed to browse.",
+   "terms_note": "Mapillary Terms of Use (effective 15 Feb 2024, read today): s.3(b) says user content from other users is under CC BY-SA, unless separate terms such as CC BY-NC-SA apply. s.5 forbids copying or publicly displaying 'all or portions of the Mapillary Services' except as permitted, and forbids scraping and robots.txt bypass. Developers serving images must show the Mapillary logo and link back. Re-identification and unblurring are prohibited. Real-time navigation use is prohibited."
+  },
+  {
+   "source": "Mapillary web viewer: one image at the crossing",
+   "url": "https://www.mapillary.com/app/?lat=35.0036417&lng=135.7597767&z=17&pKey=1299756511683740",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/m1-mapillary-viewer.png",
+   "eye_level": true,
+   "capture_date_shown": "'Jul 13, 2025', with an 'Image by <username>' credit.",
+   "looks_like": "Seen today. Clicking a dot opened a small image pane at the bottom left over the map, with prev/play/next controls above the image, an expand icon and navigation arrows. The image is a dark night phone or action-cam frame at the crossing: the back of a person's head fills the left half, a blurred face is at the right, and lit storefronts are behind. It is mediocre as a preview. The selected sequence is drawn in magenta on the map, wandering through the junction. The right rail has share, a time-travel (clock) icon, a 3D button, layers and more, and a filter icon sits by the search box. A black empty rectangle at the top left is a render glitch.",
+   "terms_note": "As for the Mapillary coverage map: CC BY-SA per image, with attribution to the contributor and Mapillary."
+  },
+  {
+   "source": "Panoramax viewer (api.panoramax.xyz meta-catalogue), 360 at the crossing",
+   "url": "https://api.panoramax.xyz/#focus=pic&pic=c76c8058-9bb1-48dc-9ac9-8b5a17deaa4e&map=19/35.0037/135.7597",
+   "screenshot": "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/p1-panoramax-viewer.png",
+   "eye_level": true,
+   "capture_date_shown": "'February 19, 2026' (09:26 JST per the API), with the contributor's name and the place 'Karasuma Street, Takannacho, Kyoto'.",
+   "looks_like": "Seen today. A car-roof 360 (Insta360 One RS) at the centre of the crossing, facing south down Karasuma-dori on a clear winter morning with bare trees. A blue minivan and taxis are in the near lane, office blocks line both sides, a P sign and a blue arrow sign are visible, and a stone building with an arched ground floor is on the right. The black car roof fills the bottom third and mirrors the buildings, which is ugly. Plates are blurred, and one patch of a facade is oddly blurred. Controls: sequence rewind/prev/play/next/fast-forward, big up/down arrows to step along the sequence, a mini-map with Expand, and zoom. It is honest and current, but a hobbyist capture.",
+   "terms_note": "Every picture found here is CC-BY-SA-4.0 (licence link on each API item): reusable, including commercially, with attribution and share-alike. Software is MIT. Hosted by the Taiwan OSM instance (panoramax.osm.tw)."
+  }
+ ],
+ "filled": [
+  {
+   "gap": "Google Maps Help page for Immersive View (earlier guess 404; entry steps rested on a Yahoo snippet)",
+   "channel_used": "WebSearch restricted to support.google.com, then WebFetch of the two Help pages found",
+   "finding": "Two official Help pages exist; neither covers the phone 'Immersive View for places' card.\n\n1. 'Get directions & show routes' (Android): 'If an Immersive preview is available, tap the photo.' Controls: Right/Left arrow to step through the route, Play/Pause, a 'Time and Weather icon' to see the route at other times, and Close at top left. 'Certain cities currently support Immersive View.' No city list.\n\n2. 'Use Immersive View in Google Maps on Android XR' (16667577): open Maps and select Immersive View at the bottom. It shows 'cities and landmarks … with labels and placecards in lifelike 3D' and 'select indoor locations'. A place card can offer aerial view, Street View or going inside, and you 'pinch to teleport' to that point of view.\n   - Mouse: click-drag to pan, scroll to zoom, right-drag to rotate.\n   - Touchpad and hands: equivalents of the mouse controls.\n   - Comfort setting: 'Smaller field of view when moving'.\n   - 'only available in certain countries'; Kyoto not mentioned.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://support.google.com/maps/answer/144339?co=GENIE.Platform%3DAndroid&hl=en",
+    "https://support.google.com/maps/answer/16667577?hl=en",
+    "https://support.google.com/android-xr/answer/16667577"
+   ]
+  },
+  {
+   "gap": "Apple Look Around current steps (only the iOS 16 guide was readable)",
+   "channel_used": "WebFetch of Apple's Mac User Guide, plus hands-on in Apple Maps on the web, plus the Gigazine article on the web version",
+   "finding": "Mac guide (selector up to macOS 27):\n- Open: search an intersection, landmark or business, select it, then click Look Around at bottom left or press Command-K.\n- Move: drag the photo to pan; click the photo in the direction you want to go; click another map location to jump.\n- Other: full-screen toggle; More > Hide Labels; Close.\n- 'Look Around isn't available in all countries or regions.'\n\nWeb, seen today: the binoculars button opened a preview card already at the crossing; Expand gives full screen with drag-to-turn, a compass, Options and Done; the shareable URL is maps.apple.com/look-around?coordinate=…. No capture date anywhere.\n\nGigazine (18 Dec 2024) confirms Look Around arrived on the web version then. The current iPhone guide page still returned only its table of contents today.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://support.apple.com/guide/maps/mps9a83e0730/mac",
+    "https://gigazine.net/gsc_news/en/20241218-apple-maps-web-look-around",
+    "https://maps.apple.com/look-around?z=18&coordinate=35.003707%2C135.759722&name=Karasuma-dori+Street"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/a2-apple-lookaround-entry.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/a4-apple-lookaround-full.png"
+   ]
+  },
+  {
+   "gap": "Apple iOS Feature Availability: Flyover / Detailed City Experience status for Kyoto",
+   "channel_used": "WebFetch of apple.com/ios/feature-availability (iOS and iPadOS 27), read in two parts",
+   "finding": "- Look Around: lists 'Kyoto Prefecture, Japan'.\n- Flyover: lists 'Kyoto, Japan'.\n- Augmented Reality Walking Directions: lists 'Kyoto Prefecture, Japan'.\n- Detailed City Experience: no Japanese city (US, Canada, Australia, Singapore, Europe, Monaco).\n\nOn Apple Maps web there is no Flyover or 3D: map types are only Standard, Hybrid and Satellite (seen today).",
+   "basis": "read_today",
+   "source_urls": [
+    "https://www.apple.com/ios/feature-availability/"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/a5-apple-satellite.png"
+   ]
+  },
+  {
+   "gap": "Google 3D surface coverage for Kyoto (coverage page is an interactive map)",
+   "channel_used": "Hands-on in Google Earth on the web at the crossing",
+   "finding": "Kyoto city centre has photoreal 3D mesh at Shijo-Karasuma; Earth's footer gives the imagery date as 2/13/2024. Not verified: whether the Photorealistic 3D Tiles API serves the same mesh for this spot.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://earth.google.com/web/@35.0037,135.7597,40a,260d,35y,30h,58t,0r"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/e2-earth-oblique.png"
+   ]
+  },
+  {
+   "gap": "Google Earth first-run experience and eye-level mesh quality (from memory)",
+   "channel_used": "Hands-on in Google Earth on the web",
+   "finding": "First run on a deep link:\n- The camera lands directly on the requested view; no globe spin was seen with a deep link.\n- Two overlays appear first: a 'Find and manage all your projects' tip, and a 'New from Google Earth' modal selling infrastructure data layers in paid Professional plans.\n- Toolbar: search, 'Ask Google Earth', layers, measure, Pegman, 2D toggle, compass.\n- Account badge: 'Standard / Upgrade now'.\n\nMesh quality:\n- Oblique from about 180 m: convincing.\n- Near street level (Earth would not go below about 12 to 16 m above the road): smeared, wavy facades, melted lower storeys, cars turned into floating shards. Only the road paint stays crisp.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://earth.google.com/web/@35.0037,135.7597,42a,65d,60y,0h,86t,0r"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/e1-google-earth.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/e3-earth-streetlevel.png"
+   ]
+  },
+  {
+   "gap": "Street View: blurring and capture-date display (from memory); Kyoto street coverage not checked",
+   "channel_used": "WebFetch of the Street View imagery policy, plus hands-on in Google Maps on the web",
+   "finding": "Policy (read today):\n- Blurring technology 'is designed to blur identifiable faces and license plates within Google-contributed imagery'. User-contributed imagery is owned by its contributor and is told apart by the attribution name or icon.\n- 'content you see could be anywhere from a few months to a few years old'.\n- Street View imagery is used 'to train and prompt' Gemini, Nano Banana and Veo.\n\nSeen today:\n- The footer shows 'Image capture: <Mon YYYY>' (Jul 2019 on a photo sphere).\n- 'See more dates' appeared on a 2024 photo sphere.\n- Google-car coverage lines run along both Shijo-dori and Karasuma-dori through the crossing.\n- The car panorama itself would not load in this browser (403).\n- A user photo sphere at the crossing showed faces unblurred.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.google.com/streetview/policy/"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/x-pegman-drag.png"
+   ]
+  },
+  {
+   "gap": "Mapillary viewer controls and filters (help.mapillary.com 403; from memory)",
+   "channel_used": "Hands-on in mapillary.com/app (help.mapillary.com not retried after its 403)",
+   "finding": "Confirmed:\n- Coverage shows as green lines and dots on a map.\n- Clicking a dot opens a small image pane over the map with prev, play and next, plus 'Image by <user>' and the capture date.\n- The selected sequence is highlighted in magenta.\n- Visible controls: a filter icon, a time-travel (clock) icon, a 3D button, layers, share.\n\nI did not open the filter panel, so the date/user/360-only filter options remain unconfirmed.\n\nCoverage at the crossing is very dense. The image opened was a poor night frame from 13 Jul 2025.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.mapillary.com/app/?lat=35.0036417&lng=135.7597767&z=17&pKey=1299756511683740"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/m0-mapillary-check.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/m1-mapillary-viewer.png"
+   ]
+  },
+  {
+   "gap": "Mapillary image total ('more than 3 billion' came only from a snippet of an Esri post)",
+   "channel_used": "WebFetch of mapillary.com/about; WebFetch of the Esri post",
+   "finding": "Mapillary's own About page says 'more than two billion images' and 'Mapillary joined Facebook (now Meta) in 2020'. It does not state a licence on that page; the Terms say CC BY-SA. The Esri post returned HTTP 403, so the 3 billion figure is still unverified.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://www.mapillary.com/about",
+    "https://www.mapillary.com/terms"
+   ]
+  },
+  {
+   "gap": "Panoramax instance list, picture counts, viewer controls, Kyoto coverage",
+   "channel_used": "Panoramax's own public API (api.panoramax.xyz: /api/instances and /api/search by bounding box) and docs.panoramax.fr, plus hands-on in the viewer",
+   "finding": "- The federation lists 32 instances today: IGN, OSM-FR, OSM-BE, OSM-ES, OSM-HR, OSM-TW, Wales, Argentina and many small private ones. None is Japanese.\n- Kyoto coverage exists anyway. The bbox search returned 20 pictures within about 30 m of the crossing, from 17, 19 and 21 Feb 2026, all CC-BY-SA-4.0, all on panoramax.osm.tw, all from one contributor.\n  - Some are true 360s (Insta360 One RS).\n  - Others are flat 4032x3024 frames whose EXIF reads 'Mapillary Sequence Downloader v5' with a Mapillary image ID, so they were re-uploaded from Mapillary.\n- Viewer, seen today: place, contributor, date; sequence controls; up/down step arrows; a mini-map with Expand.\n- Keyboard shortcuts (docs): arrows move or look; Page Up/Down go to the next or previous picture; +/- zoom; Home swaps map and picture; End hides the mini component; Space plays or pauses the sequence.\n- Picture count: docs say only 'millions of pictures'; the API root gives no stats.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://api.panoramax.xyz/api/instances",
+    "https://api.panoramax.xyz/api/search?bbox=135.7570,35.0020,135.7620,35.0055&limit=20",
+    "https://api.panoramax.xyz/api/collections/8f84abce-001a-4cb7-97f1-2b99b0aa27f1",
+    "https://docs.panoramax.fr/",
+    "https://docs.panoramax.fr/web-viewer/shortcuts/"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps/p1-panoramax-viewer.png"
+   ]
+  },
+  {
+   "gap": "Apple Look Around blurring and Kyoto collection status",
+   "channel_used": "WebFetch of maps.apple.com/imagecollection and /imagecollection/jp",
+   "finding": "- Apple surveys with vehicles and 'a backpack system'.\n- 'we will blur faces and license plates on images that are published in Look Around'.\n- Blurred imagery is also used to develop other products, including model training.\n- Japan schedule: the only Kyoto row is 'Kyoto Prefecture: Transit (iPhone/iPad) locations for July 01, 2026 - December 31, 2026' in Uji, Kameoka, Nagaokakyo, Kyotanabe and Kizugawa.\n- No vehicle or backpack survey of Kyoto city is listed for now.\n- The Look Around view at the crossing looked like summer.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://maps.apple.com/imagecollection/",
+    "https://maps.apple.com/imagecollection/jp"
+   ]
+  },
+  {
+   "gap": "Terms of each imagery provider about screenshots and reuse (never researched)",
+   "channel_used": "WebFetch of Google Geo Guidelines, Apple Maps Terms, Mapillary Terms; Panoramax API licence fields",
+   "finding": "- Google Maps: screenshots allowed in business documents and presentations with attribution intact.\n- Google Earth: no commercial or promotional use; static images allowed non-commercially; no embedding.\n- Google Street View: 'may not screenshot … for any purpose'; no print; no stitching.\n- Apple: the Terms forbid copying, reutilising or storing any portion of the Service, and have no personal-use carve-out.\n- Mapillary: images are CC BY-SA, but Mapillary's own terms restrict copying the Services, scraping and navigation uses, and require logo attribution when serving images.\n- Panoramax: pictures are CC-BY-SA-4.0, the most reusable of the five.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://about.google/brand-resource-center/products-and-services/geo-guidelines/",
+    "https://www.apple.com/legal/internet-services/maps/terms-en.html",
+    "https://www.mapillary.com/terms"
+   ]
+  },
+  {
+   "gap": "Independent hands-on of Immersive View or Look Around in Kyoto (videos/community)",
+   "channel_used": "YouTube search pages in a headless browser, YouTube watch pages, Bilibili search, WebSearch for note.com and Japanese blog posts",
+   "finding": "Not filled.\n- YouTube search pages load and list candidate titles, e.g. 'Google マップのイマーシブビュー', 'Googleマップのルート検索 イマーシブビュー', 'A 3D aerial tour of Mount Hiei, Kyoto, Japan with English voice guide', 'Kyoto Marathon course in 3D … #waylapse'. None is confirmed to be Immersive View or Look Around in Kyoto. Every watch page returned YouTube's 'unusual traffic … not a robot' page, so I stopped there.\n- Bilibili search loaded with a login prompt offering HD, but had no Kyoto Immersive View or Look Around videos.\n- No note.com or blog post with Kyoto Immersive View screenshots surfaced.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.youtube.com/results?search_query=%E3%82%A4%E3%83%9E%E3%83%BC%E3%82%B7%E3%83%96%E3%83%93%E3%83%A5%E3%83%BC+%E4%BA%AC%E9%83%BD+Google%E3%83%9E%E3%83%83%E3%83%97",
+    "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%9C%B0%E5%9B%BE%20%E6%B2%89%E6%B5%B8%E5%BC%8F%E8%A7%86%E5%9B%BE%20%E4%BA%AC%E9%83%BD"
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "claim": "At this exact corner the eye-level ranking is clear.\n- Apple Look Around: sharpest and most 'real'. A clean daylight summer photo, blurred faces and plates, floating place labels, one click from the map, full screen on the web. No capture date anywhere.\n- Google Street View: coverage exists on both streets but could not be rendered here.\n- Panoramax: honest and current (19 Feb 2026), but a car-roof 360 with the roof filling the bottom third.\n- Mapillary: densest coverage, but the frame opened was a poor night shot with a head in the foreground.\n- Google Earth's mesh is convincing only from above.\nThis is the bar a Kyoto street product is compared against: a sharp, labelled, dated-or-not daylight photo one click away.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://maps.apple.com/look-around?z=18&coordinate=35.003707%2C135.759722&name=Karasuma-dori+Street",
+    "https://api.panoramax.xyz/#focus=pic&pic=c76c8058-9bb1-48dc-9ac9-8b5a17deaa4e",
+    "https://www.mapillary.com/app/?pKey=1299756511683740",
+    "https://earth.google.com/web/@35.0037,135.7597,42a,65d,60y,0h,86t,0r"
+   ]
+  },
+  {
+   "claim": "The only openly licensed (CC-BY-SA-4.0) eye-level 360 imagery found at Shijo-Karasuma is on Panoramax, served by the Taiwan OSM instance and shot by one contributor on 17, 19 and 21 Feb 2026.\n- There are 360s at the crossing centre and along Shijo-dori.\n- The open API returns each picture's licence, EXIF, heading and HD asset links.\n- It is legally reusable with attribution and share-alike, but it is a hobbyist car-roof capture: car roof in frame, uneven blurring.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://api.panoramax.xyz/api/search?bbox=135.7570,35.0020,135.7620,35.0055&limit=20",
+    "https://api.panoramax.xyz/api/collections/cf65c61d-2a42-452d-8095-a1daee44e6a9"
+   ]
+  },
+  {
+   "claim": "Google's 'Street View' at this corner is two very different things.\n- Official Google-car panoramas (coverage lines on both streets).\n- Many user photo spheres, e.g. a July 2019 night sphere of a packed, closed roadway with faces unblurred, tied to the MUFG branch place page.\nWhat a user sees depends on where they click.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.google.com/maps/@35.003556,135.7598698,3a,90y,300h,95t/data=!3m7!1e1!3m5!1sCIHM0ogKEICAgIDUhpO8CQ!2e10"
+   ]
+  },
+  {
+   "claim": "Google Earth on the web shows the 3D imagery date (2/13/2024 at this corner) in its footer. Apple Look Around on the web shows no date at all. Panoramax and Mapillary show exact capture dates and contributor names on every image.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://earth.google.com/web/@35.0037,135.7597,40a,260d,35y,30h,58t,0r"
+   ]
+  },
+  {
+   "claim": "Google Earth on the web now upsells: a 'Standard / Upgrade now' badge, and a first-load modal selling infrastructure data layers in Professional plans. 'Ask Google Earth' conversational search is in the main toolbar.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://earth.google.com/web/"
+   ]
+  },
+  {
+   "claim": "Google's Street View policy says Street View imagery is used 'to train and prompt our powerful generative AI models (like Gemini, Nano Banana, and Veo)'. Apple says blurred survey imagery trains models for 'image recognition, creation, and enhancement'. Both incumbents are feeding street imagery into generative models.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://www.google.com/streetview/policy/",
+    "https://maps.apple.com/imagecollection/"
+   ]
+  },
+  {
+   "claim": "Immersive View has no entry point in Google Maps on the desktop web (none seen today). Google's Help describes it only as a route 'Immersive preview' in the phone app and as a mode of Maps on Android XR headsets. It cannot be inspected from this container; only Google Earth's 3D can stand in for Google's aerial 3D here.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://support.google.com/maps/answer/144339?co=GENIE.Platform%3DAndroid&hl=en",
+    "https://support.google.com/maps/answer/16667577?hl=en"
+   ]
+  },
+  {
+   "claim": "Environment facts for future runs:\n- Google Street View car-panorama tiles return 403 PERMISSION_DENIED to this headless Chromium, while user photo spheres, Maps, satellite and Google Earth 3D all render.\n- Google Maps' own 3D says 'not available' here.\n- YouTube search pages load, but every watch page gets the 'unusual traffic … not a robot' page.\n- Bilibili search works.\n- Apple Maps web, Look Around included, Mapillary and Panoramax all work.\nSource: today's runs; worth saving to project memory.",
+   "basis": "seen_today"
+  },
+  {
+   "claim": "I deleted my two Street View screenshots (the black Google-car frame and the 2019 user photo sphere) after describing them, because Google's Geo Guidelines prohibit Street View screenshots 'for any purpose'. 17 PNGs remain, all under the git-ignored output folder (/home/user/wt-impl/artifacts/realism-01/decision-materials/map-apps). The Apple screenshots (a1 to a5) may also conflict with Apple's Maps Terms (no copying or storing any portion of the Service). Main session should decide whether to delete them after review.",
+   "basis": "seen_today"
+  }
+ ],
+ "still_blocked": [
+  {
+   "source": "Google Street View, Google-car panoramas, in a headless browser",
+   "why": "The viewer chrome loads but the image stays black. The tile endpoint answers 403 'The caller does not have permission' (PERMISSION_DENIED) and photometa answers 500. This is Google refusing this client; I treated it as a block and did not work around it.",
+   "attempts": [
+    "Maps pano URL at 4 nearby points (only user photo spheres resolved)",
+    "Pegman drag-and-drop onto Karasuma-dori (opened pano -4-n65P2PzfZbmHZC0huOg, black)",
+    "Direct pano URL with 60 s wait and network log (tile 403, photometa 500)"
+   ]
+  },
+  {
+   "source": "Google Maps web 3D view",
+   "why": "'3D Earth view is not available' in this software-rendered browser. Not a product judgement. Google Earth on the web was used for Google's 3D instead.",
+   "attempts": [
+    "Tilted satellite URL with 60 s wait"
+   ]
+  },
+  {
+   "source": "Google Immersive View itself (places and routes) for Kyoto",
+   "why": "It exists only in the mobile app and on Android XR, not on desktop web, so it cannot be opened in a browser. No Kyoto video could be watched (YouTube blocked), and no community post with Kyoto screenshots was found.",
+   "attempts": [
+    "Help-centre search",
+    "YouTube search (EN and JA)",
+    "Bilibili search (ZH)",
+    "WebSearch for note.com and Japanese blog posts"
+   ]
+  },
+  {
+   "source": "YouTube watch pages",
+   "why": "Every watch page returned YouTube's 'Our systems have detected unusual traffic … not a robot' page. I stopped there, with no downloader, front-end or proxy. Search result pages were readable (titles only).",
+   "attempts": [
+    "9 watch URLs, including Kyoto-related Shorts"
+   ]
+  },
+  {
+   "source": "Apple iPhone User Guide, current Look Around / 'Explore maps with immersive views' page",
+   "why": "The URL returned only the guide's table of contents (in both halves of the page). The Mac guide and hands-on on the web were used instead.",
+   "attempts": [
+    "support.apple.com/guide/iphone/look-around-iph65703a702/ios (offset 0 and 100000)"
+   ]
+  },
+  {
+   "source": "Esri ArcGIS blog post on the Mapillary layer ('more than 3 billion images')",
+   "why": "HTTP 403 to WebFetch",
+   "attempts": [
+    "WebFetch once"
+   ]
+  },
+  {
+   "source": "help.mapillary.com",
+   "why": "HTTP 403 on 15 Dec; not retried today, per the block rule. Viewer behaviour was observed directly instead.",
+   "attempts": []
+  },
+  {
+   "source": "Mapillary filter panel options (date / user / 360-only)",
+   "why": "Not opened within the screenshot budget; the filter icon is visible but its options are unconfirmed",
+   "attempts": []
+  },
+  {
+   "source": "Apple Look Around capture date for the crossing",
+   "why": "Apple shows no date in the web viewer, place panel or Options menu, and its pages give no Kyoto-city survey date",
+   "attempts": [
+    "Options menu text",
+    "Imagery link text",
+    "imagecollection/jp"
+   ]
+  },
+  {
+   "source": "Google Photorealistic 3D Tiles coverage for Kyoto (API product)",
+   "why": "The coverage page is an interactive map. Earth shows 3D at the corner, but I did not verify that the Tiles API serves the same data there.",
+   "attempts": []
+  },
+  {
+   "source": "Internet Archive (web.archive.org / archive.org)",
+   "why": "Known to reset connections from this container; not attempted, per instructions",
+   "attempts": []
+  },
+  {
+   "source": "Videos of Look Around in Kyoto",
+   "why": "YouTube watch pages blocked; Bilibili had no matching video; the Gigazine article's embedded video is of Tokyo, not Kyoto",
+   "attempts": [
+    "YouTube search",
+    "Bilibili search",
+    "Gigazine article"
+   ]
+  }
+ ],
+ "corrections_to_earlier_research": [
+  {
+   "earlier_claim": "Panoramax: 'No Japanese instance appeared in the OSM wiki table I read, so Kyoto coverage is unlikely but unverified.'",
+   "correction": "Kyoto has Panoramax coverage at Shijo-Karasuma: 20 pictures within about 30 m, 17 to 21 Feb 2026, CC-BY-SA-4.0. They are hosted on the Taiwan instance (panoramax.osm.tw) and include 360s. There is still no Japanese instance among the 32 federated ones.",
+   "source": "https://api.panoramax.xyz/api/search?bbox=135.7570,35.0020,135.7620,35.0055&limit=20"
+  },
+  {
+   "earlier_claim": "Google Earth: 'From memory: at eye level the mesh turns soft and smeared'; 'I could not confirm Kyoto surface coverage'.",
+   "correction": "Seen today. Kyoto has photoreal 3D at the crossing (imagery date 2/13/2024). At about 12 to 16 m above the road the mesh is smeared, with melted lower storeys and cars as floating shards. Earth would not let the camera go lower.",
+   "source": "https://earth.google.com/web/@35.0037,135.7597,42a,65d,60y,0h,86t,0r"
+  },
+  {
+   "earlier_claim": "Mapillary: 'more than 3 billion' images (Esri June 2026 snippet).",
+   "correction": "Mapillary's own About page says 'more than two billion images'. The Esri post returned 403 today, so the 3 billion figure is unverified; use 'over two billion'.",
+   "source": "https://www.mapillary.com/about"
+  },
+  {
+   "earlier_claim": "Apple Flyover: 'Kyoto was on a 2015 list of new Flyover locations (search snippet; current status not verified)'; Detailed City Experience: 'do not know whether any Japanese city has it'.",
+   "correction": "Apple's iOS 27 Feature Availability page lists Flyover for 'Kyoto, Japan'. Detailed City Experience lists no Japanese city. Apple Maps on the web offers no Flyover or 3D: only Standard, Hybrid and Satellite.",
+   "source": "https://www.apple.com/ios/feature-availability/"
+  },
+  {
+   "earlier_claim": "Street View: 'Faces and plates are blurred (from memory)'.",
+   "correction": "Google's policy promises blurring only for Google-contributed imagery. User-contributed photo spheres shown in Street View belong to their contributors, and one at this crossing (Jul 2019) shows faces unblurred.",
+   "source": "https://www.google.com/streetview/policy/"
+  },
+  {
+   "earlier_claim": "Immersive View entry steps 'rest on a Yahoo how-to snippet and Google blog posts'; no Google help page found.",
+   "correction": "Google Help documents the route 'Immersive preview': tap the photo after Directions; arrows step through; Play/Pause; Time and Weather icon; Close. Immersive View on Android XR has its own Help page with controls and a comfort setting. Neither lists cities.",
+   "source": "https://support.google.com/maps/answer/144339?co=GENIE.Platform%3DAndroid&hl=en"
+  },
+  {
+   "earlier_claim": "Scope note: 'Coverage of specific Kyoto streets was not checked in any product.'",
+   "correction": "Checked at Shijo-Karasuma today. Google has car Street View lines on both streets plus many photo spheres. Apple has Look Around at the crossing. Mapillary has very dense coverage (images dated up to at least Jul 2025). Panoramax has Feb 2026 coverage.",
+   "source": "https://maps.apple.com/look-around?z=18&coordinate=35.003707%2C135.759722&name=Karasuma-dori+Street"
+  },
+  {
+   "earlier_claim": "Task brief (not map-apps.json): 'the Kyoto Mitsui Building is on the north-west side, the former Mitsubishi Bank / Daiya building on the south-west side'.",
+   "correction": "Both buildings are on the east side of Karasuma-dori.\n- Kyoto Mitsui Building: 下京区四条通烏丸東入長刀鉾町8, labelled on the north-east block by Apple Maps. The Look Around point lists the Mitsui building's tenants at that address.\n- MUFG Kyoto branch: 四条通烏丸東入長刀鉾町10 in the 京都ダイヤビル (Kyoto Daiya Building). Google pins it south of Shijo and east of Karasuma (35.003556, 135.75987), and Apple's east-facing Look Around shows it in the right (south) foreground.\nSo Mitsui is the north-east corner and Daiya/MUFG the south-east corner. The addresses come from search-result summaries of officee.jp, smbctb.co.jp and zengin.ajtw.net that I did not open. Positions were seen on the maps today.",
+   "source": "https://officee.jp/catalog/2132"
+  }
+ ]
+}

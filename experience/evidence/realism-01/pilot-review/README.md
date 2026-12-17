@@ -23,6 +23,13 @@ quotes against the repository (all matched). The research is mostly vendor pages
 and press; no agent operated the apps, and several Klook, KKday, Xiaohongshu, Mafengwo and
 Dianping pages refused automated access (listed in each file's `could_not_access`).
 
+**Corrected 17 December.** The verification passes later ran and confirmed the direction of
+this review but corrected several points. In particular, the "before" page was the
+19 October build; several criticised features were the delivery lead's recommendations that
+the user approved; the approved look is a building in Canada; and the 93-hour gap includes an
+unscheduled weekend. See the
+[corrections](../decision-materials/README.md#corrections-to-the-15-december-review).
+
 ## Verdict
 
 The user is right. "Lacklustre" is accurate. "Worse than at the start" is accurate for the

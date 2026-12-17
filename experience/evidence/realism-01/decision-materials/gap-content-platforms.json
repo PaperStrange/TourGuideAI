@@ -1,0 +1,395 @@
+{
+ "filled": [
+  {
+   "gap": "Klook activity listing page: layout, photos/video, reviews, price, booking, AI assistant (earlier 'from memory')",
+   "channel_used": "Klook iOS App Store listing (US, JP, HK storefronts): publisher's own screenshots downloaded and viewed; listing text read in a headless browser",
+   "finding": "Partly filled, not for Kyoto. The publisher's screenshots show the in-app activity page top to bottom: full-width hero photo with a 'Gallery' button, back/heart/share/cart icons; co-branded promo banner on the hero (Disneyland example); title; one-line pitch ('No visit to Los Angeles is complete without...'); '★4.8 (5.8K+ reviews)' and, on the JP set, '200K+ 件の予約' (bookings); a 'Bestseller' badge; a promo line ('Enjoy up to 30%...'); a location line; a grey highlights box of bullets cut off with 'See more'; callouts 'Book now for today' and 'Instant confirmation'; and a floating round robot button labelled 'K.Ai' in the bottom-right corner of the activity page. The search-results card for 'mt fuji tour' (108 results, sorted 'Recommended', tabs All / Tours & experiences / Transport) shows an orange 'Klook's choice' corner badge, 'Tours · Tokyo', '★4.8 (1,208) · 20K+ booked', 'US$ 55.97' next to a struck-through 'US$ 77.12', and chips 'Sale', '30% off', 'Best Price Guarantee', plus callouts 'Easy refund' and 'Instant confirmation'. Reviews screen: '4.8/5 Based on 24.9K reviews', a strip of user photos ending in '40.2K+', 'Sort by: Newest', filter chips 'All / With photos only / 4.0+ / 3.0', reviewer 'Peter ******', 'Today', 5 stars, 'Highly recommended', 'Review for: Observation Deck Ticket', a 'Book now' link, and text that admits a downside ('On the day of the visit the roof was sadly closed. Ticket redemption with QR was fast and easy'). The voucher is a QR code with 'Redeem All Units' and 'Add to Apple Wallet'. Support is a 'Klook Bot' chat with three buttons: 'Something I want to book', 'An existing booking', 'Something else'. Captions: 'Millions of verified reviews', 'Paperless e-tickets', 'Instant confirmation, flexible cancellation', '24/7 live chat and support'. The screenshots date from about mid-2025: the Rewards screen shows a period of 2025-06-26 to 2026-06-26. Listing facts: US storefront 4.7 from 8.7K ratings, #76 in Travel, version 7.59.0 released '3d ago' (What's New: share products to chat apps in one tap; find trains and buses faster); JP storefront 9,792 ratings; HK storefront 39K ratings. Not shown anywhere: an itinerary or stop list, meeting point, video on the activity page, or any Kyoto listing.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://apps.apple.com/us/app/id961850126",
+    "https://apps.apple.com/jp/app/id961850126",
+    "https://apps.apple.com/hk/app/id961850126"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/klook_us_montage.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/klook/s2.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/klook_jp_montage.jpg"
+   ]
+  },
+  {
+   "gap": "Klook Kyoto listings (Nishiki, Gion, Fushimi Inari, walking/food tours): meeting point, duration, rating, booked counts",
+   "channel_used": "WebSearch restricted to klook.com. This reads the search engine's index of Klook pages, not the pages themselves.",
+   "finding": "Search snippets for Klook Kyoto listings: activity 92999 (Nishiki morning food tour): 3 h, 4.7 from 18 reviews, meeting point given as Nishiki Market itself. Activity 59738: 3.5 h, Kiyomizu / Gion / Nishiki, ends at Yasaka Shrine, 5.0 from 2 reviews. A 2-hour Gion and geisha walk from Yasaka Shrine: 4.9 from 128 reviews. A Gion tea-ceremony walk: 3.5 h from Gion-Shijo Station, 4.8 from 8 reviews. A 3-hour private Gion tour gives a Nakagyo-ku address, but the meeting point is 'flexible' (hotel or apartment) and the time is 'confirmed after the booking'; no refund for latecomers. Activity 90628, 'Fushimi Inari Hidden Hiking Tour: Escape the Crowds': 'Klook's choice', 3 h, 4.8 from 13 reviews, 100+ booked, about 7 km with real effort, and it switches to the main route in bad weather. Activity 158589 (Fushimi Inari walk, 2 h): 5.0 from 66 reviews and 100+ booked on one locale, but 88 reviews and 300+ booked on another, so counts differ by locale. Activity 230894 (evening private walk): 8 reviews, '100% good review rate'. Activity 189760 (Kiyomizu + Fushimi + Nara day trip): 4.1 from 22 reviews, 500+ booked, strict no-leaving-early rule. Pattern: Kyoto walking tours on Klook mostly have small review counts (2 to 128). Anti-crowd framing ('Escape the Crowds') appears in titles here too.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://www.klook.com/en-US/activity/90628-fushimi-inari-hidden-hiking-tour-hiking-tour/",
+    "https://www.klook.com/activity/158589-kyoto-fushimi-inari-taisha-shrine-walking-tour/",
+    "https://www.klook.com/en-US/activity/230894-kyoto-fushimi-inari-shrine-evening-private-walking-tour/",
+    "https://www.klook.com/en-US/activity/189760-kyoto-nara-kiyomizu-dera-fushimi-inari-taisha-nara-park-tour/",
+    "https://www.klook.com/activity/59738-half-day-walking-tour-kyoto/",
+    "https://www.klook.com/en-AU/activity/92999-nishiki-market-gion-join-half-day-food-tour/",
+    "https://www.klook.com/activity/45723-kyoto-gion-memoirs-geisha-private-walking-tour-guided-tour/"
+   ]
+  },
+  {
+   "gap": "Klook AI assistant for travellers (earlier: 'beta-testing an AI shopping agent', Skift June 2026)",
+   "channel_used": "Klook newsroom via WebFetch (readable); Skift (paywalled, summary only); App Store screenshots",
+   "finding": "Klook newsroom, 3 Nov 2026: the traveller-facing agent is named 'Bee'. It 'matches travelers' locations, available time and current conditions with Klook's live inventory' and can 'surface local workshops, guided tours and niche activities that might otherwise be overlooked through conventional search'. Klook also says 'Travelers who used Bee were twice as likely to convert'. 'K.ai' is now the name of the merchant back-office agent: it does one-click product listing, generates 'structured product listings' from uploaded materials for merchants to review and edit, and handles pricing and inventory tasks. The current App Store screenshots still show a 'K.Ai' button on the traveller's activity page, the 2024 name for Klook's traveller chatbot ('Klook AI (or K.Ai) was developed to help customers in making travel decisions', newsroom 1 Aug 2024). So the naming is muddled. Skift, 17 Nov 2026: operators use K.ai for admin but 'want help selling'. Meta Muse (newsroom 22 Oct 2026, Japan debut): travellers search, compare and 'check booking conditions' in one chat; Muse 'seeks the traveler's confirmation before taking sensitive actions'; payment happens on 'Klook's secure payment page'; Muse confirms the booking in the chat. No UI screenshot was published: the article's only image is a stock photo of Mt Fuji.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://www.klook.com/newsroom/ai-agent-for-merchants/",
+    "https://www.klook.com/newsroom/klook-meta-muse-agentic-travel-booking/",
+    "https://www.klook.com/newsroom/customer-obsession-journey",
+    "https://skift.com/2026/11/17/klooks-ai-agent-handles-the-admin-but-operators-want-help-selling/"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/press_imgs/klook_muse.jpg"
+   ]
+  },
+  {
+   "gap": "Klook Kreator content and what a follower sees; Kreator Shops; scale",
+   "channel_used": "Klook newsroom (WebFetch); Skift 8 Sep 2026 (paywalled summary); a Bilibili sponsored video page and its pinned comment, read in the browser without playback",
+   "finding": "Klook newsroom, 1 Sep 2026: a Kreator Shop 'holds your full range of experience picks in a single, always-on storefront page'; creators can 'embed social-native content' into it as 'a direct bridge from online social platforms to your storefront'; one link replaces per-post affiliate links. Figures: 30,000+ Kreators across 88 markets; creator-led bookings up 246% in 2025; average bookings per active Kreator up 36% since Kreator Shops launched; 'Kreator's Picks' covers 1,500+ experiences across eight destinations. Skift adds a quote from Klook's VP of global marketing, 'A trip is an entire itinerary, not a single product', and says about 70% of Klook's 60 million monthly visitors are Gen Z or millennials (average age about 27). Layout of a Kreator Shop: not described anywhere I could read. A real example seen today: Bilibili video '出国旅游就用Klook，不会英语也能玩得跟本地人一样' by 超会省钱的小王同学 (5,511 followers), 1:17 long, uploaded 2025-12-03. It has 1,307 plays, 26 danmaku, 1 like, 1 favourite and 1 share. The pinned comment is the sponsor copy: '搞定全球游，有Klook就够啦！交通、门票、包车、酒店、美食、小众玩法......一站式全包，粉丝专属优惠码【BILIBILI】，省心更省钱！速戳预订'. So the code-plus-pinned-link format is in use, and engagement on this example is near zero.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://www.klook.com/newsroom/klook-social-commerce-kreatorshops-kreatorverse-2026/",
+    "https://skift.com/2026/09/08/klook-bets-creators-can-sell-the-whole-trip-not-just-the-viral-attraction/",
+    "https://www.bilibili.com/video/BV1UUSYBaESq/"
+   ]
+  },
+  {
+   "gap": "Xiaohongshu/RED Kyoto citywalk note: images, body, like/collect/comment counts, comments (earlier: empty shell)",
+   "channel_used": "Normal headless-browser visit to public note URLs. xiaohongshu.com redirects to rednote.com/discovery/item/..., which renders the full note for a logged-out desktop viewer.",
+   "finding": "Filled. Seven real Kyoto notes were read in full; images were looked at on three of them. Layout on web: the note opens as a modal over the feed, with an image carousel on the left ('1/8' counter) and, on the right, author plus Follow, a bold title, the body, hashtags, 'Edited at' date, comments, and a bottom bar of like / collect (star) / comment counts plus share. Logged-out viewers see the first few comments, then 'Log in to view all comments'. Counts as shown (likes / collects / comments): (1) '📍京都一日游🔥Citywalk线路➕景点美食攻略' by 九迹小岛旅行-日本包车定制, a charter-car business, edited 11/10/2025: 56 / 84 / 1. (2) '🇯🇵京都CityWalk一日游｜不走回头路‼️' by 七七爱旅行, 10/31/2025: 2,225 / 3,821 / 11. (3) '京都 City walk |不走弯路机位合集（附攻略' by 洁哥不是哥, 9/21/2025, 18 images: 545 / 873 / 123. (4) '京都一日p人超级暴走路线·下' by Sara.D.L, Sep 8, 18 items including Live Photos: 44 / 40 / 7. (5) '2h飞行逃离✈️京都祇园深度day tour' by in老板, video note, 9/15/2025: 155 / 84 / 21. (6) '日本🇯🇵京都小众citywalk路线-人少景美' by FreeZZ, 10/1/2025, 15 images: 153 / 296 / 13. (7) '3-5月京都攻略｜这些地方闭眼冲❤️附美食' by 九迹小岛旅行, Mar 10, 6 images: 291 / 537 / 4. Collects exceed likes on 5 of 7 notes, at roughly 1.5 to 1.9 times. What the images look like: note 2's cover is a snake-shaped flowchart titled '京都不绕路一日游' in big yellow type. Eight square real photos (Kyoto Station → Fushimi Inari → Kiyomizu → Ninenzaka/Sannenzaka → Hanamikoji → Yasaka Shrine → Kamo River → Nishiki) are joined by purple arrows labelled with mode and minutes ('地铁14min', '地铁35min', '步行10min', '步行15min', '步行5min'...). Each tile carries its ticket price ('门票：免费', Kiyomizu '500日元'), and an aeroplane icon marks the start ('起'). Its slide 2 is a Fushimi Inari photo collage with yellow label boxes '开放时间：全天' and '门票：免费'. Note 1's cover is the same idea as a numbered 2x4 photo grid, with red arrows and '乘车15分钟 / 步行8分钟...'. Note 3's cover is an eye-level photo of the author alone on an empty stone lane of machiya leading to the Yasaka Pagoda in low morning sun, with no text overlay. The body says this is 'P1', shot from the slope at '西向院', and gives each photo spot as a place name to type into navigation ('导航“清水寺西门”门框取景俯拍整个京都（P9'). Body structure: a hook line ('赶紧码住', '抄作业', '京都会奖励每一个早起的人'), a one-line arrow route, numbered stops with one fact each, food by named shop and dish (三木鸡卵 tamagoyaki, こんなもんじゃ soy-milk doughnuts, ぎおん徳屋 warabi-mochi, いづも屋 oden), and tips with hard times and prices ('8点后旅行团大军会到达清水寺', '清水寺400日元，高台寺600日元，个人觉得不用进去', '锦市场关门时间较早，千万不要太晚去', 'Gion to Kyoto Station by taxi about 2500 yen', '很多店铺和餐厅晚上8点后就关门'). Lived detail in note 4: '14:30抵达伏见车站', '史努比锦市场店18:00关门，走到的时候18:04已经关好一半门了', '步数：2w3', '穿板鞋暴走一天真的很累'. Comments are practical: '求问，这个路线设计可行嘛？', '回程怎么到京都站？', '一天下来，腿疼', '日均3W步的军训', '找的就是这个，很清楚', '明天去', plus friends tagged with @. One author answers a question about what is open after 8:30 pm. Commercial accounts use the peer-note format: the charter-car account ends its 'citywalk' with a charter pitch and pins an ad comment asking for dates, head count and luggage by DM.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.xiaohongshu.com/explore/6911cda9000000000503b7ac",
+    "https://www.rednote.com/discovery/item/690429fc0000000005002f70",
+    "https://www.xiaohongshu.com/explore/68cfd4b5000000000e00d1ca",
+    "https://www.xiaohongshu.com/explore/6a9f824a0000000028039e9f",
+    "https://www.rednote.com/discovery/item/68c626e1000000001c013f41",
+    "https://www.rednote.com/discovery/item/68dcf4790000000003037864",
+    "https://www.xiaohongshu.com/explore/69afeea7000000000c01561b"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/xhs_note1.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/xhs_note2_pair.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/xhs_note3_s1.png"
+   ]
+  },
+  {
+   "gap": "Xiaohongshu app UI (feed, note page) earlier described from memory",
+   "channel_used": "Xiaohongshu CN App Store listing screenshots",
+   "finding": "Confirms the earlier from-memory description. Discovery feed: two columns of photo covers with a title and author under each and a heart count (1950, 3348); tabs 推荐 / 直播 / 短剧 / 穿搭 / 旅行 / 动漫. Note page: image carousel '1/8', title and text below, and a bottom bar with comment box '说点什么...' and counts for like 227 / collect 61 / comment 10. There is also a video note, a post composer with text-cover templates and an 'add location' ('你在哪里') row, and a chat tab. Bottom navigation: 首页 / 市集 / + / 消息 / 我. Listing: 2125万 ratings, 4.9, #2 in Social, tagline '3亿人的生活兴趣爱好聚集地'.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://apps.apple.com/cn/app/id741292507"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/as_xhs_montage.jpg"
+   ]
+  },
+  {
+   "gap": "KKday listing page structure (earlier: snippets only, layout from memory)",
+   "channel_used": "Rezio Help Center 'Guidelines | Product Listing Rules' (KKday Marketplace; Rezio is KKday's own supplier software), updated 20/01/2026; KKday US App Store listing and screenshots",
+   "finding": "The official listing rules give the page order. 'Itinerary Highlight' is 3 to 5 bullets within 500 characters, displayed 'on top position of the product detail page'. Product images: up to 10 horizontal photos at 1920x1080 (web 16:9, app 4:3) in a 'Photo Carousel' at the top. 'Itinerary Brief' is 30 to 500 characters in 2 to 3 sentences with call-to-action words, shown on search results. 'Itinerary Description' is required for day, multi-day and private tours in a 'Time & Itinerary' section, in chronological order, with no '00:00' entries. Day tours must set a 'Meeting Point'. 'Purchase Notice' holds pre-sale disclaimers and extra charges; 'Special Terms' notes appear as 'Reminders'. Price details must say whether tips, meals and insurance are included. Title format is 'Spot or Experience + Type + Location', with no emojis or symbols. Video is not addressed. Ventrata's KKday connection note says KKday uses content set up on its own side, not supplier-API content. App Store screenshots, dated 2024-08 to 2025-02 by the dates they show: a city page ('Tokyo' with a 'Map' button) and a 'Top 10 Activities in Tokyo' ranking. Cards read like 'The SHIBUYA SKY Observatory E-Ticket ★4.7 (7,414) | 100K+ booked'. A Deals page includes '[Guaranteed Departure for 1] Kyoto Nara Day To... ★4.7 (75) from USD 28.24' (struck-through USD 56.48, '50% OFF'). There is a points tier and a QR e-ticket with 'Add to Apple Wallet' and 'Share this voucher'. Listing: 4.8 from 4.5K ratings (US); version 1.218.0 on Dec 7 (bug fixes only); promo code 'APP5OFF'. The listing contradicts itself: the description says '30,000+ experiences', screenshot 1 says 'Over 300,000 Exciting Adventures'. Still not seen: a live KKday Kyoto product page.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://kb.rezio.io/en/article/1x4l53o/",
+    "https://support.ventrata.com/en/articles/9527544-kkday-reseller-connection",
+    "https://apps.apple.com/us/app/id1248267356"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/as_kkday_montage.jpg"
+   ]
+  },
+  {
+   "gap": "Mafengwo: what the app shows; AI push (earlier from snippet/memory)",
+   "channel_used": "Mafengwo CN App Store listing and screenshots (browser visit to mafengwo.cn hit a CAPTCHA, see still_blocked)",
+   "finding": "Home screen: tabs 关注 / 发现 / city, and a search box '目的地·景点·一日游...' whose 搜索 button carries an 'AI' mascot badge. Icon grid: 找攻略, 看游记, 订酒店, 小团游, 国内游, 暑期大促 (HOT), 行程规划 (with an 'AI' label), 定制游, 有奖活动, 必游榜. The feed mixes travelogue cards ('今日蜂首') with an ad, '做攻略太麻烦？找专业定制师来帮你'. The destination page ('普吉岛') shows '玩乐热销' product tiles with '96%人推荐 ¥185起' and '北极星攻略 · 精选游记'. A custom-trip form asks 想去 / 出发 / 2成人0儿童 and offers '获取专属方案'. Screenshot captions lead with commerce and human customisers ('马蜂窝承包你的旅行', '定制旅行 专属规划 一对一·可调整', '全球酒店预订比价'), not with AI. The description still sells UGC: '用户分享：攻略/游记/笔记/视频，真实可信'. Listing: 72万 ratings, 4.9, #65 in Travel. A real Kyoto travelogue or POI page: still not seen.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://apps.apple.com/cn/app/id406596432"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/as_mfw_montage.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/mfw_dp_crops.jpg"
+   ]
+  },
+  {
+   "gap": "Dianping venue page: review list, tag chips, coupon modules (earlier: login wall)",
+   "channel_used": "Dianping CN App Store screenshots. These show the publisher's example venues in Shanghai, not Nishiki Market.",
+   "finding": "Review screen: overall 4.5 with sub-scores 口味4.4 / 环境4.6 / 服务4.5, and a shield line '上百种模型识别 为你展示真实评价', i.e. machine filtering of fake reviews advertised to the user. Tabs: 全部2751 / 中评188 / 差评61, so the negative count is shown up front. Chips: 带图/视频2341, 关注的人0, 语音评价0. Auto-extracted tag chips with counts: 口味很正宗539, 适合朋友小酌175, 餐吧氛围感好160, 排队时间10, 播放老友记循环18. A review card shows the user level (Lv1), date '2025年11月24日', a '超预期' badge, stars and '打卡后评价' (reviewed after check-in). Ranking screen header: '大众点评榜单 9亿人跟着去的吃喝玩乐指南', '公正不收费·依托消费者真实行为和真实评价产出'. Entries show TOP rank, score, ¥ per person, district, distance, a heat index and lines like '3210人说“自助水果冰淇淋”'. A category list card shows '¥132 5.1折' group-buy deals and 'ranked #2 in district'. Listing: 251万 ratings, 4.9, #4 in Lifestyle; a running '2026评友节' (12.1 to 1.3) rewards people for posting reviews.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://apps.apple.com/cn/app/id351091731"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/as_dp_montage.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/appstore_imgs/mfw_dp_crops.jpg"
+   ]
+  },
+  {
+   "gap": "Kyoto walking-video formats (Shijo / Nishiki / Gion): title, length, views, framing, what is on screen",
+   "channel_used": "Bilibili search sorted by plays and four video pages opened as a viewer (metadata, description, tags, toolbar counts; no playback); covers downloaded and viewed. YouTube watch pages were blocked (see still_blocked).",
+   "finding": "Partly filled. In-video frames could not be captured: YouTube shows a robot check and Bilibili puts a login modal over the player. What was read: (a) '【超清日本】漫步京都 锦市场 2026.4' by 幻想诗篇: 41:43, uploaded 2026-07-14, 2,388 plays, 0 danmaku; toolbar 112 / 5 / 125 / 3 (like / coin / favourite / share by icon order, labels inferred); tags 日常 / 人文 / 第一视角; the description only repeats the title. Its cover is an eye-level shot of the crowded covered Nishiki arcade with a glass skylight, red lanterns and passers-by's faces, with no text. A video with identical length and date stamp, '4月漫步游日本京都 锦市场 拍摄日期：2026.4' by 白日梦游世界 (2,282 plays), appears to be the same footage on a second account (inference). (b) '【4K京都】傍晚在京都祇园、四条、鸭川附近散步，体验日式蓝调时刻': 1:02:58, 17K plays, 2 danmaku, 939 / 189 / 1,498 / 38. It is a re-upload: the description gives the shooting date '2025-06-30' and a YouTube source link. Cover: a narrow lit lane at blue hour with a '4K' badge. (c) '【4K漫步雨雪】暴风雪之夜的京都沉浸式艰难漫步 2023年2月 京都站 袛园 四条 先斗町 八坂神社 三条': 1:29:20, 22K plays, 108 danmaku, 813 / 155 / 889 / 31; a re-upload; tags 助眠 / 环境音 / 白噪音 / 沉浸式, i.e. it is consumed as sleep and ambient sound. Cover: heavy snow at night over a riverside street. (d) '【美丽京都：京都夜景散步】伏见稻荷祇园四条...' by 口袋东瀛 (original; 'one mirrorless camera and gimbal'): 10:51, 30K plays, 76 danmaku, 1,655 / 422 / 1,869 / 551. It is an edited montage of several night spots, not one continuous walk, with a designed cover: a vermilion gate framing the night city and the vertical text '京都夜景'. Favourites are at or above likes on all four. Plain walks get almost no danmaku (0 and 2). The condition hook (blizzard) and the edited highlight reel get comments and top the play-sorted results. For '京都 锦市场 漫步', the top result by plays is a 37-minute Shijo-Kawaramachi shopping guide ('6條路線80間店家', 8,072 plays), above plain Nishiki walks (1.5K to 7K). Title formula on Bilibili: brand tag in brackets + month + place chain + '拍摄日期：YYYY.M.D'. Narrative titles also appear ('秋意沉入古都街道：从四条大桥越过鸭川循白川水系到祇园深处的安静散步', 兔子洞WalkingTours).",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.bilibili.com/video/BV1o7Nh6fEnp/",
+    "https://www.bilibili.com/video/BV17tgQzHEzu/",
+    "https://www.bilibili.com/video/BV1sd4y1J7vk/",
+    "https://www.bilibili.com/video/BV1oW4y197Xe/",
+    "https://search.bilibili.com/video?keyword=%E4%BA%AC%E9%83%BD%20%E6%BC%AB%E6%AD%A5%20%E5%9B%9B%E6%9D%A1&order=click",
+    "https://search.bilibili.com/video?keyword=%E4%BA%AC%E9%83%BD%20%E9%94%A6%E5%B8%82%E5%9C%BA%20%E6%BC%AB%E6%AD%A5&order=click"
+   ],
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/content-platforms/bili_walk_covers.jpg"
+   ]
+  },
+  {
+   "gap": "YouTube: views, length, age for Klook-in-Japan videos (watch pages unseen earlier)",
+   "channel_used": "YouTube search results page in a headless browser, which rendered before the block",
+   "finding": "For 'klook kyoto tour app' (length, title, channel, views, age): 3:57 'My Honest Experience Using Klook in Japan | When To and When Not To Use It' (Richard Fang, 28K, 2y); 10:56 'My Kyoto Day Tour | Kinkakuji Temple, Kiyomizudera Temple, Fushimi Inari Taisha' on Klook's own channel (2.9K, 1y); 43:39 'Is the Klook Kyoto Day Tour Actually Worth It?' (363, 4mo); 13:08 'Kyoto & Nara, Japan | Guided Day Tour via Klook' (3.7K, 2y); 11:19 'Missing These 12 Japan Apps? Big Mistake!' (Kensho Quest, 166K, 5mo). How-to clips: 'How to Book a Trip in Klook 2026 (SIMPLE STEP)' 1:44, 8.5K; 'How to Book a Trip in Klook App (2026) | Full Guide' 2:36, 1.3K, 4mo; 'How To Book Trips, Transport & eSIM Easily • Klook App Tutorial' 5:43, 192 views, with 4 chapters. Creators frame Klook with an 'honest / worth it? / when not to use it' angle. Klook's own Kyoto vlog has low reach.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.youtube.com/results?search_query=klook+kyoto+tour+app",
+    "https://www.youtube.com/results?search_query=klook+app+tutorial+booking"
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "claim": "Every compelling surface seen today opens on a real, eye-level photo of the street or thing, not a map or a model. RED covers are real photos: a numbered grid, a flowchart of real photo tiles, or the author alone on an empty lane at dawn. Bilibili walk covers are eye-level frames of the real arcade or lane. Klook and KKday heroes are full-bleed photos with a 'Gallery' button. Where a map-like layout appears (the RED flowchart cover), it is drawn out of real photos joined by arrows with minutes on them.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.rednote.com/discovery/item/690429fc0000000005002f70",
+    "https://www.rednote.com/discovery/item/68cfd4b5000000000e00d1ca",
+    "https://www.bilibili.com/video/BV1o7Nh6fEnp/",
+    "https://apps.apple.com/us/app/id961850126"
+   ]
+  },
+  {
+   "claim": "The most-saved Kyoto RED note (3,821 collects) adds no story. It is a route diagram with three data points per stop: transport mode, minutes to the next stop, and ticket price ('免费' or '500日元'), plus opening hours on the stop slides. Readers' comments ask exactly the questions that diagram leaves open: is this route feasible, how do I get back to Kyoto Station, it hurts the legs.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.rednote.com/discovery/item/690429fc0000000005002f70"
+   ]
+  },
+  {
+   "claim": "The photo-spot ('机位') note format ties each photo to a typeable navigation target and a photo index ('导航“西向院”… (P1', '导航“CAFE OTOWA”俯瞰京都市和京都塔（P16'). The cover is the payoff shot: an empty lane at dawn with the pagoda. The promise is 'stand here, at this hour, and you get this picture'.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.xiaohongshu.com/explore/68cfd4b5000000000e00d1ca"
+   ]
+  },
+  {
+   "claim": "RED notes disagree on hard facts, and some are stale. Kiyomizu-dera's ticket is given as 400 yen in one note (Sep 2025) and 500 yen in another (Oct 2025). The charter-car account's note (edited Nov 2025) recommends a '700 日元的巴士一日券'. As far as I know (not verified today), Kyoto City Bus stopped selling its 700-yen bus-only day pass in 2023, so this tip may be out of date. A guide that states such facts must date-stamp and source them.",
+   "basis": "from_memory",
+   "source_urls": [
+    "https://www.xiaohongshu.com/explore/6911cda9000000000503b7ac",
+    "https://www.xiaohongshu.com/explore/68cfd4b5000000000e00d1ca",
+    "https://www.rednote.com/discovery/item/690429fc0000000005002f70"
+   ]
+  },
+  {
+   "claim": "Dianping advertises its anti-fake-review filtering in the review header ('上百种模型识别 为你展示真实评价'), shows the count of middling and bad reviews next to the total (中评188, 差评61), and turns reviews into counted tag chips ('口味很正宗539'). Honesty is made visible as numbers.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://apps.apple.com/cn/app/id351091731"
+   ]
+  },
+  {
+   "claim": "Negative community voice about Klook is visible on Bilibili. In a 2026-09-14 video titled '旅行千万别用klook客路这个app' (702 plays), the uploader's comment describes buying a ticket for 30 September and finding the opera house closed on the day, being refused a refund, and says Klook's RED account reported and blocked them after they complained. Another commenter calls the app '流氓软件'. These are single unverified accounts, but they are the kind of post a booking-linked product will be judged against.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.bilibili.com/video/BV1eLY16vELe/"
+   ]
+  },
+  {
+   "claim": "Klook's App Store marketing screenshot of reviews keeps a review that names a downside ('the roof was sadly closed'). Even the sales asset shows a mixed review, consistent with the earlier finding that admitted downsides build trust.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://apps.apple.com/us/app/id961850126"
+   ]
+  },
+  {
+   "claim": "Kyoto walking videos on Bilibili are heavily re-uploaded from YouTube ('搬运'), and the same footage shows up on several accounts. Accounts state their purpose as orientation before travel (幻想诗篇: '方便大家能够在国外出行的时候可以尽快的熟悉当地的环境'), or tag the video as sleep and ambient sound (助眠 / 白噪音). Reach depends on a condition hook or an edit, not on the street itself.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.bilibili.com/video/BV17tgQzHEzu/",
+    "https://www.bilibili.com/video/BV1sd4y1J7vk/",
+    "https://www.bilibili.com/video/BV1o7Nh6fEnp/"
+   ]
+  },
+  {
+   "claim": "Access map from this container on 17 Dec 2026, useful for future research runs. rednote.com note pages are readable logged-out in headless Chromium; rednote search is login-walled. YouTube search results render, but watch pages trigger Google's 'unusual traffic' check. Bilibili search and video metadata are readable, but a login modal covers the player on playback. klook.com shows a DataDome device check, while Klook newsroom pages are readable via WebFetch. kkday.com shows a Cloudflare challenge. mafengwo.cn shows a Tencent CAPTCHA. m.dianping.com redirects to a Meituan slider check. livejapan.com returns a Varnish 403 in the browser. atlasobscura.com shows a Cloudflare block page. tripadvisor.com returns 403. App Store listings on apps.apple.com and their mzstatic screenshots are open.",
+   "basis": "seen_today"
+  },
+  {
+   "claim": "Bokun (a supplier-software vendor) says Klook takes 15% to 35% commission from suppliers, negotiated individually; marketing source, not verified. This is the supplier-side commission, not the Kreator affiliate rate, which remains unconfirmed.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://www.bokun.io/?p=7181"
+   ]
+  }
+ ],
+ "still_blocked": [
+  {
+   "source": "klook.com activity, destination and blog pages (Kyoto listings 92999 etc.; how-to-book blog)",
+   "why": "Headless browser got HTTP 403 with a DataDome 'Device Check' interstitial (captcha-delivery.com); WebFetch got 403 on activity 92999 and /blog/how-to-book-on-klook/. Stopped there. A live Klook Kyoto listing page (itinerary block, meeting-point map, inclusions, review excerpts, video) remains unseen.",
+   "attempts": [
+    "browser visit https://www.klook.com/activity/92999-nishiki-market-gion-join-half-day-food-tour/ (403, DataDome)",
+    "WebFetch same URL (403)",
+    "WebFetch https://www.klook.com/blog/how-to-book-on-klook/ (403)"
+   ]
+  },
+  {
+   "source": "Klook itineraries feature and Klook Kreator Shop page layout",
+   "why": "No readable source describes the in-app itinerary feature or shows a Kreator Shop page. The newsroom and Skift describe Kreator Shops only in words. Creator posts on TikTok and Instagram were not attempted (login walls expected). Klook blog itineraries are behind the DataDome block.",
+   "attempts": [
+    "WebSearch x4 (itinerary planner, Kreator's Picks, JR Kyushu creator itinerary)",
+    "WebFetch Phocuswire K.AI/Kreators article (403)",
+    "WebFetch WebInTravel Kreator Shops article (403)",
+    "Skift 8 Sep 2026 (paywalled, summary only)"
+   ]
+  },
+  {
+   "source": "YouTube watch pages (Kyoto walking videos and Klook tutorials)",
+   "why": "The watch page https://www.youtube.com/watch?v=amei9hBNLiU returned Google's 'Our systems have detected unusual traffic... not a robot' page. I stopped all YouTube requests after that. No view counts, descriptions, chapters or frames were collected for Kyoto walking videos on YouTube today. The search page had rendered twice before the block.",
+   "attempts": [
+    "browser: YouTube search 'klook app tutorial booking' (ok)",
+    "browser: YouTube search 'klook kyoto tour app' (ok)",
+    "browser: watch?v=amei9hBNLiU (robot check, stopped)"
+   ]
+  },
+  {
+   "source": "Bilibili in-video frames (what is on screen at chosen moments)",
+   "why": "On playback or seek, a login modal ('扫描二维码登录', bili-mini-mask) covers the player. On a second video the mask intercepted even hovering over the progress bar. The progress-bar previews that did appear were 160x90 and partly covered by a '登录 免费享高清视频' toast, so they were useless. Stopped; did not dismiss the modal. Only covers and metadata were used.",
+   "attempts": [
+    "BV1vfFpz3E6o seek to 40 s and 75 s (login modal over player)",
+    "BV1o7Nh6fEnp progress-bar hover (login mask intercepted)",
+    "BV17tgQzHEzu progress-bar hover (tiny previews, login toast)"
+   ]
+  },
+  {
+   "source": "rednote search results and full comment threads",
+   "why": "The search page (search_result?keyword=京都citywalk) shows a login panel ('Continue with Google / Apple / phone'). Note pages show only the first few comments, then 'Log in to view all comments'. Notes 3, 5, 6 and 7 showed 'Nothing here yet' despite non-zero comment counts.",
+   "attempts": [
+    "browser visit https://www.rednote.com/search_result?keyword=京都citywalk"
+   ]
+  },
+  {
+   "source": "kkday.com product 267174 (Gion walking tour)",
+   "why": "Cloudflare 'Performing security verification / Just a moment...' (HTTP 403). Stopped.",
+   "attempts": [
+    "browser visit https://www.kkday.com/en/product/267174"
+   ]
+  },
+  {
+   "source": "Mafengwo POI 29698 (锦市场) and travelogues",
+   "why": "HTTP 202 page that loads Tencent CAPTCHA (TCaptcha.js, '/WafCaptcha'). Stopped.",
+   "attempts": [
+    "browser visit https://www.mafengwo.cn/poi/29698.html"
+   ]
+  },
+  {
+   "source": "Dianping shop 4195384 (锦市场)",
+   "why": "The mobile page redirected to verify.meituan.com with a slider check ('请向右滑动滑块验证'). Stopped.",
+   "attempts": [
+    "browser visit (Pixel 7) https://m.dianping.com/shop/4195384"
+   ]
+  },
+  {
+   "source": "LIVE JAPAN partner card for Klook activity 227525 (Gion & Nishiki)",
+   "why": "Browser got '403 Access Denied, Error 54113' from Varnish. Stopped.",
+   "attempts": [
+    "browser visit (Pixel 7) livejapan.com/en/.../ac0227525/"
+   ]
+  },
+  {
+   "source": "TripAdvisor Nishiki Market page; Atlas Obscura Nishiki Market page",
+   "why": "TripAdvisor: HTTP 403 with an empty body. Atlas Obscura: Cloudflare 'Sorry, you have been blocked'. The earlier from-memory layout descriptions for both remain unverified.",
+   "attempts": [
+    "browser visit tripadvisor.com d554672",
+    "browser visit atlasobscura.com/places/nishiki-market"
+   ]
+  },
+  {
+   "source": "Meta Muse x Klook conversation UI",
+   "why": "Klook published no UI screenshot; the newsroom image is a stock photo of Mt Fuji. The brandinginasia article returned an empty page to WebFetch.",
+   "attempts": [
+    "WebFetch newsroom image list",
+    "WebFetch brandinginasia.com article"
+   ]
+  },
+  {
+   "source": "Google Play listing for Klook",
+   "why": "WebFetch returned truncated content; not retried.",
+   "attempts": [
+    "WebFetch play.google.com/store/apps/details?id=com.klook"
+   ]
+  },
+  {
+   "source": "Internet Archive",
+   "why": "Not attempted, per instructions (it resets connections from this container).",
+   "attempts": []
+  }
+ ],
+ "corrections_to_earlier_research": [
+  {
+   "earlier_claim": "Xiaohongshu / rednote note pages loaded only as an empty shell; no images, body, counts or comments were seen.",
+   "correction": "On 17 Dec 2026, xiaohongshu.com/explore/<id> redirects to rednote.com/discovery/item/<id>, which renders the full note for a logged-out desktop viewer: carousel images, body, hashtags, date, like / collect / comment counts and the first few comments. Seven Kyoto notes were read in full. Only search and full comment threads are behind login.",
+   "source": "https://www.rednote.com/discovery/item/690429fc0000000005002f70"
+  },
+  {
+   "earlier_claim": "Klook Kreator scale: 'over 20,000 Kreators across 16 markets globally' (press release 21 Aug 2024).",
+   "correction": "Out of date. Klook newsroom, 1 Sep 2026: 30,000+ Kreators across 88 markets; creator-led bookings up 246% in 2025; Kreator Shops (one storefront per creator) rolled out to all creators; Kreator's Picks covers 1,500+ experiences in eight destinations.",
+   "source": "https://www.klook.com/newsroom/klook-social-commerce-kreatorshops-kreatorverse-2026/"
+  },
+  {
+   "earlier_claim": "In 2026 Klook is beta-testing an AI shopping agent (Skift, 9 Jun 2026); naming of the traveller assistant not given.",
+   "correction": "Klook's newsroom (3 Nov 2026) names the traveller-facing agent 'Bee' and claims users of it convert at twice the rate. 'K.ai' is now Klook's merchant back-office agent. Current App Store screenshots still show a floating 'K.Ai' button on the traveller's activity page, the older name of the traveller chatbot. The Meta Muse integration debuted in Japan, with payment on Klook's checkout and confirmation requested before sensitive actions.",
+   "source": "https://www.klook.com/newsroom/ai-agent-for-merchants/"
+  },
+  {
+   "earlier_claim": "From memory: the Klook listing page opens with a photo gallery, title, star rating + review count + booked count, badges, a sticky price/'Book now' panel; reviews can be filtered by photos.",
+   "correction": "Mostly confirmed by Klook's own App Store screenshots (mid-2025 vintage): hero photo with 'Gallery' button, title, one-line pitch, '★4.8 (5.8K+ reviews) · 200K+ booked', 'Bestseller' badge, highlights box with 'See more', 'Book now for today' / 'Instant confirmation'. Reviews can be filtered 'With photos only' and by star band and sorted 'Newest'. Search cards carry a 'Klook's choice' badge, a struck-through price and 'Best Price Guarantee'. Two additions: a floating 'K.Ai' AI button on the activity page, and a 'Klook Bot' support chat. A sticky price panel and package/date picker were not visible in these screenshots.",
+   "source": "https://apps.apple.com/us/app/id961850126"
+  },
+  {
+   "earlier_claim": "YouTube watch and search pages returned only navigation/footer to the fetcher.",
+   "correction": "In a normal headless browser the YouTube search results page renders fully (titles, lengths, views, ages, channels, chapter counts). The watch page now shows Google's 'unusual traffic' robot check. The earlier empty result was a fetcher limit for search; for watch pages it is now an explicit bot check.",
+   "source": "https://www.youtube.com/results?search_query=klook+kyoto+tour+app"
+  },
+  {
+   "earlier_claim": "Mafengwo pages came back with an empty body; Dianping shop page redirected to a login page; KKday and Atlas Obscura returned HTTP 403.",
+   "correction": "More specific causes, seen today in a browser: Mafengwo serves a Tencent CAPTCHA page (HTTP 202); the Dianping mobile shop page redirects to a Meituan slider verification, not a plain login; KKday shows a Cloudflare 'Just a moment' challenge; Atlas Obscura shows a Cloudflare block page; Klook shows a DataDome device check. All are bot defences, not content issues.",
+   "source": "https://www.mafengwo.cn/poi/29698.html"
+  },
+  {
+   "earlier_claim": "Mafengwo: 'the app pushes AI travel tools from the splash screen' (search snippet).",
+   "correction": "Partly confirmed. The publisher's App Store screenshots show an 'AI' badge on the home search button and on the '行程规划' icon. But the screenshot captions lead with destination guides, one-to-one human trip customisers, hotels and holiday packages, and a feed ad says '做攻略太麻烦？找专业定制师来帮你'. AI is present but not the headline.",
+   "source": "https://apps.apple.com/cn/app/id406596432"
+  },
+  {
+   "earlier_claim": "Dianping: review list and review tag chips not observed (login wall).",
+   "correction": "Seen in Dianping's App Store screenshot, for a publisher example venue in Shanghai, not Nishiki: sub-scores (口味 / 环境 / 服务), counts of 中评 and 差评 beside 全部, counted tag chips ('口味很正宗539'), and an explicit 'hundreds of models' fake-review-filter line.",
+   "source": "https://apps.apple.com/cn/app/id351091731"
+  },
+  {
+   "earlier_claim": "Xiaohongshu: from memory and agency write-ups, saving (collect) is the key action.",
+   "correction": "Now observed. Collects exceeded likes on 5 of 7 Kyoto notes read today (84 vs 56, 3,821 vs 2,225, 873 vs 545, 296 vs 153, 537 vs 291). The exceptions were a short note (40 vs 44) and a video note (84 vs 155). On Bilibili, favourites were at or above likes on all four Kyoto walk videos opened today.",
+   "source": "https://www.rednote.com/discovery/item/690429fc0000000005002f70"
+  },
+  {
+   "earlier_claim": "A Kyoto RED note gives 清水寺400日元, 高台寺600日元 (not verified).",
+   "correction": "Another Kyoto note (七七爱旅行, 10/31/2025) gives Kiyomizu-dera as 500日元. The notes disagree; neither figure was verified against the temple today.",
+   "source": "https://www.rednote.com/discovery/item/690429fc0000000005002f70"
+  },
+  {
+   "earlier_claim": "Klook card for activity 92999: 4.7 (19 reviews), from LIVE JAPAN partner card.",
+   "correction": "A search-engine snippet of klook.com today shows 4.7 from 18 reviews, with the meeting point given as Nishiki Market itself. Counts vary by locale and date; treat all Klook counts as approximate.",
+   "source": "https://www.klook.com/en-AU/activity/92999-nishiki-market-gion-join-half-day-food-tour/"
+  }
+ ]
+}

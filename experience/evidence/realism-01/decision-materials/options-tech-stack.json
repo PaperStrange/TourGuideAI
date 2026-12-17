@@ -1,0 +1,388 @@
+{
+ "options": [
+  {
+   "option": "Google Maps Embed API, Street View mode (keyed iframe: google.com/maps/embed/v1/streetview)",
+   "category": "eye_level_imagery",
+   "what_it_gives": "Google's own 360-degree Street View viewer in an iframe. You can set location or pano ID, heading, pitch and fov; the visitor can pan and step along. The same API also has place, view, search and directions modes, and directions takes up to 20 waypoints. You get no control over the viewer UI, no events and no overlays.",
+   "covers_shijo_karasuma": "Yes, seen today. Turning on the Street View layer in Google Maps at the crossing shows solid blue Street View lines along Shijo-dori and Karasuma-dori right through the junction, plus dozens of user photo-sphere dots around it (shots/07-google-maps-sv-layer.png). Caveat: opening the pano URL at 35.00369,135.75958 in the headless browser gave a black screen and the text 'No Street View imagery available here' (shots/01-google-maps-pano.png). That is probably this container's software renderer, but the panorama itself was not seen rendering today. Check on a real phone. The location snaps to the nearest pano, which may be a user photo sphere rather than Google's car imagery.",
+   "cost_and_terms": "Free. The billing page says 'Maps Embed usage is available at no charge' and lists no QPS or daily limits; the pricing table shows Maps Embed as Essentials, free usage 'Unlimited'. But you still need a Google Cloud project with billing enabled (a card on file) and an API key on every request. Google Maps Platform ToS (last modified 26 Aug 2026) apply. §3.2.3(e)(ii) forbids showing 'Street View imagery and non-Google Maps on the same screen'. §3.2.2(a)(i) says the site's own terms must tell users it contains Google Maps features and link to the Google Maps End User Additional Terms and the Google Privacy Policy.",
+   "attribution_caching_and_hosting_rules": "Keep all Google attribution as rendered; don't modify or obscure it (§3.2.2(b)). No pre-fetch, store, rehost or caching of content (§3.2.3(a),(b)), and no screenshots (geo guidelines: 'You may not screenshot Street View imagery'). Put referrerpolicy=\"strict-origin-when-cross-origin\" on the iframe or key restrictions fail. The iframe must be at least 200 px each way.",
+   "public_github_pages_ok": "Yes. The key is public in the HTML, so restrict it by HTTP referrer to the Pages domain and by API to the Maps Embed API only. No server is needed. The exception: it cannot sit on the same screen as a MapLibre/OSM/GSI map.",
+   "integration_effort": "Very low: an iframe per stop, under a day including the Cloud project setup.",
+   "risks": "Directly conflicts with any design that shows a MapLibre or open-tiles map beside the street view; it would need its own step or screen. A billing account is mandatory even at zero cost. The pano can change or snap to a crowd-sourced photo sphere over time. It is a black-box viewer with no story overlays, no audio sync and no custom camera path. Google can change pricing or terms.",
+   "source_urls": [
+    "https://developers.google.com/maps/documentation/embed/usage-and-billing",
+    "https://developers.google.com/maps/documentation/embed/embedding-map",
+    "https://developers.google.com/maps/documentation/embed/get-api-key",
+    "https://developers.google.com/maps/billing-and-pricing/pricing",
+    "https://cloud.google.com/maps-platform/terms",
+    "https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Google Maps 'Share > Embed a map' iframe in Street View (no API key, no billing account)",
+   "category": "eye_level_imagery",
+   "what_it_gives": "The same Street View panorama as an iframe copied from google.com/maps, with no Cloud project, key or card.",
+   "covers_shijo_karasuma": "Same imagery as the keyed Embed API, so yes. The Street View layer at the crossing was seen today (shots/07-google-maps-sv-layer.png). The share-embed iframe itself was not generated or rendered today.",
+   "cost_and_terms": "Free. Google's geo guidelines (read today): 'If you simply need to embed a Street View image or panorama on your website, you don't need our permission.' Attribution is always required, and they say 'Don't separate the attribution' (for example into a site footer). No screenshots.",
+   "attribution_caching_and_hosting_rules": "Keep the in-frame attribution; no screenshots, downloading or caching. The iframe URL format (google.com/maps/embed?pb=...) is from memory, not checked today.",
+   "public_github_pages_ok": "Yes. It's a plain iframe, and the guidelines grant permission for simple embeds.",
+   "integration_effort": "Minutes per stop: copy the iframe from Google Maps on a desktop.",
+   "risks": "The pb= URL is undocumented and can break or re-snap. There is no parameter API, so heading or pitch changes mean re-copying. The geo guidelines say nothing on whether the 'no non-Google map on the same screen' rule of the Platform ToS reaches the share embed; play safe and keep it off screens with an OSM-based map. Fragile for a product.",
+   "source_urls": [
+    "https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Street View Static API (static JPEG per heading)",
+   "category": "eye_level_imagery",
+   "what_it_gives": "A flat Street View image up to 640x640 for a location or pano, heading, pitch and fov. Metadata requests (does a pano exist, pano ID, date) are a separate SKU.",
+   "covers_shijo_karasuma": "Same coverage as Street View; yes (shots/07-google-maps-sv-layer.png). No image was fetched today because there is no key.",
+   "cost_and_terms": "Static Street View is Essentials: 10,000 free per month, then $7.00 per 1,000 (tiered down to $0.53 at volume). Street View Metadata is Essentials with 'Unlimited' free usage. Billing must be enabled. 'Quotas ... are limited unless they are signed', and signing uses a URL-signing secret. Same Platform ToS as above, including no non-Google map on the same screen.",
+   "attribution_caching_and_hosting_rules": "Images may not be stored, cached or rehosted (ToS §3.2.3(a),(b)), so they cannot be committed to the repo. pano_ID values may be cached (Service Specific Terms §A.3). Street View imagery may not be used for print.",
+   "public_github_pages_ok": "Partly. Images must be hot-linked with a public, referrer-restricted key. Signatures are per URL, so fixed URLs could be signed at build time; that this is acceptable is from memory, not checked today.",
+   "integration_effort": "Low (img tags), but a quota alert and hard cap are needed.",
+   "risks": "Each page view spends from the 10k monthly free cap and can bill after it; key abuse is possible. It is a static frame only, worse than the iframe for presence. It cannot be shown next to an OSM/GSI map.",
+   "source_urls": [
+    "https://developers.google.com/maps/documentation/streetview/usage-and-billing",
+    "https://developers.google.com/maps/billing-and-pricing/pricing",
+    "https://cloud.google.com/maps-platform/terms/maps-service-terms",
+    "https://developers.google.com/maps/documentation/tile/policies"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Maps JavaScript API Street View service (StreetViewPanorama / StreetViewService / custom panoramas)",
+   "category": "eye_level_imagery",
+   "what_it_gives": "A scriptable Street View viewer. You can set POV programmatically, listen to events, and add Markers, InfoWindows or custom OverlayViews on the panorama. StreetViewService finds the nearest pano within a radius (default 50 m, 'outdoor' source filter). It also supports custom panoramas: your own equirectangular tiles, registered with registerPanoProvider, which can link to Google panos.",
+   "covers_shijo_karasuma": "Yes, same coverage as Street View (shots/07-google-maps-sv-layer.png). The docs say Google and user-contributed imagery are both served and 'you cannot restrict' to one source.",
+   "cost_and_terms": "Dynamic Street View is Pro: 5,000 free per month, then $14.00 per 1,000. Docs: 'Only Street View panoramas generated with the StreetViewPanorama object are billed', while the Pegman control and StreetViewService are not billed. Dynamic Maps (if a Google base map is shown) is Essentials: 10,000 free, then $7. Billing account required. Platform ToS as above.",
+   "attribution_caching_and_hosting_rules": "Same as the other Google options: no caching or scraping, keep attribution, no non-Google map on the same screen. Pano IDs from the client are 'only stable within the current browser session'.",
+   "public_github_pages_ok": "Yes, with a public referrer-restricted key. All client-side.",
+   "integration_effort": "Medium: 1-3 days for a guided viewer with overlays and stop-to-stop jumps.",
+   "risks": "The free cap of 5,000 panorama loads a month is small for a public page; past it, $14 per 1,000. The same-screen rule blocks a MapLibre side map. Putting Panoramax panoramas into Google's viewer as custom panos means mixing CC BY-SA content into a Google product surface; legally unclear, not researched.",
+   "source_urls": [
+    "https://developers.google.com/maps/documentation/javascript/streetview",
+    "https://developers.google.com/maps/billing-and-pricing/pricing",
+    "https://cloud.google.com/maps-platform/terms"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Google Photorealistic 3D Tiles (Map Tiles API), in CesiumJS or three.js via 3DTilesRendererJS; also Map3DElement in Maps JS",
+   "category": "captured_3d",
+   "what_it_gives": "Google's photogrammetry mesh of the city as OGC 3D Tiles. You can fly a camera down Shijo-dori and overlay your own objects. Map3DElement (<gmp-map-3d>) is the Maps-JS wrapper; its docs example still loads v=beta and the pricing page did not name a SKU for it.",
+   "covers_shijo_karasuma": "Very likely, seen indirectly today. Google Earth web at the crossing renders a textured photoreal mesh: office blocks, the label '阪急京都観光案内所・烏丸', and an imagery date of 2/13/2024 (shots/10-google-earth-3d-crossing.png, plus shots/09-google-earth-3d.png). That the Map Tiles API serves the same mesh here is an inference; it was not fetched with a key. The 3D Tiles docs name no countries or cities. Even from about 130 m up, wall surfaces look smeared; at eye level, expect melted facades and signs (from memory, consistent with the shot).",
+   "cost_and_terms": "Photorealistic 3D Tiles is Enterprise: 1,000 free per month, then $6.00 per 1,000. Only root-tileset requests are billed, and each gives a session of at least 3 hours. Quotas: a maximum of 10,000 root requests per day and 12,000 renderer QPM. Billing account required. Cesium ion Community also lists '1,000 root tiles per month' of Google 3D Tiles, but that plan is for 'Personal and non-commercial use' (plus exploratory commercial development), and orgs with over $50K revenue or funding must pay.",
+   "attribution_caching_and_hosting_rules": "Show the Google Maps logo and 'aggregate, sort, and display in a line, all attributions for displayed tiles'; nothing may overlap the logo. 'You must not pre-fetch, index, store, or cache any Content', and the client must respect max-age and stale-while-revalidate. No offline use and no image analysis, object detection or geodata extraction. Overlays are allowed only if not derived from the tiles. Hybrid scenes, such as Google mesh plus PLATEAU or splats, must say which part comes from Google.",
+   "public_github_pages_ok": "Yes technically, with a public referrer-restricted key and a renderer that shows credits (CesiumJS with showCreditsOnScreen; 3d-tiles-renderer is Apache-2.0, v0.5.5 of 15 Dec 2026). Nothing can be baked into the repo.",
+   "integration_effort": "Medium. CesiumJS takes about a day for a fly-through; three.js beside the existing Spark scene takes 2-4 days (camera, credits, LOD tuning).",
+   "risks": "1,000 free sessions a month runs out after about 1,000 visitors if 3D loads on page open; put it behind a click and set a Cloud quota cap. The look at eye level is the aerial-mesh blob, close to the look the user already rejected (the repo memory note records rejections of the grey/blocky look on 27 Oct and 14 Dec). Enterprise SKU pricing can change. Software rendering here is slow, but don't judge the design by that.",
+   "source_urls": [
+    "https://developers.google.com/maps/documentation/tile/3d-tiles",
+    "https://developers.google.com/maps/documentation/tile/policies",
+    "https://developers.google.com/maps/documentation/tile/usage-and-billing",
+    "https://developers.google.com/maps/billing-and-pricing/pricing",
+    "https://developers.google.com/maps/documentation/javascript/3d-maps-overview",
+    "https://cesium.com/platform/cesium-ion/pricing/",
+    "https://registry.npmjs.org/3d-tiles-renderer"
+   ],
+   "basis": "seen_today"
+  },
+  {
+   "option": "Apple MapKit JS with Look Around (mapkit.LookAround / mapkit.LookAroundPreview), plus Apple Maps Embed API place card",
+   "category": "eye_level_imagery",
+   "what_it_gives": "Apple's street-level imagery inside your own page. Interactive navigable Look Around with optional expand dialog, or a small preview, with load/error/close events. It needs the 'look-around' library; 'The full bundle of MapKit JS doesn't implement this class'. Introduced in MapKit JS 5.79. The Maps Embed API, a separate snippet, shows a place card on a map, not Look Around.",
+   "covers_shijo_karasuma": "Yes, seen today. maps.apple.com/look-around?coordinate=35.00369,135.75958 opened Apple Maps web (beta) on '101, Kankobokocho' with a Look Around thumbnail (shots/02-apple-lookaround.png). Opening it showed full-screen, sharp street-level imagery of the crossing: the stone and glass Sumitomo Mitsui bank corner, a Kyoto city bus, crosswalks, pedestrians and a moped rider with faces blurred, and a lens-flare spot (shots/04-apple-lookaround-open.png). No capture date was shown. Look Around inside MapKit JS itself was not tested (no token).",
+   "cost_and_terms": "Not free: Apple Developer Program, $99 a year. Then a 'free daily limit of 250,000 map views and 25,000 service calls per Apple Developer Program membership'. DPLA Attachment 6 applies. §2.3: no copy or public display of Map Data except as permitted. §2.4: Map Data shown on a map only on an Apple map, and you may not 'surface Map Data ... without displaying the corresponding Apple map'. §2.5: no caching except temporary. §2.6: no charging users for access. §4: Apple may review or revoke keys at any time.",
+   "attribution_caching_and_hosting_rules": "Do not remove, obscure or alter Apple's or its partners' notices, logos or links (§2.1). No bulk extraction or derived databases (§2.2). Only temporary caching (§2.5). No screenshots in the product.",
+   "public_github_pages_ok": "Yes. The docs offer a 'Domain' restriction token with a 'No Expiration' option, so a static site can hold the token without a JWT server.",
+   "integration_effort": "Low to medium: about a day. Load mapkit.core.js with data-libraries=\"look-around\", resolve a PlaceID or coordinate, mount LookAround. Supported browsers: Safari, Edge, Chrome and Firefox on desktop and mobile.",
+   "risks": "$99 a year breaks 'free'. §2.4 is ambiguous for a page that also shows a MapLibre/OSM map: Apple's own LookAround example shows the view without a map, but a cautious reading wants an Apple map nearby. Apple can revoke at will. A black-box viewer with no custom overlays inside the imagery. Imagery date unknown.",
+   "source_urls": [
+    "https://developer.apple.com/documentation/mapkitjs",
+    "https://developer.apple.com/documentation/mapkitjs/lookaround",
+    "https://developer.apple.com/documentation/mapkitjs/lookaroundpreview",
+    "https://developer.apple.com/documentation/mapkitjs/creating-a-maps-token",
+    "https://developer.apple.com/documentation/mapkitjs/loading-the-latest-version-of-mapkit-js",
+    "https://developer.apple.com/documentation/mapkitjs/displaying-place-information-using-the-maps-embed-api",
+    "https://developer.apple.com/maps/web/",
+    "https://developer.apple.com/programs/",
+    "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/"
+   ],
+   "basis": "seen_today"
+  },
+  {
+   "option": "Mapillary (web app embed iframe, MapillaryJS, API v4 with free client token)",
+   "category": "eye_level_imagery",
+   "what_it_gives": "Crowd-sourced street photos and 360s, a navigable viewer (MapillaryJS, MIT) and an image-search API (bbox, is_pano, captured_at, creator, thumb_1024_url and original thumbnails), with coverage vector tiles. Rate limits: 60,000 entity and 10,000 search requests per minute, 50,000 tiles per day.",
+   "covers_shijo_karasuma": "Yes, dense, seen today: the coverage map shows green sequences criss-crossing the junction and all four arms (shots/03-mapillary-app.png). One image opened at the crossing (pKey 1251299423625899) is credited 'irvinfly for OpenStreetMap Taiwan', Feb 17, 2026. It shows the columned stone bank building on Shijo-Karasuma; the picture is hazy with flare, apparently shot through glass, clearly below Apple or the Panoramax 360s (shots/05-mapillary-image.png).",
+   "cost_and_terms": "Free. A client token comes from mapillary.com/dashboard/developers. Terms (effective 15 Feb 2024): user imagery 'is subject to the Creative Commons Share Alike (CC BY-SA) license, unless we indicate otherwise'. Prohibited: use 'for or in connection with real-time navigation or route guidance', scraping methods 'not approved by Mapillary', and re-identification or unblurring. Developer apps must not 'merely redistribute Content'.",
+   "attribution_caching_and_hosting_rules": "If you serve downloaded images from your own servers, 'you must attribute the image(s) by visibly displaying the Mapillary logo' plus a link; data from the API or tiles also needs the logo. Tile metadata attribution reads '© Mapillary'. Download URLs are short-lived fbcdn links (a 2022 OSM diary reports links timing out in about 2 days), so don't store them; fetch fresh through the API. The embed URL www.mapillary.com/embed?image_key=...&style=photo returned 200 today with no X-Frame-Options and no frame-ancestors in its CSP, so it can be iframed. The help centre's embed instructions were seen only as a search snippet.",
+   "public_github_pages_ok": "Yes. The iframe or MapillaryJS with a client token runs fully client-side. Self-hosting copies is allowed under CC BY-SA, with logo and link and share-alike on edits.",
+   "integration_effort": "Iframe: an hour. MapillaryJS: 1-2 days.",
+   "risks": "MapillaryJS 4.1.2 dates from 15 Nov 2023; there has been no release in over 3 years. Meta-owned service; policy shifts have broken hotlinks before (2022). Quality varies by contributor. The 'real-time navigation or route guidance' ban matters if the guide follows the walker live. CC BY-SA share-alike applies to edited derivatives.",
+   "source_urls": [
+    "https://www.mapillary.com/developer/api-documentation",
+    "https://www.mapillary.com/terms",
+    "https://github.com/mapillary/mapillary-js",
+    "https://registry.npmjs.org/mapillary-js",
+    "https://www.openstreetmap.org/user/alexkemp/diary/399529",
+    "https://www.mapillary.com/app/?lat=35.00369&lng=135.75958&z=17.5"
+   ],
+   "basis": "seen_today"
+  },
+  {
+   "option": "Panoramax (federated open street imagery; web viewer @panoramax/web-viewer; STAC API without key); already used by the project",
+   "category": "eye_level_imagery",
+   "what_it_gives": "Open 360 and flat street photos with full-size JPEGs (hd/sd/thumb), sequence navigation and a MIT web viewer (<pnx-viewer>, <pnx-photo-viewer>). @panoramax/web-viewer is at 5.3.1 (2 Oct 2026); MapLibre GL 6 needs its worker file loaded. The API needs no key.",
+   "covers_shijo_karasuma": "Yes, read and seen today. An API search of the box 135.7588-135.7604 E, 35.0030-35.0044 N returned 86 pictures, the nearest 4.1 m from the crossing centre. 18 are 360-degree panoramas (Insta360 One RS, stitched in Insta360 Studio 5.9.2), including the project's 6bcac3e5, c76c8058, a0d6710e and 25484fa5; 68 are flat. All were taken on 17, 19 or 21 Feb 2026 by one contributor, all are CC-BY-SA-4.0, and all are hosted on panoramax.osm.tw. In the official viewer, pano 6bcac3e5 shows 'Shijo Street, Kankobokocho, Kyoto', February 17, 2026: a sharp view east down Shijo-dori between columned stone bank facades, with a white car, a cement truck, the capture car's black hood at the bottom and sun flare (shots/08-panoramax-viewer.png). A wider box of about 2.3 x 1.7 km hit the 1,000-result cap, all CC-BY-SA-4.0.",
+   "cost_and_terms": "Free, no key. Instance configuration: Panoramax Taiwan (OpenStreetMap Taiwan community, contact@osm.tw), licence CC-BY-SA-4.0, registration closed, version 2.13.0. Its terms of service are generic website terms with an 'as is' disclaimer and no SLA.",
+   "attribution_caching_and_hosting_rules": "CC BY-SA 4.0: credit the author, name the licence with a link, mark changes; adapted images such as crops, retouches or composites must also be CC BY-SA. Copying and self-hosting the JPEGs is allowed by the licence.",
+   "public_github_pages_ok": "Yes, best fit of all options. Self-host the chosen panoramas inside the 1 GB Pages budget, or hot-link the instance.",
+   "integration_effort": "Already integrated. Adding the official viewer or more stops takes hours.",
+   "risks": "Provenance flag found today: the 68 flat photos carry EXIF Software 'Mapillary Sequence Downloader v5' and Mapillary image IDs in UserComment, so they were pulled from Mapillary and re-uploaded. The Mapillary original is credited to the same OSM Taiwan contributor; that both copies come from the same person is an inference. The project's 360s are original Insta360 files with no Mapillary tag. Everything comes from one person in one February week: winter, daytime, car-roof height, so no night, rain or pedestrian-level variety. A volunteer instance with no SLA. Blurring of faces and plates was not checked today.",
+   "source_urls": [
+    "https://api.panoramax.xyz/api/search?bbox=135.7588,35.0030,135.7604,35.0044&limit=100",
+    "https://panoramax.osm.tw/api/configuration",
+    "https://panoramax.osm.tw/api/pages/terms-of-service/zh-hant",
+    "https://docs.panoramax.fr/web-viewer/",
+    "https://docs.panoramax.fr/",
+    "https://registry.npmjs.org/@panoramax%2Fweb-viewer",
+    "https://api.panoramax.xyz/#focus=pic&map=18/35.00369/135.75958&pic=6bcac3e5-738b-4e35-9e46-b00819b4ead1"
+   ],
+   "basis": "seen_today"
+  },
+  {
+   "option": "KartaView (CC BY-SA street imagery, keyless API)",
+   "category": "eye_level_imagery",
+   "what_it_gives": "Crowd-sourced street photos under CC BY-SA 4.0. The repo's 6 Nov 2026 research read its terms.",
+   "covers_shijo_karasuma": "No. The keyless API query today (nwLat 35.0045, nwLng 135.7585, seLat 35.0029, seLng 135.7607) returned 0 records. Repo research of 6 Nov 2026 also found 0 cameras on the whole route rectangle.",
+   "cost_and_terms": "Free. CC BY-SA 4.0 with Grab and contributor attribution (repo research, not re-read today).",
+   "attribution_caching_and_hosting_rules": "CC BY-SA (not re-read today).",
+   "public_github_pages_ok": "Would be, but there is nothing here to show.",
+   "integration_effort": "Not applicable.",
+   "risks": "No coverage. Drop it.",
+   "source_urls": [
+    "https://api.kartaview.org/2.0/photo/?nwLat=35.0045&nwLng=135.7585&seLat=35.0029&seLng=135.7607"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Wikimedia Commons geotagged photos (stills for stops, day and night variety)",
+   "category": "content_sourcing",
+   "what_it_gives": "Individually licensed photos, often high resolution, including night shots and recent walk series. Self-hostable.",
+   "covers_shijo_karasuma": "Yes. Commons geosearch at 35.00369,135.75958 with a 150 m radius returned 100 files, the query cap, so there are more. Examples: 'Kyoto Dia Building at Shijo-Karasuma intersection 20210103183825.jpg' (5 m), 'Kyoto Mitsui Building night 20210103183745.jpg' (18 m), a June 2026 'Shijo Dori walk evening' series (13-23 m), Hankyu Karasuma station exits, and Panoramio imports.",
+   "cost_and_terms": "Free. The licence is per file (CC0, CC BY or CC BY-SA, and so on); not checked per file today.",
+   "attribution_caching_and_hosting_rules": "Per file: author, licence and link; CC BY-SA edits stay share-alike. Self-hosting is allowed.",
+   "public_github_pages_ok": "Yes.",
+   "integration_effort": "Low: curation plus an attribution registry, which the repo already keeps.",
+   "risks": "Mixed dates (2007-2026) and mixed quality. Per-file licence checks are needed. The repo's earlier work holds some frames back as inspection-only.",
+   "source_urls": [
+    "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=35.00369%7C135.75958&gsradius=150&gslimit=100&gsnamespace=6&format=json"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "MapLibre GL JS with open tiles: OpenFreeMap (no key), self-hosted Protomaps PMTiles, GSI (国土地理院) std/pale/seamlessphoto; OSM standard tiles only as a fallback",
+   "category": "map_context",
+   "what_it_gives": "A fully controllable vector map with route line, stops, 3D extrusions (OpenFreeMap has a 3D style) and Japanese aerial photos from GSI, with no vendor lock-in. MapLibre GL is BSD-3-Clause, 6.22.0 (10 Dec 2026); the repo pins 6.14.0.",
+   "covers_shijo_karasuma": "Yes. Seen today: GSI std z17 tile 114964/51915 shows red Karasuma-dori crossing yellow Shijo-dori with the '烏丸駅' label, and GSI seamlessphoto z18 tile 229929/103831 shows the junction from above with crosswalks, cars and rooftops (tiles/gsi-std-17.png, tiles/gsi-photo-18.jpg). OSM coverage of central Kyoto is from memory; the Mapillary and Apple screenshots show full street detail there.",
+   "cost_and_terms": "OpenFreeMap: 'completely free: there are no limits on the number of map views or requests', 'no API keys', commercial use allowed, funded by donations, 'I don't offer SLA guarantees'. GSI: real-time loading on a website needs 'attribution only, no application'. Std and pale are basic survey results, and 'an application under the Survey Act may be required in some cases'. seamlessphoto (z14-18) is in the 'attribution only' group. OSM tile.openstreetmap.org: best-effort, no SLA, 'access may be withdrawn at any point' for commercial or donation-seeking services; the policy points those to alternatives. Protomaps: BSD software, ODbL data.",
+   "attribution_caching_and_hosting_rules": "OpenFreeMap: attribution required (OpenFreeMap, OpenMapTiles, OpenStreetMap); MapLibre adds it automatically. GSI: credit '国土地理院' or '地理院タイル' and link the tile list page. OSM: visible attribution; honour cache headers (at least 7 days). PMTiles: one file served by HTTP range requests. A GitHub Pages host answered a Range request with HTTP 206 today, so a Kyoto extract can live on Pages, within the 1 GB site limit and a 100 MB per-file git limit (the latter from memory).",
+   "public_github_pages_ok": "Yes, ideal: static, keyless.",
+   "integration_effort": "Low; it is already in the stack.",
+   "risks": "Showing this map on the same screen as Google Street View breaks Google ToS §3.2.3(e)(ii). With Apple Look Around it sits awkwardly with DPLA §2.4. OpenFreeMap is one volunteer-run instance, so self-host PMTiles as a fallback. The GSI Survey Act note for std/pale is vague. Using seamlessphoto, or the vector/OSM style for the line map, avoids it.",
+   "source_urls": [
+    "https://openfreemap.org/",
+    "https://maps.gsi.go.jp/development/ichiran.html",
+    "https://operations.osmfoundation.org/policies/tiles/",
+    "https://docs.protomaps.com/",
+    "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+    "https://registry.npmjs.org/maplibre-gl",
+    "https://registry.npmjs.org/pmtiles"
+   ],
+   "basis": "seen_today"
+  },
+  {
+   "option": "CesiumJS with open data (PLATEAU 3D Tiles, GSI imagery/terrain), with or without Cesium ion",
+   "category": "map_context",
+   "what_it_gives": "A geospatial 3D globe that streams 3D Tiles: PLATEAU buildings, GSI aerial drape, and optionally Google 3D Tiles. CesiumJS is Apache-2.0, 1.148.1 (2 Dec 2026).",
+   "covers_shijo_karasuma": "PLATEAU Kyoto LOD2 covers it. Repo research of 6 Nov 2026 confirmed the Mitsui building's GML ID in the Shimogyo LOD2 model and measured a median of 12.56 texels/m for the lower facade band (Mitsui 10.43). Not re-checked today. GSI imagery coverage was seen today (above).",
+   "cost_and_terms": "CesiumJS is free. Cesium ion Community is free for 'Personal and non-commercial use' plus 'Exploratory commercial or government development' with 10 GB storage and 15 GB per month streaming; orgs with more than $50K revenue or funding must pay. Avoid ion by self-hosting tiles. Without ion, the default imagery and token must be swapped out; from memory, CesiumJS's defaults point at ion. PLATEAU: PDL1.0, 'compatible with CC BY 4.0'.",
+   "attribution_caching_and_hosting_rules": "PLATEAU: '出典：国土交通省 PLATEAUウェブサイト（URL）' plus a separate note that you edited or processed it; edits must not look as if MLIT made them. Copyright of the open 3D city models sits with each local government. GSI attribution as above.",
+   "public_github_pages_ok": "Yes. Static 3D Tiles fit if trimmed to the route, within the 1 GB site limit.",
+   "integration_effort": "Medium to high: 3-5 days to look good. The Cesium bundle is several MB and sits outside the current three.js and Spark stack.",
+   "risks": "Grey or low-texel PLATEAU is the block-model look the user has already rejected; the repo memory note records the 27 Oct and 14 Dec rejections. Use it only for overview or context, never as 'the place'. It adds a second 3D engine.",
+   "source_urls": [
+    "https://cesium.com/platform/cesium-ion/pricing/",
+    "https://www.mlit.go.jp/plateau/site-policy/",
+    "https://registry.npmjs.org/cesium"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Google Earth web deep link (earth.google.com/web/@lat,lng,alt,dist,fov,heading,tilt): 'see it in 3D' hand-off",
+   "category": "other",
+   "what_it_gives": "A link that opens Google Earth's photoreal 3D at a chosen camera over the crossing. No key, no billing, nothing embedded.",
+   "covers_shijo_karasuma": "Yes, seen today: a textured 3D mesh of the Karasuma office blocks with an imagery date of 2/13/2024 (shots/10-google-earth-3d-crossing.png). A 'New from Google Earth' promo dialog covered the first load (shots/09-google-earth-3d.png).",
+   "cost_and_terms": "Free to link. Linking needs no permission. The geo guidelines require attribution for any Earth content you show yourself, and no screenshots without it.",
+   "attribution_caching_and_hosting_rules": "Link only, nothing hosted. Earth adds its own attribution.",
+   "public_github_pages_ok": "Yes (a hyperlink).",
+   "integration_effort": "Minutes.",
+   "risks": "It leaves the site, and is heavy on phones. Earth showed promo dialogs on first load. The aerial mesh looks blobby at street level.",
+   "source_urls": [
+    "https://earth.google.com/web/@35.00369,135.75958,40a,220d,35y,30h,68t,0r",
+    "https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
+   ],
+   "basis": "seen_today"
+  },
+  {
+   "option": "Gaussian-splat viewers: Spark (in use), PlayCanvas SuperSplat viewer, GaussianSplats3D; plus Brush (open-source trainer)",
+   "category": "captured_3d",
+   "what_it_gives": "Photoreal captured 3D of a real street, viewable at eye level in the browser. Spark (@sparkjsdev/spark, MIT, 2.4.0, 20 Oct 2026, by World Labs): a THREE.js renderer that reads PLY, SPZ, SPLAT, KSPLAT and SOG. Spark 2.0 added LoD: build-lod makes .rad files, and --rad-chunked makes .radc chunks streamed with paged:true. Default splat budgets: 1M on Android, 1.5M on iOS, 2.5M on desktop. SuperSplat viewer (@playcanvas/supersplat-viewer, MIT, 1.44.0, 26 Nov 2026). GaussianSplats3D (@mkkellogg, MIT, 0.4.7, Jan 2025): stale. Brush (Apache-2.0) trains splats locally on desktop, Android and in the browser (WebGPU, 'only Chrome 134+ on Windows and macOS'); input is COLMAP or Nerfstudio datasets.",
+   "covers_shijo_karasuma": "No public splat of the crossing was found. The repo's Nov research found 'no exact-route captured 3D package'; not re-searched today. Coverage exists only if someone captures it.",
+   "cost_and_terms": "All the viewers are free, MIT or Apache. The licence of the content depends on the capture app (see the next entry).",
+   "attribution_caching_and_hosting_rules": "Self-hosted static files. Paged .radc chunks need HTTP range or many files; GitHub Pages answered a Range request with 206 today.",
+   "public_github_pages_ok": "Yes. Watch the 1 GB site limit and a 100 MB per-file git limit (from memory).",
+   "integration_effort": "Spark is already in the stack. Moving to a LoD or paged build is 1-2 days per scene.",
+   "risks": "Capture of a busy public crossing means people and plates in shot, so they need blurring or masking. The licence of the capture app (next entry) decides whether the splat can go on a product site.",
+   "source_urls": [
+    "https://sparkjs.dev/",
+    "https://sparkjs.dev/docs/lod-getting-started/",
+    "https://registry.npmjs.org/@sparkjsdev%2Fspark",
+    "https://registry.npmjs.org/@playcanvas%2Fsupersplat-viewer",
+    "https://registry.npmjs.org/@mkkellogg%2Fgaussian-splats-3d",
+    "https://github.com/ArthurBrussee/brush"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Free capture apps: Scaniverse (Niantic Spatial), Polycam, Luma 3D Capture, KIRI Engine",
+   "category": "captured_3d",
+   "what_it_gives": "Phone capture of splats or meshes for your own stops.\n- Scaniverse (App Store: seller Niantic Spatial, v5.2.10, 'Dec 3', iOS 16.6+, A12 or later): 'unlimited on-device Gaussian splat capture' in Classic; exports SPZ, PLY, GLB and FBX.\n- Polycam: Gaussian splats in the capture-mode table; free export is GLTF only.\n- Luma 3D Capture (App Store v1.3.14, 'Jan 14', year not shown): still says it can 'Export lifelike NeRFs and Gaussian Splats', but lumalabs.ai today shows only generative video and image products and does not mention 3D capture.\n- KIRI Engine: free photo or LiDAR scans (OBJ, FBX, STL, GLB); 3DGS only on Pro.",
+   "covers_shijo_karasuma": "Not applicable: you capture it yourself.",
+   "cost_and_terms": "- Scaniverse consumer terms (last modified 20 Feb 2026): the licence is for 'your own personal non-commercial purposes', and §7.1 bars use 'for any commercial purpose'. You own your Output, but Niantic gets a 'perpetual' sublicensable licence, including to train AI. Pricing page: 'For commercial rights, including resale, you must be on a Pro plan or Enterprise contract'. Pro is $50 a month or $500 a year; Classic stays free with unlimited on-device splats, but without commercial rights.\n- Polycam: Free is limited, exports GLTF only, and videos and embeds carry a watermark; Basic is $150 a year. Its usage-rights page was blocked by a Cloudflare challenge. A search snippet says users own their models and may use them commercially, should credit Polycam when shown publicly, and that public Explore content is CC BY 4.0; unverified.\n- KIRI: Free Basic is $0 with no watermark; Pro is $79.99 a year and the only plan with 3DGS. Its FAQ says scans 'completely belong to each individual user' and is silent on commercial use.\n- Luma: terms not read.",
+   "attribution_caching_and_hosting_rules": "Exported files can be self-hosted, subject to each app's terms above. Polycam asks for a credit line (unverified).",
+   "public_github_pages_ok": "Scaniverse Classic: only if the site is clearly non-commercial; a product site needs Pro ($50 a month). Polycam free: no splat export, so no. KIRI free: meshes only. Luma: unknown terms. Cleanest route: shoot your own photos or video and train with Brush or other open tools (Apache-2.0); the output is yours, with no app licence attached.",
+   "integration_effort": "Capture takes 30-90 min on site per stop, plus processing, cleanup and face blurring.",
+   "risks": "Licence traps: Scaniverse non-commercial terms and Niantic's AI-training licence; Polycam's free tier blocks splat export; Luma looks parked. Someone has to be physically in Kyoto. People in a busy crossing need blurring.",
+   "source_urls": [
+    "https://apps.apple.com/us/app/scaniverse-lidar-3d-scanner/id1541433223",
+    "https://nianticspatial.com/terms/",
+    "https://www.nianticspatial.com/terms-business",
+    "https://nianticspatial.com/pricing",
+    "https://poly.cam/pricing",
+    "https://learn.poly.cam/hc/en-us/articles/27646853145748-Usage-Rights-and-Ownership",
+    "https://apps.apple.com/us/app/luma-ai/id1615849914",
+    "https://lumalabs.ai/",
+    "https://www.kiriengine.app/pricing",
+    "https://www.kiriengine.app/faq/do-i-own-the-3d-scans-i-create"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Web Speech API speechSynthesis (on-device or browser voices)",
+   "category": "guide_voice",
+   "what_it_gives": "A zero-byte, zero-cost spoken guide: rate and pitch control, voice choice from getVoices(), and voiceschanged events.",
+   "covers_shijo_karasuma": "Not applicable. Pronouncing Japanese place names needs a Japanese voice, which depends on the device.",
+   "cost_and_terms": "Free. MDN marks it 'Baseline: Widely available ... since September 2018'. getVoices() returns 'all the available voices on the current device'. From memory, not on the page today: some Chrome voices are network-backed (text goes to Google), and some browsers need a user gesture before speak().",
+   "attribution_caching_and_hosting_rules": "None. Google Maps Platform ToS §3.2.3(a)(iv) forbids using 'Google Maps Content with text-to-speech services', and §3.2.3(c)(vi) bans turning driving times into speech, so never read out place names or text fetched from Google APIs.",
+   "public_github_pages_ok": "Yes.",
+   "integration_effort": "Hours.",
+   "risks": "The voice differs on every device and quality is uneven, so the guide's character can't be controlled. Japanese names may be mispronounced by English voices. The voice list loads asynchronously. Headless Linux here has no voices, so it can't be judged in this container.",
+   "source_urls": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API",
+    "https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis",
+    "https://cloud.google.com/maps-platform/terms"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Pre-generated narration as static audio files: VOICEVOX (Japanese), Kokoro-82M (English), Piper",
+   "category": "guide_voice",
+   "what_it_gives": "One consistent, designed voice for the guide, rendered offline and shipped as MP3 or Opus per stop, so the visitor downloads nothing heavy.",
+   "covers_shijo_karasuma": "Not applicable.",
+   "cost_and_terms": "- VOICEVOX: free for 'commercial or non-commercial' use; 'a credit showing VOICEVOX was used is required'; generated audio must follow each voice library's (character's) own terms.\n- Kokoro-82M: Apache-2.0 weights. English af_heart is graded A and af_bella A-. Japanese voices (jf_alpha C+, jf_gongitsune C, jf_tebukuro C, jf_nezumi C-, jm_kumo C-) were trained on only 1-10 hours of data ('support for non-English languages may be absent or thin').\n- kokoro-js runs in the browser (WASM or WebGPU) but lists only English voices; its ONNX model is 92.4 MB (quantized) or 86.0 MB (q8f16), too heavy for first view, so pre-render.\n- Piper: piper1-gpl is GPL-3.0, and the Open Home Foundation 'is looking for maintainers'; Japanese voices not confirmed. Web wrapper @mintplex-labs/piper-tts-web is MIT, 1.0.5.",
+   "attribution_caching_and_hosting_rules": "Static files, self-hosted. Credit VOICEVOX and the character per its library terms. Kokoro is Apache: keep the notice.",
+   "public_github_pages_ok": "Yes.",
+   "integration_effort": "Low to medium: a script to render each line, plus a player synced to the stops. Half a day to a day.",
+   "risks": "Each VOICEVOX character has its own terms, so pick and read one before use (not read today). Kokoro's Japanese quality is C-grade. Re-render on every text change. Never feed Google Maps text into TTS (ToS §3.2.3(a)(iv)).",
+   "source_urls": [
+    "https://voicevox.hiroshiba.jp/term/",
+    "https://huggingface.co/hexgrad/Kokoro-82M",
+    "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md",
+    "https://github.com/hexgrad/kokoro/tree/main/kokoro.js",
+    "https://huggingface.co/api/models/onnx-community/Kokoro-82M-v1.0-ONNX/tree/main/onnx",
+    "https://github.com/OHF-Voice/piper1-gpl",
+    "https://registry.npmjs.org/@mintplex-labs%2Fpiper-tts-web"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "YouTube embedded player for third-party walking videos (youtube-nocookie.com)",
+   "category": "eye_level_imagery",
+   "what_it_gives": "Real moving footage of the street, with crowd, sound and day or night, hosted by YouTube at no cost.",
+   "covers_shijo_karasuma": "Videos exist, but none was watched today. Search found 'What it's Like Living in Japan's Famous Tourist City' (channel 'Life Where I'm From', 1.83M subscribers, about 7 months old), indexed as a walk through the Shijo Karasuma area; YouTube oEmbed returned HTTP 200 with an iframe, so it is embeddable. Opening the watch page in the headless browser showed 'Sign in to confirm you're not a bot' over the player (shots/11-youtube-watch.png). Stopped there, so the footage, chapters and transcript were not seen.",
+   "cost_and_terms": "Free. The uploader controls 'Allow embedding'. The embedded player is governed by the YouTube API Services Terms and Developer Policies. Prohibited: download, cache or offline (III.E.1); modifying or blocking the player (IV.I.6); separating audio and video (IV.I.7-8); selling ads in or on the content (III.G.1.c). Required: a privacy policy users agree to, 'prominently displayed', that states the site uses YouTube API Services (III.A.2). Required Minimum Functionality: viewport at least 200x200 (16:9 at 480x270 or more recommended); no overlays 'in front of any part' of the player; no autoplay until visible; at most one autoplaying player per page.",
+   "attribution_caching_and_hosting_rules": "No caching or download of any kind. YouTube branding stays as rendered. The embed needs an HTTP Referer, or playback fails with error 153. Privacy-enhanced mode means switching the domain to youtube-nocookie.com.",
+   "public_github_pages_ok": "Yes. An iframe plus a privacy-policy page.",
+   "integration_effort": "Hours. Start at a timestamp per stop with start=, from memory.",
+   "risks": "Someone else's content: it can be deleted, made private or have embedding switched off at any time. YouTube ads and tracking. The guide can't be overlaid on the player. It weakens 'our product' into a playlist. Developer Policies section L applies from 1 June 2026; not read.",
+   "source_urls": [
+    "https://developers.google.com/youtube/terms/required-minimum-functionality",
+    "https://developers.google.com/youtube/terms/developer-policies",
+    "https://support.google.com/youtube/answer/171780",
+    "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=EXFLW8PxBdA&format=json"
+   ],
+   "basis": "read_today"
+  },
+  {
+   "option": "Google Maps URLs: multi-stop walking route hand-off and Street View hand-off (no key)",
+   "category": "route_handoff",
+   "what_it_gives": "One link that opens Google Maps (app or web) with origin, destination, ordered waypoints and travelmode=walking. dir_action=navigate starts navigation. waypoint_place_ids pins exact places. The pano action (map_action=pano with viewpoint or pano, heading, pitch, fov) hands off to Street View.",
+   "covers_shijo_karasuma": "Yes, seen today. On desktop, a link starting at the crossing with 4 waypoints (Mitsui frontage, Nishiki west entrance, Tenmangu, Takase) and destination Pontocho opened a 6-stop walking route: '19 min, 1.3 km via 四条通' (shots/12-google-dir-4wp.png). Bare coordinates were relabelled with nearby POIs ('大和証券ビル', 'travel quiz spot ツーリストシ…', 'Kiyamachi Street', 'Shijo Police Box').",
+   "cost_and_terms": "Free. 'You don't need a Google API key to use Maps URLs.' Limits: 'up to three waypoints supported on mobile browsers, and a maximum of nine waypoints supported otherwise'; URL at most 2,048 characters; api=1 is mandatory.",
+   "attribution_caching_and_hosting_rules": "None for the link itself. Place IDs and pano IDs may be stored indefinitely.",
+   "public_github_pages_ok": "Yes.",
+   "integration_effort": "Minutes.",
+   "risks": "A 6-stop route (4 waypoints) is over the 3-waypoint limit on mobile browsers. Test on a phone with and without the app installed, or split into two legs. Coordinates get odd labels, so pass names and waypoint_place_ids. Navigation is 'not available everywhere'.",
+   "source_urls": [
+    "https://developers.google.com/maps/documentation/urls/get-started"
+   ],
+   "basis": "seen_today"
+  },
+  {
+   "option": "Apple Maps unified URLs (maps.apple.com/directions with repeated waypoint=, plus /look-around hand-off)",
+   "category": "route_handoff",
+   "what_it_gives": "Multi-stop directions (source, destination, repeated waypoint, mode=walking, avoid=stairs and so on) and a direct Look Around hand-off by coordinate, address or place-id.",
+   "covers_shijo_karasuma": "Partly seen today. The /look-around link at the crossing works and shows imagery (shots/04-apple-lookaround-open.png). A 6-stop /directions link was parsed into all six stops (101 Kankobokocho … 173-2 Kashiwayacho), but the web beta said 'A route can't be shown because of a problem connecting to the server' and the map stayed on Dallas (shots/13-apple-dir-4wp.png). Inconclusive in this container.",
+   "cost_and_terms": "Free, no key. Apple documents unified URLs 'In iOS 18.4 and later, macOS 15.4 and later, and watchOS 11.4 and later'.",
+   "attribution_caching_and_hosting_rules": "None (a link).",
+   "public_github_pages_ok": "Yes.",
+   "integration_effort": "Minutes.",
+   "risks": "Older iOS versions won't understand unified URLs (the legacy saddr/daddr format, from memory). Android and Windows users land on the Apple Maps web beta, where today's walking route failed. Offer the Google link alongside.",
+   "source_urls": [
+    "https://developer.apple.com/documentation/mapkit/unified-map-urls"
+   ],
+   "basis": "seen_today"
+  }
+ ],
+ "could_not_access": [
+  "YouTube watch page (youtube.com/watch?v=EXFLW8PxBdA): 'Sign in to confirm you're not a bot' over the player in the headless browser. Stopped there, so the footage, chapters and transcript were not seen. No downloader or workaround was tried.",
+  "Polycam usage-rights help page (learn.poly.cam/hc/en-us/articles/27646853145748): WebFetch got HTTP 403, and the browser got a Cloudflare 'Performing security verification' challenge. Stopped there. Polycam ownership and credit rules are known only from a search snippet. poly.cam/terms returned 404, and the terms PDF (poly.cam/terms_and_conditions.pdf) was not opened.",
+  "Internet Archive (web.archive.org, archive.org): unavailable from this container, per the task brief. Not attempted.",
+  "Google Maps Street View pano at 35.00369,135.75958 in the headless browser: a black screen with 'No Street View imagery available here'. Probably the software renderer; coverage was confirmed only through the Street View layer, and the panorama was not seen rendering.",
+  "Apple Maps web walking directions with 4 waypoints: 'A route can't be shown because of a problem connecting to the server'. Cause unknown (container or proxy, or Apple).",
+  "No key-based requests were made (Google Maps Platform, Map Tiles API, MapKit JS token, Mapillary token), so the Embed API, Static API, Photorealistic 3D Tiles and MapKit JS LookAround were not rendered at the crossing.",
+  "Apple developer documentation HTML pages are JavaScript-rendered and empty to WebFetch. The same docs were read through Apple's public documentation JSON (developer.apple.com/tutorials/data/documentation/...). No date or version was found on the Apple Developer Program License Agreement page.",
+  "panoramax.osm.tw home page: empty to WebFetch (JavaScript app). Its API configuration and terms pages were read instead. The terms exist only in Traditional Chinese with English paragraphs; the 'en' version returned 404.",
+  "Luma AI terms of service: not read. KIRI Engine full user agreement and Usage Rules: not read. Individual VOICEVOX character terms: not read. Kokoro EVAL.md: not read. YouTube Developer Policies section L (applies from 1 June 2026): not read.",
+  "Partly read because of page length: the Google Maps Platform ToS (last 62,733 of 162,733 characters unread) and the Maps Service Specific Terms (last 28,829 characters unread). Neither had a Street View, Embed or Map Tiles section in the part read.",
+  "Mapillary help-centre embed article (help.mapillary.com/hc/en-us/articles/115001778705): not opened. Embed behaviour comes from a search snippet plus a header check of the embed URL.",
+  "Bilibili: not checked.",
+  "Web Speech API voice availability on real iOS and Android devices: not testable here (headless Linux has no voices); those claims are from memory."
+ ]
+}

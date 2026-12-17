@@ -1,0 +1,210 @@
+{
+ "verdicts": [
+  {
+   "claim": "Gap-fill (ai-guides): Klook's Bee 'is still not visible anywhere I could legitimately reach'; no screenshot or description in the four App Store listings mentions Bee.",
+   "verdict": "refuted",
+   "source_file": "gap-fill ai-guides (Klook Bee entry)",
+   "note": "read_today. The US App Store listing's own Version History names Bee four times: 7.43.1 (Apr 27) 'Meet Bee, our AI chatbot' / 'Get travel ideas via chat or go hands-free with voice'; 7.46.0 (Jun 8) 'Meet Bee, your AI travel companion' / compare options; 7.48.0 (Jul 6) 'Save TikTok and Instagram finds to your Wishlist and plan with Bee'; 7.57.0 (Nov 16) 'Book right in your chat with Bee… pay for things to do and hotels without leaving the conversation'. What is true is narrower: no screenshot shows Bee's UI and the description does not mention it. https://apps.apple.com/us/app/id961850126 (read via WebFetch, so the wording comes through a summariser; the listing prints no year)."
+  },
+  {
+   "claim": "Original ai-guides: Bee version notes are 7.44.0 (May 6) 'Meet Bee, our AI chatbot' with voice; 7.46.0 compares; 7.48.0 'builds itineraries, including from saved TikTok and Instagram content'; 7.57.0 book in chat.",
+   "verdict": "overstated",
+   "source_file": "ai-guides.json (Klook)",
+   "note": "read_today. The version numbers are off. 'Meet Bee, our AI chatbot' with voice is in 7.43.1 (Apr 27), and 7.44.0 (May 6) is about an eSIM trip planner and transfer group chat. 7.48.0 says 'Save TikTok and Instagram finds to your Wishlist and plan with Bee', which is planning from saves, not 'builds itineraries'. 7.57.0 (Nov 16) in-chat booking is confirmed. https://apps.apple.com/us/app/id961850126"
+  },
+  {
+   "claim": "Klook says 'Travelers who used Bee were twice as likely to convert'; 'K.ai' is now Klook's merchant back-office agent, while App Store screenshots still show a floating 'K.Ai' button on the traveller side.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill content-platforms + ai-guides",
+   "note": "read_today and seen_today. Klook newsroom, 'Last updated 3 Nov 2026', quoted verbatim: 'Travelers who used Bee were twice as likely to convert as those who did not.' No method or sample is given, so this is a company claim. K.ai is merchant-facing: it carries out tasks in the merchant portal (bookings, inventory, pricing). https://www.klook.com/newsroom/ai-agent-for-merchants/. I looked at the crop of the publisher's screenshot (/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/klook/crop_kai.jpg): a round purple robot button labelled 'K.Ai' sits under a voucher card with 'Add to Apple Wallet'. It is on the voucher screen in that crop. So the claim that it is on the activity page is only partly shown."
+  },
+  {
+   "claim": "Klook Kreator scale is now 30,000+ Kreators across 88 markets; creator-led bookings rose 246% in 2025; Kreator Shops give one storefront link; Kreator's Picks has 1,500+ experiences in eight destinations. This corrects the 2024 figure of 20,000 in 16 markets.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill content-platforms (correction)",
+   "note": "read_today. Klook newsroom, 'Last updated 1 Sep 2026', gives every figure verbatim: '30,000+ Kreators across 88 markets', 'creator-led travel bookings rising 246% in 2025', 'over 1,500 experiences… across eight key destinations'. The page describes Kreator Shops only in words; no layout is shown. https://www.klook.com/newsroom/klook-social-commerce-kreatorshops-kreatorverse-2026/"
+  },
+  {
+   "claim": "Klook with Meta Muse: debut in Japan; payment on Klook's secure payment page; 'Muse seeks the traveler's confirmation before taking sensitive actions'; no UI picture published.",
+   "verdict": "confirmed",
+   "source_file": "ai-guides.json + gap-fill",
+   "note": "read_today. Newsroom 'Last updated 22 Oct 2026'. All three statements appear verbatim. The only image caption is 'Klook partners with Meta's Muse for its Japan debut', and no product UI is described. https://www.klook.com/newsroom/klook-meta-muse-agentic-travel-booking/"
+  },
+  {
+   "claim": "In Klook's App Store reviews nobody mentions Bee; the only AI-related complaints are about the support bot.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill ai-guides",
+   "note": "read_today. I pulled 150 US reviews (24 Jan to 5 Dec 2026) from Apple's public feed: 0 mention 'Bee' and 0 use the word 'AI'. The bot complaints are real: 21 May 2026 (1★) 'The chat bot was of no use, every time I asked to call an agent… service was unavailable', and 21 May 2026 (1★) 'a virtual agent with canned customer service responses'. https://itunes.apple.com/us/rss/customerreviews/page=1/id=961850126/sortby=mostrecent/json (pages 1 to 3)."
+  },
+  {
+   "claim": "Google Immersive View for places covers Kyoto (Google, 31 Oct 2024: expands to 150 cities including Kyoto).",
+   "verdict": "overstated",
+   "source_file": "map-apps.json",
+   "note": "read_today. Google's post dated October 31, 2024 says 'Immersive View for places will expand to 150 cities globally, including in places like Brussels, Kyoto…' https://blog.google/products-and-platforms/products/maps/gemini-google-maps-navigation-updates/. Jetstream (1 Nov 2024) repeats it. That is a two-year-old announcement in the future tense. No 2025–26 hands-on source or Google Help page I could read lists Kyoto or shows it rendered, and the feature exists only in the phone app and on Android XR. Treat Kyoto coverage as announced, not observed. The Feb 2023 post (https://blog.google/products-and-platforms/products/maps/sustainable-immersive-maps-announcements/) names only Tokyo among Japanese cities."
+  },
+  {
+   "claim": "Google Geo Guidelines: no Street View screenshots 'for any purpose'; Maps screenshots are allowed in business documents; Google Earth content may not be used commercially or embedded in apps.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill map-apps",
+   "note": "read_today. Verbatim: 'You may not screenshot Street View imagery or remove it from embedded sources for any purpose.' 'Business documents such as company reports, proposals, presentations' are listed under GO FOR IT. 'Google Earth content may not be used for any commercial or promotional purposes.' 'Google Earth may not be embedded online or in apps.' Embedding a plain Google map on a website needs no permission. https://about.google/brand-resource-center/products-and-services/geo-guidelines/. Decision impact: a product cannot borrow Street View or Earth frames as its own imagery."
+  },
+  {
+   "claim": "Street View faces and plates are blurred (original, from memory). Gap-fill correction: blurring is promised only for Google-contributed imagery, and Street View imagery trains Gemini, Nano Banana and Veo.",
+   "verdict": "confirmed",
+   "source_file": "map-apps.json (from_memory) corrected by gap-fill",
+   "note": "read_today. The policy says the technology is 'designed to blur identifiable faces and license plates within Google-contributed imagery'. Contributor imagery belongs to the contributor, and no blurring is promised for it. 'content you see could be anywhere from a few months to a few years old'. 'We use Street View imagery to train and prompt our powerful generative AI models (like Gemini, Nano Banana, and Veo).' The correction stands, and the original blanket from-memory claim was overstated. https://www.google.com/streetview/policy/"
+  },
+  {
+   "claim": "Apple iOS 27 Feature Availability: Look Around lists 'Kyoto Prefecture, Japan', Flyover lists 'Kyoto, Japan', AR walking directions list Kyoto Prefecture, and Detailed City Experience lists no Japanese city.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill map-apps (correction of map-apps.json)",
+   "note": "read_today. The page is titled 'iOS and iPadOS 27 Feature Availability'. Exact strings: Look Around 'Kyoto Prefecture, Japan'; Flyover 'Kyoto, Japan'; Augmented Reality Walking Directions 'Kyoto Prefecture, Japan'; Detailed City Experience has no Japan entries. https://www.apple.com/ios/feature-availability/ (read in two parts)."
+  },
+  {
+   "claim": "Apple's automated Flyover city tours were removed around iOS 26; the 3D Flyover imagery remains.",
+   "verdict": "confirmed",
+   "source_file": "map-apps.json",
+   "note": "read_today. MacRumors, 18 Dec 2025: the tour option 'appears to have been nixed around when iOS 26 launched, but its removal went largely unnoticed'; 'Flyover imagery has not been removed and over 350 cities continue to have 3D Flyover imagery.' The timing is MacRumors' inference; Apple made no announcement. https://www.macrumors.com/2025/12/18/apple-maps-flyover-tours-discontinued/"
+  },
+  {
+   "claim": "Apple has no vehicle or backpack survey of Kyoto city scheduled; the only Kyoto Prefecture row is a Transit survey (Jul–Dec 2026) in Uji, Kameoka, Nagaokakyo, Kyotanabe and Kizugawa.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill map-apps",
+   "note": "read_today. The row reads verbatim 'Transit (iPhone/iPad) locations for July 01, 2026 - December 31, 2026', with those five cities. The page has no vehicle or backpack rows for Kyoto Prefecture. https://maps.apple.com/imagecollection/jp. Combined with the web viewer showing no capture date, the age of Kyoto Look Around imagery is unknown."
+  },
+  {
+   "claim": "Amap Flying Street View: merchant interiors built from a short phone walk-through, free to the first one million businesses (Jan 2026). Version 2.0 (10 Sep 2026) runs on the ABot-Earth 0.7 world model, lets users adjust viewing position, angle and height, and keeps 'spatial consistency across viewpoint changes'.",
+   "verdict": "confirmed",
+   "source_file": "map-apps.json",
+   "note": "read_today. Alibaba, January 7, 2026: 'designed to work with a simple phone capture'; 'In the initial stage, Amap said it will offer this feature free of charge to one million businesses.' https://www.alibabagroup.com/en-US/document-1945578421555822592. ifeng, 10 Sep 2026: 'ABot-Earth0.7世界模型'; '用户可调整观看位置、角度和高度'. https://tech.ifeng.com/c/8wIngvnUVzf. Unverified today: the phrase 'spatial consistency' (not in either article I read). Neither article gives coverage outside China or any accuracy data. Everything here is vendor or launch press."
+  },
+  {
+   "claim": "Amap Navigation Live (Amap 2026, 16 Sep 2026) recognises relics and landmarks through the camera, narrates history and stories, and generates a personalised trip podcast.",
+   "verdict": "confirmed",
+   "source_file": "map-apps.json",
+   "note": "read_today. ifeng, 17 Sep 2026: '游览景区时，导航 Live 还能识别文物古迹和特色景观，即时介绍相关历史背景和文化故事'; '导航 Live 还可根据用户需求和行程生成个性化播客'. The podcast adapts when the route or ETA changes and ends before arrival. https://tech.ifeng.com/c/8wUI4rwRcLA. This is launch press only. Nothing indicates Japan or Kyoto coverage."
+  },
+  {
+   "claim": "Xiaohongshu has about 350 million monthly active users, up from 300 million a year earlier (Qiangua, via AFP).",
+   "verdict": "confirmed",
+   "source_file": "content-platforms.json",
+   "note": "read_today. The Star/AFP, 13 Jul 2026: 'Xiaohongshu's user base has grown to 350 million monthly active users', per 'data analysis platform Qiangua said in May', 'from 300 million a year earlier'. Qiangua is a third-party estimate, not a company filing. https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/13/039indispensable039-xiaohongshu-app-fuels-chinese-tourism"
+  },
+  {
+   "claim": "Gap-fill correction: RED note pages render in full for a logged-out viewer (xiaohongshu.com redirects to rednote.com/discovery/item). Note '🇯🇵京都CityWalk一日游｜不走回头路‼️' shows 2,225 likes / 3,821 collects / 11 comments and a flowchart cover of real photo tiles with mode and minutes.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill content-platforms",
+   "note": "seen_today. Headless Chromium went 302 then 301 to https://www.rednote.com/discovery/item/690429fc0000000005002f70 (HTTP 200). Screenshot: /home/user/wt-impl/artifacts/realism-01/decision-materials/verify-research/v01_red_note2.png. Visible: the yellow title '京都不绕路一日游'; eight photo tiles joined by purple arrows ('地铁14min', '地铁35min', '步行10min'…); Kiyomizu marked '门票：500日元'; the bottom bar reads 2225 ♡ / 3821 ☆ / 11 comments; dated 2025-10-31; the comments '求问，这个路线设计可行嘛？', '一天下来，腿疼', '日均3W步的军训' are shown. My own observation (from_memory, not verified today): the diagram labels Kyoto Station to Fushimi Inari and Fushimi Inari to Kiyomizu as '地铁' (subway), but as far as I know neither leg runs on the Kyoto subway (JR Nara Line, then Keihan or bus). So even the most-saved note has loose transport labels."
+  },
+  {
+   "claim": "Gap-fill (from memory): Kyoto City Bus stopped selling its 700-yen bus-only day pass in 2023, so the RED note recommending '700 日元的巴士一日券' (edited Nov 2025) is out of date.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill content-platforms (new_findings, from_memory)",
+   "note": "read_today. trafficnews.jp, 27 Sep 2023: '来る2023年9月30日（土）をもって販売が終了します' and '利用期間は、2024年3月末までです'. The pass still on sale is the '地下鉄・バス1日券' (1,100 yen). https://trafficnews.jp/post/128380. I did not open the Kyoto City Transportation Bureau's own page; this is press. So the stale tip is real, and a guide that repeats community tips must date-check them."
+  },
+  {
+   "claim": "Kiyomizu-dera admission: one RED note says 400 yen, another says 500 yen.",
+   "verdict": "unverified",
+   "source_file": "content-platforms.json + gap-fill",
+   "note": "Tried today. The temple's official pages (https://www.kiyomizudera.or.jp/visit/, https://kiyomizudera.or.jp/en/faq, https://kiyomizudera.or.jp/en/visit) do not print the regular fee in their text; the FAQ gives only 'opens at 6:00 a.m.'. Search summaries (not opened) show 500 yen adult / 200 yen child on official special-viewing pages and on ja.kyoto.travel event pages for 2026. The 500日元 note image was seen today (v01_red_note2.png). Most likely 500 is current and 400 is stale, but I did not read the official regular-admission figure."
+  },
+  {
+   "claim": "Nishiki Market 'shuts around 5 pm, so go early' (repeated by every Chinese-language source; Mafengwo route note says 'some shops close around 17:00').",
+   "verdict": "overstated",
+   "source_file": "content-platforms.json",
+   "note": "The market association's site (https://www.kyoto-nishiki.or.jp/) states no market-wide hours or closing day; the only time shown, 10:30–17:00, is for gift-voucher sales. A search summary (secondary, not opened) of a guide that compiled shop pages: most shops open at 10:00 and many close 17:00–18:00, Wednesday is the commonest closing day, and many shops close 1–3 Jan. 'Closes about 5 pm' is a folk average, not a fact a guide should state flatly."
+  },
+  {
+   "claim": "Ask Maps launched in Japan as 「マップに相談」 on 7 Aug 2026, with a staged rollout and Gmail linking off by default; examples are not Japanese.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill ai-guides (correction)",
+   "note": "read_today. Google Japan blog dated '2026年 8月 7日': 'マップに相談 (Ask Maps)'; '本日より数週間かけて順次提供を開始'; 'Gmail との連携はデフォルトでオフ（無効）'. Examples: Grand Canyon, Horseshoe Bend, Sydney, Seattle; no Japanese place. https://blog.google/intl/ja-jp/products/connect-communicate/japanese-ask-maps/"
+  },
+  {
+   "claim": "TripGenie 'Live Guide' runs on the Gemini Live API and acts as 'a personal tour guide… responding to their questions in real time'; company figures are 3x users and +73% 7-day retention.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill ai-guides (correction)",
+   "note": "read_today. Google Cloud customer story (ja locale, English body), undated but referring to 2026: the quotes match, and Amy Wei (VP Product) says '3X user growth and a 73% increase in the 7-day retention rate', with no baseline or period. The page says the Gemini Live API supports 70 languages. The gap-fill's '14 languages' for voice translation is not on this page. https://cloud.google.com/customers/tripgenie?hl=ja. The screen itself is still unseen."
+  },
+  {
+   "claim": "Google Talking Tours now shows '85 locations' (correcting '~55'); the only Japanese site is Tokyo Tower and there is no Kyoto; narration is not reliably tied to the frame.",
+   "verdict": "overstated",
+   "source_file": "gap-fill ai-guides (correction)",
+   "note": "seen_today in part. I launched the experiment in headless Chromium. The count reads '85 locations', and it appears before any topic is chosen as well as with Landmarks selected. Screenshot: /home/user/wt-impl/artifacts/realism-01/decision-materials/verify-research/v02_talkingtours_list.png shows a world map with cluster pins over Europe, the Red Sea (15) and India; Japan is off-screen. Clicks on the list toggle timed out, so I could NOT confirm 'Tokyo Tower only, no Kyoto' or the frame-tying behaviour today. The experiment page is dated Nov 1, 2024 and says it works 'with a small selection of partners and cultural sites'. https://artsandculture.google.com/experiment/talking-tours/8AGlfzgsYmBeIA"
+  },
+  {
+   "claim": "2026 AI audio guides label accuracy on screen and allow silence. AIGuide prints 'AI-generated · may be inaccurate · Facts checked by hand' with a Report link; AI TourMate skips places with no reliable facts and does not charge for them.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill ai-guides (new_findings) + ai-guides.json",
+   "note": "seen_today and read_today. AIGuide screenshots (/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/app6763531734/sheet.jpg): the player card reads 'AI-generated · may be inaccurate / Facts checked by hand >' with 'Report' and '18 of 20 left'; the Ask screen reads 'Answers are generated by AI and may be incomplete or inaccurate. Always double-check important details.' The example city is Cluj-Napoca, not Japan. Listing text: 'generates a narration with AI (Claude by Anthropic)'; 1.3.1: 'Every story now says where its facts come from (hand-checked facts, Wikipedia or OpenStreetMap)'. The free tier conflicts: 10/month in the description, 20 in the notes. No ratings yet. https://apps.apple.com/us/app/id6763531734. AI TourMate verbatim: 'No reliable facts about a place? Auto mode skips it instead of making things up — and you don't pay for it'; sources Wikipedia/Wikidata/Wikivoyage; 20 languages; no ratings. https://apps.apple.com/sg/app/id6757154002"
+  },
+  {
+   "claim": "VoiceMap has 25 Japan tours, 8 of them in Kyoto. 'The Best of Gion District' has 31 locations over about 2 km, 4.8 from 177 ratings, $11.99, 'Sense of Place' 98%. No tour covers Shijo-Karasuma, Nishiki or Pontocho.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill ai-guides",
+   "note": "read_today. '25 curiously human self-guided audio tours across 7 destinations'; Kyoto 8, of which 6 titles were visible; none mentions Nishiki, Pontocho or Shijo-Karasuma. https://voicemap.me/japan. Gion tour: 31 locations, '1.4mi walking tour' (2 km in the overview), 4.8 from '177 Ratings', $11.99, Sense of Place 98%, start 'Kawabatacho, Higashiyama Ward'. https://voicemap.me/tour/kyoto/the-best-of-gion-district-geishas-temples-and-kabuki. The Izumo-no-Okuni statue as the start was not checked."
+  },
+  {
+   "claim": "Google Maps is in an AI backlash: 15 of the 150 most recent US App Store reviews (10–15 Dec 2026) mention AI or Gemini, all 1–3★.",
+   "verdict": "overstated",
+   "source_file": "gap-fill ai-guides (new_findings)",
+   "note": "read_today. I re-pulled the same 150 reviews (10–15 Dec 2026). The regex hits are 15, rated 1–3★, but one is a typo ('if ai had to guess' means 'I'), so 14 are really about AI: 'Remove Gemini', 'giant ai button… annoying', 'female AI voice… awful vocal fry', 'No option to turn it off'. The most-recent feed is a complaint-skewed sample against an overall 4.7 from about 7.5M ratings. The anger is real; 'backlash' is a strong word for 14 reviews. https://itunes.apple.com/us/rss/customerreviews/page=1/id=585027354/sortby=mostrecent/json (pages 1 to 3)."
+  },
+  {
+   "claim": "Gap-fill correction: Panoramax has CC-BY-SA-4.0 eye-level imagery at Shijo-Karasuma (about 20 pictures, 17–21 Feb 2026, Taiwan OSM instance, including Insta360 360s and flat frames re-uploaded from Mapillary).",
+   "verdict": "confirmed",
+   "source_file": "gap-fill map-apps (correction)",
+   "note": "read_today via the open API. The bbox search returned 20 items dated 2026-02-17 to 2026-02-21, every one licensed CC-BY-SA-4.0 (spdx link). Some are 'insta360 oners'. The flat frames carry EXIF Software 'Mapillary Sequence Downloader v5' and a UserComment with a Mapillary Image ID and 'Downloaded: 2026-03-05'. https://api.panoramax.xyz/api/search?bbox=135.7570,35.0020,135.7620,35.0055&limit=20. Caveat for reuse: those frames were pulled out of Mapillary, so check the attribution chain (original contributor and Mapillary's own terms) before shipping them. Prefer the native 360 sequences."
+  },
+  {
+   "claim": "Mapillary has 'more than 3 billion' images (Esri snippet); gap-fill says the About page says over two billion.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill map-apps (correction)",
+   "note": "read_today. Mapillary About: 'Mapillary members have contributed more than two billion images'; 'Mapillary joined Facebook (now Meta) in 2020.' Use 'over two billion'. https://www.mapillary.com/about"
+  },
+  {
+   "claim": "Street View holds about 280 billion images across 110 countries; Google's Genie street simulation is 'video game quality' and 'can't yet create a faithful reconstruction of a street'.",
+   "verdict": "confirmed",
+   "source_file": "map-apps.json",
+   "note": "read_today. TechCrunch, 19 May 2026: 'north of 280 billion images across 110 countries and seven continents'; 'still video game quality rather than photorealistic'; the Google Maps director says 'Genie can't yet create a faithful reconstruction of a street'; access is 'some Ultra users in the United States'. https://techcrunch.com/2026/05/19/googles-genie-world-model-can-now-simulate-real-streets-with-street-view/"
+  },
+  {
+   "claim": "Ask Kyoto: Kyoto City's AI concierge launched as a trial on 8 Dec 2026, with an avatar and 7 languages.",
+   "verdict": "confirmed",
+   "source_file": "gap-fill ai-guides (new_findings)",
+   "note": "read_today. Article dated 08 DEC 2026: a 'multilingual tourist information service featuring an AI-powered avatar', the avatar 'Kyono Tsukasa, the official PR character for Kyoto City', 7 languages, 'trial run' with no end date, and it suggests alternative spots based on real-time crowding. https://kyoto.travel/en/news/trial-launch-of-ai-tourist-information-service-ask-kyoto/. The gap-fill's poor answer to a Shijo-Karasuma question was not re-tested."
+  },
+  {
+   "claim": "LIVE JAPAN survey: 28% of travellers tried AI planning and found it too clunky to stick with; the complaints are outdated hours and prices and impractical distances.",
+   "verdict": "confirmed",
+   "source_file": "content-platforms.json",
+   "note": "read_today. LIVE JAPAN, 8 July 2026, a LINE reader survey with the sample size NOT stated: '37% of travelers are already using AI'; '28% of travelers gave it a shot but found it a bit too clunky or awkward to stick with'; complaints 'Outdated transit info, wrong ticket prices, or closed business hours' and itineraries with spots 'physically miles apart'. Non-representative. https://livejapan.com/en/article-a0005944/"
+  },
+  {
+   "claim": "Dianping 2026 must-eat list: 48 cities and 489 restaurants outside the mainland; about 1.5M Chinese travellers left over 3M overseas reviews; over 100M overseas food searches; +124% traffic to newly listed merchants; no manual nominations or commercial cooperation.",
+   "verdict": "confirmed",
+   "source_file": "content-platforms.json",
+   "note": "read_today. China Daily (cn), 27 Aug 2026: every figure verbatim, including '不接受人为提名和商业合作'. These are platform figures. https://cn.chinadaily.com.cn/a/202608/27/WS6a8ff8d2e4b09a165c7866e1.html"
+  },
+  {
+   "claim": "Expedia Group acquired Layla (31 Jul 2026).",
+   "verdict": "confirmed",
+   "source_file": "gap-fill ai-guides (correction)",
+   "note": "read_today. 'SEATTLE, July 31, 2026 - Expedia Group today announced that it has acquired Layla'. No terms; the release does not say whether Layla stays standalone. https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-acquires-Layla-accelerating-its-AI-powered-trip-planning-and-booking-strategy/default.aspx"
+  }
+ ],
+ "missing": [
+  "Kyoto City's own crowd-forecast product, 京都観光快適度マップ (read_today, https://ja.kyoto.travel/comfort/). It gives a 5-grade comfort forecast by hour from 06:00 to 23:00 with a sunny/rain/heavy-rain toggle, live cameras at some spots, a link to Yahoo congestion radar (about 20 min old), and areas that include 市内中心部 (錦市場), 祇園・清水 (花見小路, 清水坂) and 京都駅. It also lists quiet areas ('とっておきの京都'). None of the three research files mention it, yet 'when is it crowded' is the main Kyoto question, and Ask Kyoto draws on real-time crowding. A small guide could cite or link this official, free source rather than invent crowd claims.",
+  "Project PLATEAU open 3D city model for Kyoto City (read_today: MLIT's open-data list links Kyoto City to dataset 'plateau-26100-kyoto-shi-2025', https://www.mlit.go.jp/plateau/open-data/). Search summaries (not opened) say it comes as CityGML via the G空間情報センター and as FGDB/FBX via Kyoto's open-data portal, and that PLATEAU data is free for commercial use. MLIT tech docs say PLATEAU textures come from aerial photos and are low resolution. LOD level and texture at Shijo-Karasuma, and the exact licence, are NOT verified (geospatial.jp returned 403 to WebFetch). The map-apps research compared only Google, Apple, Naver, Baidu, Amap, Mapillary and Panoramax, and missed the one government 3D model of Kyoto that is legally reusable.",
+  "Fliggy (Alibaba's OTA) AI 问一问 with photo-based attraction explanation (拍照讲解), read_today in PingWest, 17 Sep 2025 (https://www.pingwest.com/w/307713). It has a voice trained for narration, sets flash off and volume to minimum by default, warns about no-photo rules in museums, and Fliggy has filed patents. Its 2026 successor 飞猪帮帮 (launched 10 Aug 2026 per a search summary) could not be read because the tidenews page is script-gated. Only Trip.com was covered on the Chinese OTA side, and these are exactly the small courtesy details a camera guide needs.",
+  "AI glasses as the hands-free tour guide. Meta's travel page (read_today, https://www.meta.com/ai-glasses/travel-tips/, undated) says 'Meta AI acts like a personal AI tour guide' and helps 'understand landmarks'; Meta Ray-Ban Display shows live-translation captions on a 600×600 in-lens screen. The landmark 'Look and Ask' feature was reported as beta (TechRadar, search summary only). The research covered phones only, but the eyes-up, no-phone pattern it praises is shipping on glasses.",
+  "General assistants as the real default substitute. Gemini Live with camera was noted, but ChatGPT apps were missed. From search summaries, not opened: OpenAI's Apps SDK launched with Booking.com and Expedia on 6 Oct 2025 and Tripadvisor followed in Nov 2025, with booking finished on the partner site. Apple Visual Intelligence on iPhone (Camera Control: point at a landmark, get ChatGPT or Google results), also search summaries only. A small AI guide is judged against 'just ask ChatGPT/Gemini/Siri with the camera', not only against Klook or VoiceMap.",
+  "Trip planner and journal apps that sit between planning and the walk: Wanderlog (itinerary, map, offline, group expenses) and Polarsteps (its listing claims 23M+ travellers, AI itinerary planner, Trip Reels, printed travel books). Both from search summaries, not opened. Missed entirely; they own the 'save it and take it on the day' behaviour the RED findings point to.",
+  "Kyoto-specific rules a guide must respect. Gion private alleys: search summaries (not opened) of SoraNews24, Time Out, Euronews and Lonely Planet report a 2019 photo ban on private roads and, from April 2024, no-entry signs for tourists and guided tours on several Gion private roads (Kosode Koji signed 29 May 2024) with a fine of up to ¥10,000. The Airbnb 'Wander Gion's hidden alleys' pattern the research praises could steer users into banned lanes. Not verified against Kyoto City's own notice today.",
+  "Japanese transit and official travel apps (JNTO's Japan Official Travel App, NAVITIME Japan Travel, Japan Transit Planner, Kyoto's 歩くまち京都 route finder). From memory, not checked today. Every 'next step' in the research ends in Google Maps, while in Kyoto the hard part is bus versus subway versus JR versus Keihan, and the RED notes show users getting even mode labels wrong.",
+  "Phone-captured 3D (Gaussian splatting) as an affordable stack for one street: Scaniverse (Niantic Spatial), Polycam, Luma. From memory, not verified today. Amap's merchant interiors from a phone walk-through and Naver's splatting were covered as incumbents, but not as a capture method a small team could use itself.",
+  "Museum and institutional AI guides (Smartify, Bloomberg Connects). From memory, not checked. izi.TRAVEL is the only institutional-audio platform covered.",
+  "Provenance and licence chain as a product feature. Research and gap-fill compared imagery by look and terms, but nobody checked whether openly licensed imagery has a clean chain. Today's Panoramax check found Kyoto frames whose EXIF shows they were downloaded from Mapillary on 2026-03-05, so attribution should be audited before any reuse.",
+  "Access notes for future runs (seen_today): rednote note pages render logged-out; the Talking Tours list toggle did not respond to clicks in headless Chromium (map view only); tidenews.com.cn serves a script challenge to WebFetch; geospatial.jp returns 403 to WebFetch; Kiyomizu-dera's official pages give no fee text to WebFetch. Screenshots taken today: 2, both under /home/user/wt-impl/artifacts/realism-01/decision-materials/verify-research/. No memory notes were used."
+ ]
+}

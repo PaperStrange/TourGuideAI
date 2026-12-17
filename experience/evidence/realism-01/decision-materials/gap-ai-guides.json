@@ -1,0 +1,420 @@
+{
+ "filled": [
+  {
+   "gap": "No hands-on look at any product (could_not_access item 1): what these products actually show",
+   "channel_used": "I pulled the publisher screenshots from 24 App Store listings and made one contact sheet per app. I operated two live web products in a headless browser (Google Talking Tours, Kyoto City's Ask Kyoto). I extracted frames from the official demo clips embedded in Google's own Ask Maps blog post. Everything is gathered in one labelled board image.",
+   "finding": "Board of 14 key screens, built from listing screenshots, official clips and the two products I operated: board_ai_guides_20261217.jpg. In one line each: Agoda and Mindtrip open on a question with no place on screen. Google opens on a map, and every answer ends in place cards (rating, hours, 3 photos, Directions/Save). The audio guides open on a photo of the stop plus one Start/Listen button. Klook and Trip.com do not show their AI assistant in any store screenshot at all.",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/board_ai_guides_20261217.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id961850126",
+    "https://apps.apple.com/us/app/id440676901",
+    "https://apps.apple.com/us/app/id585027354",
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/"
+   ]
+  },
+  {
+   "gap": "Klook Bee: where it sits on the home screen and how its answers look (from_memory / not described)",
+   "channel_used": "Klook App Store listings in the US, HK, SG and JP stores (all v7.59.0, 14 Dec 2026). Apple's public most-recent-reviews feed: US 150 reviews, SG/HK/JP/TW 100 each. Klook newsroom. I also tried klook.com in the browser (403) and searched YouTube and Bilibili for Bee demos.",
+   "finding": "Bee is still not visible anywhere I could legitimately reach. No screenshot and no description in the four listings mentions Bee, and the latest release note is about sharing and finding trains. What the listing does show:\n- Home: a search bar ('tokyo lake kawaguchi'), a row of category icons (Things to do, Transport, Car rentals, Hotels, eSIM, All), 'Recently viewed' photo cards, 'Where to next?' and 'Offers for you'.\n- Search results ('mt fuji tour', 108 results): photo cards with a 'Klook's choice' tag, ★4.8 (1,208), '20K+ booked', a struck-through price and 'Best Price Guarantee'.\n- Product page: gallery, 'Book now for today' and 'Instant confirmation' chips, 4.8 (5.8K+ reviews), a QR voucher with Apple Wallet, and a floating round purple robot button labelled 'K.Ai' at bottom right.\n- Reviews screen: 4.8/5 from 24.9K, a photo strip and a 'With photos only' filter.\n- The only chat shown: a scripted 'Klook Bot' support chat with three buttons (Something I want to book / An existing booking / Something else).\nAcross 550 recent reviews (US from 24 Jan to 5 Dec 2026; SG, HK, JP, TW) nobody mentions Bee. The only AI mentions are complaints that the AI support chat blocked cancellation or did not help (HK 22 May and 16 Sep 2026, US 21 May 2026).\nKlook's newsroom (3 Nov 2026) says: 'Travelers who used Bee were twice as likely to convert as those who did not.' That is a company claim with no method given.",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/klook/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/klook_hk/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/klook/crop_kai.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id961850126",
+    "https://apps.apple.com/hk/app/id961850126",
+    "https://apps.apple.com/jp/app/id961850126",
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=961850126/sortby=mostrecent/json",
+    "https://www.klook.com/newsroom/ai-agent-for-merchants/"
+   ]
+  },
+  {
+   "gap": "Agoda AI Assistant: opening screen not described by any source",
+   "channel_used": "Agoda US App Store listing (screenshot 2 of 10; version 14.46.0 notes dated 10 Dec 2026), the image from Agoda's press release, and Apple's recent-reviews feed (150 reviews, 26 Jul to 14 Dec 2026)",
+   "finding": "The assistant is now listing slot 2: 'Agoda's AI Assistant. Chat. Plan. Book. With live prices & availability.' It opens as a bottom sheet over the home screen: a multicolour 'a' face logo, 'What are you looking for today?' and three text cards: Itinerary 'Plan a weekend trip in Bangkok', Hotels 'I need a hotel for tonight in Bangkok', Activities 'Top attractions in Bangkok'. The first screen has no photo, no map and no place.\nThe press image shows the chat: 'Let's plan your trip!', the user writes 'Need flight to Krabi tmrw!', it replies 'Here you go!' with a sideways-scrolling row of photo flight cards tagged 'Live Price'.\nThe 10 Dec release note opens with 'Introducing Agoda's AI Assistant… go from \"Where should I travel?\" to a confirmed booking—all in one conversation… Tap the Agoda's AI Assistant icon'.\nComplaints: 7 of the 150 recent reviews mention AI. Six are about AI customer service ('10 days of AI-generated replies, zero accountability', 'the AI just ends the call', 'several levels of AI' just to reach a hotel). One is '1★ DONT NEED AI' (28 Nov 2026). Overall rating 4.8 from 180,497.",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/agoda/shots/01.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/agoda/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/official/agoda_klook_press.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id440676901",
+    "https://www.agoda.com/press/1509063/",
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=440676901/sortby=mostrecent/json"
+   ]
+  },
+  {
+   "gap": "Trip.com TripGenie: opening screen not described",
+   "channel_used": "Trip.com listings in the US, HK, SG and JP stores (v8.62.2, 11 Dec 2026); the TripGenie web page via WebFetch; Trip.com's official newsroom UI images; Apple's recent-reviews feed (150 reviews, 12 Jul to 13 Dec 2026). The live web chat was blocked (HTTP 432).",
+   "finding": "TripGenie appears in none of the four listings' screenshots or descriptions. The US home shows only a small 'Trip.Planner' icon in the second icon row. HK screenshot 8 is a human trip-planning request form (旅程策劃) with phone and email fields.\nThe only official UI images are from June 2024. They show:\n- A voice bar at the bottom of home: 'Give me a 3-day itinerary in Bangkok' / 'Go ahead, I'm listening…'.\n- An itinerary page with a sunset temple hero photo, Map/Edit/Share chips, Overview/Day tabs, stop cards with ratings and a round robot-avatar button.\n- An add menu (Attractions/Hotels/Flights/Notes) and a share sheet with a Collaborate toggle.\nThe web page's headline is 'Beyond conversations: AI weaves your dream trips', and its suggested prompts are generic (roaming charges, motion sickness, flight upgrades, delayed baggage). No camera or voice control is described there.\nComplaints: 6 recent AI mentions, all about being pushed to an AI support agent ('You can't reach real person, they constantly force usage of their AI agent', 3 Dec 2026). Also: 'AI pictures of hotels should be banned as they are very misleading' (2★, 31 Oct 2026).",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/tripcom/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/tripcom_hk/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/official/tripgenie_2024_demo.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id681752345",
+    "https://apps.apple.com/hk/app/id681752345",
+    "https://sg.trip.com/tripgenie",
+    "https://www.trip.com/newsroom/tripgenie-new-features-2/",
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=681752345/sortby=mostrecent/json"
+   ]
+  },
+  {
+   "gap": "TripGenie 'Live Guide' on the Gemini Live API: unconfirmed (only the Google Cloud page title had loaded)",
+   "channel_used": "Google Cloud customer story in the Japanese locale (the full English body loads there), plus Trip.com's 20 Jul 2026 release on aap.com.au (full text loaded this time)",
+   "finding": "Confirmed in Trip.com's own words: 'Trip.com also employs Gemini Live API to support TripGenie's \"Live Guide\" feature, enabling real-time voice and multimodal interactions… TripGenie can serve as a personal tour guide, showing users around and responding to their questions in real time… they can simply take a photo or ask orally.' Company figures: '3X user growth and a 73% increase in the 7-day retention rate'. Voice translation covers 14 languages. The page is undated.\nThe 20 Jul 2026 release adds: 'With TripGenie's Image Recognition, travellers can use their camera to identify attractions and instantly gain more information.'\nI found no screenshot or video of the Live Guide screen.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://cloud.google.com/customers/tripgenie?hl=ja",
+    "https://www.aap.com.au/aapreleases/cision20260720ae07684/"
+   ]
+  },
+  {
+   "gap": "Google Ask Maps on-screen layout (the TechRepublic article was blocked)",
+   "channel_used": "Google Maps US listing (screenshots 2, 4 and 6; 4.7 from 7,506,074; v26.50.1, 11 Dec 2026) and frames from the official demo clips embedded in Google's Ask Maps blog post",
+   "finding": "Ways in: an 'Ask Maps' chip under the search bar, and an 'Ask' button on every place sheet next to Directions and Start.\nThe chat is a bottom sheet over the live map. It greets the user by name ('Hi, Elise. Ask anything, about anywhere.') and offers three suggested prompts, such as 'Plan an air-conditioned art walk in Downtown Phoenix'.\nEach answer is a vertical scroll of:\n- an inline route map with named pins and micro-notes ('Cameron Trading Post — Great for a late lunch');\n- a drive card ('2 hr 34 min · $5.50 tolls · via US-89 N') with a directions button;\n- place cards: name, ★4.8 (14k), 'Open · Closes 5 PM', a three-photo mosaic, and directions and save buttons;\n- bullets that quote the user's own saved list ('It's saved in your \"want to go\" list with a note: \"Try the garlic bread\"') and 'Reviewers say…' with reviewer avatars;\n- booking time chips ('Today · 4 guests 6:30 PM 6:45 PM 7:00 PM…').\n'Ask a question' with a mic stays pinned at the bottom.\nThe place sheet adds a 'Know before you go (New!)' block of AI bullets drawn from reviews.\nGoogle's footnote on every clip: 'Some sequences shortened and simulated. Results may vary.'",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/gmaps/pair_ask_place.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/official/frames_askmaps_3.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/gmaps/sheet.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id585027354",
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/"
+   ]
+  },
+  {
+   "gap": "Ask Maps availability in Japan (earlier entry listed only the US, India and Europe)",
+   "channel_used": "Google Japan blog, Impress Watch, Google Maps JP App Store listing",
+   "finding": "Ask Maps launched in Japan as 「マップに相談」 on 7 Aug 2026, rolling out over several weeks. You open it by tapping the Ask Maps icon. The Gmail link is off by default, and past conversations are remembered when history is on.\nNeither Google nor Impress gives a Japanese tourism example: the examples are the Grand Canyon, Seattle and Sydney.\nThe Japanese App Store listing (4.5 from 1,802,496) has 4 screenshots, and none shows Ask Maps: navigation, nearby restaurants, a place sheet with photos, and shared lists. On the US listing, Ask Maps is screenshot 2.",
+   "basis": "read_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/gmaps_jp/sheet.jpg"
+   ],
+   "source_urls": [
+    "https://blog.google/intl/ja-jp/products/connect-communicate/japanese-ask-maps/",
+    "https://www.watch.impress.co.jp/docs/news/2131621.html",
+    "https://apps.apple.com/jp/app/id585027354"
+   ]
+  },
+  {
+   "gap": "Lens with Gemini in Maps: what is on screen from the camera",
+   "channel_used": "The official image and alt text in Google's Lens-with-Gemini blog post, plus the poster frames the post displays. The demo itself is a YouTube embed, which was blocked.",
+   "finding": "The live camera points at an unmarked dark doorway with a staircase. A viewfinder bracket frames it, an orange restaurant pin sits on it, and a card floats above with an interior photo (a wooden bar with shelves) and 'Sendo · 4.6★ (480) · Sushi restaurant · Open · Closes 11 PM'. In other words, it shows what is behind the door.\nThe alt text names the voice prompts 'What is this place and why is it so popular?' and 'What's the vibe inside?'.\nJapan: Lens in Maps (AR labels) reportedly rolled out in Japan in Oct 2023, but that comes from search-result excerpts of Google's Canada blog and ITmedia, which I did not open. No 2026 source confirms the Gemini question layer in Japan; it is documented for the US (from Nov 2025).",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/official/lens_crop.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/official/lens_post_images.jpg"
+   ],
+   "source_urls": [
+    "https://blog.google/products/maps/gemini-navigation-features-landmark-lens/"
+   ]
+  },
+  {
+   "gap": "Google Talking Tours interface and quality (the TechRadar body did not load; details came from search summaries)",
+   "channel_used": "Operated it in the headless browser (desktop) through artsandculture.google.com",
+   "finding": "The flow:\n- Start, then a topic carousel (Archeology / Cultural Institutions / Landmarks / Nature, with sub-chips Famous Landmark and Stadium), then a list or map.\n- With Landmarks selected, the list shows '85 locations'. The only one in Japan is Tokyo Tower; there is no Kyoto.\n- A site opens as full-screen real Street View (here: Tokyo Tower's indoor observation deck with red steel trusses, big windows and the Minato skyline).\n- A toast says 'It's a panoramic image, please move around and take a snapshot'. A white shutter sits at bottom centre; link and share are bottom-left; ask (raised hand), volume and subtitles are bottom-right. The footer reads 'Responses are generated by AI and may contain inaccurate or harmful content.'\nAfter I pressed the shutter (without panning), two caption cards appeared at bottom-right within 8 seconds:\n- 'Perhaps you didn't realize that Tokyo Tower's iconic white and international orange color scheme is mandated by aviation law… It was famously modeled after the Eiffel Tower, yet ingeniously engineered to be lighter and more resistant to seismic activity.'\n- 'It might surprise you to learn that this observation deck features floor panels integrated with reinforced glass specifically designed to offer visitors a thrilling vertigo experience…'\nNeither mentions anything in the frame, and no glass floor is visible.\nThe ask button produced three generic chips: 'What year was the tower officially completed?', 'How much does the entire structure weigh?', 'What is the exact height of the observation deck?'.\nThe browser ran headless, so I could not hear the audio; captions only.",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/shots/01_talkingtours_tokyotower_open.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/shots/04_talkingtours_tokyotower_narration.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/shots/05_talkingtours_tokyotower_snapshot_narrating.png",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/shots/06_talkingtours_tokyotower_ask.png"
+   ],
+   "source_urls": [
+    "https://artsandculture.google.com/experiment/talking-tours/8AGlfzgsYmBeIA"
+   ]
+  },
+  {
+   "gap": "Mindtrip: what is on screen and in use (from a feature page only); web chat not tried",
+   "channel_used": "Mindtrip US listing (7 screenshots; 4.7 from 908; v24.1, 10 Dec 2026) and Apple's recent-reviews feed. The web chat was blocked by a verification wall.",
+   "finding": "Screens in order:\n- Screenshot 1: 'Your personal travel assistant, working for you.' over an 'Ask anything…' bar with + and mic buttons and a voice-wave button.\n- Onboarding: 'Hi, Elsa! Tell me a bit about how you like to travel.' under a large voice orb, with chips ('Modern boutique hotels', 'Local gems only').\n- Tab bar: Home / Chat / Trips / Explore / Profile.\n- Booking: 'Mindtrip is browsing American, Delta…' then 'Confirm Booking'.\n- Trip hub 'Tokyo' with a pagoda hero photo and rows for Up Next / Chats / Ideas / Itinerary / Bookings / Media / Trip Preferences.\n- On-trip pushes: 'Looks like your flight is delayed. Want me to move your dinner reservation to 8 p.m.?' and rain-day indoor ideas.\nNo map appears in any phone screenshot.\nComplaints:\n- 'Great for planning, not great for using on your trip… Laggy and slow… would benefit a lot from some sort of \"Today\" view' (2★, 23 Oct 2025, a two-week Japan trip).\n- 'took forever to generate anything and then said it failed. I had to close and restart the app' (3★, 27 Mar 2026).\n- 'keeps giving Southwest as the cheapest option… even if you correct the AI, it still doesn't listen' (1★, 26 May 2026).",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/mindtrip/sheet.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id6503107567",
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=6503107567/sortby=mostrecent/json"
+   ]
+  },
+  {
+   "gap": "Layla: in-app look, and the Expedia acquisition resting on one affiliate site",
+   "channel_used": "The new Layla listing (id6758730467: 4.6 from 222; v1.1.0, 16 Dec 2026), Expedia Group's investor-relations release, and the old askLAYLA listing (now HTTP 404 in the US store)",
+   "finding": "The first screen is a round photo of a real-looking woman as the persona, a prompt card ('A family trip for a safari with 4 kids to South Africa with direct flights and beach side hotels under $1500.'), a Start button, a large lilac mic and 'Trusted by 1m+ travellers'.\nThe trip view has a numbered route map on top, a timeline of photo stop cards below, and a toast 'Layla just optimize your route'.\nThe hotel page shows a photo, €105/night, and a 'Rating Snapshot' with 'Layla found a better price' and rating bars.\nThe end screen reads 'Book this Trip with our Experts' with five human faces, '39+ hours planning time saved' and 'Booking with Expert'.\nComplaint: 'I added all of my hotels… it would not include them… kept putting in other hotels that I did not book' (3★, 10 Jun 2026).\nExpedia's release confirms the acquisition: 'SEATTLE, July 31, 2026 - Expedia Group today announced that it has acquired Layla'. It does not say whether Layla stays a standalone product.",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/layla_new/sheet.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id6758730467",
+    "https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-acquires-Layla-accelerating-its-AI-powered-trip-planning-and-booking-strategy/default.aspx"
+   ]
+  },
+  {
+   "gap": "SmartGuide, VoiceMap and Questo: what the screen looks like in use (text-only before)",
+   "channel_used": "US App Store listing screenshots and on-page reviews for SmartGuide (v8.6382, 13 Dec 2026), VoiceMap (4.8 from 3,473; v16.1.0, 10 Dec 2026) and Questo (4.8 from 2,998; v6.01.43, 13 Dec 2026)",
+   "finding": "SmartGuide:\n- A Paris map with photo-thumbnail pins and green category icons.\n- A stop page with a hero photo, an audio scrubber (01:23 / 02:36) and the transcript text below.\n- A map of Europe dotted with guide portrait avatars.\n- A stop page with 'Play audio' and a '201 m' chip.\n- Newest complaint on the page: 'Tried the 3 day trial while at machu piccu… it didn't play (except for an ad)… I read the first three stops out loud to my wife' (1★, 7 Oct 2026).\nVoiceMap:\n- Start screen: a full-bleed photo of the start point (Castel Sant'Angelo), '0m to start', one red 'Start tour', Get Directions, and Force Start / Resume Tour / Virtual Playback, with 'Bring headphones | Charge your device'.\n- During the tour: 'Up Next 55m Castel S Angelo', a slim map with a red route and your dot, a photo thumbnail, podcast-style controls (15-second skips, 1x speed) and '9 | Towards Castel S Angelo'.\n- Museum mode shows a strip of location photos. Explore lists Japan with 9 tours.\n- Review: 'The added pictures were incredibly helpful, allowing me to quickly identify the focus of each story and direction.'\nQuesto:\n- The map is the game board ('69 m TO CHECKPOINT', 'Scout a quest spot').\n- A puzzle uses a photo of a real inscription ('The answer is on the wall in front of you'), answered with letter tiles (M-A-R-T-I-R-I).\n- Then team modes, a city picker, a story card with a Bernini portrait, and an 'OFFLINE' badge.\n- Complaint: 'The puzzles were either entirely inane or so tricky'.",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/smartguide/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/voicemap/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/questo/sheet.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id318062323",
+    "https://apps.apple.com/us/app/id852027939",
+    "https://apps.apple.com/us/app/id1216630504"
+   ]
+  },
+  {
+   "gap": "2026 AI narrate-as-you-walk apps, and apps the earlier agent never opened (SelfTour AI, AI TourMate)",
+   "channel_used": "App Store listings with screenshots: Storia (id6804512978), Guidude (id6778813799), AIGuide (id6763531734), Wexplo (id6758920965), AI TourMate (SG id6757154002), SelfTour (id6756697981), Landmark Identifier (id6748235846)",
+   "finding": "Storia (v1.0.2, 8 Oct 2026, 0 ratings):\n- Opens on a map with red dots and 'How are you exploring? → Take me on a tour / Just start walking'.\n- Then 'Composing your tour of Florence — Read 459 places around you / Choosing the ones worth stopping for / Ordering them so you never double back'.\n- The walking view is grey extruded 3D blocks with a red route, a 'Stop 01 of 04 Belvedere' card and a black banner 'Turn right in 50 m'.\n- Tapping a landmark gives a photo card ('CHURCH · 60 M AWAY').\nGuidude (v1.2.0, 21 Oct 2026):\n- Narration text in the second person: 'Look down at these cobblestones for a moment…'.\n- Visible dials: tone Casual / Academic / Storyteller; male or female voice with Preview; length Brief ~80, Standard ~200, Detailed ~400 words; interest sliders.\n- Release note: answers in 'about 2 seconds', words appear as the guide speaks.\nAIGuide (v1.3.2, 26 Oct 2026):\n- A full-bleed photo with 'Today's pick · 1 min walk' and one 'Listen to the story' button.\n- The player card is labelled 'AI-generated · may be inaccurate · Facts checked by hand >' with a 'Report' link and '18 of 20 left' this month.\n- Onboarding line: 'Quietly, when you walk past it'.\nWexplo (v1.4.1, 15 Jun 2026): narration styles Casual / Professional / Storyteller / Kids and Family / Documentary / Uncensored.\nAI TourMate (v1.0.59, 16 Dec 2026):\n- 1–2 minute stories triggered by GPS, built from Wikipedia, Wikidata and Wikivoyage; 20 languages; a driving mode.\n- 'No reliable facts about a place? Auto mode skips it instead of making things up — and you don't pay for it.'\n- A mascot character and narrator profiles by age (Child, Young, Adult, Senior, Family, Custom).\nSelfTour (v1.5.2, 3 Dec 2026, 0 ratings): 57 languages, stories generated in real time.\nLandmark Identifier (v2.1.0, 9 Aug 2026, 1 rating): a camera viewfinder with 'Analysing photo / Finding your landmark / Matching visual details', then a story page with numbered 'Worth knowing' facts, 'Nearby gems' and an AI-voice audio player on a photo card.\nApart from Wexplo (5★ from 1 rating), none of these has a rating yet, so there are no user complaints to report.",
+   "basis": "seen_today",
+   "screenshots": [
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/app6804512978/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/app6778813799/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/app6763531734/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/app6758920965/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/aitourmate/sheet.jpg",
+    "/home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/listings/landmarkid/sheet.jpg"
+   ],
+   "source_urls": [
+    "https://apps.apple.com/us/app/id6804512978",
+    "https://apps.apple.com/us/app/id6778813799",
+    "https://apps.apple.com/us/app/id6763531734",
+    "https://apps.apple.com/us/app/id6758920965",
+    "https://apps.apple.com/sg/app/id6757154002",
+    "https://apps.apple.com/us/app/id6756697981",
+    "https://apps.apple.com/us/app/id6748235846"
+   ]
+  },
+  {
+   "gap": "Priority 3: anything that narrates a real street from the camera or location, especially in Japan",
+   "channel_used": "Operated Kyoto City's Ask Kyoto on a phone viewport. Read Google Japan's Gemini Live camera page, VoiceMap's Japan catalogue and Gion tour page, and the 京都まちさがし listing. Searched in Japanese and English.",
+   "finding": "Nothing I found narrates Shijo-Karasuma (or any Kyoto street) from the camera or from location.\nWhat exists:\n- Gemini Live with the camera, marketed by Google Japan exactly as a street guide: '初めての街を散策中…スマホが瞬時にガイドになります。街のランドマークや店頭の光景、料理を映せば…詳しい情報を教えてくれます…スマホを動かすと、その映像に合わせて Gemini Live は提供する情報が更新され' (on a walk in an unfamiliar town the phone becomes a guide; point it at a landmark, a storefront or a dish; the answer updates as you move the phone). Footnote: check accuracy, users 18+.\n- TripGenie Image Recognition and Live Guide (text claims only, see above).\n- GPS narrators that work anywhere (AI TourMate, Storia, AIGuide, SelfTour). They depend on OpenStreetMap and Wikipedia coverage, and none shows a Kyoto example.\n- Human-written located audio: VoiceMap lists 25 Japan tours, 8 of them in Kyoto. 'The Best of Gion District' is by Mayako Yuasa, described as Kyoto-born and city-certified: 31 locations over about 2 km, starting at the Izumo-no-Okuni statue at the east end of Shijo Ohashi, 4.8 from 177, category score 'Sense of Place 98%', $11.99. No tour covers Shijo-Karasuma, Nishiki or Pontocho.\n- 京都まちさがし (JP, v1.3.1, 14 Dec 2026, 0 ratings): a Kyoto map app with site-researched entries and an 'Apple Intelligence による観光ガイド' (a guide generated on the device).\n- Ask Kyoto: see new findings.\nI could not watch any video of a person using a camera AI on a Kyoto street (YouTube was blocked; Bilibili searches found nothing relevant).",
+   "basis": "read_today",
+   "source_urls": [
+    "https://store.google.com/jp/magazine/gemini-camera-updates?hl=ja",
+    "https://voicemap.me/japan",
+    "https://voicemap.me/tour/kyoto/the-best-of-gion-district-geishas-temples-and-kabuki",
+    "https://apps.apple.com/jp/app/id6757095788"
+   ]
+  }
+ ],
+ "new_findings": [
+  {
+   "claim": "Ask Kyoto, tested today, does not answer a street-level question. It is Kyoto City's AI concierge, launched as a trial on 8 Dec 2026.\nFirst screen: a full-height anime avatar (the city mascot 'Kyono Tsukasa') over a blurred street photo, sound muted by default, a picker for 7 languages, an AI-error disclaimer, suggested prompts (etiquette tips, luggage storage, 'places that aren't too crowded', comfortable sightseeing) and 'Enter your question / Send'.\nI asked: \"I'm at Shijo-Karasuma. What is worth seeing within a 10-minute walk?\"\nIt answered with a single inn listing ('Nakajima Inn … Nishiki Market and Gion are also within walking distance. Click here for details'), then 'For more detailed information about the surrounding area, please use this link: Open Google Maps', then a paragraph on 'touristship' etiquette. It named no sight, showed no photo or map, and the avatar did not change.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://global.kyoto.travel/en/askkyoto/",
+    "https://kyoto.travel/en/news/trial-launch-of-ai-tourist-information-service-ask-kyoto/"
+   ]
+  },
+  {
+   "claim": "Google Maps is in an AI backlash right now. 15 of the 150 most recent US App Store reviews (written 10–15 Dec 2026) mention AI or Gemini, and all are 1–3★. Complaints:\n- a new AI navigation voice with 'vocal fry' and 'no way to change the voice';\n- mispronounced street names and longer or looping routes;\n- 'the giant ai button in the bottom is annoying';\n- 'Every five minutes, unprompted, it'll take over my speakers and say \"I wish I could help, please turn on your microphone.\"'\n- 'Why would I want AI generated suggestions… No option to turn it off'.\nLesson: a voice that speaks unasked and cannot be silenced is being punished by users this month.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=585027354/sortby=mostrecent/json"
+   ]
+  },
+  {
+   "claim": "Google's flagship 2026 3D view (Immersive Navigation, in the official clips) is not photoreal. It is a clean, light-grey or pastel model of extruded buildings with lanes, crosswalks, traffic lights and trees, seen from a low chase camera that dives from the flat 2D map into the city. Named landmarks ('Bargain Shoes', 'Freeway Park') and street names sit on the scene. Storia's walking view likewise uses grey 3D blocks.\nIn both, the stylised 3D is only the 'where do I turn' layer, and the place itself is always shown by photos on cards. No product I saw uses a block model as the thing the guide talks about.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/",
+    "https://apps.apple.com/us/app/id6804512978"
+   ]
+  },
+  {
+   "claim": "Labelling accuracy on screen is now standard practice, and the guide is allowed to say nothing. Examples:\n- AIGuide prints 'AI-generated · may be inaccurate · Facts checked by hand >' on every narration, with a Report link.\n- AI TourMate skips any place with no reliable facts rather than inventing a story, and does not charge for it.\n- Ask Kyoto, Talking Tours and Google's Japanese Gemini Live page each carry an error disclaimer.\n- Google's own demo clips are footnoted 'Some sequences shortened and simulated.'",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://apps.apple.com/us/app/id6763531734",
+    "https://apps.apple.com/sg/app/id6757154002",
+    "https://global.kyoto.travel/en/askkyoto/"
+   ]
+  },
+  {
+   "claim": "Reach of the assistants on YouTube, from the search results page (which loaded; the watch pages did not):\n- Google's 'Introducing Ask Maps' (1:07): 278K views, about 9 months old.\n- Trip.com Group's own TripGenie videos are tiny: 'From Questions to Solutions: How TripGenie Powers Every Step of Your Trip' (1:55) has 245 views; 'Too many attraction ticket options? Just ask TripGenie' (0:31) has 169.\n- A search for 'Klook Bee AI' returns no Klook video at all, only unrelated 'Bee' wearables.\n- A Japanese video titled 'Google マップAIに京都の旅程を聞いたら「開館を確認」…公式では休館' (asked Google Maps AI for a Kyoto itinerary; it said 'confirmed open', but the venue was officially closed) by ずんだもんとめたんのAI教室, about 4 weeks old, 15 views. I saw the title only and could not watch it.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.youtube.com/results?search_query=Introducing%20Ask%20Maps",
+    "https://www.youtube.com/results?search_query=TripGenie%20Trip.com%20AI%20assistant",
+    "https://www.youtube.com/results?search_query=Klook%20Bee%20AI",
+    "https://www.youtube.com/results?search_query=AI%20%E8%A6%B3%E5%85%89%E3%82%AC%E3%82%A4%E3%83%89%20%E3%82%A2%E3%83%97%E3%83%AA%20%E4%BA%AC%E9%83%BD"
+   ]
+  },
+  {
+   "claim": "Across Klook, Agoda and Trip.com, every review complaint that mentions AI is about AI customer service: being blocked from a human, from cancelling, or from reaching the hotel. None is about the planning assistant. Klook's Bee, Agoda's assistant (introduced in the app on 10 Dec 2026) and TripGenie are barely visible to reviewers. In the big booking apps, users are meeting AI first as the wall between them and a human.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=961850126/sortby=mostrecent/json",
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=440676901/sortby=mostrecent/json",
+    "https://itunes.apple.com/us/rss/customerreviews/page=1/id=681752345/sortby=mostrecent/json"
+   ]
+  },
+  {
+   "claim": "Google Arts & Culture's AI City Guide pilot (27 Jan 2026) covers 11 cities, including Tokyo and Osaka but not Kyoto. You pick a time frame and one of 12 interest categories. It has no voice narration, and the web page now says it is available only in the app.",
+   "basis": "read_today",
+   "source_urls": [
+    "https://blog.google/company-news/outreach-and-initiatives/arts-culture/city-guide-and-comic-postcards/",
+    "https://artsandculture.google.com/city-guide"
+   ]
+  },
+  {
+   "claim": "Klook's press image for its Meta Muse booking release (Japan debut) is a stock photo of Mt Fuji over Lake Kawaguchi with no product UI. Klook has published no picture of a conversational assistant in any channel I could reach.",
+   "basis": "seen_today",
+   "source_urls": [
+    "https://www.klook.com/newsroom/klook-meta-muse-agentic-travel-booking/"
+   ]
+  }
+ ],
+ "corrections_to_earlier_research": [
+  {
+   "earlier_claim": "Talking Tours: 'The narration is tied to the frame the user chose, not to the site in general' (reported example: a boat on the river)",
+   "correction": "In my run at Tokyo Tower, both narration captions were general tower trivia (aviation-law paint colours, modelled on the Eiffel Tower, seismic design, a claimed reinforced-glass floor). Neither mentioned the steel truss, windows or skyline in the frame, and the claimed glass floor is not visible. The suggested questions were generic facts (year completed, weight, deck height). This is one run without panning, so frame-tied narration may happen elsewhere, but it is not reliable.",
+   "source": "Operated today; /home/user/wt-impl/artifacts/realism-01/decision-materials/ai-guides/shots/05_talkingtours_tokyotower_snapshot_narrating.png"
+  },
+  {
+   "earlier_claim": "Talking Tours 'Limited to a fixed set (~55 landmarks reported in 2024-25 coverage)'",
+   "correction": "Today the list shows '85 locations' with the Landmarks topic selected. It mixes landmarks, stadiums, Jeddah houses and Gyeongju sites. The only site in Japan is Tokyo Tower; there is no Kyoto.",
+   "source": "https://artsandculture.google.com/experiment/talking-tours/8AGlfzgsYmBeIA (operated today)"
+  },
+  {
+   "earlier_claim": "Klook Bee 'twice as likely to convert' seen only in a search summary",
+   "correction": "Verified on Klook's own newsroom page dated 3 Nov 2026 (the release for its merchant-side K.ai): 'Travelers who used Bee were twice as likely to convert as those who did not.' It is still a company claim with no method given.",
+   "source": "https://www.klook.com/newsroom/ai-agent-for-merchants/"
+  },
+  {
+   "earlier_claim": "The older 'K.AI' consumer chatbot is undated and unverified",
+   "correction": "Klook's current US and HK listing screenshots show a floating round purple robot button labelled 'K.Ai' on product pages, so some consumer AI entry point exists. Since 3 Nov 2026, 'K.ai' is also the name of Klook's merchant back-office agent. The listing does not show what the consumer button does or whether it is Bee.",
+   "source": "https://apps.apple.com/us/app/id961850126 (screenshot 3)"
+  },
+  {
+   "earlier_claim": "Layla's acquisition by Expedia Group rests on a single affiliate-funded review site",
+   "correction": "Confirmed by Expedia Group's own investor-relations release on 31 Jul 2026, with coverage by Skift and PhocusWire. Terms were not disclosed. The old askLAYLA listing (id6447275100) now returns 404 in the US store; the live app is 'Layla – AI Trip Planner' (id6758730467, Layla AI GmbH, 4.6 from 222).",
+   "source": "https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-acquires-Layla-accelerating-its-AI-powered-trip-planning-and-booking-strategy/default.aspx"
+  },
+  {
+   "earlier_claim": "TripGenie 'Live Guide' is unconfirmed beyond a search snippet (cloud.google.com showed only its title)",
+   "correction": "Confirmed. The Japanese-locale version of the Google Cloud story loads the full English text: Live Guide runs on the Gemini Live API and acts as 'a personal tour guide, showing users around and responding to their questions in real time'. Company figures: 3x users and +73% 7-day retention. The screen itself remains unseen.",
+   "source": "https://cloud.google.com/customers/tripgenie?hl=ja"
+  },
+  {
+   "earlier_claim": "Ask Maps availability: 'US and India 12 Mar 2026, 30+ European countries announced 16 Nov 2026'",
+   "correction": "Japan is missing from that list. Ask Maps launched in Japan as 「マップに相談」 on 7 Aug 2026, with a staged rollout and Gmail linking off by default. The Japanese App Store listing does not show it in any screenshot.",
+   "source": "https://blog.google/intl/ja-jp/products/connect-communicate/japanese-ask-maps/"
+  },
+  {
+   "earlier_claim": "Pattern: 'The real place is on screen immediately, as real imagery… nobody uses an abstract stand-in where a photo exists'",
+   "correction": "This needs a nuance.\n- Agoda's assistant and Mindtrip open on a question with no place on screen.\n- Ask Kyoto opens on an anime avatar over a blurred photo.\n- Google Immersive Navigation and Storia show the city as stylised grey or pastel 3D blocks.\nThe accurate pattern: abstract 3D is used only as a labelled wayfinding layer (lanes, turns, names on the scene, a low moving camera). Whenever a specific place is being described or sold, it appears as photos on a card with rating and hours.",
+   "source": "Official clips from the Google Ask Maps post; Storia listing screenshots 5–6; Agoda listing screenshot 2"
+  },
+  {
+   "earlier_claim": "Agoda: 'The release does not describe the opening screen'",
+   "correction": "Seen today: a bottom sheet over home with the logo, 'What are you looking for today?' and three text suggestion cards (Itinerary / Hotels / Activities, all about Bangkok). Answers come as a sideways-scrolling row of photo cards tagged 'Live Price'. The release note dated 10 Dec 2026 tells users to 'Tap the Agoda's AI Assistant icon'.",
+   "source": "https://apps.apple.com/us/app/id440676901"
+  }
+ ],
+ "still_blocked": [
+  {
+   "source": "Klook Bee assistant screen (any view of it)",
+   "why": "klook.com returns HTTP 403 to the headless browser. No App Store screenshot in the US, HK, SG or JP stores shows Bee. The newsroom has no UI image. YouTube search shows no Klook Bee video. Bee only exists inside the app, which cannot be installed here.",
+   "attempts": [
+    "https://www.klook.com/en-US/ (browser, phone): HTTP 403",
+    "Klook listings in US, HK, SG and JP stores: Bee absent",
+    "https://www.klook.com/newsroom/ai-agent-for-merchants/ and the Meta Muse release: text only, stock photo",
+    "YouTube search 'Klook Bee AI': no Klook result",
+    "Bilibili search 'Klook AI': nothing relevant"
+   ]
+  },
+  {
+   "source": "YouTube watch pages (official Ask Maps, TripGenie and Lens-with-Gemini demos)",
+   "why": "Every watch page returned 'Our systems have detected unusual traffic from your computer network… not a robot'. I stopped there: no downloader, no alternative front-end, no retries. The search results page itself loaded, so video titles, channels and view counts are seen_today.",
+   "attempts": [
+    "https://www.youtube.com/watch?v=5PPiXyAV-Ro (Introducing Ask Maps): challenge",
+    "https://www.youtube.com/watch?v=Z4MKeFi_Lt8 (TripGenie, Trip.com Group): challenge"
+   ]
+  },
+  {
+   "source": "TripGenie web chat (sg.trip.com/tripgenie in the browser)",
+   "why": "HTTP 432 with a 'whaleguard blockId' bot block. Stopped. (WebFetch of the same URL returned static page text only.)",
+   "attempts": [
+    "Headless browser, Pixel 7 profile: HTTP 432"
+   ]
+  },
+  {
+   "source": "Mindtrip web chat (mindtrip.ai/chat)",
+   "why": "Shows 'Additional Verification — Help us keep our platform safe. Please complete the verification to proceed.' Stopped; no query sent.",
+   "attempts": [
+    "Headless browser, desktop: verification wall"
+   ]
+  },
+  {
+   "source": "Layla web chat (layla.ai/chat)",
+   "why": "HTTP 429 'Vercel Security Checkpoint — Failed to verify your browser'. Stopped.",
+   "attempts": [
+    "Headless browser, phone: Vercel checkpoint"
+   ]
+  },
+  {
+   "source": "App-only features: Ask Maps, Lens with Gemini, Agoda AI Assistant, TripGenie Live Guide, Mindtrip, Storia, Guidude, AIGuide, Google Arts & Culture City Guide",
+   "why": "None can be installed or operated in this container. Only the publishers' listing screenshots, official images and clips were available. City Guide's web page now says app-only.",
+   "attempts": [
+    "https://artsandculture.google.com/city-guide: 'City guide is available now in the Arts & Culture App'"
+   ]
+  },
+  {
+   "source": "ORA (オンサイトラジオAI), a Japanese location-triggered AI radio guide (search snippet says made by an Akita University lab)",
+   "why": "The listing id6746374852 returns HTTP 404 in both US and JP stores, and no other page about it was found. It may have been withdrawn.",
+   "attempts": [
+    "apps.apple.com/us and /jp id6746374852: 404",
+    "WebSearch in Japanese: only Akita University's older 'きつねあるき' walking app"
+   ]
+  },
+  {
+   "source": "Guidel (id6479697130) and 'AI Tour Guide' (JP id6448667682) App Store listings",
+   "why": "Guidel: 404 in the US store. AI Tour Guide: HTTP 429, then 404 on retry.",
+   "attempts": [
+    "listing.py fetches"
+   ]
+  },
+  {
+   "source": "Talking Tours audio",
+   "why": "Headless browser without audio capture: I read the captions but did not hear the voice, so voice quality and pacing are unassessed.",
+   "attempts": [
+    "Subtitles toggled on; captions logged"
+   ]
+  },
+  {
+   "source": "Bilibili demos (TripGenie, Klook, Chinese tourists using a camera AI in Japan)",
+   "why": "Search pages load as a normal viewer, but six queries found nothing relevant. No video page was opened.",
+   "attempts": [
+    "search.bilibili.com: 'AI导游 京都', 'AI 视频通话 讲解 景点 日本', '携程 AI 行程助手', 'Trip.com TripGenie', 'Klook AI', 'AI导游 实时讲解 拍照 景点 2026'"
+   ]
+  },
+  {
+   "source": "breakingtravelnews.com (Trip.com July 2026 release); curl access to voicemap.me",
+   "why": "HTTP 403. The same Trip.com release was read in full on aap.com.au, and VoiceMap was read through WebFetch instead.",
+   "attempts": [
+    "curl: 403"
+   ]
+  },
+  {
+   "source": "Internet Archive",
+   "why": "Not attempted, as instructed (it resets connections from this container).",
+   "attempts": []
+  }
+ ]
+}

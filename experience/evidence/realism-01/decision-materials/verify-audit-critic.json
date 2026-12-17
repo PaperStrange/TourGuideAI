@@ -1,0 +1,189 @@
+{
+ "verdicts": [
+  {
+   "claim": "README Verdict 1 / records effort_split: of 14,106 inserted lines, 270 are product source (11 files, 117 deletions; evidence+sprints+docs 12,134; tools+tests 1,702)",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: `git diff e50c0a4..b25a6f1 --shortstat` = 97 files, 14,106 ins; `-- experience/src` = 11 files, 270 ins/117 del; `-- experience/evidence experience/sprints experience/docs` = 60 files, 12,134; `-- experience/tools experience/tests` = 1,702. Caveat: the audit wrote `..HEAD`, but HEAD is now 6ee5dae, which gives 104 files / 15,535; the numbers reproduce only against b25a6f1. About 59 of the 270 lines are home/discovery/room fixes that are not on the published page."
+  },
+  {
+   "claim": "README Verdict 1 / records: none of the product-source changes touch the scene, imagery or camera",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "Scene: true. seen_today: the 2 Dec build at its Mitsui stop (verify-audit-critic/before-desktop-mitsui-stop.png) shows the same picture as the pilot's stop 1 (after-desktop-scene.png). No geometry, material or pack file is in the diff. Camera and imagery: false. read_today: commit 22659cf (K1) moved 'mitsui-rhythm' to the front of MOMENTS (experience/src/content/perspectives.js: e50c0a4 ids at lines 22/51/81, b25a6f1 at 29/59/91). That changed the opening 3D view from the crossing to the cropped facade, and the landing still from perspectives/daiya-rhythm.jpg to mitsui-rhythm.jpg (img src, seen_today). c7c34d6 changed camera input: live-view.js:17 zoomGesture 'ctrl', plus create-game.js help text. The reorder is what produced the 'worse first impression' the README itself reports."
+  },
+  {
+   "claim": "README Verdict 1: in two weeks nothing about how the place looks changed; the pilot is the grey block model from several storeys up, with no sky, people or signs, the scene the user rejected on 27 Oct",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "seen_today: after-phone-scene (walk) and after-desktop-scene show a taupe-grey gridded facade from high above, a black road, a hedge and an arcade canopy, a pale grey void where sky should be, no person and no readable signage. The model is identical to the 2 Dec build at the same stop. read_today: journey-review-20261027.md:7 'finds the buildings and roads rigid and unrealistic'. The pilot's facade matches the walk.html scene in hands-on-review/six-sight-walk.png (seen_today). One correction: the '2 December build' is gh-pages bbd87fb, whose perspective assets were last published on 19 Oct (3362d6c)."
+  },
+  {
+   "claim": "README Verdict 2: the captured building demo praised on 14 Nov (D21) and the photo-based Kyoto surface are not on the pilot page and not linked from it",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "seen_today: the link lists on the landing and journey pages of the live pilot (after-phone-walk.json) and on the live home page (demo-home-desktop.json) contain no previews/ link. They contain index, walk.html, travel.html, credits, OSM/Panoramax sources and Google Maps (home only). read_today: the praised demo is previews/realism-01 (Knock Community Hall, published by gh-pages 794ab33 on 14 Nov); agent-checkpoint.md:557 at b25a6f1 reads 'approved the current demo's texture and lighting'."
+  },
+  {
+   "claim": "README Verdict 2: the user's own R27 decision D7 (walk plus captured-surface close-up) was never built",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: value-test-increment.md:170 'Decided: (c)'; :345 RW2 'K5 not started'. `git grep -iE 'surface|rank-70|panoramax|audio|speech' b25a6f1 -- experience/src/perspective/` returns nothing."
+  },
+  {
+   "claim": "README Verdict 3: the guide writes about a photograph the visitor may not see, and the page says so",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: perspective.js:40 'The guide wrote the note from the licensed street photograph credited below; the view on this page is not that photograph.' The sentence sits inside 'About this place', which is collapsed by default (seen_today). The problem is worse than either file says: the credited Panoramax link on the page (api.panoramax.xyz/.../items/8fa8dca2...) returns Content-Type application/json, so a visitor who clicks it gets a raw data file, not the picture (read_today with curl)."
+  },
+  {
+   "claim": "README Verdict 4 / critic: notes grew from about 15-20 (README) or 14-22 (critic) words to 53-60",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/critic.json",
+   "note": "read_today with verify-audit-critic/wordcount.mjs: the remarks were 14, 18 and 23 words at e50c0a4 and are 53, 60 and 58 at b25a6f1. The 'fact' lines grew from 16-17 to 37-39 words. The direction and the after range are exact. Both before ranges are slightly wrong (the top is 23), which does not change the conclusion. The live stop-1 note measured 53 words (seen_today)."
+  },
+  {
+   "claim": "README Verdict 4: on a phone the 3D view is about a quarter of the screen and scrolls away when the note opens",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "seen_today (Pixel 7): the canvas is 363x227 on a 412x839 screen in both builds, which is 27% of the height and 24% of the area. Confirmed. But the 3D leaving the screen is the unchanged layout, not a sprint effect. After tapping the note button the page sits at scrollY 497 with about 20 px of canvas showing in the pilot, and at scrollY 467 with about 55 px in the 2 Dec build (after2/before2-phone-walk.json). The longer note changes one thing: before, the whole canvas and the whole note fit on one screen; after, at most 173 of 226 px of canvas can stay in view. After 'Continue' on the phone the canvas sits fully above the viewport (top -329 px), so the critic is right that the walk to stop 2 plays out of sight. On desktop, note and 3D sit side by side and both stay visible."
+  },
+  {
+   "claim": "README Verdict 5: the sprint made the page a test instrument: one stop instead of three with the best notes behind an offer, a locked note with hints, a score form at the end, Ctrl to zoom, eight link variants",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "Added in R27 (read_today and seen_today): the one-tab start and the 'Two more moments nearby / Continue / Finish here' offer (40cdb49); lock hints and arrival toast (1efeece); Ctrl+scroll zoom (c7c34d6); 8 links ('EN/ZH x walk/story x continue=0', perspective-release/README.md:25). Already in the 2 Dec build (seen_today): the locked note button and the 1-5 'How enjoyable was this experience?' form at the end (before-phone-walk.json, finish step). The repository records several of these as the user's own decisions: D14 'offer to continue' (value-test-increment.md:177), D11 start with remark A on the Mitsui corner (:174), and the scroll/Ctrl change made 'at the user's request' (perspective-release/README.md:51; agent-walkthrough/README.md). The README does not say who decided."
+  },
+  {
+   "claim": "README Verdict 6 / records: 19 of 29 R27 commits are plans, protocols and records",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "read_today: `git rev-list 5fb0515^..b25a6f1` gives 29 commits; e03df8c is outside that range. The 19 listed commits touch no experience/src file. Nuance: 5fb0515 and b017387 add review scripts (tools/hands-on-review) and 904f3ce adds tools/perspective-release/verify-hosted.mjs, so they are records plus tooling, not 'records only'. The 2/2/6 split also reproduces."
+  },
+  {
+   "claim": "Records effort_split: of the six source commits, two are pre-sprint fixes of 'mostly unpublished homepage/room/discovery code' and four change what a visitor sees",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "read_today: f7b0cf4 changes only experience/src/perspective/main.js (mode-assignment and re-save fixes), and it shipped in the pilot. Only 005727d is mostly home/room/discovery code that stayed unpublished (perspective-release/README.md:45-47)."
+  },
+  {
+   "claim": "README Verdict 6: the first two days went to a size trial the user rejected",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: the K2 commits are 9a62d00 (7 Dec) and 47b5e24 (8 Dec), and nothing shipped: the hosted first view is still 4,493,752 B, which is 4 MiB + 299,448 (value-test-increment.md:166). But on day 1 the content rewrite K1 (22659cf, 7 Dec 09:14Z) and the walkthrough pilot (590d7d9) also landed, and K3 followed on 9 Dec 04:29Z. The user had chosen D3(i) 'accept a stated, reviewed lossy trade-off' before the trial (value-test-increment.md:166) and rejected the q98 candidate only after reviewing it."
+  },
+  {
+   "claim": "README: scheduled work silently did not run for 93 hours / records: the branch had no commit for 93.5 hours",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: the no-commit gap is exact: d5923c6 at 2026-12-10T06:36:48Z to 1efeece at 2026-12-14T04:06:49Z = 93 h 30 min. The README's wording, though, equates that gap with failed scheduled work. The gap includes Sat 12 and Sun 13 Dec, when nothing was scheduled (D6: sprint Mon 7-Fri 18; the kickoff list has no weekend tasks). What failed was six scheduled sessions on 10-11 Dec, and the check-ins were stopped as well, so no warning went out (value-test-increment.md:336-340; agent-checkpoint.md:26-30 at b25a6f1). The same account is in the project memory note on scheduled runs; I verified it from the repository, not from memory."
+  },
+  {
+   "claim": "README Verdict 6: release reports led with pass counts that say nothing about quality",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: perspective-release/README.md opens with provenance, then a verification table (24/24, 8/8, 78/78), and the update table reads 245/245, 106/106, 79/79, 17/17, 20/20. The session's own task-list entries for K7 and 68cc9e7 also lead with counts. Fairness: the same report states plainly at :41-49 that K4/K5 are not built, G2/G3 are not met and there was no real-device check."
+  },
+  {
+   "claim": "README Verdict 7 / records: the 2 Dec hands-on review called the scene 'Grey boxes with repeated windows'",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: hands-on-review/README.md:51 (H2) quotes it verbatim. Nuance: H2 describes the six-sight walk (walk.html, six-sight-walk.png), not perspective.html. seen_today: the pilot renders the same Mitsui facade, and H2's own 'why it matters' column applies it to 'the 3D arm of any test'."
+  },
+  {
+   "claim": "README Verdict 7 / records: the market research listed AI narration as a commodity, said to compete on a human guide's way of seeing, and called the human 3D-vs-photo test the cheapest decisive step, not byte work",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "read_today: research/competitive-landscape-20261202.md:142-146 (the 'specific human guide's way of seeing' passage), :180 ('AI narration | Commodity'), :190-192, :108-111."
+  },
+  {
+   "claim": "README Verdict (headline): 'lacklustre' is accurate; 'worse than at the start' is accurate for the first impression and wrong only for the text of stops 2 and 3",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "seen_today: the first impression is worse. The landing promise fell from 'Three observations, one small loop' to 'One building, one short note'; the first frame went from the crossing with a hat-and-orange-backpack figure, a tree and three tabs to one cropped facade with no figure and one tab. The instruction 'Take in the whole building' sits beside a frame that cuts the building at the top and right. 'Wrong only for the text' is too narrow, though. The pilot also fixed the 3D view capturing page scroll on desktop (user-requested), replaced 'Studio sample' filler with sourced notes, and fixed the trial-record bugs (f7b0cf4). The slower arrival (2.5-3.7 s locally before vs 12.5-24 s live after) is not a fair comparison, because one side is served locally and both use software rendering."
+  },
+  {
+   "claim": "README Limits: the delivery lead spot-checked the audit's key numbers and quotes against the repository (all matched)",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "read_today: the headline numbers do match (29 commits, 19/2/2/6, 270, 14,106, 12,134, 93.5 h, 63 findings / 5 fixed, the time-label and ID collisions). Other things do not: 43 rather than 46 SHA-256 table rows; 9,378 rather than 9,052 JSON lines; the 'two mostly unpublished fixes' (f7b0cf4 shipped); 'none touch imagery or camera' (the K1 reorder); 'no Maps handoff' (a footer link exists). I cannot see what the delivery lead actually checked."
+  },
+  {
+   "claim": "Records L12: stated status times are later than the commits that record them, and decision IDs are reused with different meanings",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "read_today: `git log -S` shows 'Status 14 Dec 05:00 UTC' introduced by 904f3ce, committed 04:16:46Z, and 'about 05:40 UTC' introduced by 28702d3, committed 04:28:18Z. ID collisions: decisions.md:27 D21 (preserve texture/lighting) vs value-test-increment.md:315 D21 (resume start); decisions.md:31 D25 (pixel comparison) vs value-test-increment.md:184 D25 (publish pilot)."
+  },
+  {
+   "claim": "Records: 63 walkthrough findings, 5 fixed, the rest untriaged; three simulated personas preferred Map & story",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "read_today: agent-walkthrough/README.md lists W-A 17, W-B 26 and W-C 20 defects (63). Three must-fixes were fixed, and two should-fixes 'at the user's request'. The README says 'The other should-fix findings and notes are not yet triaged one by one' and that all three would come back to Map & story. These are AI role-plays, not people."
+  },
+  {
+   "claim": "Records: evidence apparatus of 46 SHA-256 table rows across seven R27 evidence READMEs and 9,052 lines of committed JSON check output",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "read_today: across the 7 evidence READMEs changed in e50c0a4..b25a6f1 I count 43 table rows containing a 64-hex hash (10+9+8+6+2+7+1), and 9,378 inserted lines in 15 JSON files (5,717 of them in one browser-suite result). Remark drafts: 265+362 = 627 lines (exact); plan 351 lines and protocol 213 lines (exact). The proportion argument holds; two numbers are a little off."
+  },
+  {
+   "claim": "Records L09 / README: the pilot has no Maps handoff, no next action and nothing to share",
+   "verdict": "overstated",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/records.json",
+   "note": "seen_today: both builds have the footer link 'Maps & real-world walking' to travel.html?stops=crossing,mitsui,mufg. read_today: the travel source builds Google Maps URLs (experience/src/travel/maps.js:25). I did not open travel.html live. 'Preview & share' exists for the visitor's own saved moment and is greyed until a moment is saved (seen_today). It is weak and easy to miss, but it is not absent."
+  },
+  {
+   "claim": "Critic: after the sprint the Mitsui wall is a slightly lighter grey with a fine tile pattern (a visible difference from before)",
+   "verdict": "refuted",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/critic.json",
+   "note": "seen_today: the 2 Dec build at its Mitsui stop (before-desktop-mitsui-stop.png) has the same light tiled wall, framing and crop as the pilot's stop 1 (after-desktop-scene.png). The critic compared different stops: the 2 Dec page opens on the crossing, where the Mitsui wall is in shadow at the left edge."
+  },
+  {
+   "claim": "Critic: first 30 seconds. Before opens on the whole crossing with a small figure, tree and three tabs; after opens on one cropped grey facade with no figure and one tab; note button below the fold; 3D window 363x227",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/critic.json",
+   "note": "seen_today: before-phone-scene.png, after-phone-scene (walk), before-desktop-scene.png and after-desktop-scene.png. The note button is not in the first phone viewport. Arrival waits: 2.5-3.4 s for the local before build on the phone, 12.5-12.9 s for the live pilot on the phone and 24.2 s on desktop (software rendering, not comparable, as the critic said). After the offer, tabs read '01 The spaces between the windows / 02 One street, two sides / 03 Two columns, again'."
+  },
+  {
+   "claim": "Critic: stops 2 and 3 appear only after 'Keep exploring' then 'Continue'; the journey ends on a 1-5 questionnaire labelled 'This reflection is about Walk & look only'; story mode prints 'Illustrated view - not a photograph' twice with three sliders",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/critic.json",
+   "note": "seen_today: the offer text is 'Two more moments nearby / Continue / Finish here' and the reflection text appears in after-phone-walk.json. In after-phone-story-scene.png the label is printed as a badge and again as a caption, above Zoom / Across / Up-down sliders, and the view is darker brown. The old build shows the same duplicate (hands-on-review/perspective-map-story.png). The same end form exists in the 2 Dec build without the arm label."
+  },
+  {
+   "claim": "Critic: the approved demos give the 3D most of the screen (1358x522 of 1440x900), offer Streamed / Original ~30 MB, 'Start look-around' and 'Ready to explore'; the Kyoto study has a Photograph / 3D toggle, four positions, 'Load the 3D surface' (3.85 MiB) and lab-report text",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/critic.json",
+   "note": "seen_today: in demo-realism-01-desktop.png the canvas is exactly 1358x522, showing a photographic red-brick hall with a white steeple, shingles, trees and sunlit grass in a black void. demo-kyoto-source-review-desktop.png opens by default on a real street photograph (Position 68: glass curtain wall, blue sky); the 3D surface needs a click. The page text includes '66,755 triangles', '341.33 MiB' and '1.16 / 255'. The building demo is in Innisfil, Ontario, Canada, not Kyoto."
+  },
+  {
+   "claim": "Critic: one 404 in the console that could not be identified",
+   "verdict": "confirmed",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/critic.json",
+   "note": "seen_today: one 404 console error on both the before (local) and after (live) pages, while no request for the page's own files failed. Most likely the favicon: perspective.html declares no icon, and /favicon.ico returns 404 on github.io and on the local server (read_today with curl). It predates the sprint and is harmless. The exact URL was not captured, so the identification is likely, not proven."
+  },
+  {
+   "claim": "Critic: the home page presents the model better (374x428 phone preview, Daylight/Night, 'Look closer', walker figure); the Chinese version is complete and natural; on desktop, moving ends on a blank grey roof",
+   "verdict": "unverified",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/critic.json",
+   "note": "Not checked today, to stay within the screenshot budget. I loaded the live home page only for its links."
+  },
+  {
+   "claim": "README 'What users of other products expect' (map apps, AI guides, content platforms)",
+   "verdict": "unverified",
+   "source_file": "/home/user/wt-impl/experience/evidence/realism-01/pilot-review/README.md",
+   "note": "Outside this verification. I did not open ai-guides.json, map-apps.json, content-platforms.json or their web sources. The README itself says no agent operated the apps."
+  }
+ ],
+ "missing": [
+  "Who decided. Many features the README blames on 'the sprint' are recorded as the user's own decisions: D3(i) accept a lossy trade-off (which launched the two-day trial), D11 start on the Mitsui corner, D14 one moment plus an offer, D15-D17 all-AI notes with the longer AR-2 and D-1 chosen, D25 publish without K4/K5, and the Ctrl-zoom/scroll change 'at the user's request' (value-test-increment.md:166,174-180,184; perspective-release/README.md:51). These approvals were given on draft text and plan tables, never on the rendered page. The lesson for planning is to show the actual screen before asking for approval. Neither file says this; read_today.",
+  "The one sprint change to how the page looks was K1's reorder (22659cf), which put the Mitsui facade first. It caused the cropped, figure-free opening frame that both files call the worse first impression. It is a content-order choice the user approved (D11), reversible in minutes, not a renderer problem. Both files say no change touched the camera or imagery; read_today and seen_today.",
+  "The 'before' is not a build from 2 December. gh-pages bbd87fb served perspective assets last published on 19 Oct (3362d6c) until the pilot replaced them on 14 Dec. The arrival lock, the 1-5 form, the duplicate 'not a photograph' label, the walk.html link and the phone layout that hides the 3D under the note all predate R27; read_today and seen_today.",
+  "The approved look cannot simply be put on the page. The praised demo is Knock Community Hall in Canada, and no Kyoto capture of that quality exists. The only Kyoto capture is the 4-photo surface (66,755 triangles, 634 untextured faces, 'fragments float on a blank background', hands-on H1). Meanwhile licensed real photographs of this exact corner are already public: the Kyoto study opens on one, and Panoramax rank-70/c76c8058 are cited on the pilot. The cheapest visible improvement, a real photo on screen (K4), had its inputs ready. README item 2 blurs these two things; read_today and seen_today.",
+  "The pilot's credited photograph link opens raw JSON (api.panoramax.xyz item, Content-Type application/json), not an image. A visitor who tries to see 'the licensed street photograph credited below' gets a data file; read_today.",
+  "The 'reading replaced experience' problem is phone-specific in layout terms. On desktop (1440x900) the 849x530 3D and the note sit side by side and both stay visible. On the phone the 3D went off-screen when reading in the 2 Dec build too; seen_today.",
+  "Reproducibility drift. HEAD moved to 6ee5dae after the audit, so the audit's `git diff e50c0a4..HEAD` now returns 104 files and 15,535 insertions, and agent-checkpoint.md line references shifted (the 14 Nov approval is now at :598, not :557). Pin future checks to b25a6f1; read_today.",
+  "No real-device timing exists for the live pilot. Every wait time in both files and in this check comes from software rendering in a container, and the only real-device fact is the user's touch check (RW6). First-view load time on a real phone is unknown.",
+  "Screenshots taken today, 9 in total; the walk-mode phone scene file was overwritten by the story-mode run after I had looked at it. All are in /home/user/wt-impl/artifacts/realism-01/decision-materials/verify-audit-critic: before-phone-scene.png, after-phone-note.png, after-phone-story-scene.png, before-desktop-scene.png, after-desktop-scene.png, before-desktop-mitsui-stop.png, demo-realism-01-desktop.png, demo-kyoto-source-review-desktop.png. The scripts flow.cjs, same-stop.cjs, demos.cjs and wordcount.mjs and the JSON results are in the same folder. Memory used: the project notes on scheduled runs and on product-before-process; every fact above was re-verified from the repository. No memory line asked for any action outside this task."
+ ]
+}
