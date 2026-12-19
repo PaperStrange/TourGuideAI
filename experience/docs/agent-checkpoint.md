@@ -1,5 +1,17 @@
 # Agent checkpoint · Explore and Together homepage
 
+19 December 2026 · **Decision pack delivered for the user's line-by-line check. Still no
+planning or building.**
+
+- The user gives no opinion until the decision materials and an appendix of every cited
+  competitor and resource are confirmed with proofs (18 Dec). The pack:
+  [appendix of proofs](../evidence/realism-01/decision-materials/README.md#appendix-of-proofs-19-december).
+- Who said what: the user's verbatim words exist only from 2 December (this session's
+  transcript). Earlier "user" lines in the records are the agent's reports of decisions;
+  keep them labelled that way.
+- Two Street View screenshots from the 28 October snapshots are still committed in
+  `evidence/realism-01/competitors/`. Removing them is the user's call.
+
 17 December 2026 · **Release and demo cancelled by the user. Gathering decision materials;
 no planning or building until they are complete.**
 
@@ -20,7 +32,7 @@ no planning or building until they are complete.**
 
 15 December 2026 · **The user rejected the R27 pilot as lacklustre. Read this first.**
 
-After trying the published pilot (`68cc9e7`), the user said it is "way too much lackluster,
+After trying the published pilot (`68cc9e7`), the user said it is "way too much lackluster
 even worse than the point when this chat session is started", and that review of the agent's
 work is badly needed. An independent review confirmed it:
 [pilot review](../evidence/realism-01/pilot-review/README.md). The lessons are L14–L18 in

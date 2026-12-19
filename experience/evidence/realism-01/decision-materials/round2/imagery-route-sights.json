@@ -1,0 +1,419 @@
+{
+ "sights": [
+  {
+   "sight": "Shijo-Karasuma crossing",
+   "coordinates": "135.759719 E, 35.003658 N (city-packs/kyoto-shijo/pack.json corridor.originUdeg). Basis: read_today. This point is 23.6 m from route edge 1, because the route starts at the Mitsui node. The crossing's east crosswalk in places.json is 135.759946, 35.003659.",
+   "panoramax": "read_today/seen_today. api.panoramax.xyz/api/search with a ±150 m bbox and limit 1000 returned 153 items, 152 of them within 150 m: 29 are 360 and 123 flat. Everything is by Irvin Chen, CC-BY-SA-4.0, dated 17, 19 and 21 Feb 2026 at 09:26–11:38 JST, so all day and none at night. Nearest item 3.0 m; nearest 360 4.8 m. The 360s (Insta360 ONE RS, 6080x3040) are a car-roof capture: the roof and its reflection fill the lower frame (seen in thumbnails). The flat frames (4032x3024, EXIF 'Mapillary Sequence Downloader v5') were shot from inside a car, with dashboard and windscreen in frame. Best IDs: 360 b01f572f-460f-4a30-b004-9b1a676825b6 (rank 72, 4.8 m) and c76c8058-9bb1-48dc-9ac9-8b5a17deaa4e (rank 58, 9.4 m); flat e69fda8b-1367-4907-869b-51f14e73f401. Nothing was captured after the 2 Dec audit (connector-route-sources). The 36 IDs missing from that audit lie 100–141 m from the route and come from the same Feb 2026 collections.",
+   "commons": "read_today. A 150 m geosearch returned 118 files (42 within 50 m). Licences: CC0 69, CC BY-SA 4.0 12, CC BY 2.0 10, CC BY 4.0 9, CC BY 3.0 9, CC BY-SA 2.0 4, CC BY-SA 3.0 4, PD 1. None is NC. Dates: 74 from 2025–26, 15 from 2020–24, 29 earlier. Many are station interiors (NatsuTV). Best three, with the licence checked in each file page's wikitext: (1) File:JP Japan Kyoto morning walk 09am Shijo Street June 2026 N13P 103.jpg, HAGAT hOMSZE, {{self|cc-zero}}, 24 Jun 2026 09:14, day, category 'Shijō Karasuma'. (2) File:Kyoto Dia Building at Shijo-Karasuma intersection 20210103183825.jpg, inunami, {{cc-by-2.0}}, 3 Jan 2021 18:38, night. It is already in the project registry as daiya-exterior-2021. (3) File:Karasuma shijo 01.JPG, Hide1228, {{self|cc-by-sa-4.0}}, 13 Mar 2016 10:45, day, road signs and the crossing.",
+   "mapillary": "seen_today. The public viewer at z18 shows very dense coverage on every arm. Clicking the centre opened pKey 538162547591619, 'Image by drivephotograph', 'Sep 20, 2020'. It is a day image from a car, looking down Karasuma, with the 四条烏丸 sign visible; flat and reasonably sharp. Round 1 recorded pKey 1299756511683740 (yasunari, Jul 13, 2025). With the 360-only filter and age colours on, Karasuma-dori shows a green 360 track ('New (< 2 yrs)'). The Shijo-dori 360 track is in the 'Old (> 4 yrs)' colour. No login wall or block.",
+   "other_open": "KartaView keyless /2.0/photo with the ±150 m bbox: 0 photos, apiCode 600 (read_today). Openverse API: blocked. HTTP 429 says 'Request was throttled. Please register with our API', with an anonymous search limit of 10/day, so I stopped (read_today).",
+   "best_candidates": [
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:JP_Japan_Kyoto_morning_walk_09am_Shijo_Street_June_2026_N13P_103.jpg",
+     "licence": "CC0 1.0 (file page: {{self|cc-zero}})",
+     "attribution": "HAGAT hOMSZE, CC0, via Wikimedia Commons",
+     "date": "2026-06-24 09:14",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/shijo-karasuma-crossing-1-commons.jpg",
+     "note": "seen_today. Crossing with a route-186 sign and the glass corner building. This is not the restricted June 21 series."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Kyoto_Dia_Building_at_Shijo-Karasuma_intersection_20210103183825.jpg",
+     "licence": "CC BY 2.0",
+     "attribution": "inunami, CC BY 2.0, via Wikimedia Commons (Flickr)",
+     "date": "2021-01-03 18:38",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/shijo-karasuma-crossing-2-commons.jpg",
+     "note": "Already in public/content-evidence/facade-references.json (daiya-exterior-2021). It looks almost the same as the Mitsui night photo taken 40 s earlier. Which building is which is still unresolved, as the round-1 critic flagged."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Karasuma_shijo_01.JPG",
+     "licence": "CC BY-SA 4.0",
+     "attribution": "Hide1228, CC BY-SA 4.0, via Wikimedia Commons",
+     "date": "2016-03-13 10:45",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/shijo-karasuma-crossing-3-commons.jpg",
+     "note": "2000x1125, 5.7 m from the route"
+    },
+    {
+     "source": "Panoramax",
+     "url": "https://api.panoramax.xyz/#focus=pic&pic=b01f572f-460f-4a30-b004-9b1a676825b6",
+     "licence": "CC-BY-SA-4.0",
+     "attribution": "Irvin Chen / Panoramax, CC BY-SA 4.0",
+     "date": "2026-02-17 11:18 JST",
+     "night": false,
+     "eye_level": false,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/shijo-karasuma-crossing-pnx-1-b01f572f.jpg",
+     "note": "360 shot from a car roof; the roof fills the lower hemisphere"
+    },
+    {
+     "source": "Mapillary (viewer screenshot only)",
+     "url": "https://www.mapillary.com/app/?lat=35.003654881735&lng=135.75970073065&z=17&pKey=538162547591619",
+     "licence": "CC BY-SA per Mapillary Terms (round-1 record gap-map-apps.json; not re-read today)",
+     "attribution": "drivephotograph / Mapillary",
+     "date": "2020-09-20",
+     "night": false,
+     "eye_level": false,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/mapillary/img-shijo-karasuma-crossing.png",
+     "note": "Car-mounted. No image file was downloaded."
+    }
+   ],
+   "gaps": "No pedestrian-height open 360 exists. The open 360s are car-roof Panoramax from Feb 2026, already in the repo. Open night stills are thin: inunami 2021, plus HAGAT's 21 June 2026 18:35 series, which D19 restricts (frame 28 reserved; frames 30/31/32/37 inspection-only). Which bank building sits on which corner is still unverified. Commons categories label Mike Peel's 'At Kyoto 2024 138.jpg' as Kyoto Dia Building, not Mitsui."
+  },
+  {
+   "sight": "Mitsui frontage",
+   "coordinates": "135.7599457 E, 35.0037600 N (geography.json sights[0], osm:node:4600871814, route edge 1). Basis: read_today.",
+   "panoramax": "read_today/seen_today. The ±150 m bbox returned 148 items, all within 150 m: 29 360 and 119 flat. Same Irvin Chen CC-BY-SA-4.0 collections, 17/19/21 Feb 2026, daytime. Nearest item 21.1 m, nearest 360 25.3 m (c76c8058). The 360s are car roof; the flat frames are dashboard views from inside a car, looking south down Karasuma with the columned stone corner on the left (seen). Best IDs: 360 cfb2abc3-20d6-405c-8bab-8f0e9e2c4986 (21 Feb, rank 42, 33.8 m) and c76c8058-9bb1-48dc-9ac9-8b5a17deaa4e; flat 61bf54bc-2478-4c33-ab9f-ff331715e445 (21.2 m from the route). Ranks 57–59 and 68–72 are already used or reserved in the repo (round-1 inventory).",
+   "commons": "read_today. A 150 m geosearch returned 219 files (71 within 50 m). Licences: CC0 166, CC BY-SA 4.0 13, CC BY 2.0 11, CC BY 3.0 9, CC BY 4.0 9, CC BY-SA 2.0 6, CC BY-SA 3.0 4, PD 1. 171 are from 2025–26, mostly HAGAT hOMSZE and TKdows 2026 bulk CC0. Category:Kyoto Mitsui Building has 17 files and 2 subcategories, including HAGAT frames 28–32. Best three, licences checked on each file page: (1) File:Sumitomo Mitsui Banking Corporation Kyoto Branch & Shijo Branch & Fushimi Branch.jpg, Suikotei, {{self|cc-by-4.0}}, 4 Jan 2026 13:18, day, ground-floor SMBC frontage. It is already in the registry as mitsui-frontage-2026. (2) File:Kyoto Mitsui Building night 20210103183745.jpg, inunami, {{cc-by-2.0}}, 3 Jan 2021 18:37, night. Already in the registry as mitsui-exterior-2021. (3) File:Mitsui Sumitomo Kyoto 三井住友銀行 京都支店.jpg, Whitecatsarea, {{self|cc-by-sa-3.0}}, 10 Feb 2014 12:20, day in rain; the whole building with its columned corner portal. Only 1280x960.",
+   "mapillary": "seen_today. Very dense coverage. A click opened pKey 182130210429622, 'Image by arosawa', 'Mar 28, 2018'. It is a day, pedestrian, flat view under the building's covered colonnade, with glass shopfronts and stanchions. Moderate sharpness.",
+   "other_open": "KartaView bbox: 0 photos (read_today). Openverse: blocked by HTTP 429, registration required. Other files in the Mitsui category not in the top three: 'Shijo Karasuma North Side.jpg' (Haruno Akiha, 22 Sep 2008, GFDL plus CC BY-SA 3.0/2.5/2.0/1.0 on the file page, day). 'DownTown of Kyoto（Karasuma）.jpg' (Nryate 2021, CC BY-SA 4.0, 1024x768). HAGAT frame 29 (CC0, 21 Jun 2026 18:52, dusk): same family as the reserved frame 28.",
+   "best_candidates": [
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Sumitomo_Mitsui_Banking_Corporation_Kyoto_Branch_%26_Shijo_Branch_%26_Fushimi_Branch.jpg",
+     "licence": "CC BY 4.0",
+     "attribution": "Suikotei, CC BY 4.0, via Wikimedia Commons",
+     "date": "2026-01-04 13:18",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/mitsui-frontage-1-commons.jpg",
+     "note": "Already in the registry. Close-up of the frontage only."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Kyoto_Mitsui_Building_night_20210103183745.jpg",
+     "licence": "CC BY 2.0",
+     "attribution": "inunami, CC BY 2.0, via Wikimedia Commons (Flickr)",
+     "date": "2021-01-03 18:37",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/mitsui-frontage-2-commons.jpg",
+     "note": "Already in the registry. The file page also carries the category 'January 2012 in Kyoto', which contradicts its 2021 date."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Mitsui_Sumitomo_Kyoto_%E4%B8%89%E4%BA%95%E4%BD%8F%E5%8F%8B%E9%8A%80%E8%A1%8C_%E4%BA%AC%E9%83%BD%E6%94%AF%E5%BA%97.jpg",
+     "licence": "CC BY-SA 3.0",
+     "attribution": "Whitecatsarea, CC BY-SA 3.0, via Wikimedia Commons",
+     "date": "2014-02-10 12:20",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/mitsui-frontage-3-commons.jpg",
+     "note": "New to the project. In Category:Kyoto Mitsui Building. Low resolution."
+    },
+    {
+     "source": "Panoramax",
+     "url": "https://api.panoramax.xyz/#focus=pic&pic=cfb2abc3-20d6-405c-8bab-8f0e9e2c4986",
+     "licence": "CC-BY-SA-4.0",
+     "attribution": "Irvin Chen / Panoramax, CC BY-SA 4.0",
+     "date": "2026-02-21 11:37 JST",
+     "night": false,
+     "eye_level": false,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/mitsui-frontage-pnx-1-cfb2abc3.jpg",
+     "note": "360 from a car roof"
+    },
+    {
+     "source": "Mapillary (viewer screenshot only)",
+     "url": "https://www.mapillary.com/app/?lat=35.003755678696&lng=135.75994095693&z=17&pKey=182130210429622",
+     "licence": "CC BY-SA per Mapillary Terms (round-1 record)",
+     "attribution": "arosawa / Mapillary",
+     "date": "2018-03-28",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/mapillary/img-mitsui-frontage.png",
+     "note": "Pedestrian view under the colonnade"
+    }
+   ],
+   "gaps": "No current open night image except the restricted HAGAT June 21 series, which has five files in the Mitsui category. No open pedestrian 360. Full-building open stills are old (2008, 2014) or small. Building identity at the crossing rests on Commons categories, which I did not verify."
+  },
+  {
+   "sight": "Nishiki Market (west portal)",
+   "coordinates": "135.7625989 E, 35.0049985 N (geography.json sights[1], osm:node:5554417552, edge 8). Basis: read_today.",
+   "panoramax": "read_today. The ±150 m bbox returned 0 items (HTTP 200, empty features).",
+   "commons": "read_today. A 150 m geosearch returned 93 files (8 within 50 m). Licences: CC BY 2.0 36, CC BY-SA 2.0 26, CC0 14, CC BY 4.0 10, CC BY-SA 4.0 7. Dates: 15 from 2025–26, 30 from 2020–24, 48 earlier. Most are food or stall close-ups, with few wide arcade views. Best three, licences checked on each file page: (1) File:Entrance, Nishiki Market, Kyoto - Oct 11, 2026.jpg, Nori Norisa, {{cc-by-4.0}}, 11 Oct 2026 10:34, day, 4284x5712. Already in the registry as nishiki-entrance-2026. (2) File:At Kyoto 2024 229.jpg, Mike Peel, {{Cc-by-sa-4.0}}, date field '2024-06-24 21:32:54.711+09:00', night. The west portal mural looks east down the lit, shuttered arcade. (3) File:Nishiki Market with shops opening, Kyoto, August 2019.jpg, NevinThompson, {{self|cc-by-sa-4.0}}, 20 Aug 2019, day, arcade interior, 2.5 m from edge 11.",
+   "mapillary": "seen_today. Coverage exists along Nishiki-koji, with a wandering GPS-noisy pedestrian trace south of it. A click opened pKey 804899867111451, 'Image by arosawa', 'Mar 28, 2018'. It is a day, pedestrian, flat view inside the crowded arcade looking east, with faces blurred. Mapillary's 360-only filter shows no 360 dots inside the market (seen_today, whole-route map).",
+   "other_open": "KartaView bbox: 0 (read_today). Openverse: blocked by HTTP 429. Also seen: 'Japan 2010 IMG 1727 (5372623353).jpg' (CC BY 2.0, 2010, the 錦 portal from Takakura) and 'Market street in Kyoto (53908881071).jpg' (see Tenmangu).",
+   "best_candidates": [
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Entrance,_Nishiki_Market,_Kyoto_-_Oct_11,_2026.jpg",
+     "licence": "CC BY 4.0",
+     "attribution": "Nori Norisa, CC BY 4.0, via Wikimedia Commons (Flickr)",
+     "date": "2026-10-11 10:34",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/nishiki-market-1-commons.jpg",
+     "note": "Already in the registry"
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:At_Kyoto_2024_229.jpg",
+     "licence": "CC BY-SA 4.0",
+     "attribution": "Photograph by Mike Peel (www.mikepeel.net), CC BY-SA 4.0, via Wikimedia Commons",
+     "date": "2024-06-24 21:32 JST",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/nishiki-market-2-commons.jpg",
+     "note": "New to the project. Camera 35.004886, 135.76245, heading 78.7°, 12 m from the route."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Nishiki_Market_with_shops_opening,_Kyoto,_August_2019.jpg",
+     "licence": "CC BY-SA 4.0",
+     "attribution": "NevinThompson, CC BY-SA 4.0, via Wikimedia Commons",
+     "date": "2019-08-20",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/nishiki-market-3-commons.jpg",
+     "note": "Arcade interior, 131 m east of the portal point"
+    },
+    {
+     "source": "Mapillary (viewer screenshot only)",
+     "url": "https://www.mapillary.com/app/?lat=35.004996986155&lng=135.76258895979&z=17&pKey=804899867111451",
+     "licence": "CC BY-SA per Mapillary Terms (round-1 record)",
+     "attribution": "arosawa / Mapillary",
+     "date": "2018-03-28",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/mapillary/img-nishiki-market.png",
+     "note": "The first click attempt missed; this is the second, same file name."
+    }
+   ],
+   "gaps": "No open 360 of any kind inside the arcade, in Panoramax or (per the viewer filter) Mapillary. Panoramax and KartaView have nothing here. Open stills of the arcade interior are mostly food close-ups. Continuous shop-by-shop coverage of edges 9–15 does not exist in any open source checked."
+  },
+  {
+   "sight": "Nishiki Tenmangu approach",
+   "coordinates": "135.7668613 E, 35.0050292 N (geography.json sights[2], osm:node:354840400, edge 15). Basis: read_today.",
+   "panoramax": "read_today/seen_today. The ±150 m bbox returned 14 items, all from producer 'mapcomplete' (CC-BY-SA-4.0) and all flat: 12 from 10 Dec 2025 (Nikon D5300 / OnePlus) and 2 from 8 Jan 2026. They sit at three declared positions 64–89 m from the sight and 24–36 m from route edge 21 (Shinkyogoku). The 2 Dec audit already counted them ('Direct MapComplete origin search: 14 records'). Content: POI photos of ramen and Indian restaurants, menus, bar interiors and two storefronts. EXIF offset is '+00:00', so the time of day is unreliable; the two storefront thumbnails look evening or arcade-lit. Best IDs: bfba404d-7f42-4571-9cad-d9620ae33079 (Ellora storefront, handheld at eye level) and fd294d24-df8a-45bf-9321-7b615fc346b5 (Kyoto Engine Ramen storefront). None shows the shrine. No 360.",
+   "commons": "read_today. A 150 m geosearch returned 154 files (39 within 50 m). Licences: CC0 42, CC BY 2.0 39, CC BY-SA 4.0 26, CC BY-SA 2.0 18, CC BY 4.0 18, CC BY 3.0 8, CC BY-SA 3.0 3. Dates: 42 from 2025–26, 43 from 2020–24, 69 earlier. Best three, licences checked on each file page: (1) File:錦天満宮 (12175552193).jpg, Kang-min Liu, {{cc-by-2.0}} with a FlickreviewR pass, 27 Jan 2014 16:18, day, category 'Ichi-no-torii, Nishiki Tenmangu', 4.1 m from edge 16. (2) File:Kioto, Japonia - Kyoto - Tagzania - 1784951673709.jpg, Urko (Tagzania user 8156), {{Cc-by-sa-4.0}}, date {{Kyotophoto|2026-07-25}}, looks like day, category 'Ni-no-torii, Nishiki Tenmangu', 0.7 m from edge 18. (3) File:Nishiki Tenmangu entrance with lanterns at dusk, Kyoto, August 2019.jpg, NevinThompson, {{self|cc-by-sa-4.0}}, 19 Aug 2019, dusk/night. Its geotag sits on Shijo, 18 m from the route.",
+   "mapillary": "seen_today. Coverage runs along Nishiki-koji to its east end and up the Shinkyogoku/Teramachi arcades. A click opened pKey 1169372190158179, 'Image by jopparn', 'Sep 3, 2019'. It is a day, pedestrian, flat view at the east end of the Nishiki arcade with shoppers. The 360-only filter shows no 360 here.",
+   "other_open": "KartaView bbox: 0 (read_today). Openverse: blocked by HTTP 429. Extra: 'Market street in Kyoto (53908881071).jpg' (Sergiy Galyonkin, CC BY-SA 2.0, FlickreviewR passed, 2024, day, category Ichi-no-torii, Nishiki Tenmangu). Its EXIF position is about 250 m west of the torii, so the geotag does not fit the subject.",
+   "best_candidates": [
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:%E9%8C%A6%E5%A4%A9%E6%BA%80%E5%AE%AE_(12175552193).jpg",
+     "licence": "CC BY 2.0",
+     "attribution": "Kang-min Liu, CC BY 2.0, via Wikimedia Commons (Flickr)",
+     "date": "2014-01-27 16:18",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/nishiki-tenmangu-1-commons.jpg",
+     "note": "The torii at the Nishiki east end. The registry's 2007 Komatsu photo shows the same subject."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Kioto,_Japonia_-_Kyoto_-_Tagzania_-_1784951673709.jpg",
+     "licence": "CC BY-SA 4.0",
+     "attribution": "Urko (Tagzania), CC BY-SA 4.0, via Wikimedia Commons",
+     "date": "2026-07-25",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/nishiki-tenmangu-2-commons.jpg",
+     "note": "The most recent shrine-entrance image found"
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Nishiki_Tenmangu_entrance_with_lanterns_at_dusk,_Kyoto,_August_2019.jpg",
+     "licence": "CC BY-SA 4.0",
+     "attribution": "NevinThompson, CC BY-SA 4.0, via Wikimedia Commons",
+     "date": "2019-08-19",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/nishiki-tenmangu-3-commons.jpg",
+     "note": "Dusk, category 'Files by User:NevinThompson - Night'"
+    },
+    {
+     "source": "Panoramax",
+     "url": "https://api.panoramax.xyz/#focus=pic&pic=bfba404d-7f42-4571-9cad-d9620ae33079",
+     "licence": "CC-BY-SA-4.0",
+     "attribution": "mapcomplete contributor / Panoramax, CC BY-SA 4.0",
+     "date": "2026-01-08 (EXIF offset unreliable)",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/nishiki-tenmangu-pnx-1-bfba404d.jpg",
+     "note": "A Shinkyogoku storefront, not the shrine. Its night look is judged from the image, not from metadata."
+    }
+   ],
+   "gaps": "No 360 of any kind. Panoramax has POI photos only. The approach as walked along edges 9–15 and the turn into Shinkyogoku has no continuous open imagery."
+  },
+  {
+   "sight": "Takase River (at Shijo)",
+   "coordinates": "135.7704716 E, 35.0038821 N (geography.json sights[3], osm:node:5492358876, edge 41). Basis: read_today.",
+   "panoramax": "read_today. The ±150 m bbox returned 0 items.",
+   "commons": "read_today. A 150 m geosearch returned 303 files (48 within 50 m). Licences: CC0 127, CC BY 3.0 43, CC BY-SA 4.0 41, CC BY-SA 2.0 37, CC BY 2.0 30, CC BY-SA 3.0 14, CC BY 4.0 11. Dates: 121 from 2025–26, mostly HAGAT hOMSZE (86) and TKdows 2026; 141 earlier. Most show Shijo-Kawaramachi street scenes and station exits, with few of the river itself. Best three, licences checked on each file page: (1) File:JP 日本 Japan 京都 Kyoto rain n river brown water June 2026 N13P 01.jpg, TKdows 2026, {{self|cc-zero}}, 26 Jun 2026 09:55, day in rain; the Takase channel with stone walls, seen from Shijo; 12.6 m from edge 42. (2) File:Takasegawa River dressed in snow - panoramio.jpg, Xingpichi, {{cc-by-sa-3.0|Xingpichi}} with a Panoramioreview pass, taken 31 Dec 2010, night (lit, in snow). (3) File:Nishikiyamachi-Dori - panoramio.jpg, DVMG, {{cc-by-3.0|DVMG}}, only 'Original upload date 2010-03-31' with no capture date, day in cherry-blossom season. Category 'Entrance 1-A of Kyoto-Kawaramachi Station'.",
+   "mapillary": "seen_today. Extremely dense coverage across the Shijo–Kiyamachi–Kamo cluster. A click opened pKey 806316444599056, 'Image by yasunari', 'Oct 28, 2023'. It is a day, flat, pedestrian view at the Kiyamachi corner. Visible quality is mediocre: a passing bus is motion-blurred across the left half. The 360-only filter shows mixed green (<2 yrs) and old-coloured 360 dots around Kiyamachi. I could not tell at that zoom whether a 360 sits exactly at this river mouth.",
+   "other_open": "KartaView bbox: 0 (read_today). Openverse: blocked by HTTP 429. Already in the repo: HAGAT 'Kawara River June 2026 N13P 220' (registry) and frame 212 (Momiji, material reference); frames 211/213–217 are the same series.",
+   "best_candidates": [
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_rain_n_river_brown_water_June_2026_N13P_01.jpg",
+     "licence": "CC0 1.0",
+     "attribution": "TKdows 2026, CC0, via Wikimedia Commons",
+     "date": "2026-06-26 09:55",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/takase-river-1-commons.jpg",
+     "note": "New to the project. Shows the river itself at the Shijo crossing point (seen)."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Takasegawa_River_dressed_in_snow_-_panoramio.jpg",
+     "licence": "CC BY-SA 3.0",
+     "attribution": "Xingpichi, CC BY-SA 3.0, via Wikimedia Commons (Panoramio)",
+     "date": "2010-12-31",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/takase-river-2-commons.jpg",
+     "note": "The only open night river image found. Old and snowy."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Nishikiyamachi-Dori_-_panoramio.jpg",
+     "licence": "CC BY 3.0",
+     "attribution": "DVMG, CC BY 3.0, via Wikimedia Commons (Panoramio)",
+     "date": "uploaded 2010-03-31 (capture date not stated)",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/takase-river-3-commons.jpg",
+     "note": "Crowded corner in cherry-blossom season, 0.3 m from edge 45"
+    },
+    {
+     "source": "Mapillary (viewer screenshot only)",
+     "url": "https://www.mapillary.com/app/?lat=35.003885&lng=135.7704717&z=17&pKey=806316444599056",
+     "licence": "CC BY-SA per Mapillary Terms (round-1 record)",
+     "attribution": "yasunari / Mapillary",
+     "date": "2023-10-28",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/mapillary/img-takase-river.png",
+     "note": "Motion blur"
+    }
+   ],
+   "gaps": "There is no current open night image of the river mouth and no open 360. The few river-specific stills are from 2010 or are rain shots from June 2026. Barriers, road soffit and water level at the exact anchor are not covered by any open still checked."
+  },
+  {
+   "sight": "Pontocho south entrance",
+   "coordinates": "135.7710767 E, 35.0038978 N (geography.json sights[4], osm:node:5248383670, edge 51). Basis: read_today.",
+   "panoramax": "read_today. The ±150 m bbox returned 0 items.",
+   "commons": "read_today. A 150 m geosearch returned 300 files (104 within 50 m). Licences: CC0 134, CC BY 3.0 48, CC BY-SA 2.0 47, CC BY 2.0 31, CC BY-SA 4.0 15, CC BY-SA 3.0 13, CC BY 4.0 11, CC BY-SA 2.5 1. Dates: 127 from 2025–26, 136 earlier. The alley shots near the mouth date mostly from 2006–07 (Flickr imports). Best three, licences checked on each file page: (1) File:Sanjo Shopping Street, Kyoto, Japan.jpg, Joli Rumi, {{self|cc-by-sa-4.0}}, 7 Nov 2025 19:23, night, 8160x4590, camera 35.003928, 135.771097, heading 162. The title is wrong: the image shows the lit Tōka Saikan and the east end of Shijo, not Sanjo (seen). (2) File:Pontocho by matsuyuki in Kyoto.jpg, matsuyuki, {{Cc-by-sa-2.0}} with a flickrreview pass, taken 29 Sep 2007, description 'night view', looking into the alley at dusk. (3) File:Tōkasai-kan building, Kyoto, 20240820 1748 5194.jpg, Jakub Hałun, {{self|cc-by-4.0}}, 20 Aug 2024 17:48, day; the building beside the alley mouth, 3.5 m from edge 54.",
+   "mapillary": "seen_today. Extremely dense coverage. A click opened pKey 2137834916392082, 'Image by yasunari', 'Jan 15, 2022'. It is a day, pedestrian view inside the Pontocho alley: red lanterns, stone paving and a 謹賀新年 poster. Sharp. The URL carried x/y/zoom parameters; I could not tell from the viewer whether it is a 360.",
+   "other_open": "KartaView bbox: 0 (read_today). Openverse: blocked by HTTP 429. Already in the registry: HAGAT 'Pontocho food street 1157am June 2026 N13P 100/102' (CC0, day).",
+   "best_candidates": [
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Sanjo_Shopping_Street,_Kyoto,_Japan.jpg",
+     "licence": "CC BY-SA 4.0",
+     "attribution": "Joli Rumi, CC BY-SA 4.0, via Wikimedia Commons",
+     "date": "2025-11-07 19:23",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/pontocho-entrance-1-commons.jpg",
+     "note": "The best current night view near the mouth. The mis-titled file means a title search would miss it."
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Pontocho_by_matsuyuki_in_Kyoto.jpg",
+     "licence": "CC BY-SA 2.0",
+     "attribution": "matsuyuki, CC BY-SA 2.0, via Wikimedia Commons (Flickr)",
+     "date": "2007-09-29",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/pontocho-entrance-2-commons.jpg",
+     "note": "Old, but shows the alley interior at night"
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:T%C5%8Dkasai-kan_building,_Kyoto,_20240820_1748_5194.jpg",
+     "licence": "CC BY 4.0",
+     "attribution": "Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+     "date": "2024-08-20 17:48",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/pontocho-entrance-3-commons.jpg",
+     "note": "Landmark at the mouth"
+    },
+    {
+     "source": "Mapillary (viewer screenshot only)",
+     "url": "https://www.mapillary.com/app/?lat=35.003901667&lng=135.771076667&z=17&pKey=2137834916392082",
+     "licence": "CC BY-SA per Mapillary Terms (round-1 record)",
+     "attribution": "yasunari / Mapillary",
+     "date": "2022-01-15",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/mapillary/img-pontocho-entrance.png",
+     "note": "Inside the alley"
+    }
+   ],
+   "gaps": "No open 360. No recent open daytime still looking straight into the mouth from Shijo beyond the registry's HAGAT June 2026 files. Alley-interior stills are mostly from 2006–07."
+  },
+  {
+   "sight": "Shijo Bridge (viewing point)",
+   "coordinates": "135.7715200 E, 35.0039100 N (geography.json sights[5], authored point inside the mapped pedestrian area, edge 54). Basis: read_today.",
+   "panoramax": "read_today. The ±150 m bbox returned 0 items.",
+   "commons": "read_today. A 150 m geosearch returned 265 files (105 within 50 m). Licences: CC0 129, CC BY 3.0 43, CC BY-SA 2.0 33, CC BY 2.0 29, CC BY-SA 4.0 14, CC BY 4.0 10, CC BY-SA 3.0 6, CC BY-SA 2.5 1. Dates: 125 from 2025–26, 110 earlier. Most are views from the bridge up or down the Kamo; views of the bridge structure itself are few and old (DVMG 'Shijoohashi - panoramio.jpg', 2010). Best three, licences checked on each file page: (1) File:Kamo River in Kyoto, 20240820 1748 5192.jpg, Jakub Hałun, {{self|cc-by-4.0}}, 20 Aug 2024 17:48, day, 4761x3157, category 'Quality images of Kyoto', 2.8 m from edge 54. (2) File:鴨川, 京都, 日本, かもがわ, … Kamo River, Kyoto, Japan, Nippon, Nihon (25099673951).jpg, bryan..., {{cc-by-sa-2.0}} with a FlickreviewR pass, 14 Feb 2016 17:37, dusk, lit Pontocho riverfront. (3) File:JP 日本 Japan 京都 Kyoto 鴨川 Kamo River Bridge view 1128am morning June 2026 N13P 15.jpg, HAGAT hOMSZE, {{self|cc-zero}}, 22 Jun 2026 11:31, day; deck lamp and parapet with Tōka Saikan behind.",
+   "mapillary": "seen_today. Extremely dense coverage on and around the bridge. A click opened pKey 719727649970315, 'Image by yasunari', 'Oct 8, 2023'. It is a day, flat view of the Tōka Saikan façade from the bridge's west end. Sharp.",
+   "other_open": "KartaView bbox: 1 photo, id 2634400926 (sequence 11716354, 11 Oct 2026), at 135.77315, 35.005061, about 196 m away. It was already inspected in the repo as a 'Glazed storefront door' crop (qualification/free-sources README). Nothing new. Openverse: blocked by HTTP 429. Already in the registry: HAGAT 'morning walk 09am Shijo Street June 2026 N13P 149' (bridge-2026).",
+   "best_candidates": [
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Kamo_River_in_Kyoto,_20240820_1748_5192.jpg",
+     "licence": "CC BY 4.0",
+     "attribution": "Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+     "date": "2024-08-20 17:48",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/shijo-bridge-1-commons.jpg",
+     "note": "View north from the bridge, high resolution"
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E5%B7%9D,_%E4%BA%AC%E9%83%BD,_%E6%97%A5%E6%9C%AC,_%E3%81%8B%E3%82%82%E3%81%8C%E3%82%8F,_%E3%81%8D%E3%82%87%E3%81%86%E3%81%A8,_%E3%81%BF%E3%82%84%E3%81%93,_%E3%81%8D%E3%82%87%E3%81%86%E3%81%AE%E3%81%BF%E3%82%84%E3%81%93,_%E3%81%AB%E3%81%A3%E3%81%BD%E3%82%93,_%E3%81%AB%E3%81%BB%E3%82%93,_Kamo_River,_Kyoto,_Japan,_Nippon,_Nihon_(25099673951).jpg",
+     "licence": "CC BY-SA 2.0",
+     "attribution": "bryan..., CC BY-SA 2.0, via Wikimedia Commons (Flickr)",
+     "date": "2016-02-14 17:37",
+     "night": true,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/shijo-bridge-2-commons.jpg",
+     "note": "Dusk, not full night"
+    },
+    {
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E9%B4%A8%E5%B7%9D_Kamo_River_Bridge_view_1128am_morning_June_2026_N13P_15.jpg",
+     "licence": "CC0 1.0",
+     "attribution": "HAGAT hOMSZE, CC0, via Wikimedia Commons",
+     "date": "2026-06-22 11:31",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/best-thumbs/shijo-bridge-3-commons.jpg",
+     "note": "On the deck: lamp, parapet and pavement"
+    },
+    {
+     "source": "Mapillary (viewer screenshot only)",
+     "url": "https://www.mapillary.com/app/?lat=35.0039&lng=135.77151111111&z=17&pKey=719727649970315",
+     "licence": "CC BY-SA per Mapillary Terms (round-1 record)",
+     "attribution": "yasunari / Mapillary",
+     "date": "2023-10-08",
+     "night": false,
+     "eye_level": true,
+     "saved_as": "/home/user/wt-impl/artifacts/realism-01/decision-materials/round2/route-imagery/mapillary/img-shijo-bridge.png",
+     "note": "Toward Tōka Saikan"
+    }
+   ],
+   "gaps": "No open 360 in Panoramax or KartaView. No recent open image of the bridge's own structure: piers, rails and deck grade are shown only by 2010 Panoramio uploads. No full-night open image dated after 2016 was found among the files viewed."
+  }
+ ],
+ "could_not_access": [
+  "Openverse API (api.openverse.org): HTTP 429 'Request was throttled. Please register with our API'. Headers show an anonymous search limit of 10/day and retry-after 34386 s. I stopped and did not register.",
+  "Wikimedia Commons API sent repeated HTTP 429s, and one 414 'URI Too Long'. Backing off as Retry-After asked and switching to POST cleared them. All 7 geosearches and metadata for all 833 unique files completed.",
+  "Mapillary: I read only what the public viewer shows (author, date, the image itself). I did not read per-image capture time, is_pano or the image's own licence field, and requested no API token. Night coverage could not be determined from the viewer, because every nearest image opened was daytime. The viewer's 3D pane rendered black under software WebGL.",
+  "Mapillary Terms were not re-read today. Licence and terms statements come from round-1's record artifacts/realism-01/decision-materials/results/gap-map-apps.json (read on 17 Dec).",
+  "Internet Archive: not attempted (unavailable from this container, as the task stated).",
+  "Screenshot budget used in full: 15 browser screenshots, 14 PNGs kept, because one failed Mapillary click was overwritten."
+ ]
+}

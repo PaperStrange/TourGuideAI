@@ -1,0 +1,364 @@
+{
+ "gaps": [
+  {
+   "gap": "Hankyu Karasuma (HK85) exit information; Hankyu's own station map PDF had returned 503 in round 2",
+   "status": "closed",
+   "fact": "I retried the round-2 URL on develop-rail.hankyu.co.jp. It still fails: the connection resets during the TLS handshake. Hankyu serves the same map as https://www.hankyu.co.jp/station/pdf/map/karasuma.pdf, linked from its station page karasuma_map.html, and I downloaded it. NE corner (Mitsui frontage): exit 21 '京都三井ビル烏丸口 三井住友銀行・六角堂 4:40～24:35' and exit 20 '京都三井ビル四条口 東洞院通り 三井住友銀行・ウイングス京都 4:40～24:05', which has an up-only escalator ('上り専用'). Nishiki west entrance: exit 16 '大丸東口 高倉通り(北) 京都文化博物館・錦市場 4:35～24:15'. Exits 13 and 15 are closed. The map draws elevator symbols at exits 24 (LAQUE, NW) and 23 (Shijo Karasuma Bldg east, SW), at the west gate (to the platform), and at exit 19 (FT Square / Mizuho, SE side). It draws none at exits 20 or 21. Station page: 'HK 85 烏丸', ticket windows '6:00~最終'.",
+   "exact_quote": "13番出口はビル建替工事のため、現在閉鎖しております。 / 15 番出口はビル建替工事のため、現在閉鎖しております。",
+   "source_url": "https://www.hankyu.co.jp/station/pdf/map/karasuma.pdf",
+   "source_type": "operator",
+   "as_of": "PDF modified 2026-09-30 (no printed date on map); read 2026-12-19",
+   "basis": "read_today",
+   "note": "Exit labels were read from the PDF text layer and checked on a render (seen_today). Saved as raw/hankyu-karasuma-map.pdf with renders shots/02-hankyu-karasuma-1.png and raw/crop-karasuma-west.png."
+  },
+  {
+   "gap": "Hankyu Kyoto-kawaramachi (HK86) exit numbers and elevator positions (round-2 PDF returned 503)",
+   "status": "closed",
+   "fact": "The map is dated '2026.10'. The only elevator route is from exit 3 ('コトクロス阪急河原町口 四条河原町北東 4:30～24:40') to the east gate (東改札口) and the platform. The barrier-free route is drawn in red, and the wheelchair toilet is inside the gates at the platform's east end. Takase / Kiyamachi: exit 1 '木屋町南出入口 4:40～24:40' and an unnumbered '木屋町北出入口 4:40～24:40'. Tenmangu / Shinkyogoku: exit 9 'ときわビル口 新京極通り 5:00～23:55'. Exit 2 is '京都河原町ガーデン口 四条河原町南東 4:30～24:40'. Exit 10 is closed. The PDF's hidden text layer names exit 10 '藤井大丸口 寺町通り 5:30～23:55'. The station page states the central gate is unstaffed 18:30–19:30.",
+   "exact_quote": "10番出口はビル建替工事のため、現在閉鎖しております。 ／ ＜駅係員不在時間のご案内＞ 18:30~19:30（中央改札口）",
+   "source_url": "https://www.hankyu.co.jp/station/pdf/map/kawaramachi.pdf",
+   "source_type": "operator",
+   "as_of": "map printed '2026.10' (PDF modified 2026-09-28); read 2026-12-19",
+   "basis": "read_today",
+   "note": "Station page: https://www.hankyu.co.jp/station/kawaramachi.html. Renders: shots/01-hankyu-kawaramachi-1.png, raw/crop-kawaramachi-east.png, raw/crop-kawaramachi-west.png (seen_today). Which exit is 'nearest' to each sight is my reading of the map labels against the route coordinates, not an operator statement."
+  },
+  {
+   "gap": "Kyoto City Subway Shijo (K09) exit numbers (did not render in round 2); which exit is nearest the Mitsui frontage; side of Exit 1",
+   "status": "closed",
+   "fact": "The transport bureau's station page lists the exits as text. Exit 1 is '四条烏丸（南東）' with an elevator ('地上～コンコース'), so it is on the SE corner. This matches the bureau's own detour map, which puts the exit ① elevator beside the MUFG (Daiya) building. Exit 2 is SW (COCON), 3 is 烏丸綾小路 NE, and 4 is 烏丸綾小路 SW (elevator). Exits 5 and 6 are at Bukkoji. All subway exits are south of Shijo-dori. Exits 16–26 belong to the Shijo-dori underpass and are not managed by the station: '出入口16 四条通地下道 錦市場'. The subway has no exit on the NE (Mitsui) corner. The nearest street exits there are Hankyu/underpass 20 and 21, both labelled 京都三井ビル.",
+   "exact_quote": "出入口 １ 四条烏丸（南東） コトチカ四条（駅構内） 地上～コンコース バスのりば（四条烏丸 南行） … 四条通地下道の各出入口は駅の管理する出入口ではありません。 ※駅掲示の案内板の内容とは異なります。",
+   "source_url": "https://www2.city.kyoto.lg.jp/kotsu/tikadia/hyperdia/menu0219.htm",
+   "source_type": "operator",
+   "as_of": "構内図 '令和8年10月20日現在'; 駅設備 '平成28年11月21日現在'; read 2026-12-19",
+   "basis": "read_today",
+   "note": "Station opened 昭和56（1981）年5月29日. Gates: 有人 北改札口; 無人 中改札口 (entry only, until 23:15) and 南改札口. The round-2 k09map.pdf is byte-identical today (sha256 5cb3c0a3…, created 2026-10-19)."
+  },
+  {
+   "gap": "Whether the Shijo stair lift (Hankyu underpass link) was removed on 10 Nov 2026, and the year of the replacement elevator",
+   "status": "partly",
+   "fact": "A Transport Bureau notice dated 2026-10-20 says the stair lift is out of use from Tuesday 10 Nov 2026 ('予定', planned). The new elevator is due in early March of Reiwa 9, which is 2027. This settles the year that was missing in round 2. Wheelchair users are told to take a detour via elevators. The detour PDF (created 2026-10-13) shows two routes. Above ground: cross to Hankyu exit ⑲'s elevator on the south side of Shijo-dori (Mizuho). Underground: Hankyu gate → exit ⑲ EV → surface → subway exit ① EV → north gate. No later notice confirms the removal took place. The station-info page (map dated 2026-10-20) still lists the stair-lift route in its barrier-free text.",
+   "exact_quote": "令和8年11月10日（火曜日）からご利用いただけません（予定） ※エレベーター使用開始は令和9年3月上旬を予定しております。",
+   "source_url": "https://www.city.kyoto.lg.jp/kotsu/page/0000359396.html",
+   "source_type": "operator",
+   "as_of": "page date 2026年10月20日; read 2026-12-19",
+   "basis": "read_today",
+   "note": "Detour map: https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000359/359396/ukaikeiro.pdf (render shots/03-kotsu-ukaikeiro-1.png, seen_today). Contacts named: 高速鉄道部電気課 075-863-5274, 運輸課 075-863-5223. I contacted no one."
+  },
+  {
+   "gap": "The Kyoto City notice (告示) listing the fine-zone streets; whether Kiyamachi-dori and Pontocho-dori are inside the ¥1,000 zone",
+   "status": "closed",
+   "fact": "Kyoto City Notice No. 81 (京都市告示第81号, 平成22年4月22日, effective 平成22年7月1日) lists the 市内中心部 zone street by street. On this route it includes: 四条通 '東大路通西側端線から烏丸通東側端線までの四条通' (the whole route frontage and Shijo Bridge); 錦小路通 '新京極通西側端線から烏丸通東側端線までの錦小路通'; 新京極通 '三条通南側端線から四条通北側端線までの新京極通'; 河原町通 and 烏丸通 (each only from 御池 to the north edge of 四条); and parts of 中之町 (Tenmangu's 町) and 御旅町. Kiyamachi-dori and Pontocho-dori are not listed. The council's 2026 annex map (別紙３: 路上喫煙等対策強化区域図) agrees. Kawaramachi-dori is red and Shijo-dori is red across 四条大橋, while 木屋町通 is drawn white. The city's change history in the same annex shows no change to the central zone after 平成22年7月 apart from the 令和5年 renaming. Fine and patrols: '過料（1,000 円）'; patrols '7：40～19:10', '年末年始を除く毎日'. The ordinance itself allows up to ¥2,000. Designated smoking place at the route: '四条西木屋町（西木屋町通四条上る）', opened 平成20年5月.",
+   "exact_quote": "２１ 四条通 東大路通西側端線から烏丸通東側端線までの四条通",
+   "source_url": "https://www2.city.kyoto.lg.jp/somu/bunsyo/kouhou/h2204/0422/0422_2.pdf",
+   "source_type": "government",
+   "as_of": "平成22年4月22日 notice (PDF 2010-04-22); annex map in council papers of 令和8年1月28日 (PDF 2026-02-19); read 2026-12-19",
+   "basis": "read_today",
+   "note": "Round 2 used the URL h2204/0422_2.pdf, which is 404. The working path has the /0422/ folder. Council papers: https://www.city.kyoto.lg.jp/templates/shingikai_kekka/cmsfiles/contents/0000350/350342/siryou.pdf and bessi.pdf p.31 (crop shots/04-smoking-zone-annex3-kiyamachi-crop.png, seen_today). Ordinance text: https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000142/142465/05jyoureikaisei.pdf ('第１１条 第６条の規定に違反した者は、２，０００円以下の過料に処する。'). Caveat: I found no 令和5 notice that re-lists the streets under the new name. The 2010 list is the latest street list I could open."
+  },
+  {
+   "gap": "keikan-gis rekiplan 110.pdf (Takase digging year, previously only a search summary)",
+   "status": "closed",
+   "fact": "The PDF opens, but neither poppler nor pdf.js draws its text: the embedded MS-Mincho/Gothic subsets lack glyphs. I decoded the content stream's Adobe-Japan1 CIDs with Adobe's own CID→Unicode table, and it yields plain prose. The page is page 1-10 of the city's historic-character plan (歴史的風致維持向上計画), on the Edo period. It says Takase digging was in 慶長16年 (1611). The photo caption reads '写真1-10 高瀬川（一之舟入と高瀬舟（復元））'.",
+   "exact_quote": "更に慶長１６年には鴨川に沿って高瀬川を開削し，伏見港から直接水路（運河）による通船を完成させた。",
+   "source_url": "https://keikan-gis.city.kyoto.lg.jp/Filing_keikan/d31_rekiplan/110.pdf",
+   "source_type": "government",
+   "as_of": "PDF created 2019-02-01; read 2026-12-19",
+   "basis": "read_today",
+   "note": "Decoder: scripts/cid_decode.py, with the mapping ref/Adobe-Japan1-UCS2 from Adobe's mapping-resources-pdf repository on GitHub. Output: raw/rekiplan-110.cid-decoded.txt (first 45 lines are the page text). The same sentence also says 角倉了以 dug the 大堰川 in 慶長１１年（１６０６）."
+  },
+  {
+   "gap": "Takase River start year: 1611 or 1614",
+   "status": "closed",
+   "fact": "Kyoto City's own texts give both years. 1611 is the start of digging or first navigation ('頃'). 1614 is the opening of the full Nijo–Fushimi canal. Sources: the city information board for 一之船入 ('慶長１６年（１６１１）頃角倉了以が開いた運河'); the city plan above (慶長16年 dug); the city board for 船廻し場跡 ('慶長十九年（一六一四）に高瀬川（二条～伏見）が開通した … 大正九年（一九二〇）まで使われた'); the City Historical Archives (慶長十九(一六一四）年 opened); and the Japan Tourism Agency's multilingual text ('運河は 1614 年に開通'). See contradictions.",
+   "exact_quote": "慶長十九年（一六一四）に高瀬川（二条～伏見）が開通した。",
+   "source_url": "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=303",
+   "source_type": "government",
+   "as_of": "no date on page; board signed '京都市'; read 2026-12-19",
+   "basis": "read_today",
+   "note": "一之船入 board: https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=184. JTA text: https://www.mlit.go.jp/tagengo-db/common/001554317.pdf (PDF 2022-10-27)."
+  },
+  {
+   "gap": "The city's information-board (駒札) pages for the route",
+   "status": "partly",
+   "fact": "The city's 駒札・歌碑 category on ja.kyoto.travel lists 499 boards. By title, the route-relevant ones are 高瀬川一之船入 (184), 高瀬川船廻し場跡 (303) and 新京極 (2180). A separate komafuda viewer has 先斗町通り (show.php?id=2203). The Pontocho board says '約５００ｍ'. The Shinkyogoku board names 錦天満宮 among the street's seven temples and one shrine and gives Shinkyogoku as '約５００メートル', opened 明治５年（１８７２）. I found no board titled for 四条大橋, 錦市場, 出雲阿国, 長刀鉾 or 四条烏丸.",
+   "exact_quote": "先斗町通は三条通南から四条通間に約５００ｍ続く京都において有数の文化・遊興の中心地として発展し，品格と賑わいを合わせ持つ通りである。",
+   "source_url": "https://ja.kyoto.travel/komafuda/show.php?id=2203&lang=ja",
+   "source_type": "government",
+   "as_of": "no date; '© City of Kyoto'; read 2026-12-19",
+   "basis": "read_today",
+   "note": "The listing is from https://ja.kyoto.travel/tourism/search.php?category_id=9 (filtered by title keywords only). The komafuda viewer's embedded map list holds 91 boards, none within 190 m of the route."
+  },
+  {
+   "gap": "Nishiki Market's own statement of length, width, history and eating-while-walking rule",
+   "status": "closed",
+   "fact": "The association gives the market's size three ways. About page: 'east–west about 390 m, width 3.3–5 m'. Organisation page: '全長約390m / 道路幅3.3m 一部5m強', founded 昭和38年8月1日, district '寺町西入←→高倉間', 121 members (2026年5月現在). Press-filming rules (revised 令和6年11月22日): '全長約 400m、道幅約 3.5m'. History page: a fish market said to date from 延暦年間 (782–805), 'but there is no reliable record'. In 1615 (元和1年) the shogunate first granted fish-wholesaler status. Rule: '食べながら市場の中を歩く行為はご遠慮下さい。' (manners page), extended in the press rules to drinking. No fine is stated anywhere.",
+   "exact_quote": "錦市場の東西に延びる錦小路通は、全長約 400m、道幅約 3.5mという細街路という環境にあり、… 錦市場では食べながら・飲みながら歩く行為、ゴミ問題について商店街で取り組んでおります。",
+   "source_url": "https://www.kyoto-nishiki.or.jp/wp-content/themes/kyoto-nishiki/assets/pdf/attent_Interview.pdf",
+   "source_type": "official",
+   "as_of": "令和6年11月22日（改） (PDF 2024-12-03); about and union pages undated, union page '2026年5月現在'; read 2026-12-19",
+   "basis": "seen_today",
+   "note": "The interview PDF is a scanned image, so its quote was read visually (raw/nishiki-docs/interview-hi-1-crop.png). The about page ('道幅3.3メートルから5メートルの錦小路通りは、東西約390メートルに渡り') and union page ('全長約390m') are read_today at https://www.kyoto-nishiki.or.jp/about/ and https://www.kyoto-nishiki.or.jp/union/."
+  },
+  {
+   "gap": "Nishiki photography rule",
+   "status": "closed",
+   "fact": "The association publishes filming notes for individuals ('個人You Tuberの方'). Do not capture other customers or staff, and do not upload video of others without consent. No lighting rigs. Selfie sticks and tripods 'ご遠慮'. Do not block the flow, and no long filming in one spot when crowded. The association may ask for filming to stop or posts to be removed. Press and commercial shoots need an application at least a month ahead, also for the market's exterior. Reporters may not be shown eating while walking: '食べながら歩くような写真や動画は固くお断り'. Tripods are refused 'because Nishiki-koji is narrow'.",
+   "exact_quote": "自分撮りスティックや三脚のご使用はご遠慮いただいております。",
+   "source_url": "https://www.kyoto-nishiki.or.jp/wp-content/themes/kyoto-nishiki/assets/pdf/attent_Recording.docx",
+   "source_type": "official",
+   "as_of": "docx modified 2024-11-19 (created 2022-04-04); read 2026-12-19",
+   "basis": "read_today",
+   "note": "Both documents are linked from the FAQ page https://www.kyoto-nishiki.or.jp/contact/. Copies are in raw/nishiki-docs/."
+  },
+  {
+   "gap": "Nishiki shop hours and the 'Wednesday closing' claim; 'closes about 5 pm'",
+   "status": "closed",
+   "fact": "The FAQ says the market as a whole has no closing day or hours: each shop sets its own, and many close on Wednesdays. Most shops open at year-end, and many are closed 1–3 January. The association office (whose toilet visitors may use 10:00–17:00) is closed Sundays, holidays and 12/30–1/4. No official source gives a market-wide 'closes about 5 pm'.",
+   "exact_quote": "錦市場商店街全体としてのお休みは設けておりません。商店街は、個人商店の集まりの為、各店舗によって異なります。直接お問合せください。（水曜日にお休みされるお店が多いです）",
+   "source_url": "https://www.kyoto-nishiki.or.jp/contact/",
+   "source_type": "official",
+   "as_of": "no date on page; read 2026-12-19",
+   "basis": "read_today",
+   "note": "Year-end: '年末はほとんどのお店が営業しています 1月1日から3日は、閉まっている店舗が多いです。'"
+  },
+  {
+   "gap": "Nishiki wheelchair or stroller guidance",
+   "status": "closed",
+   "fact": "Wheelchairs are allowed because the street is a public road. The FAQ warns that the market is not barrier-free and is crowded. Dogs are likewise not restricted.",
+   "exact_quote": "錦市場商店街の道は公道ですので、制限はございません。但し、バリアフリーではなく、混雑もしているので、お越しの際はお気をつけください。",
+   "source_url": "https://www.kyoto-nishiki.or.jp/contact/",
+   "source_type": "official",
+   "as_of": "no date on page; read 2026-12-19",
+   "basis": "read_today"
+  },
+  {
+   "gap": "Number of Nishiki shops (126 was only in a third-party summary)",
+   "status": "closed",
+   "fact": "The association reports 121 members as of May 2026. The city tourism page says '130軒余の店'. Members and shops are different counts. Nowhere does 126 appear in an official source.",
+   "exact_quote": "組合員数 121名 （2026年5月現在）",
+   "source_url": "https://www.kyoto-nishiki.or.jp/union/",
+   "source_type": "official",
+   "as_of": "2026年5月現在; read 2026-12-19",
+   "basis": "read_today"
+  },
+  {
+   "gap": "Pontocho's own photography and entry rules",
+   "status": "partly",
+   "fact": "Pontocho has two own sites. Neither states any photography or entry rule. 先斗町歌舞会 (kamogawa-odori.com): its top, Pontocho, Q&A, info, Kaburenjo and history pages hold only theatre rules (no food or drink in the auditorium; wheelchairs helped by staff). 先斗町のれん会 (ponto-chou.com): its top, about, history and access pages say nothing on conduct. The only rules that apply are the city-wide ones from round 2, plus the city's mapping of private alleys. Street signs on site cannot be checked from here.",
+   "exact_quote": "劇場内でのご飲食はできません。",
+   "source_url": "https://www.kamogawa-odori.com/kamogawa/qa",
+   "source_type": "official",
+   "as_of": "Q&A text mentions 平成28年度 tickets; read 2026-12-19",
+   "basis": "read_today",
+   "note": "Also read https://www.kamogawa-odori.com/pontocho/ and https://www.ponto-chou.com/history/ ('Copyright ©2016'; '74店舗（令和3年2月現在）')."
+  },
+  {
+   "gap": "Pontocho name origin (previously only a search summary of a city page)",
+   "status": "closed",
+   "fact": "The geiko association's own page gives several theories: Portuguese ponta / ponte / ponto, or a pun on a drum ('pon') struck between two rivers (皮 = 川). It also says the area was a Kamo sandbank filled in by the 1670 (寛文10年) embankment works. Its first water-teahouses date from about 1712 (正徳2年). The city's Pontocho Kaburenjo page gives no name origin: it says the building was finished in 1927 by 大林組's 木村得三郎.",
+   "exact_quote": "名前の由来は、ポルトガル語のponta（先）、ponte（橋）、ponto（点）や、鴨川と高瀬川の川（皮）にはさまれた鼓にたとえ、ポンと音がするのをもじったなど、諸説が伝わっています。",
+   "source_url": "https://www.kamogawa-odori.com/pontocho/",
+   "source_type": "official",
+   "as_of": "no date; read 2026-12-19",
+   "basis": "read_today",
+   "note": "City page: https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=3102."
+  },
+  {
+   "gap": "Shijo Bridge facts (confirm leaflet No.4)",
+   "status": "closed",
+   "fact": "京の橋しるべ No.4 (平成26年2月発行) re-opened today. Its text is outlined, not extractable, so I read it visually. 四条大橋 sits in 中京区柏屋町, 東山区川端町 and 下京区斎藤町, on 主要市道嵐山祇園線. It is a 鋼桁橋, 65 m long and 25.0 m wide, completed 昭和17年. First bridged in 康治元年（１１４２年）. A Secession-style RC arch came after the Meiji-end 京都三大事業, and the steel continuous girder bridge replaced it in 昭和17年 after the 昭和10年 flood. In 昭和40年 the roadway was widened by 2 m and the balustrade replaced, to a design chosen by 'Japan's first public competition' (1等賞金100万円). The bolt covers are bronze castings shaped like 御所車.",
+   "exact_quote": "この橋は，セセッション式と呼ばれるデザイン様式でしたが，昭和１０年の洪水の後，昭和１７年に現在の鋼連続桁橋に改築されています。",
+   "source_url": "https://www.city.kyoto.lg.jp/kensetu/cmsfiles/contents/0000149/149842/hashishirube04.pdf",
+   "source_type": "government",
+   "as_of": "平成26年2月発行 (PDF 2014-03-03); seen 2026-12-19",
+   "basis": "seen_today",
+   "note": "Render: raw/hashi04-3.png. The leaflet cites 「京都市の近代化遺産」 (京都市文化市民局)."
+  },
+  {
+   "gap": "Text and location of the Izumo no Okuni / kabuki-origin monument at the east end of Shijo Bridge",
+   "status": "still_open",
+   "fact": "I found no official text for the monument. The city tourism kabuki page says only that kabuki 'is said to' have begun with Okuni's 'かぶき踊り' in 1603. The city film-location page calls 南座 '歌舞伎発祥の地に誕生'. The city's 駒札 list has no Okuni or 四条大橋 board. The city stone-monument database index is not reachable. OSM (Overpass) and Commons were not usable today. The statue's existence, location and inscription are therefore unverified from any official or primary source.",
+   "exact_quote": "歌舞伎は、1603年に出雲阿国が「かぶき踊り」を踊ったことがはじまりと言われています。",
+   "source_url": "https://ja.kyoto.travel/traditionalculture/kabuki.php",
+   "source_type": "government",
+   "as_of": "page credits '2017年11月'; read 2026-12-19",
+   "basis": "read_today",
+   "note": "Travel sites (tabi-mag) place a statue in the park at the east end of the bridge. That was seen in search results only and not opened."
+  },
+  {
+   "gap": "Nishiki Tenmangu entry fee",
+   "status": "partly",
+   "fact": "Neither the shrine nor the city states a fee. The shrine's top, about, access and grounds pages mention none. Its hours are '開門：午前8時／閉門：午後8時'. The city tourism page has fields for hours (8：00～20：00) and closing days (なし) but no fee field. 'Free' appears only on third-party sites.",
+   "exact_quote": "営業時間 8：00～20：00 定休日 なし",
+   "source_url": "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=648",
+   "source_type": "government",
+   "as_of": "no date; read 2026-12-19",
+   "basis": "read_today",
+   "note": "Shrine grounds page: https://nishikitenmangu.or.jp/grounds/. It gives the 錦の水 well depth as '地下百尺（三十数米）' and says to boil the water before drinking."
+  },
+  {
+   "gap": "The Tenmangu torii whose ends run into the neighbouring buildings",
+   "status": "still_open",
+   "fact": "No official or city source mentions it. The shrine's grounds page lists 本殿, 随神, the 摂社・末社, 大願梅 and 錦の水, but no torii. The city tourism page and the 新京極 board are silent too.",
+   "source_url": "https://nishikitenmangu.or.jp/grounds/",
+   "source_type": "official",
+   "as_of": "read 2026-12-19",
+   "basis": "read_today",
+   "note": "Treat it as unverified."
+  },
+  {
+   "gap": "An official source for the Gion '¥10,000' private-alley ban (context only; Gion is off the route)",
+   "status": "partly",
+   "fact": "No official text sets a ¥10,000 fine for entering private alleys. The residents' message on the city tourism site (2023-12-05) cites only existing laws. For blocking someone's path or following them it gives detention under 30 days or a petty fine under ¥10,000 ('１万円未満の科料', Minor Offences Act). For trespass it gives ≤3 years or ≤¥100,000. The press '¥10,000' figure may trace to that 科料 ceiling, but I could not confirm this. 祇園町南側地区協議会 has no website.",
+   "exact_quote": "★　進路に立ちふさがる行為、つきまといは、法律で30日未満の拘留又は１万円未満の科料が、",
+   "source_url": "https://ja.kyoto.travel/news/format.php?id=428",
+   "source_type": "government",
+   "as_of": "2023年12月05日; read 2026-12-19",
+   "basis": "read_today",
+   "note": "The PDF attached to the notice (created 2023-12-05) has an annex defining 科料 as '千円以上 1 万円未満'."
+  },
+  {
+   "gap": "Walking distances and times between stops",
+   "status": "closed",
+   "fact": "These are computed from the approved route's own chainage in experience/src/neighborhoods/shijo-east/geography.json: 54 edges, 1,353.4 m, from OSM data retrieved 2026-10-21. Mitsui frontage → Nishiki west (Takakura) 379.8 m. Nishiki west → Nishiki Tenmangu 389.1 m (straight along Nishiki-koji). Tenmangu → Takase at Shijo 488.1 m (south on Shinkyogoku, then east on Shijo). Takase → Pontocho entrance 55.9 m. Pontocho → Shijo Bridge viewpoint 40.5 m. At the 80 m/min convention these are about 4.7, 4.9, 6.1, 0.7 and 0.5 minutes, roughly 17 minutes of walking in all. The covered OSM way 66703315 (錦小路通, covered=yes) runs 387.0 m along the route.",
+   "source_url": "https://www.openstreetmap.org/way/66703315",
+   "source_type": "community",
+   "as_of": "route geometry from OSM retrieved 2026-10-21; way version 10 (2025-07-30)",
+   "basis": "read_today",
+   "note": "Distances are my computation from the repository file (read only). The 80 m per minute convention is from_memory (Japanese real-estate display rule), not from a source opened today. OSM tags opening_hours=09:00-18:00 on the Nishiki way. That is a community value; the association states no market-wide hours."
+  },
+  {
+   "gap": "Keihan Gion-Shijo (KH39) exits at the bridge's east end",
+   "status": "partly",
+   "fact": "Keihan's station-map PDF (2026-08-14) has no text labels. The labelled map is rendered on the station page, and I viewed it there. It shows exits ①–⑨ at ground level. ④ and ⑤ are drawn at the 四条大橋 end, ② and ③ along 川端通, and ① towards 団栗橋. The elevator symbol is beside exit ⑦, matching round 2's '7号階段のエレベータ'. The page says the gate is unstaffed all day ('〔改札口〕終日'). It lists elevator, escalator, slope and wheelchair toilet, but no stair lift.",
+   "source_url": "https://www.keihan.co.jp/traffic/station/162/info.html",
+   "source_type": "operator",
+   "as_of": "station page read 2026-12-19; map PDF 2026-08-14",
+   "basis": "seen_today",
+   "note": "Screenshot: shots/06-keihan-gionshijo-page-map.png, enlarged crop raw/keihan-map-top-crop.png. The station name reads '祇󠄀園四条 KH 39' (read_today). Exit-to-street positions are my visual reading and may be imprecise."
+  },
+  {
+   "gap": "Naginata-boko assembly (鉾建て) date",
+   "status": "closed",
+   "fact": "The city's Gion Matsuri schedule gives '■鉾建（各前祭鉾町） 7月9～13日 各鉾町それぞれに鉾の組立にかかる。'. Kyodo (2026-07-09) reported that work on Naginata-boko began that day, the 9th, with completion planned for the 12th and a height of about 25 m. Kyoto Shimbun's undated profile (round 2) gives the 10th from 7:00.",
+   "exact_quote": "１７日の巡行で先頭を進む長刀鉾の作業が始まった。… １２日に完成予定で、高さは約２５メートルに及ぶ。",
+   "source_url": "https://kumanichi.com/articles/2011842",
+   "source_type": "press",
+   "as_of": "共同通信 2026年7月9日 15:05",
+   "basis": "read_today",
+   "note": "City schedule: https://ja.kyoto.travel/event/single.php?event_id=6603 (read_today). The Yamahoko association's own site could not be opened (see could_not_access)."
+  }
+ ],
+ "contradictions_resolved": [
+  {
+   "topic": "Nishiki Market origin date",
+   "versions": "(a) Kyoto City tourism: '天正年間（約400年前）開設されたといわれ' (ja.kyoto.travel tourism_id=1174, undated). (b) Nishiki association timeline: '延暦年間（782-805）に開かれたといわれていますが、確実な資料はありません' and '1615 元和1年 魚市場への第一歩 幕府が初めて魚問屋の称号を許し' (kyoto-nishiki.or.jp/about/, undated). Its top page says '400年の歴史'. (c) Kyoto City historic-character plan: '魚鳥の市場として開設された年月は明らかではないが … 本格的な魚市場となったのは，江戸時代初頭の元和年間（１６１５〜１６２３)，幕府より魚問屋の称号が許されたことが契機' (keikan-gis rekiplan 249.pdf, PDF 2019-02-12, re-fetched today, hash identical to round 2). All read_today.",
+   "resolution": "No source gives a documented founding date. The association and the city plan agree that the start is unknown or unproven. Both put the documented turning point at 1615 / 元和年間, when the shogunate granted fish-wholesaler status. The '天正' and '400年' phrasings are hedged ('といわれ') and cite no record.",
+   "best_source": "Kyoto City 歴史的風致維持向上計画 p.249 (a city planning document with a sourced narrative), corroborated by the association's own timeline. Both say the founding date is unknown, so neither claims more than the record supports."
+  },
+  {
+   "topic": "Nishiki Market length",
+   "versions": "390 m: association about page '東西約390メートル', union page '全長約390m', top page '390メートル'. 約400 m: association press-filming rules (令和6年11月22日改) '全長約 400m', and Kyoto City tourism '寺町から高倉まで東西約400メートル'. 387.0 m: my computation of the covered OSM way 66703315 along the route (community, read_today).",
+   "resolution": "These are rounding differences in the same measure. The association's formal overview gives 約390m, and the OSM geometry independently gives 387 m. 約400m is a rounder figure that the association itself also uses for press.",
+   "best_source": "Nishiki association organisation page (https://www.kyoto-nishiki.or.jp/union/). It is the managing body's formal fact sheet ('2026年5月現在' context), and the OSM geometry agrees within 1%."
+  },
+  {
+   "topic": "Nishiki Market street width",
+   "versions": "Association about page: '道幅3.3メートルから5メートル'. Union page: '道路幅3.3m 一部5m強'. Association press rules: '道幅約 3.5m'. Kyoto City plan: '通りが約３ｍと狭く'.",
+   "resolution": "None of the sources cites a survey. The association's fact sheet gives a range: 3.3 m generally, just over 5 m in places. The other figures are rounded single values.",
+   "best_source": "Nishiki association union page ('道路幅3.3m 一部5m強'). It is the street's managing body and states a range rather than a single rounded number. No measured survey was found."
+  },
+  {
+   "topic": "Walking times to Nishiki from stations",
+   "versions": "Association access page (undated, read_today): subway Shijo '約3分', Hankyu Karasuma '約3分', Kyoto-kawaramachi '約4分', '京阪本線「四条」駅' '約10分', bus to 四条高倉 '約2分'. Kyoto City tourism (undated, read_today): Hankyu Karasuma '徒歩約5分', bus to 四条河原町 or 四条高倉 '徒歩約5分', subway Shijo '徒歩約7分'. Hankyu's own map labels exit 16 '大丸東口 高倉通(北) 京都文化博物館・錦市場' (read_today). The underpass exit 16 is also labelled '錦市場' on the subway page. From route geometry: Shijo-dori to Nishiki along Takakura ≈ 138 m (latitude difference), and the Shijo-Karasuma corner to Nishiki west via the route = 379.8 m.",
+   "resolution": "Neither text says where it measures from. Using the underpass to exit 16, the walk is about 140 m (about 2 min at 80 m/min), which fits the association's '約3分'. Walking at street level from the subway's south-side exits is about 400 m or more plus station time, which fits the city's '約7分'. The two sets of figures describe different routes.",
+   "best_source": "Neither is authoritative for a measured time. Hankyu's operator map (exit 16 explicitly labelled 錦市場) is the firmest primary fact. Treat the times as estimates and state the route assumed."
+  },
+  {
+   "topic": "Nishiki hours ('closes about 5 pm' in community sources)",
+   "versions": "Community and travel claims: 'closes about 5 pm' (round 2, not re-opened). OSM tag opening_hours=09:00-18:00 on the Nishiki way (community). Association FAQ: no market-wide closing day or hours; each shop differs; many close on Wednesdays. Kyoto City tourism shows '-' for hours and closing day.",
+   "resolution": "There are no market-wide hours. Any single closing time is a generalisation. The association's car park (10:00–17:00) and office toilet (10:00–17:00) are the only fixed 'market' hours it publishes.",
+   "best_source": "Nishiki association FAQ (https://www.kyoto-nishiki.or.jp/contact/), read_today."
+  },
+  {
+   "topic": "Takase River start year (1611 vs 1614)",
+   "versions": "1611: city board for 一之船入 '慶長１６年（１６１１）頃角倉了以が開いた運河', and the city plan rekiplan 110 '慶長１６年には鴨川に沿って高瀬川を開削し，伏見港から直接水路（運河）による通船を完成させた' (PDF 2019-02-01). 1614: city board for 船廻し場跡 '慶長十九年（一六一四）に高瀬川（二条～伏見）が開通した'; Kyoto City Historical Archives toshi22.pdf '慶長十九(一六一四）年に開か[れた運河]' (©2009); Japan Tourism Agency multilingual text '運河は 1614 年に開通' (PDF 2022-10-27). All read_today.",
+   "resolution": "Both years are Kyoto City statements describing different events. 1611 marks the start of digging or first use ('頃', 'about'). 1614 marks the opening of the whole Nijo–Fushimi canal. Shipping ended in 大正九（一九二〇）.",
+   "best_source": "Kyoto City Historical Archives (the city's history institution) and the city's 船廻し場跡 board for the 1614 opening; the 船廻し場跡 board names the section (二条～伏見). The 一之船入 board and rekiplan give the 1611 start."
+  },
+  {
+   "topic": "Kiyamachi-dori and Pontocho-dori in the street-smoking fine zone (round-2 map ambiguous)",
+   "versions": "Round 2: the city's downtown map image was unclear. Today: (a) 京都市告示第81号 (2010-04-22) lists the zone streets, and Kiyamachi and Pontocho are not among them. (b) The 2026 council annex map (別紙３) draws 木屋町通 white, and Kawaramachi-dori and Shijo-dori red. (c) The same annex's change history shows no change to the central zone after 2010-07, apart from the 2023 renaming.",
+   "resolution": "Kiyamachi-dori and Pontocho-dori are outside the ¥1,000 zone. Shijo-dori from Higashioji to the east edge of Karasuma, which includes Shijo Bridge and the Takase and Pontocho mouths on Shijo, is inside. Nishiki-koji, from the west edge of Shinkyogoku to Karasuma, and Shinkyogoku are inside. The city-wide request not to smoke outdoors still applies everywhere.",
+   "best_source": "The 告示 itself, the legal instrument that defines the zone ('指定は…告示によってその効力を生じる', ordinance art. 5(5)), corroborated by the city's 2026 annex map."
+  },
+  {
+   "topic": "Station names in sight sources",
+   "versions": "Nishiki association: '京阪本線「四条」駅'. Nishiki Tenmangu: '阪急河原町駅' and '京阪祇園四条駅'. 先斗町のれん会: '河原町駅' and '祗園四条駅'. Keihan today: '祇󠄀園四条 KH 39'. Hankyu today: 'HK 86 京都河原町'. City tourism Tenmangu page: '京阪「祇園四条」駅下車 阪急「京都河原町」駅下車'.",
+   "resolution": "The sight sources use superseded names. The operators' current names are 祇園四条 (Keihan) and 京都河原町 (Hankyu). From memory, Keihan's 四条 was renamed in 2008 and Hankyu's 河原町 in October 2019. Search results (press) agree on 2019-10-01. I did not open Hankyu's own release.",
+   "best_source": "The operators' own station pages (https://www.keihan.co.jp/traffic/station/162/info.html and https://www.hankyu.co.jp/station/kawaramachi.html), read_today."
+  },
+  {
+   "topic": "Subway Shijo Exit 1 side (OSM vs city text)",
+   "versions": "Round 2: OSM put Exit 1 south of the Shijo centreline, and the city page said '烏丸通東側1番出入口'. Today, the subway station page says '出入口 １ 四条烏丸（南東）'. The bureau's detour map shows the exit ① elevator beside the MUFG (Daiya) building on Karasuma's east side, south of Shijo.",
+   "resolution": "Exit 1 is on the SE corner: east of Karasuma and south of Shijo. The city text and OSM agree. It is not at the Mitsui (NE) corner.",
+   "best_source": "Kyoto City Transportation Bureau station page and detour map (operator, read_today and seen_today)."
+  },
+  {
+   "topic": "Shijo stair lift status",
+   "versions": "Bureau notice (2026-10-20): stair lift out of use from 10 Nov 2026 (予定), elevator from early March 2027 (予定). Station-info page (map dated 2026-10-20) still lists '四条通地下道連絡階段の階段昇降機～四条通地下道（阪急電鉄連絡）' as a barrier-free route. The round-2 k09map.pdf (2026-10-19) marks the lift '令和8年11月10日撤去（予定）'.",
+   "resolution": "Not fully resolved. The dated notice is the specific and later statement, and the station-info text is a stale general page. No post-10-November confirmation exists online.",
+   "best_source": "Bureau notice page 0000359396 (dated, specific). Actual removal is unconfirmed."
+  },
+  {
+   "topic": "Pontocho length",
+   "versions": "Kyoto City Construction Bureau leaflet (令和3年11月): 'Ｌ＝４９０ｍ'. City board (駒札) and landscape guideline: '約５００ｍ'. 先斗町のれん会: '南北500メートルあまり'.",
+   "resolution": "490 m is a measured road length. The others are rounded figures.",
+   "best_source": "Construction Bureau undergrounding leaflet (pontocyo2021.pdf), an engineering document for that exact road."
+  },
+  {
+   "topic": "Pontocho geiko licensing date and alley count",
+   "versions": "先斗町歌舞会: '正式に芸妓取り扱いの許可が下りたのは1813年（文化10年）になってからといわれています'. 先斗町のれん会: '安政6年（1859年）になって芸者嫁業の公許が下り' (quoted as written, '嫁業'). Alleys: のれん会 '東西に五十番まで数える大小の路地', while the city design book numbers the Kiyamachi–Pontocho alleys ①–㉜.",
+   "resolution": "Unresolved. Both dates are from Pontocho bodies and both are hedged or uncited. The alley counts may use different counting (both sides vs west side). I found no primary historical source today.",
+   "best_source": "Undecided. 先斗町歌舞会 is the geiko association itself, but it hedges ('といわれています'). Present both dates, or neither."
+  },
+  {
+   "topic": "Naginata-boko assembly date",
+   "versions": "Kyoto Shimbun profile (round 2, undated): the 10th from 7:00. Kyoto City Gion event schedule: '■鉾建（各前祭鉾町） 7月9～13日'. Kyodo 2026-07-09: Naginata-boko work began on the 9th, completion planned for the 12th. Round 2's city line '前祭：7月12日・13日' is the 鉾曳初 (trial pull), '7月12～13日'.",
+   "resolution": "In 2026, assembly began on 9 July and was due to finish on the 12th. The city's 9–13 July window covers all front-procession hoko. The Kyoto Shimbun '10th' is an older or generic profile. Round 2's 12–13 July figure was the trial pull, not the assembly.",
+   "best_source": "Kyodo's dated 2026 report for this year's dates. The city event schedule for the general window. The Yamahoko association's own schedule could not be opened."
+  },
+  {
+   "topic": "Gion private-alley '¥10,000' penalty",
+   "versions": "Press (2024): signs announcing a ¥10,000 penalty for entering private alleys. Official resident and council message (city tourism site, 2023-12-05): cites only existing law. Blocking or following carries '30日未満の拘留又は１万円未満の科料'. Trespass carries '3年以下の懲役又は10万円以下の罰金'.",
+   "resolution": "No official text imposes a ¥10,000 fine for entering private alleys. The only ¥10,000 in official text is the ceiling of a petty fine under the Minor Offences Act for blocking or following people.",
+   "best_source": "The official message on the city tourism site (news id=428) and its PDF. Gion is off the route and is context only."
+  },
+  {
+   "topic": "Shijo Bridge 1935 flood vs 1942 rebuild",
+   "versions": "京の橋しるべ No.7: '四条大橋は昭和１０年(1935 年)の洪水により架け替えられました'. No.9: the bridge was among five still passable after the floods. No.4 (seen_today): '昭和１０年の洪水の後，昭和１７年に現在の鋼連続桁橋に改築'.",
+   "resolution": "The bridge was rebuilt in 1942, after the 1935 flood. The flood did not destroy it.",
+   "best_source": "京の橋しるべ No.4 (Kyoto City Construction Bureau, 平成26年2月), the issue that profiles 四条大橋 and gives 完成年 昭和17年."
+  },
+  {
+   "topic": "Nishiki Tenmangu founding and relocation dates",
+   "versions": "Shrine: '長保5年（1003年）' (moved to 六条河原院) and '天正15年（1587年）' (moved by Hideyoshi's city plan). City tourism page: '長保年間（999～1004）' and '天正年間（1573～92）'.",
+   "resolution": "The sources do not conflict: the city gives era ranges and the shrine gives the exact years within them. Neither calls 1003 the founding of the shrine itself.",
+   "best_source": "The shrine's own history page (https://nishikitenmangu.or.jp/about/), which is more specific."
+  }
+ ],
+ "could_not_access": [
+  "develop-rail.hankyu.co.jp (the round-2 Hankyu PDF host): the connection resets during the TLS handshake (curl, 2026-12-19). I got the same maps from www.hankyu.co.jp/station/pdf/map/karasuma.pdf and kawaramachi.pdf instead.",
+  "https://www.city.kyoto.lg.jp/kotsu/page/0000336361.html and .../0000336/336361/houdou.pdf (2025 Shijo–Hankyu elevator press release): both HTTP 404. The current notice 0000359396 was used.",
+  "https://www.gionmatsuri.or.jp/ (Yamahoko association): curl over HTTPS fails certificate verification ('unable to get local issuer certificate'), and WebFetch returned HTTP 503. One plain-HTTP request to http://www.gionmatsuri.or.jp/news/ returned 200, but I deleted it unread because it may not have passed through the proxy. Nothing from it is used.",
+  "overpass-api.de (OSM query for monuments at the bridge's east end): the proxy tunnel closed mid-exchange twice. Not retried further.",
+  "commons.wikimedia.org API: HTTP 429 on the first search ('too many requests'). It worked after a 20 s wait, but the search found nothing useful about the Okuni monument.",
+  "Kyoto City stone-monument database (www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/): the folder returned 403 and index.html 404. No entry URL for the Okuni monument was found.",
+  "Keihan station-map PDF station-162.pdf has no text labels (labels exist only in the JPG on the web page). Exit labels were read visually from the rendered page, not from text.",
+  "keikan-gis rekiplan 110.pdf, the Kyoto City 2010 gazette and the other PDFs opened, but rekiplan 110's embedded fonts lack glyphs. Its text was recovered by decoding Adobe-Japan1 CIDs, not by rendering.",
+  "Nishiki association press-rules PDF attent_Interview.pdf is a scanned image (CCITT), so its quote was read visually (seen_today).",
+  "No Pontocho body publishes photography or entry rules online (先斗町歌舞会 and 先斗町のれん会 sites checked). On-street signage cannot be checked from here.",
+  "I found no official text for the Izumo no Okuni statue or monument at the east end of Shijo Bridge.",
+  "Hankyu's own press release for the 2019 rename of 河原町 to 京都河原町 was not opened; only press search summaries were seen."
+ ]
+}

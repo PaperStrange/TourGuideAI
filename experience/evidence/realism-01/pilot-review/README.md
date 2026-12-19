@@ -1,7 +1,7 @@
 # Review of the R27 pilot after the user's criticism (14–15 December 2026)
 
 On 14 December the user tried the published pilot (`68cc9e7`) and said it was "way too much
-lackluster, even worse than the point when this chat session is started", that review of
+lackluster even worse than the point when this chat session is started", that review of
 the agent's work is "badly needed", and asked for a look at competitors, map apps and
 content platforms and at the recorded criticism, "to avoid the same stupidity". This folder
 is that review. The lessons it produced are L14–L18 in
@@ -18,8 +18,9 @@ Five independent agents, each returning structured findings (the JSON files belo
 | `ai-guides.json`, `map-apps.json`, `content-platforms.json` | Researchers | Web research on 14 AI guides and travel assistants, 14 map products and 12 content or activity platforms |
 
 **Limits.** Two adversarial verification passes were planned and did not run: the user's
-usage allowance was nearly spent. The delivery lead spot-checked the audit's key numbers and
-quotes against the repository (all matched). The research is mostly vendor pages, listings
+usage allowance was nearly spent. The delivery lead spot-checked the audit's headline numbers
+against the repository; the 19 December check found two counts and two statements in
+`records.json` that did not match. The research is mostly vendor pages, listings
 and press; no agent operated the apps, and several Klook, KKday, Xiaohongshu, Mafengwo and
 Dianping pages refused automated access (listed in each file's `could_not_access`).
 
@@ -29,6 +30,17 @@ this review but corrected several points. In particular, the "before" page was t
 the user approved; the approved look is a building in Canada; and the 93-hour gap includes an
 unscheduled weekend. See the
 [corrections](../decision-materials/README.md#corrections-to-the-15-december-review).
+
+**Re-checked 19 December.** Every claim in this folder was re-opened at its source, with
+quote, link and date; see the
+[appendix of proofs](../decision-materials/README.md#appendix-of-proofs-19-december). Points
+that change how this review reads:
+- Several lines filed as the user's words are the agent's reports: the 27 October feedback
+  (the same day's decision record gives it to the user's colleagues) and the 14 November
+  "looks perfect" approval. The user's own words exist only from 2 December.
+- Ctrl-to-zoom was made at the user's request, the single opening stop was the user's choice
+  (D14), and the locked note and 1–5 form were already in the October build.
+- The pilot's only route and next action is the footer link to a Maps page.
 
 ## Verdict
 

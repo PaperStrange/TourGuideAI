@@ -1,0 +1,629 @@
+{
+ "goal_statements": [
+  {
+   "date": "2025-06 (1.0.0-MVP)",
+   "source": "origin/master:README.md:3 [read_today]",
+   "speaker": "unclear",
+   "kind": "product_goal",
+   "exact_words": "TourGuideAI is an intelligent virtual tour guide application that uses AI to create personalized travel experiences.",
+   "still_in_force": "superseded by the Sept 2026 Japan travel-simulation direction. The master README was never updated, so it still says this."
+  },
+  {
+   "date": "2026-09-28",
+   "source": "origin/master:iteration/design/design-core.md:341 (§8.1 '已决（用户裁定 2026-09-28）') [read_today]",
+   "speaker": "user",
+   "kind": "milestone",
+   "exact_words": "D4 不降级世界；把「3–5 座城市」移出 Gate 1 | Gate 1 = 一条街 + 12 个可进入地点 + 可走的 2.5D + 一次真人走通 (D1: 第一座城市 = 京都, 第一条街 = 四条通). This is a user ruling recorded in the Lead's wording.",
+   "still_in_force": "superseded: the experience/ directions after 5–7 Oct. Gate 1 was never closed."
+  },
+  {
+   "date": "recorded 2026-09-30, restated in SOW 2026-10-03",
+   "source": "iteration/design/SOW.md:197; gate1-acceptance.md:24 [read_today]",
+   "speaker": "user",
+   "kind": "product_goal",
+   "exact_words": "「一个能在网页上一个人或和朋友一起在日本的 3-5 个城市中模拟旅游体验的游戏，支持一键生成路线攻略和旅游回忆录，回忆录支持玩家上传现实的打卡体验」 (the SOW labels it '用户原话，逐字'; recon/gap-analysis-and-plan.md:7 calls the same text '用户原话归纳')",
+   "still_in_force": "superseded as binding on 7 Oct, when the user released the SOW to 'initial guidance'. The city/country part was reaffirmed by the user on 7 Oct."
+  },
+  {
+   "date": "2026-10-03 (SOW)",
+   "source": "iteration/design/SOW.md:199 [read_today]",
+   "speaker": "user",
+   "kind": "success_criterion",
+   "exact_words": "核心卖点：「通过这个游戏能够帮助玩家在游玩过程中用交互选择间接做好旅游规划手册、游玩记录相册的同时，能一个人或多个人在现实中，不额外做旅游攻略，不找地陪，不因文化差异害怕的情况下轻松复刻路线」",
+   "still_in_force": "superseded by the 7 Oct opening of the SOW ('not require a booked trip, a planning output'). No record restates it after October."
+  },
+  {
+   "date": "2026-09-30 (design-core v1)",
+   "source": "origin/master:iteration/design/design-core.md §0 [read_today]",
+   "speaker": "agent",
+   "kind": "product_goal",
+   "exact_words": "让\"在游戏里玩一遍\"和\"在现实里走一遍\"成为同一件事的两次投影。 (Author line: 'Lead（本会话）+ 用户已确认的产品意图')",
+   "still_in_force": "superseded"
+  },
+  {
+   "date": "2026-10-03",
+   "source": "iteration/design/goal-status.md:3; commit 8d6fe8e [read_today]",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "用户裁定：目标原文不要改动，现状另外记录。",
+   "still_in_force": "unclear: the 'goal object' it protects is not in the repository, and later goal text was rewritten many times in agent documents"
+  },
+  {
+   "date": "2026-10-03",
+   "source": "iteration/design/SOW.md:292 (§4.1a) [read_today]",
+   "speaker": "user",
+   "kind": "priority",
+   "exact_words": "「根据交付现状，整体优先级上先考虑美术设计，再谈机制设计，最后才是执行。」",
+   "still_in_force": "unclear: delivery-board.md:362 carries it forward ('Art direction and legibility first'). It is not restated after October."
+  },
+  {
+   "date": "2026-10-05",
+   "source": "iteration/design/SOW.md:40 (§0a) [read_today]",
+   "speaker": "user",
+   "kind": "success_criterion",
+   "exact_words": "\"Use recommended option. For player guidance, objectives and contextual control s are displayed in two languages suite, English and Chinese cause China is just one target market here. Plus, the comments on first playable milestone I'd like to leave are about the validations of high-quality performed art design and the interaction fluency.\"",
+   "still_in_force": "partly: EN/ZH survives as D03. The first-playable milestone it governed is superseded."
+  },
+  {
+   "date": "2026-10-05",
+   "source": "iteration/design/SOW.md:49 (§0a 实地成功标准) [read_today]",
+   "speaker": "agent",
+   "kind": "success_criterion",
+   "exact_words": "初次到访者可依导出攻略完成约定路线与活动，无须额外查资料或找地陪；分别记录事实错误、放弃动作与信心反馈 (SOW §12 says the user confirmed it on 5 Oct)",
+   "still_in_force": "superseded by the 7 Oct opening. No later record uses it."
+  },
+  {
+   "date": "2026-10-05",
+   "source": "iteration/design/SOW.md:59 (§0b) [read_today]",
+   "speaker": "user",
+   "kind": "sprint_goal",
+   "exact_words": "\"could we enhance the website experience by making it feel more vivid and three-dimensional? Conduct some technology research and consider using Blender for generating and rendering art assets, treat it as an iteration's main target\"",
+   "still_in_force": "superseded (delivered as V3D iterations)"
+  },
+  {
+   "date": "2026-10-05",
+   "source": "iteration/design/SOW.md:66 [read_today]",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "\"Guided 3D view is okay for the first launched version.\"",
+   "still_in_force": "superseded in effect by continuous free walking (D03, 5 Nov). It was never explicitly withdrawn."
+  },
+  {
+   "date": "2026-10-06",
+   "source": "experience/docs/iteration.md:86-88; SOW.md:86 [read_today]",
+   "speaker": "user",
+   "kind": "success_criterion",
+   "exact_words": "The user played the hosted version and accepted fluency and guidance. Architecture and streets still look too simple; realism is not accepted. (agent paraphrase)",
+   "still_in_force": "historical. Realism has not been accepted for any Kyoto build since."
+  },
+  {
+   "date": "2026-10-07",
+   "source": "SOW.md:3, :124, :149; positioning.md:30; iteration.md:38-42 [read_today]",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "SOW.md:3 '本 SOW 只是初始产品设计的指导，允许突破、重构或放弃其中的产品假设'; iteration.md:41 'They explicitly clarify that the SOW is initial guidance: the team may break its product assumptions while exploring more interesting ideas together.' (paraphrase; no verbatim user text)",
+   "still_in_force": "yes: repeated in the master handover ('The SOW is initial guidance; the user welcomes better product ideas')"
+  },
+  {
+   "date": "2026-10-07",
+   "source": "SOW.md:149 (§0g); city-country-strategy.md:5-8; positioning.md:46 [read_today]",
+   "speaker": "user",
+   "kind": "product_goal",
+   "exact_words": "用户批准 Borrow someone's eyes 新体验及其 A/B 测试，并提醒原愿景覆盖整座城市乃至整个国家。用户要求按成本、乐趣、市场竞争比较不同实现方案 (agent paraphrase)",
+   "still_in_force": "unclear. The A/B was re-adopted by R27 and then cancelled on 17 Dec. The city/country ambition was never withdrawn, but no current record carries it as a goal."
+  },
+  {
+   "date": "2026-10-07",
+   "source": "experience/docs/positioning.md:42-43 [read_today]",
+   "speaker": "agent",
+   "kind": "product_goal",
+   "exact_words": "\"can another person's way of noticing a real place make it more interesting to me, and give me something of my own to leave there?\"",
+   "still_in_force": "unclear: R27 tested it again in December and was cancelled. It is not restated in the 15–17 Dec records."
+  },
+  {
+   "date": "2026-10-07",
+   "source": "experience/docs/city-country-strategy.md:13-16 [read_today]",
+   "speaker": "agent",
+   "kind": "product_goal",
+   "exact_words": "\"Preserve the ambition of a connected journey through a city and across a country. Our leading candidate is a journey map connecting authored local experiences, personal perspectives and memories, with detailed live 3D where its value is demonstrated.\"",
+   "still_in_force": "unclear: a conditional recommendation that competitive-landscape-20261202.md:190 says 'still holds'"
+  },
+  {
+   "date": "2026-10-13",
+   "source": "experience/docs/positioning.md:8-13; lean-iteration.md:144-153 [read_today]",
+   "speaker": "user",
+   "kind": "success_criterion",
+   "exact_words": "The user says the narrative works when reading but immersive play is weak ... Usefulness includes emotional affinity, personal expression and a reason to return, alongside practical travel preparation. (agent paraphrase)",
+   "still_in_force": "unclear. The agent's response, 'Find your own place: wander → notice → investigate → linger → keep a moment → invite someone into it', got only a 2A slice. 2B was never started."
+  },
+  {
+   "date": "2026-10-15",
+   "source": "experience/docs/homepage-journeys.md:3-4; lean-iteration.md:109-110 [read_today]",
+   "speaker": "user",
+   "kind": "milestone",
+   "exact_words": "\"The approved journey has two modes\" (Explore / Together); \"The user selected a small hosted backend for shared journeys.\"",
+   "still_in_force": "partly: D07 keeps Together available as a separate milestone. Public hosting was never done."
+  },
+  {
+   "date": "2026-10-18",
+   "source": "experience/docs/sprint-solo-20261018.md:6-7 [read_today]",
+   "speaker": "user",
+   "kind": "sprint_goal",
+   "exact_words": "\"The user authorizes the next iteration and research into broader solo travel while preserving art, quality and usable interaction.\"",
+   "still_in_force": "superseded (delivered)"
+  },
+  {
+   "date": "2026-10-19",
+   "source": "experience/docs/sprint-packs-20261019.md:5-7 [read_today]",
+   "speaker": "user",
+   "kind": "milestone",
+   "exact_words": "\"The user approves consistent map styling and reviewed neighborhood/landmark packs, with Shijō's 3D interaction preserved.\"",
+   "still_in_force": "superseded (Ginza pack delivered; human recognition never tested)"
+  },
+  {
+   "date": "2026-10-21",
+   "source": "experience/docs/sprint-connected-neighborhood-20261021.md:10-12 [read_today]",
+   "speaker": "user",
+   "kind": "milestone",
+   "exact_words": "\"The user approves implementation of a continuous 1–2 km neighborhood walk with 5–8 sights, consistent street detail and richer solo recommendations. Desktop performance has priority; phones retain the interaction with reduced visual detail.\"",
+   "still_in_force": "unclear. journey-review-20261027.md:9 says it 'remains the intended experience'. The team narrowed it to 1,353.444 m and six sights (agent's N00 selection, agent-checkpoint.md:1691-1693)."
+  },
+  {
+   "date": "2026-10-27",
+   "source": "experience/docs/journey-review-20261027.md:7; realism-immersion-decision-20261027.md:6-7,18; iteration/design/delivery-board.md:6-8 [read_today]",
+   "speaker": "user",
+   "kind": "priority",
+   "exact_words": "\"The user finds the buildings and roads rigid and unrealistic, cannot independently recognize the six sights without indications, and finds the website's many links confusing and disruptive.\" Also \"following the user's instruction to pause construction\". (paraphrase; the decision doc instead says 'The user's colleagues found ...')",
+   "still_in_force": "yes as feedback: lessons L01, L03 and L06 still cite it"
+  },
+  {
+   "date": "2026-10-27",
+   "source": "experience/docs/journey-review-20261027.md:9; realism-immersion-decision-20261027.md:13-15 [read_today]",
+   "speaker": "agent",
+   "kind": "priority",
+   "exact_words": "\"The latest priority is credible ground-level place appearance and an immersive, continuous journey.\" / \"45% realism and independent recognition, 35% immersion, 10% travel usefulness, 10% cost and scaling. These weights express the user's priority; they are not measured vendor scores.\"",
+   "still_in_force": "weights superseded on 5 Nov by D02 25/20/35/10/5/5. The priority wording is not restated after 15 Dec."
+  },
+  {
+   "date": "2026-10-31",
+   "source": "git show b4f67fb:experience/sprints/realism-01/decisions.md (header 'Approved user direction and explicit open decisions') [read_today]",
+   "speaker": "unclear",
+   "kind": "milestone",
+   "exact_words": "\"D01 | Full 1.35 km six-sight route is the milestone | All connecting streets require the same reviewed quality; small trial areas are internal experiments\". No user words are recorded for this anywhere in the repository.",
+   "still_in_force": "restated 5 Nov. See the next row."
+  },
+  {
+   "date": "2026-11-05",
+   "source": "experience/sprints/realism-01/decisions.md:7; sprints/realism-01/README.md:10-13; benchmark.md:3-5 [read_today]",
+   "speaker": "agent",
+   "kind": "milestone",
+   "exact_words": "\"D01 | Full 1,353.444 m, 54-edge, six-sight route is the milestone\"; README: \"Deliver the complete 1,353.444 m, six-sight Shijō East walk, with recognizable architecture, continuous navigation and a coherent English/Chinese journey in daylight and night. The route includes 54 edges, 55 nodes and 13 streaming cells.\"",
+   "still_in_force": "yes as recorded: decisions, sprint README and the master handover still say so. In practice it is open: decision-materials Q1 asks 'this corner, a short walk, or the full route?'"
+  },
+  {
+   "date": "2026-11-05",
+   "source": "experience/sprints/realism-01/decisions.md:8 (header claims 'Approved user direction') [read_today]",
+   "speaker": "agent",
+   "kind": "success_criterion",
+   "exact_words": "\"D02 | Selection uses realism 25%, joint discovery/recognition 20%, immersion 35%, usefulness 10%, labor 5%, cash 5%\"",
+   "still_in_force": "yes as recorded. There is no record of the user approving the change from 45/35/10/10."
+  },
+  {
+   "date": "2026-11-05",
+   "source": "experience/sprints/realism-01/decisions.md:9 [read_today]",
+   "speaker": "unclear",
+   "kind": "constraint",
+   "exact_words": "\"D03 | Continuous interactive walking, EN/ZH and daylight/night remain required\"",
+   "still_in_force": "yes as recorded. Open question Q2 (17 Dec) reopens main view and day/night."
+  },
+  {
+   "date": "2026-11-05",
+   "source": "experience/sprints/realism-01/acceptance.md:13-19,31-35; benchmark.md:84-104 [read_today]",
+   "speaker": "agent",
+   "kind": "success_criterion",
+   "exact_words": "\"Each cohort ≥7/8 jointly notice and correctly match each of six sights\"; \"Each cohort median ≥5/7\"; \"Recruit 32 fresh, unfamiliar, non-author participants per compared product, with eight each in EN/day, ZH/day, EN/night and ZH/night.\"",
+   "still_in_force": "yes as recorded. None of the dependencies (R14 devices, participants) was ever arranged."
+  },
+  {
+   "date": "2026-11-06",
+   "source": "experience/sprints/realism-01/decisions.md:24 (D18); agent-checkpoint.md:674 [read_today]",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "\"D18 | Use free sources only during the current period | Explicit user instruction on 6 November. No supplier outreach or paid acquisition.\" (the user's own words are not recorded)",
+   "still_in_force": "yes. Decision-materials Q5 asks whether a zero-cost billing account or paid membership is allowed."
+  },
+  {
+   "date": "2026-11-14",
+   "source": "experience/sprints/realism-01/decisions.md:27 (D21); agent-checkpoint.md:546,598 [read_today]",
+   "speaker": "user",
+   "kind": "success_criterion",
+   "exact_words": "\"D21 | Preserve the approved texture and captured lighting | On 14 November the user said the demo looks perfect and praised texture/lighting. Reference public release 1a938eb ... This qualitative feedback applies to the current review\"",
+   "still_in_force": "yes as recorded, but its scope is disputed: the approved capture is Knock Community Hall in Ontario, Canada (decision-materials README:46), and Q4 asks what the approval covered"
+  },
+  {
+   "date": "2026-12-01 to 12-02",
+   "source": "origin/master:docs/handOff/agent-handover.md:8-21,45 (e6e3e18) [read_today]",
+   "speaker": "agent",
+   "kind": "product_goal",
+   "exact_words": "\"TourGuideAI is an immersive travel website with solo exploration and collaborative planning. Preserve recognizable real places, detailed captured buildings and lighting, fluent controls, useful travel decisions and English/Chinese guidance. The SOW is initial guidance; the user welcomes better product ideas. Free sources only during this period: no supplier outreach, purchases or paid hosting. The approved full Kyoto milestone remains 1,353.444 metres, 54 edges, 55 nodes, six sights and 13 cells.\" ... \"The next engineering task is the lossless first-view payload trial\"",
+   "still_in_force": "it is the latest product objective in any record, but stale. The 'next task' was superseded by R27 D1(a) on 2 Dec. The handover was not refreshed (D8 waived it)."
+  },
+  {
+   "date": "2026-12-02",
+   "source": "experience/sprints/realism-01/value-test-increment.md:11-15, :164 (D1) [read_today]",
+   "speaker": "agent",
+   "kind": "sprint_goal",
+   "exact_words": "\"Get the first human evidence on whether a real place is better experienced in live 3D than in a matched photo/story version. Keep a bounded engineering track on the open 4 MiB first-view gate.\" The user chose D1 '(a) value test + bounded perf'.",
+   "still_in_force": "no. Not achieved: the sessions and release were cancelled on 17 Dec, K4 and K5 were never built, and G2 and G3 were not met. backlog.md:36 still says 'In progress'."
+  },
+  {
+   "date": "2026-12-02",
+   "source": "value-test-increment.md:170 (D7) [read_today]",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "\"D7 | Scene for the 3D arm | ... (c) (a) for walking, with (b) as a 'look closer' moment at the same spot | Decided: (c). Frame the surface so empty areas are not the first impression\"",
+   "still_in_force": "unclear: never built (K5). The pilot review (pilot-review/README.md:37-40) cites it as the user's own unbuilt decision."
+  },
+  {
+   "date": "2026-12-10",
+   "source": "value-test-increment.md:166 (D3 outcome) [read_today]",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "\"after reviewing the q98 candidate, the user rejected it. The release stays lossless, and the 4 MiB first-view gate stays open as a known exception (4,493,752 bytes hosted).\"",
+   "still_in_force": "yes"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "value-test-increment.md:184 (D25) [read_today]",
+   "speaker": "user",
+   "kind": "milestone",
+   "exact_words": "\"D25 | Publishing without K4 and K5 | ... | Approved 14 Dec: publish for a pilot. ... G2 and G3 not met; the pilot does not answer the 3D-versus-photo question\"",
+   "still_in_force": "superseded: the pilot was rejected on 14 Dec and the release cancelled on 17 Dec. The page 68cc9e7 is still live (Q8)."
+  },
+  {
+   "date": "2026-12-14",
+   "source": "experience/sprints/realism-01/lessons.md:24 (L14); agent-checkpoint.md:23-24 [read_today]; full wording from memory note feedback_product_before_process.md [from_memory]",
+   "speaker": "user",
+   "kind": "priority",
+   "exact_words": "\"way too much lackluster, even worse than the point when this chat session is started\"; review of the agent's work is \"badly needed\". Memory adds: learn from competitors, map apps and content platforms like Klook, and \"turn back to check the handover documentations or relative memory/records on criticism before you hand over to avoid the same stupidity\".",
+   "still_in_force": "yes"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "experience/sprints/realism-01/lessons.md:25-28 (L15–L18), commit 6ee5dae [read_today]",
+   "speaker": "agent",
+   "kind": "success_criterion",
+   "exact_words": "L15 \"The real place must be on screen within seconds, at eye level, as real imagery ... A model is context (overview, mini-map), never the main view of a sight\"; L16 \"one specific hook per stop, a voice (ideally a named person), and something useful to do next\"; L17 \"Do not turn the product into a test instrument\"; L18 \"Pass counts, hashes and protocols are not progress.\" Agents wrote these from the 5-agent pilot review. The register header (lessons.md:3-4) says requirements 'come from the user's retained feedback'. The 17 Dec inventory calls L15 'the user's rule since 14 Dec'. No user quote supports L15–L18.",
+   "still_in_force": "recorded as in force, but not confirmed by the user"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "experience/docs/agent-checkpoint.md:38-39 [read_today]",
+   "speaker": "agent",
+   "kind": "priority",
+   "exact_words": "\"No direction for the next sprint is approved yet. The entries below describe R27 as it was delivered; their 'next' lists are superseded by the user's decision on this review.\"",
+   "still_in_force": "yes"
+  },
+  {
+   "date": "2026-12-17",
+   "source": "experience/docs/agent-checkpoint.md:3-4; decision-materials/README.md:3-6 [read_today]. Verbatim text from the coordinator background (author not established): 'Already cancel all appointment for release and demo right now ... I want you have all touchable decision materials before planning and executing any plan'",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "\"Release and demo cancelled by the user. Gathering decision materials; no planning or building until they are complete.\"",
+   "still_in_force": "yes"
+  },
+  {
+   "date": "2026-12-17",
+   "source": "experience/evidence/realism-01/decision-materials/README.md:85-97 [read_today]",
+   "speaker": "agent",
+   "kind": "milestone",
+   "exact_words": "\"Open questions for the user: 1. Scope: this corner, a short walk, or the full route? 2. Main view: a real photo or 360, or explorable 3D? Day and night? 3. Does any Kyoto imagery we hold meet the bar? 4. What did the 14 November approval cover? 5. Does 'free only' allow a zero-cost billing account or a paid membership? Is the site commercial? 6. Who is the guide's voice? 7. Who is the audience? 8. What should happen to the live pilot? 9. Can the reserved photos be used? 10. Can the user open the blocked sources?\"",
+   "still_in_force": "yes: all ten are unanswered in the records"
+  },
+  {
+   "date": "2026-12-18",
+   "source": "relayed user request for this workflow run",
+   "speaker": "user",
+   "kind": "constraint",
+   "exact_words": "\"Have you completed decision material fully? I could not share any idea with you unless we are on the same page supported by the alignment of goal, milestone then comes to the differentiate of COT, chain of thought\"",
+   "still_in_force": "yes"
+  }
+ ],
+ "milestones": [
+  {
+   "name": "Gate 1 (2.5D game)",
+   "definition": "一条街 + 12 个可进入地点 + 可走的 2.5D + 一次真人走通 (Shijō-dōri, Kyoto). User ruling D4, 28 Sep 2026.",
+   "done_when": "The four criteria in iteration/design/gate1-acceptance.md. ④ is a real person completing the street with the exported guide.",
+   "status": "Never closed. On 3 Oct: mechanical 3/4, human 0/1, 12 doors all 'authored', 0 observed (goal-status.md §3). Superseded by the experience/ directions from 5–7 Oct; no later record refers to it. [read_today]",
+   "source": "origin/master:iteration/design/design-core.md:341; iteration/design/goal-status.md; SOW.md §4.1"
+  },
+  {
+   "name": "First playable (SP1)",
+   "definition": "'先完成较小而精致的街区和一个完整、有来源的地点交互；之后完成 Gate 1 的 12 地点目标' with EN/ZH guidance. Art quality and interaction fluency are accepted separately.",
+   "done_when": "The user judges both high-quality art and interaction fluency in a real browser, in both languages (first-playable-brief.md §1)",
+   "status": "Partly: on 6 Oct the user accepted fluency and guidance. Realism and art were not accepted. Superseded. [read_today]",
+   "source": "iteration/design/SOW.md:40-53; iteration/design/first-playable-brief.md"
+  },
+  {
+   "name": "Borrow someone's eyes · Sprint 1 and the experience A/B",
+   "definition": "Short connected walk → shared view and remark → notice → optional personal frame and sentence → recipient. Same content compared in live 3D and in map/photo/story.",
+   "done_when": "Human comparison: enjoyment and voluntary continuation recorded per person (lean-iteration.md:359-363, perspective-review.md)",
+   "status": "Technically delivered 7 Oct as perspective.html (f701bda). The human comparison never ran: R27 tried in December and was cancelled. [read_today]",
+   "source": "experience/docs/positioning.md; lean-iteration.md:320-418"
+  },
+  {
+   "name": "Sprint 2A/2B 'Find your own place'; Sprint 3 city and Sprint 4 corridor (conditional)",
+   "definition": "2A: a place that responds. 2B: keep and inhabit a moment (replay). 3: connect contrasting places in a city. 4: two-city corridor.",
+   "done_when": "Each sprint closes with a continue, revise or stop decision based on observed human value (lean-iteration.md:365-391)",
+   "status": "2A solo slice published 18 Oct. 2B, 3 and 4 never started. [read_today]",
+   "source": "experience/docs/lean-iteration.md; sprint-solo-20261018.md"
+  },
+  {
+   "name": "Homepage Explore/Together; reviewed area packs (Ginza/Wako)",
+   "definition": "Two-mode homepage (15 Oct). Reusable pack system plus a second walkable area at Ginza/Wako (19 Oct).",
+   "done_when": "Release evidence plus human recognition review (recognition-study.md:100-122)",
+   "status": "Delivered and published. Human recognition never tested; public collaboration hosting never done. [read_today]",
+   "source": "experience/docs/homepage-journeys.md; sprint-packs-20261019.md"
+  },
+  {
+   "name": "Connected neighborhood walk",
+   "definition": "User-approved 21 Oct: 'a continuous 1–2 km neighborhood walk with 5–8 sights, consistent street detail and richer solo recommendations'. The team's route is 1,353.444 m with six sights (Mitsui, Nishiki Market, Nishiki Tenmangū, Takase River, Pontochō south entrance, Shijō Bridge).",
+   "done_when": "N03 actual-input walkthrough, visual review and performance evidence (sprint-connected-neighborhood-20261021.md)",
+   "status": "Candidate 13 published as a preview on 24 Oct. The user rejected its realism on 27 Oct and construction was paused. It was folded into Realism 01. [read_today]",
+   "source": "experience/docs/sprint-connected-neighborhood-20261021.md:10-12; agent-checkpoint.md:819-845"
+  },
+  {
+   "name": "Realism 01 · full Kyoto route (D01)",
+   "definition": "'Deliver the complete 1,353.444 m, six-sight Shijō East walk, with recognizable architecture, continuous navigation and a coherent English/Chinese journey in daylight and night.' 54 edges, 55 nodes, 13 cells.",
+   "done_when": "Every row of acceptance.md has evidence: all 54 edges; ≥7/8 joint notice and match per sight per cohort; ≥7/8 unaided journey; median ≥5/7 realism and immersion; ≤8 s cold and ≤3 s warm on two physical devices; 4 MiB, 2 MiB and 96 MiB budgets; 32 fresh participants per product; Benchmark V1 selection rules",
+   "status": "Open. No route candidate built (R08–R11 not started). Free qualifying imagery exists only at the Shijō–Karasuma corner (edge 1). R14 devices and participants never arranged. Representation undecided (D04). [read_today]",
+   "source": "experience/sprints/realism-01/README.md:10-13; decisions.md:7-10; acceptance.md; benchmark.md; backlog.md"
+  },
+  {
+   "name": "R26 performance/recovery increment",
+   "definition": "Reduce captured-surface loading and allocation while preserving fidelity",
+   "done_when": "Published release with exact hosted bytes; 4 MiB complete first view",
+   "status": "Published 2 Dec. The 4 MiB gate remains a known exception (4,493,752 B hosted) after the user rejected lossy on 10 Dec. [read_today]",
+   "source": "backlog.md:35; value-test-increment.md:166"
+  },
+  {
+   "name": "R27 value test (7–18 Dec)",
+   "definition": "'Get the first human evidence on whether a real place is better experienced in live 3D than in a matched photo/story version.' 2–4 participants on perspective.html, plus a bounded first-view trial.",
+   "done_when": "Per-participant notes from sessions on 14–17 Dec; synthesis and an R28 recommendation on 18 Dec; release gates G1–G9",
+   "status": "Not achieved. K4 (photo arm) and K5 (matched 3D) never built; G2 and G3 not met. Pilot published 14 Dec (D25), rejected by the user the same day, sessions and release cancelled 17 Dec. backlog.md:36 still reads 'In progress'. [read_today]",
+   "source": "experience/sprints/realism-01/value-test-increment.md; value-test-protocol.md:205-213; agent-checkpoint.md:3-39"
+  },
+  {
+   "name": "Decision materials (17–18 Dec)",
+   "definition": "'every decision material before anything is planned or built'. The user asked to restart the verification passes and reach blocked sources through legitimate channels.",
+   "done_when": "Not defined in any record. On 18 Dec the user asks whether it is complete.",
+   "status": "Gathered by nine agents on 17 Dec. Recorded gaps: YouTube, Klook web, Xiaohongshu, Dianping, Mafengwo, Google Immersive View and the Internet Archive are blocked; the user's private Drive player research is not in the repo; 10 open questions are unanswered; 'No plan is proposed here'. Completeness is not confirmed. [read_today]",
+   "source": "experience/evidence/realism-01/decision-materials/README.md"
+  }
+ ],
+ "shifts": [
+  {
+   "when": "Sept 2026",
+   "from": "2025 MVP: 'intelligent virtual tour guide application that uses AI to create personalized travel experiences' (JWT, OpenAI chat, Google Maps)",
+   "to": "Browser 2.5D simulation of travel in real Japanese cities: play, export a guide, travel, memoir; 3–5 cities",
+   "who_decided": "user's success definition plus the Lead's design-core (design-core.md:475 admits '日本 3–5 城' was a scope decision new to that round)",
+   "source": "origin/master:README.md; design-core.md §0, :475; SOW.md:197",
+   "why": "The old project 'had no fact layer; everything was LLM-invented' (design-core §0)"
+  },
+  {
+   "when": "2026-09-28",
+   "from": "3–5 cities",
+   "to": "Gate 1 = one street + 12 enterable places + walkable 2.5D + one real walk-through (Kyoto, Shijō-dōri)",
+   "who_decided": "user (ruling D4)",
+   "source": "design-core.md:341",
+   "why": "Do not downgrade the world; defer multi-city"
+  },
+  {
+   "when": "2026-10-03",
+   "from": "Goal stage sequence (door verification first, run-gates second)",
+   "to": "Goal revision 3 around the success definition (P1–P3, S1–S4). Priority: art, then mechanics, then execution.",
+   "who_decided": "user asked for the re-plan and set the priority; agent wrote revision 3",
+   "source": "commit 08d8f3c; SOW.md:292; goal-vs-actual.md",
+   "why": "17/17 gates passed while 'the user's test said 完全看不懂在干啥，界面太简陋了'"
+  },
+  {
+   "when": "2026-10-05",
+   "from": "Gate 1 12 places first",
+   "to": "First playable = smaller polished block plus one complete sourced interaction; EN/ZH. Then a vivid 3D/Blender iteration as the main target; guided 3D accepted; new experience/ structure.",
+   "who_decided": "user (accepted the recommended option; asked for vivid 3D; authorized the new structure)",
+   "source": "SOW.md §0a–0c",
+   "why": "Quality-first; the user wanted the experience more vivid and three-dimensional"
+  },
+  {
+   "when": "2026-10-07",
+   "from": "SOW as binding: game-first, itinerary export, trip → day → moment",
+   "to": "SOW is 'initial guidance'. New hypothesis 'Borrow someone's eyes' plus a 3D vs map/photo/story A/B. City/country ambition reaffirmed with cost, fun and competition comparison.",
+   "who_decided": "user released the SOW and approved the experiment; agent proposed the hypothesis",
+   "source": "SOW.md:3, §0f–0g; positioning.md; city-country-strategy.md",
+   "why": "Recognition helps; menu choices weak; the small street lacks distinctiveness; the user likes footprints"
+  },
+  {
+   "when": "2026-10-13 to 10-19",
+   "from": "Borrow someone's eyes Sprint 1 (delivered)",
+   "to": "'Find your own place' (agent proposal), solo exploration 2A (user authorized 18 Oct), Explore/Together homepage (15 Oct), Ginza pack (19 Oct)",
+   "who_decided": "user feedback and authorizations; agent proposals",
+   "source": "lean-iteration.md; homepage-journeys.md; sprint-solo-20261018.md; sprint-packs-20261019.md",
+   "why": "Reading interrupts exploration, the street feels unresponsive and the outcome lacks meaning (13 Oct feedback)"
+  },
+  {
+   "when": "2026-10-21",
+   "from": "Small strips and separate packs",
+   "to": "Continuous 1–2 km walk with 5–8 sights. The team picked 1,353.444 m and six sights.",
+   "who_decided": "user approved 1–2 km / 5–8 sights; agent selected the specific route",
+   "source": "sprint-connected-neighborhood-20261021.md:10-12; agent-checkpoint.md:1691-1693"
+  },
+  {
+   "when": "2026-10-27",
+   "from": "Build the connected neighborhood",
+   "to": "Construction paused. Priority on credible ground-level appearance, independent recognition and an immersive continuous journey. Agent weighting 45/35/10/10.",
+   "who_decided": "user (pause and feedback); agent (weights, 'express the user's priority')",
+   "source": "journey-review-20261027.md; realism-immersion-decision-20261027.md; delivery-board.md:6-8",
+   "why": "Rigid buildings and roads, sights not recognizable, too many links"
+  },
+  {
+   "when": "2026-10-31 to 11-05",
+   "from": "Pontochō 150–250 m LOD3 specimen proposal (27 Oct)",
+   "to": "D01: the full 1,353.444 m six-sight route is the milestone; small areas are 'internal trials'. Benchmark V1 with 32 participants per product. D02 weights changed to 25/20/35/10/5/5.",
+   "who_decided": "recorded as 'Approved user direction'. No user words are in the repo; the wording and benchmark are the agent's.",
+   "source": "git show b4f67fb:…/decisions.md; decisions.md:7-8; benchmark.md",
+   "why": "L02: 'two separate sites did not communicate a continuous six-sight journey'"
+  },
+  {
+   "when": "2026-11-06",
+   "from": "Acquisition proposal and supplier inquiry prepared",
+   "to": "Free sources only; supplier outreach and purchases parked",
+   "who_decided": "user",
+   "source": "decisions.md:24 (D18)"
+  },
+  {
+   "when": "2026-11-14 to 12-02",
+   "from": "Kyoto route construction",
+   "to": "Approved-look preservation (Canada hall), loading, transport and bytes (R17–R21), then free-source Kyoto reconstruction and performance (R22–R26)",
+   "who_decided": "user approved the look and reported loading pauses; agent chose the R19–R26 sequence",
+   "source": "decisions.md:27-35; backlog.md:26-35; agent-checkpoint.md:546,598"
+  },
+  {
+   "when": "2026-12-02",
+   "from": "Handover's 'next engineering task is the lossless first-view payload trial'",
+   "to": "R27: first human evidence on 3D vs photo/story, with a bounded byte trial",
+   "who_decided": "agent proposed; user chose D1(a) and D2–D19",
+   "source": "value-test-increment.md:11-15,164-182",
+   "why": "The decisive test had never run; the market makes realism alone weak; route blocked on sources"
+  },
+  {
+   "when": "2026-12-14",
+   "from": "Release the comparison with photo arm (K4) and matched 3D (K5)",
+   "to": "Publish a pilot without K4/K5",
+   "who_decided": "user (D25), on the agent's proposal after scheduled sessions failed for lack of credits",
+   "source": "value-test-increment.md:184,260-268"
+  },
+  {
+   "when": "2026-12-14/15",
+   "from": "R27 pilot and sessions",
+   "to": "Pilot rejected; L14 (user) and L15–L18 (agent-derived) added; 'No direction for the next sprint is approved yet'",
+   "who_decided": "user rejected; agent recorded the lessons",
+   "source": "lessons.md:24-28; agent-checkpoint.md:21-39; pilot-review/README.md"
+  },
+  {
+   "when": "2026-12-17",
+   "from": "Discord pilot sessions and release",
+   "to": "Cancelled; gather all decision materials before any plan",
+   "who_decided": "user",
+   "source": "agent-checkpoint.md:3-19; decision-materials/README.md:3-6"
+  },
+  {
+   "when": "2026-12-18",
+   "from": "Decision materials as the gate",
+   "to": "Goal and milestone alignment first, then differences in chain of thought",
+   "who_decided": "user",
+   "source": "relayed user request (this run)"
+  }
+ ],
+ "tensions": [
+  {
+   "between": "Approved full 1,353.444 m six-sight route (D01) vs R27 one-corner test",
+   "what": "D01 is still recorded as 'the milestone' in decisions.md:7, the sprint README and the master handover. R27 tested only the Shijō–Karasuma corner (three moments), and open 360 imagery exists only at chainage 0. No record retires or confirms D01. The 17 Dec materials ask 'this corner, a short walk, or the full route?'",
+   "sources": "decisions.md:7; value-test-increment.md:104-107; decision-materials/README.md:58-66,87"
+  },
+  {
+   "between": "User's 21 Oct '1–2 km, 5–8 sights' vs agent-fixed 1,353.444 m / six sights / 54 edges",
+   "what": "The user approved a range. The team froze a specific route, and D16 says any change 'needs a common benchmark revision'. No user words approve the exact route.",
+   "sources": "sprint-connected-neighborhood-20261021.md:10-12; decisions.md:7,22"
+  },
+  {
+   "between": "Immersive explorable 3D with continuous free walking vs real photographs first",
+   "what": "D03 and L04 require continuous walking, and the user's D7 chose walking on the model with the captured surface as 'look closer'. L15, written by agents, says 'A model is context ... never the main view'. journey-review says replacing free walking with panorama travel 'requires an explicit decision'. That decision has not been made (Q2).",
+   "sources": "decisions.md:9; lessons.md:14,25; value-test-increment.md:170; journey-review-20261027.md:31"
+  },
+  {
+   "between": "Free sources only (D18) vs the imagery that exists",
+   "what": "Free Panoramax frames are car-roof 360s at the corner only, there is no night image, and the rest of the route has no qualifying imagery. Google 3D Tiles need a billing account, Apple Look Around needs $99 a year, and Google Earth imagery may not be reused commercially. A full-route capture needs paid acquisition, and the supplier inquiry is unsent. D03 still requires day/night.",
+   "sources": "decisions.md:24,23; decision-materials/README.md:58-70; inventory-our-assets.json gaps"
+  },
+  {
+   "between": "'Approved look' (D21) vs Kyoto",
+   "what": "The only visual approval on record is a hall in Innisfil, Ontario. No Kyoto capture of that quality exists, and the user has given no verdict on any Kyoto imagery, including the Panoramax photos and the Kyoto surface.",
+   "sources": "decisions.md:27; decision-materials/README.md:46-47; inventory-our-assets.json"
+  },
+  {
+   "between": "Realism weight 45% (27 Oct, 'the user's priority') vs 25% + 20% recognition (D02, 5 Nov)",
+   "what": "Both are labelled user direction. No record shows the user approving the change.",
+   "sources": "realism-immersion-decision-20261027.md:13-15; decisions.md:8; git b4f67fb"
+  },
+  {
+   "between": "Acceptance bar vs capacity",
+   "what": "Benchmark V1 needs 32 fresh participants per product across four cohorts on two declared physical devices. R27 had 2–4 people on their own phones, and R14 was never arranged.",
+   "sources": "acceptance.md:31-35; benchmark.md:84-112; value-test-increment.md:165; backlog.md:14"
+  },
+  {
+   "between": "Human guide's way of seeing vs AI-written notes",
+   "what": "The market research says AI narration is a commodity and to compete on 'a specific human guide's way of seeing'. R27 shipped all-AI remarks by user decision (D4, D15). The stage-2 human contributor never happened. Q6 asks who the voice is.",
+   "sources": "competitive-landscape-20261202.md:142-146,180; value-test-increment.md:167,178; lessons.md:26"
+  },
+  {
+   "between": "User approvals vs what the user saw",
+   "what": "The verification found that approvals (D3, D11, D14–D17, D25) 'were given on draft text and plan tables, never on the rendered page'. L17 now forbids shipping content changes without the user seeing them.",
+   "sources": "decision-materials/verify-audit-critic.json 'missing' #1; lessons.md:27"
+  },
+  {
+   "between": "User's words vs agent-derived rules",
+   "what": "lessons.md:3-4 says the register's requirements come from the user's feedback, but L15–L18 were written by agents from the pilot review. The 17 Dec inventory calls L15 'the user's rule since 14 Dec'. The user's own 14 Dec words were 'lackluster', 'review is badly needed', and learn from competitors, map apps and content platforms.",
+   "sources": "lessons.md:24-28; inventory-our-assets.json; memory feedback_product_before_process.md"
+  },
+  {
+   "between": "Master handover (2 Dec) vs branch checkpoint (15–17 Dec)",
+   "what": "Master still gives the full-route milestone and 'next engineering task ... lossless first-view payload trial'. The branch says 'No direction for the next sprint is approved yet' and 'no planning or building'. D8 waived the master update for R27, and whether to refresh it is open.",
+   "sources": "origin/master:docs/handOff/agent-handover.md:16,45; agent-checkpoint.md:3-4,38; value-test-increment.md:171,237"
+  },
+  {
+   "between": "City/country ambition vs narrowing",
+   "what": "The user reminded the team on 7 Oct that the vision covers a whole city and country. The SOW success definition has 3–5 cities. Every milestone since 21 Oct is one Kyoto route or one corner. journey-review says 'Do not expand geography to compensate for weak local appearance.'",
+   "sources": "SOW.md:149; city-country-strategy.md:13-16; journey-review-20261027.md:61"
+  },
+  {
+   "between": "Product versus process",
+   "what": "L12 and L18 say pass counts and hashes are not progress. D09, D20, D25 and Benchmark V1 still define acceptance mostly as byte, timing and pixel gates. 4 MiB remains a recorded open gate.",
+   "sources": "lessons.md:22,28; decisions.md:15,26,31; acceptance.md:20-26"
+  },
+  {
+   "between": "Attribution of the 27 Oct feedback",
+   "what": "journey-review-20261027.md:7 says 'The user finds ...'; realism-immersion-decision-20261027.md:18 says 'The user's colleagues found ...'",
+   "sources": "journey-review-20261027.md:7; realism-immersion-decision-20261027.md:18"
+  },
+  {
+   "between": "Fidelity of the founding goal text",
+   "what": "SOW.md:192-197 labels the success definition '用户原话，逐字'. recon/gap-analysis-and-plan.md:7 calls it '用户原话归纳'. design-core.md:475 says '日本 3–5 城' was a decision new to that round, not a prototype requirement.",
+   "sources": "SOW.md:192-197; iteration/recon/gap-analysis-and-plan.md:7; origin/master:iteration/design/design-core.md:475"
+  },
+  {
+   "between": "Decision ID collisions",
+   "what": "D21 and D25 mean different things in decisions.md (texture/lighting; pixel tolerance) and in value-test-increment.md (resume start; publish pilot). D1–D10 in R27 also overlap D01–D10 in decisions.md.",
+   "sources": "decision-materials/verify-audit-critic.json (records L12 verdict)"
+  }
+ ],
+ "current_goal_as_recorded": "No record states one current product goal. The latest product objective in any record is the master handover of 2 Dec 2026 (origin/master:docs/handOff/agent-handover.md:10-14), in agent wording: \"TourGuideAI is an immersive travel website with solo exploration and collaborative planning. Preserve recognizable real places, detailed captured buildings and lighting, fluent controls, useful travel decisions and English/Chinese guidance. The SOW is initial guidance; the user welcomes better product ideas. Free sources only during this period: no supplier outreach, purchases or paid hosting.\"\n\nThe implementation branch overrides all forward direction:\n- 15 Dec: \"No direction for the next sprint is approved yet\" (agent-checkpoint.md:38).\n- 17 Dec: \"Release and demo cancelled by the user. Gathering decision materials; no planning or building until they are complete.\" (agent-checkpoint.md:3-4)\n\nOn 18 Dec the user requires alignment on goal and then milestone before discussing approach.\n\nBasis: read_today for all of the above. The 14 Dec wording in memory is from_memory. Nothing was seen_today, because no browser or web work was needed. I could not open the user's private Drive research or the chat transcripts behind the paraphrased approvals of 21 Oct, 27 Oct, 31 Oct, 6 Nov and 14 Nov. The repository holds only agent paraphrases of those.",
+ "current_milestone_as_recorded": "On paper the milestone is still D01 (decisions.md:7, sprint README:10-13, master handover:16): \"Deliver the complete 1,353.444 m, six-sight Shijō East walk, with recognizable architecture, continuous navigation and a coherent English/Chinese journey in daylight and night\" (54 edges, 55 nodes, 13 cells). Its status is open, with no route candidate built.\n\nThe last active increment was R27, whose goal was \"Get the first human evidence on whether a real place is better experienced in live 3D than in a matched photo/story version\". It was not achieved:\n- the pilot was rejected on 14 Dec;\n- the sessions and release were cancelled on 17 Dec;\n- backlog.md:36 was never updated from 'In progress'.\n\nThe only activity in force is gathering decision materials. Its own open question 1 (\"Scope: this corner, a short walk, or the full route?\") shows the milestone is undecided in practice.",
+ "undecided": [
+  "Scope of the next milestone: the Shijō–Karasuma corner, a short walk, or the full 1,353.444 m route. Whether D01 still stands or the 21 Oct '1–2 km / 5–8 sights' range applies (decision-materials Q1)",
+  "Main view: real photo or 360 versus explorable 3D. Whether continuous free walking (D03) and day/night remain required (Q2)",
+  "Whether any Kyoto imagery held (Panoramax 68–71, c76c8058, the Kyoto surface) meets the bar. The user has given no verdict on Kyoto imagery (Q3)",
+  "What the 14 Nov approval (D21, the Canada hall) covered: texture and lighting as a style target, or that capture method for Kyoto (Q4)",
+  "Whether 'free only' allows a zero-cost billing account (Google 3D Tiles or Maps embed) or a paid membership (Apple), and whether the site is commercial (Q5)",
+  "Whose voice the guide is: AI, a named person or a Discord contributor. Stage 2 of D4 never happened (Q6)",
+  "Who the audience is: armchair or traveller; EN plus Simplified only, or Traditional too (Q7; D5)",
+  "What happens to the live pilot 68cc9e7 (Q8)",
+  "Whether the reserved held-out photos may be used (Q9), and whether the user will open the blocked sources (YouTube, Klook web, Xiaohongshu, Dianping, Mafengwo, Immersive View) on their own device (Q10)",
+  "Whether the product question is still 'Borrow someone's eyes' and live 3D versus photo/story (R27's question was never answered), or something else",
+  "Whether the user accepts the agent-derived rules L15–L18 as their own",
+  "Production representation: mesh, splat or panorama (D04 still 'undecided')",
+  "Whether Benchmark V1 (32 participants per product, physical devices) and the 4 MiB, 2 MiB and 96 MiB gates still define acceptance",
+  "Whether the city/country ambition, Together/collaborative planning and the itinerary or memoir purposes remain part of the product goal",
+  "Whether the master handover should be refreshed (R27-E/D8, open since 4 Dec)",
+  "What counts as 'complete' decision materials. No record defines it, and the user asked on 18 Dec whether it is complete"
+ ]
+}
