@@ -34,30 +34,6 @@
       "limitations": "No complete walking session, realistic-night verdict or hardware latency result."
     },
     {
-      "path": "streetview-entry.png",
-      "bytes": 2111867,
-      "sha256": "1e6db08f990d1fe1646b74d7c4a8b14ff308e90e55c683dd7f0ca0dc3b06cfe5",
-      "date": "2026-10-28",
-      "source": "https://geo-devrel-javascript-samples.web.app/samples/streetview-simple/app/dist/",
-      "publisher": "Google Maps",
-      "rights": "Publisher-owned research reference; no permission for product asset reuse established.",
-      "location": "47 Jersey Street, Boston, USA (entry); settled destination unverified",
-      "method": "Browser screenshot during recorded interaction investigation",
-      "limitations": "Post-action frame shows distortion; settled destination and duration unmeasured. No persistent defect or smoothness conclusion."
-    },
-    {
-      "path": "streetview-north-and-turn.png",
-      "bytes": 2015368,
-      "sha256": "c16b47c72e66f80c6bec877f369b3cc83071330b9a45a4d2aadeaac60114b1d4",
-      "date": "2026-10-28",
-      "source": "https://geo-devrel-javascript-samples.web.app/samples/streetview-simple/app/dist/",
-      "publisher": "Google Maps",
-      "rights": "Publisher-owned research reference; no permission for product asset reuse established.",
-      "location": "47 Jersey Street, Boston, USA (entry); settled destination unverified",
-      "method": "Browser screenshot during recorded interaction investigation",
-      "limitations": "Post-action frame shows distortion; settled destination and duration unmeasured. No persistent defect or smoothness conclusion."
-    },
-    {
       "path": "wanderlog-day1-filter.png",
       "bytes": 1057003,
       "sha256": "5681356316221c16170d0068ef2b814d7f1554441244656abc9fabb448fec944",
@@ -188,18 +164,6 @@
       "limitations": "Promotional reference; no hands-on or measured performance evidence."
     },
     {
-      "path": "snapshot-board.png",
-      "bytes": 1026173,
-      "sha256": "1fdbe7735c05920d0c8e3065241ba3f5a038e9e06c39714d2270018c6d644ae7",
-      "date": "2026-10-28",
-      "source": "results.json",
-      "publisher": "TourGuideAI research team; embedded media belongs to respective publishers",
-      "rights": "Publisher-owned research reference; no permission for product asset reuse established.",
-      "location": "Multiple comparator locations; consult individual records",
-      "method": "Full-page browser screenshot of the research report",
-      "limitations": "Bounded observations and publisher media. Street View wording describes an apparent transition; its duration and settled result remain unmeasured."
-    },
-    {
       "path": "results.json",
       "bytes": 48080,
       "sha256": "0ab027d58d524c03160adfb411927671558d9bcb422afb8b5805a2475d9e5715",
@@ -222,6 +186,38 @@
       "location": "Research workspace, no geographic location",
       "method": "Original SHA-256 inventory of the local backup",
       "limitations": "Includes original backup files omitted from this curated tracked selection; their listed paths are relative to the original backup."
+    }
+  ],
+  "removed": [
+    {
+      "path": "streetview-entry.png",
+      "bytes": 2111867,
+      "sha256": "1e6db08f990d1fe1646b74d7c4a8b14ff308e90e55c683dd7f0ca0dc3b06cfe5",
+      "date": "2026-10-28",
+      "source": "https://geo-devrel-javascript-samples.web.app/samples/streetview-simple/app/dist/",
+      "publisher": "Google Maps",
+      "removedOn": "2026-12-20",
+      "reason": "Google's Street View terms forbid screenshots for any purpose. The observation stays in results.json; the image remains only in the history of commit b4f67fb."
+    },
+    {
+      "path": "streetview-north-and-turn.png",
+      "bytes": 2015368,
+      "sha256": "c16b47c72e66f80c6bec877f369b3cc83071330b9a45a4d2aadeaac60114b1d4",
+      "date": "2026-10-28",
+      "source": "https://geo-devrel-javascript-samples.web.app/samples/streetview-simple/app/dist/",
+      "publisher": "Google Maps",
+      "removedOn": "2026-12-20",
+      "reason": "Google's Street View terms forbid screenshots for any purpose. The observation stays in results.json; the image remains only in the history of commit b4f67fb."
+    },
+    {
+      "path": "snapshot-board.png",
+      "bytes": 1026173,
+      "sha256": "1fdbe7735c05920d0c8e3065241ba3f5a038e9e06c39714d2270018c6d644ae7",
+      "date": "2026-10-28",
+      "source": "results.json",
+      "publisher": "TourGuideAI research team; embedded media belongs to respective publishers",
+      "removedOn": "2026-12-20",
+      "reason": "The board's 'Google Street View · Boston' card embeds both Street View screenshots. Every other comparator on the board is kept as its own file; the board remains only in the history of commit b4f67fb."
     }
   ]
 }

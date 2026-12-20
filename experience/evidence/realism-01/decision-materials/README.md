@@ -30,9 +30,10 @@ Allowed channels:
 **Kept private, not in this repository:**
 - Third-party screenshots stay in ignored `artifacts/realism-01/decision-materials/`.
 - Street View and Apple Look Around images captured for these materials were deleted, because
-  Google forbids Street View screenshots for any purpose and Apple's terms forbid copying. Two
-  Street View screenshots from the 28 October competitor snapshots are still committed in
-  [`../competitors/`](../competitors/); removing them is the user's call.
+  Google forbids Street View screenshots for any purpose and Apple's terms forbid copying. The
+  two Street View screenshots from the 28 October competitor snapshots, and the board that
+  embedded them, were removed on 20 December at the user's go-ahead; git history still
+  holds them.
 - The summary of the user's Drive research and the completeness check stay private: both
   refer to private files.
 

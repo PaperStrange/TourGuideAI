@@ -9,8 +9,9 @@ planning or building.**
 - Who said what: the user's verbatim words exist only from 2 December (this session's
   transcript). Earlier "user" lines in the records are the agent's reports of decisions;
   keep them labelled that way.
-- Two Street View screenshots from the 28 October snapshots are still committed in
-  `evidence/realism-01/competitors/`. Removing them is the user's call.
+- 20 Dec: at the user's go-ahead, the two Street View screenshots from the 28 October
+  snapshots and the board that embedded them were removed from
+  `evidence/realism-01/competitors/` (still in git history).
 
 17 December 2026 · **Release and demo cancelled by the user. Gathering decision materials;
 no planning or building until they are complete.**

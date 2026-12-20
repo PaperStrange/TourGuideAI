@@ -1,11 +1,13 @@
 # Competitor snapshot index
 
-Observed **28 October 2026**. [Visual board](../../../evidence/realism-01/competitors/snapshot-board.png) · [Machine-readable provenance](../../../evidence/realism-01/competitors/manifest.json) · [Original observations](../../../evidence/realism-01/competitors/results.json)
+Observed **28 October 2026**. [Machine-readable provenance](../../../evidence/realism-01/competitors/manifest.json) · [Original observations](../../../evidence/realism-01/competitors/results.json)
+
+Removed 20 December 2026: the two Street View screenshots and the visual board that embedded them, because Google's Street View terms forbid screenshots for any purpose. Their hashes and source stay in the manifest's `removed` list.
 
 | Comparator | Snapshot pair | Observation | Evaluation limit |
 | --- | --- | --- | --- |
 | PlayCanvas · Mödling courtyard | [Day](../../../evidence/realism-01/competitors/playcanvas-day.png) / [darkened view](../../../evidence/realism-01/competitors/playcanvas-night-attempt.png) | Detailed courtyard rendered; keyboard sequence changed illumination after an initial input timeout | Complete walking, night fidelity and hardware latency untested |
-| Google Street View · Boston | [Entry](../../../evidence/realism-01/competitors/streetview-entry.png) / [after navigation and rotation](../../../evidence/realism-01/competitors/streetview-north-and-turn.png) | Native north navigation and clockwise rotation exercised; post-action frame shows distortion | Settled destination and distortion duration unmeasured |
+| Google Street View · Boston | Entry / after navigation and rotation (screenshots removed 20 Dec) | Native north navigation and clockwise rotation exercised; post-action frame shows distortion | Settled destination and distortion duration unmeasured |
 | Wanderlog · Boston itinerary | [Day 1 filter](../../../evidence/realism-01/competitors/wanderlog-day1-filter.png) / [Save](../../../evidence/realism-01/competitors/wanderlog-save-action.png) | Map filtered to one day; Save opened a signup dialog | Account save, export and collaboration untested |
 | WASCAPE · publisher footage | [00:05](../../../evidence/realism-01/competitors/media/wascape-ludlow-05s.png) / [00:12](../../../evidence/realism-01/competitors/media/wascape-ludlow-12s.png) | Timestamped frames from official player; live Perry Road entry reported unavailable GPU | Footage location per frame unverified; no playable-session or performance result |
 | BRINK Traveler · 2025 trailer | [00:15](../../../evidence/realism-01/competitors/media/brink-trailer-15s.png) / [01:05](../../../evidence/realism-01/competitors/media/brink-trailer-65s.png) | Place-selection interface and viewpoint interaction shown in official trailer | No headset playthrough; selected footage establishes no measured interaction quality |

@@ -29,11 +29,12 @@ Current evidence does not select a production renderer or close the full-route m
 
 ## Competitor snapshots · 28 October 2026
 
-![Six comparator observations and publisher references](competitors/snapshot-board.png)
-
 The [original observations](competitors/results.json) preserve the browser actions,
-failed attempts and media provenance. The 17-file tracked selection contains the
-board, 12 comparison images, two publisher covers and two original JSON records.
+failed attempts and media provenance. The tracked selection now holds 10 comparison images,
+two publisher covers and two original JSON records. On 20 December the board and the two
+Street View screenshots were removed, because Google's Street View terms forbid screenshots
+for any purpose; their hashes and source are kept in the
+[manifest](competitors/manifest.json)'s `removed` list.
 All selected files retain their original bytes. The original board describes the
 Street View image as a transition; the measured observation is a post-action frame
 with distortion. Its duration and settled destination remain unmeasured.
