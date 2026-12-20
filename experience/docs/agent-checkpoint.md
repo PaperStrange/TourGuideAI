@@ -9,6 +9,13 @@ planning or building.**
 - Who said what: the user's verbatim words exist only from 2 December (this session's
   transcript). Earlier "user" lines in the records are the agent's reports of decisions;
   keep them labelled that way.
+- 20 Dec: at the user's yes, the public `perspective.html` is back to the October version
+  (gh-pages `0d28cdf`, the page identical to `bbd87fb`; live page checked by hash). The asset
+  files the pilot added stay in place, unlinked.
+- 20 Dec: the user marked the decision pack. Direction: explorable 3D as the main view, with
+  continuous walking and day and night; the full route stays the goal, in smaller milestones;
+  mesh, splat and panorama are to be compared; a zero-cost billing account is allowed. A
+  six-role review of the decision path comes before any building.
 - 20 Dec: at the user's go-ahead, the two Street View screenshots from the 28 October
   snapshots and the board that embedded them were removed from
   `evidence/realism-01/competitors/` (still in git history).
