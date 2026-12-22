@@ -1,5 +1,19 @@
 # Agent checkpoint · Explore and Together homepage
 
+22 December 2026 · **The team now starts from written files. Still no building.**
+
+- Every session and agent on this branch starts from [`CLAUDE.md`](../../CLAUDE.md), the
+  start-here brief. Six standing role briefs are in `.claude/agents/`, and
+  [how the team works](team.md) holds the task-brief rules, the usage rules, the release kinds
+  and the questions open with the owner. The owner approved these files on 22 December.
+- 21 December: three roles (technical artist, experience designer, licensing reviewer) and a
+  chair reviewed the decision path. The goal holds; the milestone and method first proposed do
+  not. The recommended path, in nine steps, is in the brief.
+- Releases come in three kinds, agreed on 21 December: preview build, internal release and
+  production release.
+- The handover on `master` is kept as original and treated as archived history, as the owner
+  asked on 20 December.
+
 19 December 2026 · **Decision pack delivered for the user's line-by-line check. Still no
 planning or building.**
 
