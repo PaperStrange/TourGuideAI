@@ -82,8 +82,9 @@ brief repeats them. For the rest, these defaults hold:
 
 Eleven questions were put to the owner on 21 and 22 December 2026. On 28 December the owner
 answered 5 and 10 and part of 4, so those rows are gone or shortened; the other numbers are
-unchanged. Each default applies until the owner answers. When the owner answers, the director
-records it in the checkpoint and removes the question here.
+unchanged. Questions 12 and 13 came out of step 1 the same day. Each default applies until the
+owner answers. When the owner answers, the director records it in the checkpoint and removes
+the question here.
 
 | | Question | Default |
 | ---: | --- | --- |
@@ -96,6 +97,8 @@ records it in the checkpoint and removes the question here.
 | 8 | Nobody can film in Kyoto for now (owner, 28 December 2026). What follows? | Kyoto stays first; search for openly licensed walking video; compare methods on the rehearsal street |
 | 9 | How is this milestone accepted? | The owner's judgement on their phone plus chosen testers; the old benchmark (32 participants, laptops, file-size gates) waits for a public release |
 | 11 | What happens to the handover on `master`? | Untouched; the brief marks it as archived |
+| 12 | Which of the six [eye-level references](../evidence/realism-01/eye-level-references/README.md) sets the bar by day and by night, or does none? | No bar is set; step 3 compares the methods against all six |
+| 13 | May the openly licensed splat of a Kyoto covered shopping street stand in for the rehearsal street, for the splat method only? | Not used until the licensing reviewer has checked its terms and the owner agrees |
 
 ## Usage
 

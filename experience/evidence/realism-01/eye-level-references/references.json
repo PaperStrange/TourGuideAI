@@ -1,0 +1,348 @@
+{
+  "task": "Step 1 of the path: street captures made by other people that open in Chrome on a Pixel 9, so the owner can pick the eye-level bar for texture and light, or say that none does.",
+  "date": "2026-12-28",
+  "role": "technical-artist",
+  "answer": [
+    "Six public pages are ready to open on the phone: three splats (a Kyoto covered shopping street filmed on foot, the Pontocho lane itself, a Hong Kong night market), two street meshes (a Kyoto machiya street, a Tokyo lane) and one 360 sequence (a narrow Paris street, 2.5 m steps). The three splats and the 360 sequence loaded and drew on the emulated Pixel 9; the two meshes opened without a login but their viewer refused the software renderer, so only the real phone can show them.",
+    "From what exists today neither stretch can be built to a splat-set bar: the open mesh along both stretches is 8 cm per texel (LOD2, aerial photographs), the only finer mesh is four buildings at the Pontocho mouth, and no open walking video of the route was found. The east stretch comes nearest at its last 90 m.",
+    "New: other people have already published splats of Kyoto, two of them on or beside the route (Pontocho lane, view only; the Naginata-hoko float on Shijo, view only) and one openly licensed (Demachi Masugata arcade, CC BY, downloadable), which could stand in for the rehearsal street without anyone filming."
+  ],
+  "what_counts_as_proof": [
+    "For a reference: the publisher's own page text and API record (publisher, date, method, licence), and numbers from a load with the Pixel 9 profile (bytes, WebGL context, canvas pixel statistics, picture change after a drag).",
+    "For the phone: quotes from the maker's own specification page.",
+    "For PLATEAU: the city's own document and the project's decode of the official tiles.",
+    "Nobody has looked at any picture: not this role, and no vision tool was used. What each scene looks like is for the owner to judge."
+  ],
+  "measurement_conditions": {
+    "browser": "Chromium (Playwright 1.62.1 build 1243), headless, ANGLE SwiftShader software rendering",
+    "profile": "Playwright built-in devices['Pixel 9']: viewport 360x732 CSS px, device scale factor 3, user agent Chrome/151 on Android 14",
+    "network": "data-centre connection through the session proxy, no throttling",
+    "run_at_utc": "2026-12-28 18:04 to 18:19",
+    "not_blank_rule": "canvas region of a screenshot: luma standard deviation >= 12, >= 200 distinct colours after 4-bit quantisation, most common colour <= 60%. A first run used 64 colours and counted the blurred loading placeholder (66 to 84 colours) as a picture; the rule was raised to 200 and all runs re-read with it.",
+    "first_render": "given as an interval between two screenshots, because screenshots took 1.5 to 9 s each while the software renderer was busy",
+    "explorable_check": "one touch drag of 160 px across the canvas; mean absolute difference per colour channel between the screenshots before and after, and between two idle screenshots",
+    "limits": [
+      "Software rendering: frame rate and load time say nothing about the real phone.",
+      "Megabytes are what the viewer chose to fetch for this emulated device within the observation time; streaming scenes were still fetching when the observation ended.",
+      "The real phone's CSS viewport and device scale factor were not measured; the profile is the tool's own."
+    ],
+    "script": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step1/probe.cjs",
+    "raw_results": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step1/probe/"
+  },
+  "references": [
+    {
+      "id": "R1",
+      "title": "出町桝形商店街 (Demachi Masugata Shopping Street)",
+      "url": "https://superspl.at/scene/b43b8007",
+      "publisher": "geopon, on SuperSplat (superspl.at, PlayCanvas)",
+      "date": "published 1 August 2026; capture date not stated",
+      "place": "Demachi Masugata covered shopping street, Kyoto (not on the route; in northern Kyoto)",
+      "method": "splat",
+      "capture_as_stated": "\"I filmed a walk-through of the entire 160-meter stretch.\" \"[Shooting Equipment] main camera insta360 luna ultra(2D 8k video) sub camera insta360 x4 air(360 8k video) [workflow] insta360studio→360splatpro→COLMAP→Lichtfeld Studio\". The author adds: \"My filming skills still need work, though, as I wasn't able to capture all the details effectively.\"",
+      "size_as_stated": "9.9M splats, 300.53 MB on the page; API record: 315,128,847 bytes, detail levels of 9,916,528 / 4,958,264 / 2,479,132 / 1,239,566 / 619,783 splats, colour detail SH2",
+      "eye_level_evidence": "The page says the street was filmed as a walk-through with hand-carried cameras, so walking height is inferred; the camera height and the distance to the shop fronts are not stated.",
+      "day_or_night": "not stated; inferred day or lit arcade (canvas mean luma 164 to 172 of 255)",
+      "opens_without_login": true,
+      "viewing_terms": "Page shows \"Download\" and \"CC BY 4.0\" (link rel=license to creativecommons.org/licenses/by/4.0/); API record downloads enabled, licence 'by'. The platform's terms of service were not read.",
+      "on_emulated_pixel_9": "Loaded: HTTP 200. WebGL2 context created (516x659 buffer in a 344x439 canvas on the scene page). Canvas not blank: 735 to 772 distinct colours, luma sd 54 to 57. First render between 4.1 s and 12.6 s (placeholder until 4.1 s). 160.78 MB transferred in 56.5 s and still streaming when the observation ended. Drag changed the picture by 76.8 of 255 per channel (idle 0.03).",
+      "why_included": "The nearest thing to our own case that exists: a Kyoto covered shopping street, captured on foot with consumer 360 cameras, as a splat. It shows what a walking capture of an arcade such as Shinkyogoku or Nishiki would look like, including its weak spots, and it is the only Kyoto street capture found with an open licence.",
+      "risk": "Heavy for mobile data (more than 160 MB fetched). The author says detail is lacking. Not our route.",
+      "proof_status": "proven (page and API record read 28 Dec 2026; load measured)"
+    },
+    {
+      "id": "R2",
+      "title": "Ponto-cho in Kyoto",
+      "url": "https://superspl.at/scene/a8bcaa0d",
+      "publisher": "forme_design, on SuperSplat (superspl.at, PlayCanvas)",
+      "date": "published 8 June 2026; capture date not stated",
+      "place": "Pontocho lane, Kyoto. Its south mouth is one of the six sights of the route; whether the capture reaches the mouth at Shijo is not stated and was not checked.",
+      "method": "splat",
+      "capture_as_stated": "The page describes the place, not the capture: \"The Pontocho district in Kyoto centers on a long, paved alley lined with traditional wooden buildings. This is a place that mostly sleeps by day and comes alive at night.\" No camera or software is named. A visitor's comment on the page: \"Where is everyone? Did you remove any humans digitally?\"",
+      "size_as_stated": "25.2M splats, 557.97 MB on the page; API record: 585,068,710 bytes, seven detail levels from 25,228,602 down to 391,862 splats, colour detail SH0, with a collision file for walking (scene.voxel.bin, 9.74 MB fetched)",
+      "eye_level_evidence": "Not stated. Inferred only: the lane is a narrow alley, and the scene ships collision data for a walking mode. Camera height unknown.",
+      "day_or_night": "not stated; inferred day (canvas mean luma 141 to 145 of 255, and the visitor's comment about an empty lane)",
+      "opens_without_login": true,
+      "viewing_terms": "Public listed page. No licence shown; API record downloads disabled, licence none. Viewing on the publisher's page only; no right to reuse is granted. The platform's terms of service were not read.",
+      "on_emulated_pixel_9": "Loaded: HTTP 200. WebGL2 context created. Canvas not blank: 508 to 509 distinct colours, luma sd 59 to 60. First render between 5.5 s and 12.7 s. 87.69 MB transferred in 50 s, still streaming at the end. Drag changed the picture by 56.3 of 255 per channel (idle 0).",
+      "why_included": "It is our own route's lane, already captured by someone else at 25 million splats: the owner can judge the bar on the very place, with its wood, lanterns and paving.",
+      "risk": "View only: nothing from it may be used without the author's grant, and asking is for the owner. Probably daytime, while the lane's character is at night. Largest download of the list.",
+      "proof_status": "proven for existence, size and terms; the capture method is unprovable from the page"
+    },
+    {
+      "id": "R3",
+      "title": "Hong Kong - Temple Street Night Market (廟街夜市)",
+      "url": "https://superspl.at/scene/c0c28787",
+      "publisher": "tommyl, on SuperSplat (superspl.at, PlayCanvas)",
+      "date": "published 3 December 2026; capture date not stated",
+      "place": "Temple Street night market, Hong Kong",
+      "method": "splat",
+      "capture_as_stated": "Only \"廟街夜市\" and \"Software Used: Spirula Studio\". No camera is named.",
+      "size_as_stated": "1M splats, 14.44 MB on the page; API record: 15,141,526 bytes, one level of 1,000,000 splats, colour detail SH3, with a collision file for walking (2.68 MB)",
+      "eye_level_evidence": "Not stated. Inferred only from the subject (a street market) and the walking collision file.",
+      "day_or_night": "night, by its title; not confirmed by looking (canvas mean luma 117 of 255, which lit stalls could explain)",
+      "opens_without_login": true,
+      "viewing_terms": "Page shows \"Download\" and \"CC BY 4.0\" (link rel=license); API record downloads enabled, licence 'by'.",
+      "on_emulated_pixel_9": "Loaded: HTTP 200. WebGL2 context created. Canvas not blank: 873 to 887 distinct colours, luma sd 53 to 54. First render between 2.5 s and 9.6 s. 20.23 MB transferred in all (the scene finished loading by about 8 s). Drag changed the picture by 47.6 of 255 per channel (idle 0).",
+      "why_included": "The night scene of the list, and the light one: a street of stalls after dark at exactly one million splats and 15 MB, which is the size a phone budget would allow. It shows what night light, signs and dark corners look like in a splat that small.",
+      "risk": "Not Japan. One million splats may look soft beside R1 and R2: that contrast is the point, but the owner should know it is the small one.",
+      "proof_status": "proven (page and API record; load measured); night is by title only"
+    },
+    {
+      "id": "R4",
+      "title": "Omoide Yokocho cross alley scan",
+      "url": "https://sketchfab.com/3d-models/omoide-yokocho-cross-alley-scan-e965869535ee460abcdab7c9555cfe02",
+      "publisher": "Miguel Bandera (@miguelbandera), on Sketchfab",
+      "date": "published 28 November 2020",
+      "place": "Omoide Yokocho, Shinjuku, Tokyo",
+      "method": "mesh",
+      "capture_as_stated": "\"Omoide Yokocho cross alley photogrammetry scan\"; tags: realitycapture, photogrammetry, scan. API record: 999,624 triangles, 500,373 vertices, one texture of 8192 px, 44.9 MB as a glTF archive.",
+      "eye_level_evidence": "Not stated. Inferred only: a photogrammetry scan of a lane of bars, made from the ground.",
+      "day_or_night": "not stated and not measured (the model itself did not load here)",
+      "opens_without_login": true,
+      "viewing_terms": "Sketchfab licence label \"Standard\"; the page says \"Buy Royalty Free 3D model\". Viewing is free; any reuse is paid, so it can only ever be a reference. Sketchfab's terms were not read.",
+      "on_emulated_pixel_9": "Page opened without a login (HTTP 202 after an automatic bot check, then the full page text). The 3D model did NOT load: the viewer asked /i/browser-support, then /i/models/<id>/fallback, showed a still picture with a link \"Learn how to fix it here\", and fetched no geometry (3.29 MB on the model page, 2.63 MB on the viewer page with autostart). Two small WebGL contexts were created (32x32 and 300x150). Not measured: bytes, first render, canvas of the real model. This is the software renderer failing the viewer's check, not a finding about the phone.",
+      "why_included": "The denser of the two meshes (one million triangles, 8K texture): the fairest sample found of what a photogrammetry mesh of a narrow Japanese lane looks like from inside. Tap the play button, then the full-screen icon.",
+      "risk": "Unverified on the phone profile. If Sketchfab refuses the real phone too, the mesh method has no reference and one must be found elsewhere.",
+      "proof_status": "partly (page and API record proven; rendering on the phone unprovable here)"
+    },
+    {
+      "id": "R5",
+      "title": "Real Machiya street in Kyoto",
+      "url": "https://sketchfab.com/3d-models/real-machiya-street-in-kyoto-fc31b09d834f4f4cb71c301dee568649",
+      "publisher": "Koto3D Stephane Vogley (@sayavog), on Sketchfab",
+      "date": "published 9 October 2020",
+      "place": "a machiya street in Kyoto (which street is not stated)",
+      "method": "mesh",
+      "capture_as_stated": "\"A simple demo made few months ago for Kyotographie project start\"; tags: japan, nikon, kyoto, photogrammetry, machiya, nikond800. Page: Triangles 300k, Vertices 151.5k.",
+      "eye_level_evidence": "Not stated. Inferred only: photogrammetry with a hand-held Nikon D800.",
+      "day_or_night": "not stated and not measured (the model itself did not load here)",
+      "opens_without_login": true,
+      "viewing_terms": "API record: no licence, not downloadable. View on Sketchfab only. Sketchfab's terms were not read.",
+      "on_emulated_pixel_9": "Page opened without a login (HTTP 202 after an automatic bot check; title, text and view count read). The 3D model did NOT load in three tries (model page; viewer page with autostart; viewer page with a tap at 3 s): the viewer fetched its fallback and a still picture only, 3.3 to 3.8 MB in all, no geometry. Not measured: bytes, first render, canvas of the real model.",
+      "why_included": "Kyoto, and wooden town houses like those of Pontocho, as a mesh. With 300,000 triangles it is the modest mesh; next to R4 it shows the range.",
+      "risk": "Unverified on the phone profile. The author calls it a simple demo.",
+      "proof_status": "partly (page and API record proven; rendering on the phone unprovable here)"
+    },
+    {
+      "id": "R6",
+      "title": "Paris street, 360 sequence of 8 May 2025",
+      "url": "https://api.panoramax.xyz/#focus=pic&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&map=19/48.86531/2.34693",
+      "publisher": "immergis, on Panoramax (the open panorama federation; the project proved this viewer on 19 December)",
+      "date": "captured 8 May 2025, 08:36 local time (picture metadata)",
+      "place": "Paris, 2nd arrondissement, at 48.86531 N, 2.34693 E, in the Montorgueil market quarter; the street name was not verified",
+      "method": "panorama",
+      "capture_as_stated": "Picture metadata, not prose: camera \"IMAJING imajbox 360 HD\", 360 degrees, 12288 x 6144 px, 34 px per degree, position accuracy 2.0 m; neighbouring pictures 2.5 m and about 1 s apart, 773 pictures of the sequence in the queried box.",
+      "eye_level_evidence": "Not stated. Inferred from the metadata: 2.5 m per second is a slow vehicle or bicycle, and the camera is a mobile-mapping unit, so the camera is probably above eye level and in the middle of the street. The street is narrow, so fronts are a few metres away (inferred from the map position).",
+      "day_or_night": "day (08:36 local)",
+      "opens_without_login": true,
+      "viewing_terms": "Licence link in the picture record: Licence Ouverte / Open Licence 2.0 (etalab-2.0), producer immergis. Reuse allowed with attribution.",
+      "on_emulated_pixel_9": "Loaded: HTTP 200. Three WebGL2 contexts created. Canvas not blank: 657 distinct colours, luma sd 80.7 (360x654 canvas). First render between 2.7 s and 5.0 s. 4.91 MB transferred. Drag changed the picture by 43.1 of 255 per channel (idle 0).",
+      "why_included": "What the panorama method looks like at its best from free sources: every frame is a sharp real photograph, and the frames are 2.5 m apart, so the owner can feel the jump between frames against the continuous walking of R1 to R3.",
+      "risk": "Not Japan, and not at walking height. No open sequence this dense was found in Japan: in central Taipei the open 360 frames are 27 to 42 m apart, and on our route they exist only at the Karasuma corner, from a car roof.",
+      "proof_status": "proven (metadata and load); camera height unprovable"
+    }
+  ],
+  "open_first": {
+    "before": "Use Wi-Fi: R1 and R2 fetch more than 80 to 160 MB each. Hold the phone upright, tap the full-screen icon, and where a walk mode is offered (R2 and R3 carry walking collision data) use it.",
+    "order": [
+      {"ref": "R1", "look_for": "Stand between two shop fronts and turn. Can you read the signs and price cards at 2 to 3 m? Do goods, awnings and the arcade roof hold together, or smear? This is what a walking capture of a covered street gives."},
+      {"ref": "R2", "look_for": "Our own lane. Wood grain, lattice, lanterns and paving at arm's length; then look up and sideways for holes and floating specks. Is this the bar for the daytime street?"},
+      {"ref": "R3", "look_for": "Night at phone size (1 million splats, 15 MB). Do lamps and signs glow without washing out? Is there grain or mush in the dark? Compare its sharpness with R2: that gap is the price of a small download."},
+      {"ref": "R4", "look_for": "A mesh, from inside a lane. Flat walls and signs stay crisp close up, but thin things (cables, lanterns, plants) melt and the light is painted on. Does a mesh feel like being there?"},
+      {"ref": "R5", "look_for": "A Kyoto machiya street as a smaller mesh. Same questions as R4; note where roofs and street meet."},
+      {"ref": "R6", "look_for": "A 360 walk. Each frame is a true photograph, the sharpest of the six; tap the arrow to step and feel the 2.5 m jump. Is stepping acceptable next to walking?"}
+    ],
+    "then_answer": "Which one sets the bar for the street by day, which by night, or that none does. For each method (splat, mesh, 360 steps): keep or drop."
+  },
+  "rejected": [
+    {"url": "https://superspl.at/scene/af562d62", "why": "Honen-in Gate, Kyoto, July 2026 (sagarpatel; Sony A7CII with the Sony XYN service; 2.9M splats, 95.77 MB). A temple gate, not a street. It did load on the phone profile by accident (a tap on a search result): WebGL2, 322 colours, first render about 8 to 11 s after opening, about 44 MB of scene data. A good backup for Kyoto texture at eye level."},
+    {"url": "https://superspl.at/scene/329f7e36", "why": "Sannenzaka, Kyoto, by a hand-carried XGRIDS L2 Pro scanner (tom_exagent; 36.7 MB; a 164 MB version is scene 26bf986e). A Kyoto shopping lane and a strong candidate, but not loaded: the 12 browser loads were used. No licence, view only."},
+    {"url": "https://arrival.space/kinosaki-onsen", "why": "Kinosaki Onsen street, by lileaLab (80.lv, 19 September 2025: 10 million splats, XGRIDS Lixel K1, \"Filming took just 15 minutes at 6:30 AM\"). Not Kyoto and not loaded: browser loads were used. Backup."},
+    {"url": "https://superspl.at/scene/43789941", "why": "Sapporo Susukino crossing (horiaki; CC BY; 2.0M splats, 43.5 MB; \"Built from 12 vehicle drives through the area (2,235 images) with LiDAR point clouds\"). Captured from a car in the roadway, not at walking height. Not loaded."},
+    {"url": "https://superspl.at/scene/180d768c", "why": "Naginata-hoko float on Shijo, 11 July 2026 (sagarpatel; 1.9M splats; a second capture of 14 July is scene 35c24c3b). It stands on our first stretch, but it is a capture of one object, not a street to walk; view only. Not loaded. Worth knowing for step 2."},
+    {"url": "https://superspl.at/scene/347fccd6", "why": "Higashi Chaya district, Kanazawa (msuzuki; 1.0M splats, 19.8 MB). A traditional street, but the page states nothing about the capture; not loaded."},
+    {"url": "https://superspl.at/scene/daefd129", "why": "Toronto Graffiti Alley Night (megascapes; 6.0M splats, 82.7 MB; camera array). A night alley, but not Asian and commercial; R3 was chosen for night. Not loaded."},
+    {"url": "https://superspl.at/scene/23533997", "why": "Alley behind a cafe, Moscow, Idaho (coastalwolf; CC BY; 2.0M splats; \"3-minute Osmo 360 video in Super Night mode\"). A night alley from a consumer 360 camera, useful for the capture brief; not loaded."},
+    {"url": "https://superspl.at/scene/9c32e863", "why": "\"kyoto_PLATEAU\": a splat made from the city model, not a capture of the street."},
+    {"url": "https://sketchfab.com/3d-models/b9862a0b274c40fc921fdb1ba6bb219e", "why": "\"Japanese alley scan\" (Miguel Bandera; 999,605 triangles). Same author and viewer as R4; place not named. Not loaded."},
+    {"url": "https://sketchfab.com/3d-models/8018eb05660b4a969f02044460b63e85", "why": "\"Restaurant with a frog - Kyoto, Japan\" (Azad Balabanian; CC Attribution; 991,687 triangles, 77 images, RealityCapture). One shop front, not a street to explore. Noted because it is an openly licensed Kyoto facade mesh."},
+    {"url": "https://api.panoramax.xyz/#focus=pic&map=18/35.00369/135.75958&pic=6bcac3e5-738b-4e35-9e46-b00819b4ead1", "why": "The Kyoto 360s at Shijo-Karasuma that the project already holds (car roof, February 2026): the lower half of each frame is the car roof, and they exist only at the corner. Not a walkable sequence."},
+    {"url": "https://api.panoramax.xyz/api/search?bbox=121.5050,25.0420,121.5090,25.0460&limit=1000", "why": "Taipei Ximending shopping area on Panoramax: 360 frames exist (Irvin Chen, 2022 to 2025) but 27 to 42 m apart, so they cannot be walked."},
+    {"url": "https://www.mapillary.com/", "why": "Mapillary has pedestrian 360 tracks on Shijo (2018), but the project's rules bar its imagery; not opened."},
+    {"url": "https://www.google.com/maps", "why": "Street View is the comparison every visitor makes, but no Google view is built and nothing of it is saved; the owner knows it already. Not opened."}
+  ],
+  "phone_budget": {
+    "device_facts": [
+      {"fact": "Screen size and shape", "quote": "6.3-inch (160 mm) Actua display; 20:9 aspect ratio", "url": "https://support.google.com/pixelphone/answer/7158570?hl=en", "date": "page shows no date; opened 28 December 2026", "status": "proven"},
+      {"fact": "Screen resolution", "quote": "1080 x 2424 OLED at 422 PPI", "url": "https://support.google.com/pixelphone/answer/7158570?hl=en", "date": "opened 28 December 2026", "status": "proven"},
+      {"fact": "Refresh rate", "quote": "Smooth Display (60-120Hz)", "url": "https://support.google.com/pixelphone/answer/7158570?hl=en", "date": "opened 28 December 2026", "status": "proven"},
+      {"fact": "Memory", "quote": "Memory 12 GB RAM", "url": "https://support.google.com/pixelphone/answer/7158570?hl=en", "date": "opened 28 December 2026", "status": "proven"},
+      {"fact": "Processor", "quote": "Processor Google Tensor G4", "url": "https://support.google.com/pixelphone/answer/7158570?hl=en", "date": "opened 28 December 2026", "status": "proven"},
+      {"fact": "Graphics processor", "quote": "The maker's specification page names no graphics processor, no graphics memory and no texture limits for the Pixel 9.", "url": "https://support.google.com/pixelphone/answer/7158570?hl=en", "date": "opened 28 December 2026", "status": "unprovable from the maker's page"}
+    ],
+    "reference_sizes_used": [
+      "Our approved hall: 1,935,275 splats, SH3, 29,781,498 bytes (15.4 MB per million splats); source: experience/evidence/realism-01/qualification/splat-streaming/README.md.",
+      "R3 night market: 1,000,000 splats, SH3, 15,141,526 bytes (15.1 MB per million).",
+      "R1 arcade: 19,213,273 splats over five levels, SH2, 315,128,847 bytes (16.4 MB per million); 9.9 million splats for 160 m is 62,000 splats per metre at full detail, and its two lowest levels are 3,900 and 7,700 per metre.",
+      "R2 Pontocho: 50,030,761 splats over seven levels, SH0, 585,068,710 bytes (11.7 MB per million).",
+      "Honen-in gate: 5,146,362 splats over three levels, SH3, 100,420,162 bytes (19.5 MB per million).",
+      "Our Kyoto mesh fragment: one 4096 px atlas, 64 MiB of texture memory (inventory-our-assets.json, asset 8)."
+    ],
+    "proposed_budget": {
+      "render_size": "Draw the 3D view at 720 to 810 px wide (two to 2.25 device pixels per CSS pixel on a 360 px viewport), about 1.05 to 1.33 megapixels, not the screen's full 1080 px (2.37 megapixels for the 360x732 viewport). Splats are limited by how many pixels they cover.",
+      "splats_on_screen": "Start at 1.0 million drawn splats (R3 is exactly that), with 2.0 million as the trial ceiling (the approved hall is 1.94 million). Colour detail SH1 or SH2 on the phone; SH3 only if the measurement allows.",
+      "megabytes_per_stretch": "First view at most 5 MB (the hall's public first view was 3.4 MB). Then sections of about 100 m with at most 1.5 million splats each, about 23 MB a section at 15 MB per million. A whole stretch of 380 to 420 m: 1.5 to 6 million splats, 25 to 95 MB, fetched as the visitor walks, never all at once. R1 shows the opposite: 160 MB fetched in under a minute for 160 m.",
+      "texture_memory": "For a mesh: at most 192 MiB of textures in graphics memory at once, which is three uncompressed 4096 px atlases (64 MiB each, 85 MiB with mipmaps). A single 8192 px texture, as in R4, is 256 MiB uncompressed and breaks this alone, so textures must be delivered in a GPU-compressed format or split. For splats, allow 32 to 64 MiB per million (an estimate from packed data textures, not measured).",
+      "panorama": "5 MB for the first frame with the viewer (R6 measured 4.91 MB); each step fetches a 0.25 MB frame plus up to 2 MB of sharper tiles.",
+      "frame_rate": "Target 60 frames a second while walking (the screen does 60 to 120), never below 30."
+    },
+    "unmeasured": [
+      "The graphics processor, its driver, its largest texture size and whether Chrome on the phone offers WebGPU.",
+      "How many splats the phone draws at 60 and at 30 frames a second, at each render size.",
+      "How much graphics memory a Chrome tab may use before the page is reloaded.",
+      "Heat: whether the frame rate holds after five minutes of walking.",
+      "The CSS viewport and device scale factor Chrome reports on this phone (the emulation says 360x732 at 3).",
+      "Real load times on the owner's connection, and whether 80 to 160 MB per scene is acceptable on it.",
+      "Whether the Sketchfab viewer runs on the phone."
+    ],
+    "how_to_settle": "One small diagnostics page opened once on the phone would read all of the first, fifth and sixth items in a few seconds; the splat counts need R3, R1 and the hall opened with a frame counter. Both belong to a later step and need the director's go-ahead."
+  },
+  "plateau": {
+    "finding": "Along both stretches the open city model is LOD2 with textures from aerial photographs: a median of 12 to 13 texels per metre in the lowest 8 m, or one texel per 8 cm. The only finer model near the route is four LOD3 buildings at the Pontocho mouth and the bridge end (median 42 texels per metre, one texel per 2.4 cm). The city itself says LOD3 covers the historic townscapes of Gion Shinbashi and Pontocho. This matches what the project already holds; nothing new or better exists for either stretch.",
+    "per_stretch": [
+      {
+        "stretch": "Karasuma to the Nishiki Market entrance (route edges 1 to 8, 379.8 m)",
+        "buildings_within_25_m": 60,
+        "level_of_detail": "60 of 60 are LOD2; no LOD3",
+        "texture": "97.9% of wall area in the lowest 8 m is textured; per-building median 12.6 texels per metre (10th to 90th percentile 9.6 to 17.4)",
+        "meaning": "On a 1080x2196 view with a 60 degree vertical field, a wall 5 m away fills 380 screen pixels per metre, so one texel is stretched over about 30 screen pixels. Far below any captured bar."
+      },
+      {
+        "stretch": "Shinkyogoku to Shijo Bridge (route edges 25 to 54, 420.0 m)",
+        "buildings_within_25_m": 88,
+        "level_of_detail": "84 LOD2 and 4 LOD3; the LOD3 buildings lie beside edges 46 to 54 (Kiyamachi crossing, Pontocho mouth, bridge end), a walk of about 90 m",
+        "texture": "97.0% of wall area textured; LOD2 median 12.1 texels per metre, LOD3 median 42.0",
+        "meaning": "LOD2 as above. LOD3 is about 3.5 times finer: one texel over about 9 screen pixels at 5 m. Better, still soft, and its textures come from aerial and oblique cameras, not from the street. The project's records say Shijo Bridge itself is not among the LOD3 bridges, and one detailed sidewalk section exists near edges 50 to 54."
+      }
+    ],
+    "compared_with_what_we_hold": "The project holds 73 original tiles (41 MB, in ignored artifacts), four texture atlases, 18 assembled views and the per-building measurements used above (inventory-our-assets.json, asset 15; decisions D14 and D15 found it insufficient for close walking). Today's check adds the city's own statement of where LOD3 is and what the textures were made from. It changes nothing in the holding.",
+    "proofs": [
+      {"claim": "LOD3 covers the historic townscapes of Gion Shinbashi and Pontocho", "quote_or_value": "「歴史的町並みをLOD３で再現」 with the map labels 「祇園新橋」 and 「先斗町」 under 「データ整備範囲」", "source": "Kyoto City, syoukai_ver4.pdf (PDF created 31 July 2025), https://machisaisei.maps.arcgis.com/sharing/rest/content/items/96eaed9a3ae949fda661fb70306219ea/data , fetched 28 December 2026, sha256 30ca86d4...2591ab", "status": "proven"},
+      {"claim": "The exact boundary of the LOD3 area", "quote_or_value": "The boundary is drawn on a map picture that nobody has looked at; the city's separate map file seibihano_LOD3.pdf answered 404 on 28 December 2026 (two tries)", "source": "https://www.city.kyoto.lg.jp/tokei/cmsfiles/contents/0000312/312935/seibihano_LOD3.pdf", "status": "unprovable"},
+      {"claim": "LOD2 textures are aerial photographs of 2021", "quote_or_value": "「・LOD2（屋根や壁などを再現したモデル） 建物図形：航空写真測量（2021年度） … 建物テクスチャ：航空写真（2021年度）」", "source": "Kyoto City, syoukai_ver4.pdf, same file", "status": "proven"},
+      {"claim": "LOD3 geometry is a vehicle laser survey of 2023; its textures are aerial and multi-direction camera images of 2022", "quote_or_value": "「・LOD3（屋根や壁の開口部などの詳細を再現したモデル） 建物図形：車載写真レーザ測量（2023年度） 計測高さ：車載写真レーザ測量（2023年度） 建物テクスチャ：航空写真（2022年度）及び多方向カメラ画像（2022年度）」", "source": "Kyoto City, syoukai_ver4.pdf, same file", "status": "proven"},
+      {"claim": "The 2025 dataset offers building models at LOD0, 1, 2.0 and 3.3 as CityGML and 3D Tiles", "quote_or_value": "'建築物モデル（LOD0, 1, 2.0, 3.3）：CityGML形式、3DTiles形式' (proof of 19 December 2026, appendix-proofs.json entry 126). On 28 December the dataset record answered 503 three times, so it was not read again.", "source": "https://www.geospatial.jp/ckan/api/3/action/package_show?id=plateau-26100-kyoto-shi-2025", "status": "partly"},
+      {"claim": "Stretch 1: 60 buildings within 25 m, all LOD2, median 12.6 texels per metre", "quote_or_value": "computed 28 December 2026 from the per-building records (edge ordinals 1 to 8)", "source": "experience/evidence/realism-01/qualification/texture/texture-density.json (project decode of 33 official tiles, 6 November 2026)", "status": "proven"},
+      {"claim": "Stretch 2: 88 buildings within 25 m, 84 LOD2 and 4 LOD3 beside edges 46 to 54; LOD3 median 42.0 texels per metre", "quote_or_value": "computed 28 December 2026 from the same records (edge ordinals 25 to 54)", "source": "experience/evidence/realism-01/qualification/texture/texture-density.json", "status": "proven"},
+      {"claim": "The 26 December report: PLATEAU's finest Kyoto detail is at Gion Shinbashi and Pontocho", "quote_or_value": "Holds. On the route this means only the Pontocho mouth end of the east stretch.", "source": "the two proofs above", "status": "proven"},
+      {"claim": "The city has its own walk through Pontocho and Gion Shinbashi with night scenery", "quote_or_value": "「UseCase4：歴史・文化・営みを継承するメタバース体験の構築 京都を代表する歴史的町並み（先斗町、祇園新橋）を散策しながら歴史や伝統、観光マナーを学べるほか、デジタルでしか見られない夜間景観などが体験できます。」", "source": "Kyoto City, syoukai_ver4.pdf, same file", "status": "partly"}
+    ]
+  },
+  "open_walking_video": {
+    "finding": "No openly licensed walking video of either stretch was found. One short clip of Nishiki Market exists on Wikimedia Commons (33 s; licence not confirmed), and the stock sites returned only short Kyoto clips that name none of the route's streets. The 26 December report holds. Its other claim, a Commons category named \"Shijo Street in 2026\" with 282 stills, could not be confirmed: no category of exactly that title exists.",
+    "searched": [
+      "Wikimedia Commons API, 6 requests: 5 answered 429 (too many requests) and were not retried further. The one answered (28 December 2026): \"Category:Shijo Street in 2026\", \"Category:Videos of Kyoto\" and \"Category:Videos of Kyoto Prefecture\" do not exist under those titles; \"Category:Shijo Street\" exists and holds 0 files. A video search through the API could not run.",
+      "One web search limited to commons.wikimedia.org for video of Shijo, Pontocho, Nishiki Market and Shinkyogoku.",
+      "One web search limited to pexels.com, pixabay.com, mixkit.co, coverr.co and videvo.net for walking video of Shijo, Kawaramachi, Pontocho and Nishiki Market. Only listing pages and three short clips came back; the sites' own search boxes were not used.",
+      "Not searched: YouTube's Creative Commons filter, the Internet Archive, Vimeo, Flickr video."
+    ],
+    "candidates": [
+      {"url": "https://commons.wikimedia.org/wiki/File:Nishiki_Market_2022_Dec_30.webm", "licence": "not confirmed (the API was rate-limited); the file page gives the uploader Nesnad, own work", "note": "33 s, 1920x1080, 8.85 MB, dated 30 December 2022 (as reported by the search result). Nishiki Market lies between the two stretches. Too short to build from; whether it is filmed while walking is unknown."},
+      {"url": "https://mixkit.co/free-stock-video/kyoto-busy-street-with-crosswalks-time-lapse-20169/", "licence": "Mixkit's own licence, not Creative Commons; page not opened", "note": "8 s time lapse of a Kyoto crossing; which crossing is not stated. Not a walk."},
+      {"url": "https://www.videvo.net/video/people-walking-in-rain-at-kyoto-japan4k/819240/", "licence": "Videvo's own licence; page not opened", "note": "10 s clip of people walking in rain in Kyoto; place not stated. Not a walk along the route."}
+    ],
+    "status": "partly: a bounded search found none; the Commons search itself could not run"
+  },
+  "without_capture": {
+    "stretch_karasuma_to_nishiki_entrance": {
+      "nearest_to_the_bar": "A dated photo walk, not explorable 3D: the open stills along Shijo (16 to 113 Commons photographs within 40 m of each edge on the first 242 m, including a CC0 series of June 2026 taken on foot), with the four open 360 frames at the Karasuma corner as the opening view, and LOD2 blocks only as distant background.",
+      "why": "360 frames exist on 95 m of 380 m and only from a car roof. The mesh is LOD2 at 8 cm per texel. The 138 m along Takakura-dori to the market entrance has almost nothing: 0 open photographs within 40 m of its 132 m edge. A splat of the Naginata-hoko float on Shijo exists (July 2026) but is one object and view only.",
+      "proof": "experience/evidence/realism-01/decision-materials/round3/route-edges.json, edges 1 to 8 (checked 19 December 2026); texture-density.json; SuperSplat API record of scene 180d768c"
+    },
+    "stretch_shinkyogoku_to_shijo_bridge": {
+      "nearest_to_the_bar": "The last 90 m (Kiyamachi crossing, Pontocho mouth, bridge end): the four LOD3 buildings with the densest open stills of the route (36 to 93 photographs within 40 m of each edge), shown as a mesh with its date and source stated; and, beside it, a link out to the Pontocho lane splat on its publisher's page. The first 330 m (Shinkyogoku to Kiyamachi) is as on the other stretch: stills over LOD2 blocks.",
+      "why": "It is the only place on the route where the open mesh is finer than LOD2, and every edge has at least 19 open photographs nearby. No open 360 frame exists on this stretch. The Pontocho splat carries no licence, so it can be linked or, if its publisher's embed is judged acceptable, embedded, but not copied or rebuilt; that judgement is the licensing reviewer's, and a grant can only be asked by the owner.",
+      "proof": "route-edges.json, edges 25 to 54; texture-density.json; Kyoto City syoukai_ver4.pdf; SuperSplat page and API record of scene a8bcaa0d"
+    },
+    "both": "Neither stretch reaches a bar set by R1, R2 or R3 without a capture on foot. The east stretch comes nearest, at its eastern end only. Night has no source on either stretch.",
+    "a_way_round_the_filming_block": "The Demachi Masugata arcade splat (R1) is CC BY 4.0 and downloadable. It is a Kyoto covered shopping street captured on foot. It could serve steps 3 to 5 as the rehearsal street with nobody filming: atmosphere tests, the phone budget measurement and the splat side of the method comparison. It cannot give the mesh and panorama sides, because only the finished splat is published, not the footage."
+  },
+  "claims_from_the_26_december_report": [
+    {"claim": "No openly licensed walking video of the route was found", "status": "partly", "note": "A bounded search today found none either; the Commons API search could not run."},
+    {"claim": "A Wikimedia Commons category \"Shijo Street in 2026\" holds 282 stills; the one sampled was CC0 at the Karasuma end", "status": "unprovable", "note": "No category of exactly that title exists (API answer of 28 December 2026). A differently spelled category may; the project's own records do list CC0 stills of June 2026 along Shijo."},
+    {"claim": "PLATEAU's finest Kyoto detail is at Gion Shinbashi and Pontocho", "status": "proven", "note": "Kyoto City's own document."}
+  ],
+  "reasoning_steps": [
+    "The bar must be judged on real streets at eye level, so I looked for captures of streets and lanes, Kyoto first, in the public galleries of each method, using each gallery's own search record instead of guessing from titles.",
+    "The splat gallery's search returned 35 Kyoto scenes. Two are streets of the kind we need (a covered shopping street filmed on foot; the Pontocho lane) and one is on our first stretch (the float on Shijo). I took the two streets, because the owner can then judge the bar on Kyoto itself.",
+    "A night scene was required. Among 100 scenes matching 'night', the street ones were a Hong Kong night market, a Toronto alley and an Idaho alley. I took the market: it is a street of stalls in Asia and, at one million splats and 15 MB, it also shows what a phone-sized splat looks like.",
+    "For mesh, the mesh gallery's search returned two Kyoto scans and sixteen Japanese alley scans. I took the Kyoto street and the densest named Tokyo lane, so the owner sees a modest and a dense mesh.",
+    "For panorama, the open catalogue has no dense sequence in Japan (Kyoto: car roof at one corner; Taipei: 27 to 42 m steps), so I took the densest sequence found in a narrow shopping quarter, in Paris, and say plainly that it is neither Japan nor walking height.",
+    "Each page was then loaded with the Pixel 9 profile. The three splats and the panorama drew a picture that changes under a drag. The mesh viewer refused the software renderer and showed a still, in four tries on two models, so the meshes are listed with that limit instead of being dropped: the method needs a reference and only the phone can test it.",
+    "The phone budget starts from the maker's figures (1080x2424, 12 GB, 60 to 120 Hz) and from sizes of real scenes: 12 to 20 MB per million splats, the approved hall at 1.94 million, the night market at 1.0 million. The budget is therefore 1 to 2 million splats on screen and about 23 MB per 100 m, to be corrected by measurement on the phone.",
+    "For PLATEAU I used the city's own document for what was surveyed and how, and the project's decode of the official tiles for which buildings lie along each stretch. Both stretches are LOD2 at 8 cm per texel; only the Pontocho end has LOD3.",
+    "With no capture on foot, no open walking video and only LOD2, neither stretch can reach a splat bar. The east stretch has the only finer mesh and the most stills, and its lane already exists as someone else's splat, so it comes nearest.",
+    "The openly licensed arcade splat changes one thing: the steps that wait for someone to film a rehearsal street could start on it, for the splat method only."
+  ],
+  "not_checked": [
+    "No picture was looked at by anyone. Whether any scene is sharp, well lit, at eye level, by day or by night is known only from page text, metadata and pixel statistics.",
+    "The two mesh references on a real GPU: the viewer served its fallback here.",
+    "Capture height and distance to facades for every reference: none of the pages states them.",
+    "Whether the Pontocho splat reaches the Shijo mouth, and its capture date and time of day.",
+    "Capture dates of R1, R2 and R3 (only publication dates are given).",
+    "The terms of service of SuperSplat and Sketchfab, and whether embedding a scene is allowed: a question for the licensing reviewer.",
+    "The licence of the Nishiki Market clip on Commons, and the Commons video search (API rate-limited).",
+    "The PLATEAU dataset page on the G-space portal today (503 three times) and the city's LOD3 boundary map (404).",
+    "The backups listed under rejected (Sannenzaka, Kinosaki Onsen, Susukino, Kanazawa, the float on Shijo) were not loaded.",
+    "The street name of the Paris sequence, and whether its camera was on a vehicle.",
+    "The real phone: frame rate, memory, texture limits, viewport, heat, load times."
+  ],
+  "questions_for_director": [
+    "R2 (Pontocho) and the float on Shijo are view only. May the owner be shown them as references now, and should the licensing reviewer look at linking and embedding before step 2's picture is drawn?",
+    "Should the CC BY arcade splat (R1) be put to the owner as the rehearsal street for steps 3 to 5, given that nobody can film? It needs the licensing reviewer's check of the CC BY terms and the credit to its author first.",
+    "The meshes could not be tested here. If the owner's phone also gets the still picture from Sketchfab, do you want a second search for a mesh reference in another viewer?",
+    "Do you want a one-page phone diagnostics check (viewport, graphics limits) added to step 2's preview, so the budget's unmeasured items are settled early?",
+    "Which exact Commons category did the 26 December scan mean? The title as recorded does not exist.",
+    "R1 and R2 fetch 80 to 160 MB each: is the owner on Wi-Fi when judging, or should the list lead with the 20 MB night market?"
+  ],
+  "worth_remembering": [
+    {"fact": "SuperSplat's public search record lists 35 Kyoto splats by other people, including the Pontocho lane (scene a8bcaa0d, view only), the Demachi Masugata arcade (b43b8007, CC BY, downloadable) and the Naginata-hoko float on Shijo (180d768c, view only).", "learned_from": "https://playcanvas.com/api/splats/explore?search=kyoto , 28 December 2026"},
+    {"fact": "The Sketchfab viewer serves a still fallback to the software-rendered test browser, so meshes hosted there cannot be measured in this environment.", "learned_from": "four loads on 28 December 2026 (probe files b06, b07, b09, b10, b12)"},
+    {"fact": "The Wikimedia Commons API answered 429 to 5 of 6 requests from this environment, and the G-space portal's dataset record answered 503 three times.", "learned_from": "requests of 28 December 2026"},
+    {"fact": "Kyoto City names Gion Shinbashi and Pontocho as its LOD3 areas and describes its own walk through them with night scenery.", "learned_from": "Kyoto City syoukai_ver4.pdf, fetched 28 December 2026"}
+  ],
+  "web_requests": {
+    "searches_and_fetches_used": 29,
+    "limit": 30,
+    "browser_page_loads_used": 12,
+    "browser_limit": 12,
+    "log": [
+      "1 G-space dataset record: 503", "2 Pixel hardware specification page: 200", "3 Commons category info: 429", "4 Commons video search: 429",
+      "5 web search for street splats", "6 Sketchfab search 'kyoto street photogrammetry': 200", "7 Sketchfab search 'japan alley scan': 200", "8 80.lv article on Kinosaki Onsen: read",
+      "9 SuperSplat search page: 302", "10 SuperSplat search page, redirect followed: 200", "11 SuperSplat search record 'kyoto': 200", "12 search record 'japan': 200", "13 search record 'night street': 200, 0 results", "14 search record 'night': 200",
+      "15 G-space dataset record: 503", "16 Commons category info: 200", "17 Commons combined query: 429", "18 Panoramax search, Taipei Ximending: 200", "19 Panoramax search, Paris: 200",
+      "20 web search for Kyoto LOD3 areas", "21 web search on stock-video sites", "22 web search on Commons for video", "23 Kyoto City LOD3 map PDF: 404", "24 Commons combined query: 429", "25 Kyoto City LOD3 map PDF by the fetch tool: 404",
+      "26 G-space dataset record: 503", "27 Kyoto City 3D model page: read", "28 Kyoto City description PDF on its ArcGIS site: 200", "29 Commons combined query: 429"
+    ],
+    "browser_loads": [
+      "b01 SuperSplat home", "b02 SuperSplat search results for Kyoto", "b03 Honen-in Gate scene (reached by an unintended tap during b02; counted as a load)", "b04 R1", "b05 R2", "b06 R5 model page", "b07 R4 model page", "b08 R3", "b09 R5 viewer page with autostart", "b10 R4 viewer page with autostart", "b11 R6", "b12 R5 viewer page with a tap"
+    ],
+    "blocks_recorded_not_bypassed": [
+      "Wikimedia Commons API: 429 on 5 of 6 requests.",
+      "G-space portal dataset record: 503 on 3 of 3 requests.",
+      "Kyoto City LOD3 map PDF: 404 on 2 of 2 requests."
+    ]
+  },
+  "failed_trials_kept": [
+    "The first not-blank rule (64 colours) counted the loading placeholder as a first render; results with it are kept in probe/b04, b05, b06, b07 and the rule was raised to 200.",
+    "The first search-page load tapped the middle of the screen after 12 s without a canvas and so opened a scene by accident; the tap now happens only on a canvas.",
+    "Three ways of starting the Sketchfab viewer failed the same way (model page, autostart, early tap)."
+  ],
+  "files": [
+    "/home/user/wt-impl/artifacts/realism-01/next-iteration/step1/references.json",
+    "/home/user/wt-impl/artifacts/realism-01/next-iteration/step1/links.html",
+    "/home/user/wt-impl/artifacts/realism-01/next-iteration/step1/probe.cjs",
+    "/home/user/wt-impl/artifacts/realism-01/next-iteration/step1/probe/",
+    "/home/user/wt-impl/artifacts/realism-01/next-iteration/step1/raw/"
+  ]
+}

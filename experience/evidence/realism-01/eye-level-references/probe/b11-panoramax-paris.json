@@ -1,0 +1,573 @@
+{
+ "url": "https://api.panoramax.xyz/#focus=pic&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&map=19/48.86531/2.34693",
+ "finalUrl": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3ab-14e3-4174-8731-b06e31d9577b&speed=250&theme=default&users=default&xyz=26.28/0.00/30",
+ "status": 200,
+ "gotoError": null,
+ "runAtUtc": "2026-12-28T18:17:44.047Z",
+ "profile": {
+  "name": "Pixel 9 (Playwright built-in)",
+  "viewport": {
+   "width": 360,
+   "height": 732
+  },
+  "deviceScaleFactor": 3,
+  "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.34 Mobile Safari/537.36"
+ },
+ "renderer": "Chromium headless, ANGLE SwiftShader (software); frame rate not meaningful",
+ "observedSeconds": 23.7,
+ "requests": 58,
+ "megabytesTransferred": 4.91,
+ "megabytesAtFirstRender": 4.91,
+ "megabytesByType": {
+  "document": 0,
+  "stylesheet": 0.04,
+  "script": 0.9,
+  "image": 2.03,
+  "font": 0.06,
+  "fetch": 1.88,
+  "ping": 0
+ },
+ "largest": [
+  {
+   "url": "https://cdn.jsdelivr.net/npm/@panoramax/web-viewer@5.3.1/build/cjs/index.js",
+   "type": "script",
+   "mime": "application/javascript; charset=utf-8",
+   "mb": 0.72,
+   "s": 1
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/planet.pmtiles",
+   "type": "fetch",
+   "mime": "application/octet-stream",
+   "mb": 0.34,
+   "s": 2.6
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/planet.pmtiles",
+   "type": "fetch",
+   "mime": "application/octet-stream",
+   "mb": 0.34,
+   "s": 2.7
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ab/76/e1/79/f9c8-4600-8b0d-1e44d2e3aeff/sd.jpg",
+   "type": "fetch",
+   "mime": "image/jpeg",
+   "mb": 0.25,
+   "s": 5
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ab/0b/84/be/ab94-41e8-bd9b-8f4ccc405963/sd.jpg",
+   "type": "fetch",
+   "mime": "image/jpeg",
+   "mb": 0.25,
+   "s": 4.5
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/sd.jpg",
+   "type": "fetch",
+   "mime": "image/jpeg",
+   "mb": 0.25,
+   "s": 2.7
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/tiles/7_4.jpg",
+   "type": "image",
+   "mime": "image/jpeg",
+   "mb": 0.22,
+   "s": 3.3
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/tiles/7_3.jpg",
+   "type": "image",
+   "mime": "image/jpeg",
+   "mb": 0.21,
+   "s": 3.5
+  },
+  {
+   "url": "https://presets.panoramax.fr/presets.min.json",
+   "type": "fetch",
+   "mime": "application/json",
+   "mb": 0.21,
+   "s": 2.1
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/tiles/8_4.jpg",
+   "type": "image",
+   "mime": "image/jpeg",
+   "mb": 0.2,
+   "s": 3.3
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/tiles/9_4.jpg",
+   "type": "image",
+   "mime": "image/jpeg",
+   "mb": 0.19,
+   "s": 3.9
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/tiles/9_2.jpg",
+   "type": "image",
+   "mime": "image/jpeg",
+   "mb": 0.18,
+   "s": 3.8
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/tiles/8_3.jpg",
+   "type": "image",
+   "mime": "image/jpeg",
+   "mb": 0.17,
+   "s": 3.3
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/tiles/7_5.jpg",
+   "type": "image",
+   "mime": "image/jpeg",
+   "mb": 0.16,
+   "s": 3.7
+  }
+ ],
+ "xhr": [
+  {
+   "url": "https://api.panoramax.xyz/api",
+   "status": 200,
+   "kb": 1.3
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/map/2/style.json",
+   "status": 200,
+   "kb": 1.1
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/search?ids=bb7c05af-1ac9-4066-b48f-b0490d82a201",
+   "status": 200,
+   "kb": 2.5
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/basic.json",
+   "status": 200,
+   "kb": 39.9
+  },
+  {
+   "url": "https://presets.panoramax.fr/translations/en.min.json",
+   "status": 200,
+   "kb": 87.8
+  },
+  {
+   "url": "https://presets.panoramax.fr/translations/en.min.json",
+   "status": 200,
+   "kb": 0
+  },
+  {
+   "url": "https://presets.panoramax.fr/presets.min.json",
+   "status": 200,
+   "kb": 205.4
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/styles/basic/sprite@2x.json",
+   "status": 200,
+   "kb": 0.3
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/styles/basic/sprite@2x.png",
+   "status": 200,
+   "kb": 0.3
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/planet.pmtiles",
+   "status": 206,
+   "kb": 16.6
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/map/2/17/66390/45087.mvt",
+   "status": 200,
+   "kb": 38.5
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/map/2/17/66390/45087.mvt",
+   "status": 200,
+   "kb": 0
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/planet.pmtiles",
+   "status": 206,
+   "kb": 41.4
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/planet.pmtiles",
+   "status": 206,
+   "kb": 345
+  },
+  {
+   "url": "https://panoramax.openstreetmap.fr/pmtiles/planet.pmtiles",
+   "status": 206,
+   "kb": 345
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/7c/05/af/1ac9-4066-b48f-b0490d82a201/sd.jpg",
+   "status": 200,
+   "kb": 247.3
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/collections/9fe7f3ab-14e3-4174-8731-b06e31d9577b",
+   "status": 200,
+   "kb": 1.2
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/configuration",
+   "status": 404,
+   "kb": 0.3
+  },
+  {
+   "url": "https://api.iconify.design/fa7-solid.json?icons=truck-loading",
+   "status": 200,
+   "kb": 1
+  },
+  {
+   "url": "https://api.iconify.design/fa6-solid.json?icons=tag",
+   "status": 200,
+   "kb": 0.5
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/collections/9fe7f3ab-14e3-4174-8731-b06e31d9577b/items/ab76e179-f9c8-4600-8b0d-1e44d2e3aeff",
+   "status": 200,
+   "kb": 2.3
+  },
+  {
+   "url": "https://api.panoramax.xyz/api/collections/9fe7f3ab-14e3-4174-8731-b06e31d9577b/items/ab0b84be-ab94-41e8-bd9b-8f4ccc405963",
+   "status": 200,
+   "kb": 2.3
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/reverse?lat=48.865313496&lon=2.346932291&zoom=18&format=geocodejson",
+   "status": 200,
+   "kb": 0.8
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/reverse?lat=48.865313496&lon=2.346932291&zoom=18&format=geocodejson",
+   "status": 200,
+   "kb": 0.5
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ab/0b/84/be/ab94-41e8-bd9b-8f4ccc405963/sd.jpg",
+   "status": 200,
+   "kb": 247.6
+  },
+  {
+   "url": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ab/76/e1/79/f9c8-4600-8b0d-1e44d2e3aeff/sd.jpg",
+   "status": 200,
+   "kb": 248
+  }
+ ],
+ "failedRequests": [
+  {
+   "url": "https://api.panoramax.xyz/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2",
+   "error": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://api.panoramax.xyz/fonts/atkinson-hyperlegible-next-latin-400-normal.woff",
+   "error": "net::ERR_ABORTED"
+  }
+ ],
+ "contexts": [
+  {
+   "type": "webgl2",
+   "ok": true,
+   "t": 1479,
+   "w": 300,
+   "h": 150,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "webgl2",
+   "ok": true,
+   "t": 1489,
+   "w": 300,
+   "h": 150,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "2d",
+   "ok": true,
+   "t": 1498,
+   "w": 1,
+   "h": 1,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "webgl2",
+   "ok": true,
+   "t": 1562,
+   "w": 1200,
+   "h": 900,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "2d",
+   "ok": true,
+   "t": 1710,
+   "w": 1,
+   "h": 1,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "2d",
+   "ok": true,
+   "t": 1710,
+   "w": 5,
+   "h": 5,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "2d",
+   "ok": true,
+   "t": 1710,
+   "w": 64,
+   "h": 64,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "2d",
+   "ok": true,
+   "t": 2123,
+   "w": 36,
+   "h": 36,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  },
+  {
+   "type": "2d",
+   "ok": true,
+   "t": 2656,
+   "w": 72,
+   "h": 72,
+   "frame": "https://api.panoramax.xyz/en/index?focus=pic&map=19/48.86531/2.34693&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&seq=9fe7f3"
+  }
+ ],
+ "webglContextCreated": true,
+ "firstRenderSeconds": 5,
+ "notBlankRule": "canvas region: luma std >= 12, >= 200 distinct 4-bit colours, modal colour <= 60%",
+ "tapped": null,
+ "searchDone": null,
+ "drag": {
+  "meanAbsDiffPerChannel": 43.1,
+  "afterStats": {
+   "samples": 235440,
+   "meanLuma": 165.5,
+   "stdLuma": 82.8,
+   "distinctColours4bit": 521,
+   "modalColourFraction": 0.268
+  },
+  "idleMeanAbsDiffPerChannel": 0
+ },
+ "timeline": [
+  {
+   "t": 2.7,
+   "mbSoFar": 3.01,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 245.8,
+    "stdLuma": 25.2,
+    "distinctColours4bit": 60,
+    "modalColourFraction": 0.842
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 245.4,
+    "stdLuma": 28.6,
+    "distinctColours4bit": 128,
+    "modalColourFraction": 0.849
+   }
+  },
+  {
+   "t": 5,
+   "mbSoFar": 4.91,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 178.7,
+    "stdLuma": 80.7,
+    "distinctColours4bit": 657,
+    "modalColourFraction": 0.292
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 185.3,
+    "stdLuma": 80.4,
+    "distinctColours4bit": 727,
+    "modalColourFraction": 0.358
+   }
+  },
+  {
+   "t": 6.5,
+   "mbSoFar": 4.91,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 178.7,
+    "stdLuma": 80.7,
+    "distinctColours4bit": 657,
+    "modalColourFraction": 0.292
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 185.3,
+    "stdLuma": 80.4,
+    "distinctColours4bit": 727,
+    "modalColourFraction": 0.358
+   }
+  },
+  {
+   "t": 8.1,
+   "mbSoFar": 4.91,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 178.7,
+    "stdLuma": 80.7,
+    "distinctColours4bit": 657,
+    "modalColourFraction": 0.292
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 185.3,
+    "stdLuma": 80.4,
+    "distinctColours4bit": 727,
+    "modalColourFraction": 0.358
+   }
+  },
+  {
+   "t": 9.7,
+   "mbSoFar": 4.91,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 178.7,
+    "stdLuma": 80.7,
+    "distinctColours4bit": 657,
+    "modalColourFraction": 0.292
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 185.3,
+    "stdLuma": 80.4,
+    "distinctColours4bit": 727,
+    "modalColourFraction": 0.358
+   }
+  },
+  {
+   "t": 11.3,
+   "mbSoFar": 4.91,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 178.7,
+    "stdLuma": 80.7,
+    "distinctColours4bit": 657,
+    "modalColourFraction": 0.292
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 185.3,
+    "stdLuma": 80.4,
+    "distinctColours4bit": 727,
+    "modalColourFraction": 0.358
+   }
+  },
+  {
+   "t": 12.9,
+   "mbSoFar": 4.91,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 178.7,
+    "stdLuma": 80.7,
+    "distinctColours4bit": 657,
+    "modalColourFraction": 0.292
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 185.3,
+    "stdLuma": 80.4,
+    "distinctColours4bit": 727,
+    "modalColourFraction": 0.358
+   }
+  },
+  {
+   "t": 14.4,
+   "mbSoFar": 4.91,
+   "glContexts": 3,
+   "canvasBox": {
+    "x": 0,
+    "y": 78.375,
+    "width": 360,
+    "height": 653.625
+   },
+   "canvas": {
+    "samples": 235440,
+    "meanLuma": 178.7,
+    "stdLuma": 80.7,
+    "distinctColours4bit": 657,
+    "modalColourFraction": 0.292
+   },
+   "viewport": {
+    "samples": 263520,
+    "meanLuma": 185.3,
+    "stdLuma": 80.4,
+    "distinctColours4bit": 727,
+    "modalColourFraction": 0.358
+   }
+  }
+ ],
+ "meta": {
+  "title": "The free alternative for photo-mapping territories",
+  "description": "Panoramax federates initiatives (by local authorities, OSM contributors, IGN, etc.) \nto promote the emergence of a geo-commons of immersive view databases.\"",
+  "ogTitle": null,
+  "ogDescription": null,
+  "licenceLinks": [],
+  "ldJson": [],
+  "passwordInputs": 0
+ }
+}

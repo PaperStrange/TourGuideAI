@@ -1,5 +1,34 @@
 # Agent checkpoint · Explore and Together homepage
 
+28 December 2026, later · **Step 1 of the path is with the owner: six eye-level references to
+open on the phone. Nobody has looked at them yet. Step 2 has not started.**
+
+- The technical artist found six public pages that show a street from inside: three splats (a
+  Kyoto covered shopping street filmed on foot, the Pontochō lane itself, a Hong Kong night
+  market), two photogrammetry meshes (a Kyoto machiya street, a Tokyo lane) and one 360 sequence
+  (Paris). The record and its proofs:
+  [eye-level-references](../evidence/realism-01/eye-level-references/README.md).
+- Checked by script: in a browser set up as a Pixel 9 the three splats and the 360 sequence drew
+  a picture that moves under a drag. The two mesh pages opened, but their viewer refused that
+  browser's software rendering, so only the phone can show them. The licences shown on the pages
+  were read again in a second request.
+- Not checked: nobody has looked at any picture, and no page states the camera height.
+- From what exists today neither stretch can be built to the level of those splats. The open
+  city model is LOD2 at about 8 cm per texel on both, with four finer buildings at the Pontochō
+  end. No openly licensed walking video of the route was found. Night has no source on either.
+- New: other people have published Kyoto splats. The Pontochō lane is view only. The covered
+  shopping street is CC BY 4.0 and can be downloaded, so it could stand in for the rehearsal
+  street, for the splat method only, without anyone filming. The licensing reviewer has not
+  looked at it.
+- The 26 December report of a Commons category with 282 stills is not confirmed: no category of
+  that exact title was found, and the Commons API refused most requests.
+- Asked of the owner: which reference sets the bar by day and by night, or none; and whether the
+  arcade splat may stand in for the rehearsal street. Questions 12 and 13 in
+  [team.md](team.md#questions-open-with-the-owner).
+- Step 2, the picture comparing the two stretches, has not started. The weekly usage allowance
+  is past the team's 90% stop for starting a new agent, so step 2 starts on the owner's word or
+  after the weekly reset on 2 January 2027.
+
 28 December 2026 · **The owner gave the go-ahead for steps 1 and 2 and answered questions 5,
 10 and part of 4.**
 
