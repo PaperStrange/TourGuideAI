@@ -80,22 +80,21 @@ brief repeats them. For the rest, these defaults hold:
 
 ## Questions open with the owner
 
-Eleven questions, none answered by 22 December 2026, 02:25 UTC. Each default applies until
-the owner answers. When the owner answers, the director records it in the checkpoint and
-removes the question here.
+Eleven questions were put to the owner on 21 and 22 December 2026. On 28 December the owner
+answered 5 and 10 and part of 4, so those rows are gone or shortened; the other numbers are
+unchanged. Each default applies until the owner answers. When the owner answers, the director
+records it in the checkpoint and removes the question here.
 
 | | Question | Default |
 | ---: | --- | --- |
 | 1 | Which stretch is next? | The east stretch (Shinkyōgoku to Shijō Bridge), after the owner has seen the comparison picture of step 2 |
 | 2 | Can anyone film 100 m of a nearby street, by day and after dark, with a written grant? | Only the steps that need no capture run |
 | 3 | Must night be captured at night? | Yes; an evening relit from day only as a labelled experiment |
-| 4 | Which phone and browser does the owner judge on, and may the walk rely on sound? | A budget for a mid-range phone; sound on after the first tap, captions always |
-| 5 | Will a capped Google Cloud billing account be set up? | No Google view is built |
+| 4 | May the walk rely on sound? (The phone is settled: a Pixel 9 with Chrome.) | Sound on after the first tap, captions always |
 | 6 | May our 3D be built from share-alike photographs (what is built from them must be shared under the same licence)? | Yes, with CC0 and CC BY photographs first |
 | 7 | What does the AI do behind the touring? | It prepares the guide's lines and voices ahead of time, and the page picks what to say from where the visitor looks and lingers; no chat box and no live AI call |
-| 8 | What happens if nobody can film in Kyoto? | Kyoto stays first; search for openly licensed walking video; compare methods on the rehearsal street |
+| 8 | Nobody can film in Kyoto for now (owner, 28 December 2026). What follows? | Kyoto stays first; search for openly licensed walking video; compare methods on the rehearsal street |
 | 9 | How is this milestone accepted? | The owner's judgement on their phone plus chosen testers; the old benchmark (32 participants, laptops, file-size gates) waits for a public release |
-| 10 | When does heavy work start? | On the owner's go-ahead; the director takes a fresh usage reading first |
 | 11 | What happens to the handover on `master`? | Untouched; the brief marks it as archived |
 
 ## Usage
@@ -103,10 +102,11 @@ removes the question here.
 Usage is limited by a five-hour allowance and a weekly allowance; the figures below are
 percentage points of each. The owner's rule: watch the five-hour limit, control usage through
 the effort level (the setting for how much reasoning an agent spends) and rely on
-sub-sessions. Every role file sets medium effort.
+sub-sessions. Role files set no effort level: a role runs at the level the owner has set,
+which is the highest level since 28 December 2026.
 
 - Before any run with more than one agent, the director takes a fresh usage reading.
-- One agent at a time, at medium effort, unless the owner says otherwise.
+- One agent at a time, at the effort level the owner has set.
 - Stop at 80% of the five-hour allowance and at 90% of the weekly one.
 
 | Measured | Result |

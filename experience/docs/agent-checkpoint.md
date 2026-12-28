@@ -1,5 +1,22 @@
 # Agent checkpoint · Explore and Together homepage
 
+28 December 2026 · **The owner gave the go-ahead for steps 1 and 2 and answered questions 5,
+10 and part of 4.**
+
+- Go-ahead: steps 1 and 2 of the path run as sub-session work, at the highest effort level,
+  which the owner set.
+- Billing: free plan only. No billing account or card; a payment is put to the owner only with
+  solid proof of its need. So no Google view is built.
+- Filming: nobody can film in Kyoto for now. Whether a rehearsal street near home can be
+  filmed is not answered, and neither is the choice of stretch.
+- Phone: the owner judges on a Pixel 9 with Chrome. Whether the walk may rely on sound is not
+  answered.
+- Still open: questions 1, 2, 3, 4 (sound), 6, 7, 8, 9 and 11 in
+  [team.md](team.md#questions-open-with-the-owner). Their defaults stand.
+- Reported by another session's market scan of 26 December and not yet checked: no openly
+  licensed walking video of the route was found; a Wikimedia Commons category holds 282 stills
+  of Shijō Street from 2026; PLATEAU's finest Kyoto detail is at Gion Shinbashi and Pontochō.
+
 22 December 2026 · **The team now starts from written files. Still no building.**
 
 - Every session and agent on this branch starts from [`CLAUDE.md`](../../CLAUDE.md), the

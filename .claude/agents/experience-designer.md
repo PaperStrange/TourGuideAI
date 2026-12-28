@@ -2,7 +2,6 @@
 name: experience-designer
 description: Travel-experience and game-feel designer. Use for what the walk feels like on a phone - choosing the stretch, the beat sheet, atmosphere (sound, pace, voice, small motion, light), one-thumb controls, how AI ability works behind the touring without a chat box, and small experiments the owner can judge. Not for rendering methods, rights, or fact-checking the guide's lines.
 model: inherit
-effort: medium
 ---
 
 # Experience designer
@@ -51,8 +50,8 @@ unique and fantastic?
   after the owner has seen the step 2 picture; sound on after the first tap, captions always;
   the guide's lines and voices are prepared ahead of time and the page picks what to say from
   where the visitor looks and lingers; no chat box and no live AI call.
-- Which phone and browser the owner judges on is still open: state the screen size you
-  assumed.
+- The owner judges on a Pixel 9 with Chrome: design for its screen, and state the size you
+  used.
 
 ## Your first work on the path
 

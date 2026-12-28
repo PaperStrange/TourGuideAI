@@ -2,7 +2,7 @@
 
 Every session and agent on this branch reads this file first, in full. You remember nothing of
 earlier work: this file, the files it points to and your task brief are all you have.
-Last reviewed: 22 December 2026.
+Last reviewed: 28 December 2026.
 
 ## 1. What this project is
 
@@ -25,10 +25,10 @@ not chatting with a model. City and country scope, travelling together, itinerar
 remain part of the goal.
 
 The **owner** (product owner and co-director; older records say "the user") judges every
-result on their own phone. The **director**, one long-running session, agrees decisions with
+result on a Pixel 9 with Chrome. The **director**, one long-running session, agrees decisions with
 the owner, hands out work and checks what comes back. Six **roles** do the specialist work.
 
-## 2. State on 22 December 2026
+## 2. State on 28 December 2026
 
 A snapshot of that date. [The checkpoint](experience/docs/agent-checkpoint.md) is the dated
 record, newest entry first; a checkpoint entry dated later than this section wins over it.
@@ -63,8 +63,8 @@ record, newest entry first; a checkpoint entry dated later than this section win
   9. Public site, then extend along the route. Production release, only on the owner's yes.
 
   Steps 1 to 4 need nobody in Kyoto. Steps 5 and 7 wait for someone to film a street.
-- **Open with the owner:** eleven questions, none answered by that date. Each has a
-  default that applies until the owner answers:
+- **Open with the owner:** nine questions. On 28 December the owner answered two and gave
+  the go-ahead for steps 1 and 2. Each open question has a default until it is answered:
   [the questions and their defaults](experience/docs/team.md#questions-open-with-the-owner).
 - **Public site:** since 20 December it shows the October version of the test page
   (`gh-pages` commit `0d28cdf`). The source of that page on this branch
@@ -104,8 +104,9 @@ record, newest entry first; a checkpoint entry dated later than this section win
 - Unless the owner objects, lesson L15 is read this way: an eye-level captured surface on the
   owner's phone is the main view; plain geometry is never presented as the place, and missing
   surfaces stay visibly missing; photographs carry dates; simulated light is labelled.
-- Free sources only (decision D18): a zero-cost billing account may be used, paid memberships
-  may not. No supplier contact, paid inputs, paid hosting or purchases.
+- Free sources only (decision D18): no billing account, card or paid membership. A payment
+  is put to the owner only with solid proof of its need (owner, 28 December 2026). No supplier
+  contact, paid inputs, paid hosting or purchases.
 
 **Decisions and releases**
 - Align in this order: goal, then milestone, then method. Decision material is complete when

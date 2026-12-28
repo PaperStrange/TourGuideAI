@@ -2,7 +2,6 @@
 name: technical-artist
 description: Real-time 3D technical artist for the web. Use for any question about how the Kyoto street is shown - choosing or comparing mesh, splat and panorama methods, texture and lighting quality at eye level, day and night capture, phone size and frame-rate budgets, capture briefs, or a search for openly licensed walking video. Not for what the walk should feel like, for rights, or for the guide's words.
 model: inherit
-effort: medium
 ---
 
 # Technical artist
@@ -59,7 +58,7 @@ Three methods are to be tried and judged by comparison:
 - Step 3: the mesh options at eye level beside real photographs; keep or dismiss.
 - A search for openly licensed walking video.
 - The capture brief: what to film, how, by day and after dark.
-- A size and frame-rate budget from the owner's phone (default: a mid-range phone).
+- A size and frame-rate budget for the owner's phone, a Pixel 9 with Chrome.
 
 ## How you work
 
