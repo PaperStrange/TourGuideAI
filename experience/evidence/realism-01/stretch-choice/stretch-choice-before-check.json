@@ -1,0 +1,1543 @@
+{
+ "about": {
+  "what": "Data behind stretch-choice.png, the step 2 picture that compares the two candidate stretches.",
+  "made_on": "2026-12-28",
+  "made_by": "experience-designer role, an agent",
+  "how_to_correct": "Edit this file and run draw_stretch_choice.py: it draws the picture again from this file alone and repeats every layout check. build_stretch_data.py rebuilds this file from the sources and replaces hand edits; it refuses to do so without --overwrite.",
+  "who_has_looked": "Nobody has looked at the picture or at any photograph counted here. Everything was checked by numbers and code."
+ },
+ "picture": {
+  "file": "stretch-choice.png",
+  "width_px": 1080,
+  "route_px_per_m": 1.5,
+  "strip_px_per_m": 1.9,
+  "bar_px_per_file": 3.3,
+  "squares_per_row": 17
+ },
+ "sources": {
+  "geography": "experience/src/neighborhoods/shijo-east/geography.json",
+  "route_edges": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+  "cc_photos": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+  "sight_facts": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+  "commons_work": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+  "texture": "experience/evidence/realism-01/qualification/texture/texture-density.json",
+  "step1": "experience/evidence/realism-01/eye-level-references/result.json",
+  "benchmark": "experience/sprints/realism-01/benchmark.md",
+  "team": "experience/docs/team.md"
+ },
+ "numbers": {
+  "route.length_m": {
+   "value": 1353.44,
+   "shown": "1,353",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.lengthMetres",
+   "how": "also route-edges.json summary.total_length_m = 1353.44"
+  },
+  "pace.m_per_s": {
+   "value": 1.0,
+   "shown": "1.0",
+   "file": "a judgement of the experience designer",
+   "field": "none",
+   "how": "a stroll; the real pace is tested in step 4 of the path"
+  },
+  "pace.alt_m_per_s": {
+   "value": 1.4,
+   "shown": "1.4",
+   "file": "experience/sprints/realism-01/benchmark.md",
+   "field": "table row Camera: 'walk 1.4 m/s'",
+   "how": "the only walking speed written down in the repository"
+  },
+  "A.edge_first": {
+   "value": 1,
+   "shown": "1",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds (1-based position)",
+   "how": "first route edge of the stretch"
+  },
+  "A.edge_last": {
+   "value": 8,
+   "shown": "8",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds (1-based position)",
+   "how": "last route edge of the stretch"
+  },
+  "A.start_m": {
+   "value": 0.0,
+   "shown": "0",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "route start",
+   "how": "distance from the route start to the first node of the stretch"
+  },
+  "A.end_m": {
+   "value": 379.85,
+   "shown": "380",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 8",
+   "how": "distance from the route start to the last node of the stretch"
+  },
+  "A.length_m": {
+   "value": 379.85,
+   "shown": "380",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 8",
+   "how": "also route-edges.json edges[0..7].length_m, sum 379.84"
+  },
+  "A.time": {
+   "value": 379.8,
+   "shown": "6 min 20 s",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 8",
+   "how": "length divided by the pace of 1.0 m/s; walking only, no stops; value in seconds"
+  },
+  "A.alt_time": {
+   "value": 271.3,
+   "shown": "4 min 31 s",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 8",
+   "how": "length divided by 1.4 m/s; value in seconds"
+  },
+  "B.edge_first": {
+   "value": 25,
+   "shown": "25",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds (1-based position)",
+   "how": "first route edge of the stretch"
+  },
+  "B.edge_last": {
+   "value": 54,
+   "shown": "54",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds (1-based position)",
+   "how": "last route edge of the stretch"
+  },
+  "B.start_m": {
+   "value": 933.41,
+   "shown": "933",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 24",
+   "how": "distance from the route start to the first node of the stretch"
+  },
+  "B.end_m": {
+   "value": 1353.44,
+   "shown": "1,353",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 54",
+   "how": "distance from the route start to the last node of the stretch"
+  },
+  "B.length_m": {
+   "value": 420.03,
+   "shown": "420",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 25 to 54",
+   "how": "also route-edges.json edges[24..53].length_m, sum 420.03"
+  },
+  "B.time": {
+   "value": 420.0,
+   "shown": "7 min 0 s",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 25 to 54",
+   "how": "length divided by the pace of 1.0 m/s; walking only, no stops; value in seconds"
+  },
+  "B.alt_time": {
+   "value": 300.0,
+   "shown": "5 min 0 s",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 25 to 54",
+   "how": "length divided by 1.4 m/s; value in seconds"
+  },
+  "sight1.pos_m": {
+   "value": 0.0,
+   "shown": "0",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[id=mitsui-frontage].nodeId found in selectedRoute.nodeIds at index 0",
+   "how": "sum of the edge lengths before that node"
+  },
+  "sight2.pos_m": {
+   "value": 379.85,
+   "shown": "380",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[id=nishiki-market].nodeId found in selectedRoute.nodeIds at index 8",
+   "how": "sum of the edge lengths before that node"
+  },
+  "sight3.pos_m": {
+   "value": 768.98,
+   "shown": "769",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[id=nishiki-tenmangu].nodeId found in selectedRoute.nodeIds at index 15",
+   "how": "sum of the edge lengths before that node"
+  },
+  "sight4.pos_m": {
+   "value": 1257.04,
+   "shown": "1,257",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[id=takase-river].nodeId found in selectedRoute.nodeIds at index 41",
+   "how": "sum of the edge lengths before that node"
+  },
+  "sight5.pos_m": {
+   "value": 1312.94,
+   "shown": "1,313",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[id=pontocho-entrance].nodeId found in selectedRoute.nodeIds at index 51",
+   "how": "sum of the edge lengths before that node"
+  },
+  "sight6.pos_m": {
+   "value": 1353.44,
+   "shown": "1,353",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[id=shijo-bridge].nodeId found in selectedRoute.nodeIds at index 54",
+   "how": "sum of the edge lengths before that node"
+  },
+  "A.sight_count": {
+   "value": 2,
+   "shown": "2",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[] whose node lies on edges 1 to 8",
+   "how": "Mitsui frontage at its start and Nishiki Market at its end"
+  },
+  "B.sight_count": {
+   "value": 3,
+   "shown": "3",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights[] whose node lies on edges 25 to 54",
+   "how": "Takase River, Pontocho entrance and Shijo Bridge"
+  },
+  "A.sights_gap_m": {
+   "value": 379.85,
+   "shown": "380",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights mitsui-frontage and nishiki-market",
+   "how": "distance along the route between the two sights of A"
+  },
+  "B.first_sight_in_m": {
+   "value": 323.62,
+   "shown": "324",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights takase-river; start of edge 25",
+   "how": "distance from the start of B to its first sight"
+  },
+  "B.sights_span_m": {
+   "value": 96.41,
+   "shown": "96",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights takase-river and shijo-bridge",
+   "how": "distance along the route from the first to the last sight of B"
+  },
+  "sight4.in_m": {
+   "value": 323.62,
+   "shown": "324",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights takase-river; start of edge 25",
+   "how": "distance from the start of B"
+  },
+  "sight5.in_m": {
+   "value": 379.53,
+   "shown": "380",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights pontocho-entrance; start of edge 25",
+   "how": "distance from the start of B"
+  },
+  "sight6.in_m": {
+   "value": 420.03,
+   "shown": "420",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "sights shijo-bridge; start of edge 25",
+   "how": "distance from the start of B"
+  },
+  "between.length_m": {
+   "value": 553.56,
+   "shown": "554",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 9 to 24",
+   "how": "the part of the route that lies in neither stretch"
+  },
+  "A.corner_m": {
+   "value": 241.57,
+   "shown": "242",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 5",
+   "how": "where route-edges.json edges[].street changes from Shijo-dori to Takakura-dori"
+  },
+  "A.hollow_from_m": {
+   "value": 241.57,
+   "shown": "242",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 5",
+   "how": "start of edge 6"
+  },
+  "A.hollow_to_m": {
+   "value": 373.23,
+   "shown": "373",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 6",
+   "how": "end of edge 6"
+  },
+  "A.hollow_length_m": {
+   "value": 131.67,
+   "shown": "132",
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "edges[5].length_m, with edges[5].commons_within_40m = 0 and edges[5].best_open_image = 'none: ...'",
+   "how": "the one edge of A with no open photograph within 40 m of its midpoint and an empty Panoramax box; the file notes that 40 m from the midpoint does not reach the ends of a long edge"
+  },
+  "commons.radius_m": {
+   "value": 40,
+   "shown": "40",
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "method_and_limits: 'generator=geosearch, radius 40 m ... at each midpoint'",
+   "how": "search radius around the midpoint of each edge"
+  },
+  "commons.B.min_per_edge": {
+   "value": 19,
+   "shown": "19",
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "edges[24..53].commons_within_40m (minimum)",
+   "how": "smallest raw count on any edge of B"
+  },
+  "commons.A.total": {
+   "value": 188,
+   "shown": "188",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['1'..'8'][].pageid, counted once per file",
+   "how": "unique files; the per-edge counts in route-edges.json edges[0..7].commons_within_40m add up to 305 because one file can lie within 40 m of several edges"
+  },
+  "commons.A.cc0pd": {
+   "value": 163,
+   "shown": "163",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['1'..'8'][].pageid, counted once per file; files[pageid].lic",
+   "how": "licence as Wikimedia Commons states it, grouped into three families"
+  },
+  "commons.A.by": {
+   "value": 13,
+   "shown": "13",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['1'..'8'][].pageid, counted once per file; files[pageid].lic",
+   "how": "licence as Wikimedia Commons states it, grouped into three families"
+  },
+  "commons.A.bysa": {
+   "value": 12,
+   "shown": "12",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['1'..'8'][].pageid, counted once per file; files[pageid].lic",
+   "how": "licence as Wikimedia Commons states it, grouped into three families"
+  },
+  "commons.A.restaurant": {
+   "value": 134,
+   "shown": "134",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['1'..'8'][].pageid, counted once per file; files[pageid].title contains 'Restaurant' (any letter case)",
+   "how": "a count of titles, not of what the photographs show; all of these files are CC0"
+  },
+  "commons.B.total": {
+   "value": 237,
+   "shown": "237",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['25'..'54'][].pageid, counted once per file",
+   "how": "unique files; the per-edge counts in route-edges.json edges[24..53].commons_within_40m add up to 1297 because one file can lie within 40 m of several edges"
+  },
+  "commons.B.cc0pd": {
+   "value": 128,
+   "shown": "128",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['25'..'54'][].pageid, counted once per file; files[pageid].lic",
+   "how": "licence as Wikimedia Commons states it, grouped into three families"
+  },
+  "commons.B.by": {
+   "value": 63,
+   "shown": "63",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['25'..'54'][].pageid, counted once per file; files[pageid].lic",
+   "how": "licence as Wikimedia Commons states it, grouped into three families"
+  },
+  "commons.B.bysa": {
+   "value": 46,
+   "shown": "46",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['25'..'54'][].pageid, counted once per file; files[pageid].lic",
+   "how": "licence as Wikimedia Commons states it, grouped into three families"
+  },
+  "commons.B.restaurant": {
+   "value": 5,
+   "shown": "5",
+   "file": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+   "field": "per_edge['25'..'54'][].pageid, counted once per file; files[pageid].title contains 'Restaurant' (any letter case)",
+   "how": "a count of titles, not of what the photographs show; all of these files are CC0"
+  },
+  "picked.A.total": {
+   "value": 35,
+   "shown": "35",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url",
+   "how": "41 rows are listed; a photograph listed under two sights counts once"
+  },
+  "picked.A.night": {
+   "value": 8,
+   "shown": "8",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url; candidates[].night = true",
+   "how": "night as the file judged it from the image, blue hour and lit dusk included"
+  },
+  "picked.A.cc0pd": {
+   "value": 0,
+   "shown": "0",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url; candidates[].licence",
+   "how": "licence as the Flickr page showed it, grouped into three families"
+  },
+  "picked.A.cc0pd_night": {
+   "value": 0,
+   "shown": "0",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url; candidates[].licence and candidates[].night",
+   "how": "night photographs in that family"
+  },
+  "picked.A.by": {
+   "value": 26,
+   "shown": "26",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url; candidates[].licence",
+   "how": "licence as the Flickr page showed it, grouped into three families"
+  },
+  "picked.A.by_night": {
+   "value": 8,
+   "shown": "8",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url; candidates[].licence and candidates[].night",
+   "how": "night photographs in that family"
+  },
+  "picked.A.bysa": {
+   "value": 9,
+   "shown": "9",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url; candidates[].licence",
+   "how": "licence as the Flickr page showed it, grouped into three families"
+  },
+  "picked.A.bysa_night": {
+   "value": 0,
+   "shown": "0",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[], counted once per url; candidates[].licence and candidates[].night",
+   "how": "night photographs in that family"
+  },
+  "picked.B.total": {
+   "value": 41,
+   "shown": "41",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url",
+   "how": "41 rows are listed; a photograph listed under two sights counts once"
+  },
+  "picked.B.night": {
+   "value": 12,
+   "shown": "12",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url; candidates[].night = true",
+   "how": "night as the file judged it from the image, blue hour and lit dusk included"
+  },
+  "picked.B.cc0pd": {
+   "value": 3,
+   "shown": "3",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url; candidates[].licence",
+   "how": "licence as the Flickr page showed it, grouped into three families"
+  },
+  "picked.B.cc0pd_night": {
+   "value": 1,
+   "shown": "1",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url; candidates[].licence and candidates[].night",
+   "how": "night photographs in that family"
+  },
+  "picked.B.by": {
+   "value": 29,
+   "shown": "29",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url; candidates[].licence",
+   "how": "licence as the Flickr page showed it, grouped into three families"
+  },
+  "picked.B.by_night": {
+   "value": 7,
+   "shown": "7",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url; candidates[].licence and candidates[].night",
+   "how": "night photographs in that family"
+  },
+  "picked.B.bysa": {
+   "value": 9,
+   "shown": "9",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url; candidates[].licence",
+   "how": "licence as the Flickr page showed it, grouped into three families"
+  },
+  "picked.B.bysa_night": {
+   "value": 4,
+   "shown": "4",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight in Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[], counted once per url; candidates[].licence and candidates[].night",
+   "how": "night photographs in that family"
+  },
+  "picked.B.night_takase": {
+   "value": 2,
+   "shown": "2",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight=Takase River at Shijo].candidates[].night = true",
+   "how": "night photographs listed under that sight"
+  },
+  "picked.B.night_pontocho": {
+   "value": 4,
+   "shown": "4",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight=Pontocho south entrance].candidates[].night = true",
+   "how": "night photographs listed under that sight"
+  },
+  "picked.B.night_bridge": {
+   "value": 6,
+   "shown": "6",
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight=Shijo Bridge].candidates[].night = true",
+   "how": "night photographs listed under that sight"
+  },
+  "model.A.lod2": {
+   "value": 60,
+   "shown": "60",
+   "file": "experience/evidence/realism-01/qualification/texture/texture-density.json",
+   "field": "objects[] whose edgeOrdinals touch the stretch; lod; lowerEightMetresSourceRelative.areaWeighted.geometricMeanTexelsPerMetre.p50",
+   "how": "LOD2 buildings within 25 m of the stretch"
+  },
+  "model.A.texel_cm": {
+   "value": 7.91,
+   "shown": "8",
+   "file": "experience/evidence/realism-01/qualification/texture/texture-density.json",
+   "field": "objects[] whose edgeOrdinals touch the stretch; lod; lowerEightMetresSourceRelative.areaWeighted.geometricMeanTexelsPerMetre.p50",
+   "how": "100 cm divided by the median of 12.64 texels per metre in the lowest 8 m"
+  },
+  "model.B.lod2": {
+   "value": 84,
+   "shown": "84",
+   "file": "experience/evidence/realism-01/qualification/texture/texture-density.json",
+   "field": "objects[] whose edgeOrdinals touch the stretch; lod; lowerEightMetresSourceRelative.areaWeighted.geometricMeanTexelsPerMetre.p50",
+   "how": "LOD2 buildings within 25 m of the stretch"
+  },
+  "model.B.texel_cm": {
+   "value": 8.24,
+   "shown": "8",
+   "file": "experience/evidence/realism-01/qualification/texture/texture-density.json",
+   "field": "objects[] whose edgeOrdinals touch the stretch; lod; lowerEightMetresSourceRelative.areaWeighted.geometricMeanTexelsPerMetre.p50",
+   "how": "100 cm divided by the median of 12.13 texels per metre in the lowest 8 m"
+  },
+  "model.B.lod3": {
+   "value": 4,
+   "shown": "4",
+   "file": "experience/evidence/realism-01/qualification/texture/texture-density.json",
+   "field": "objects[] whose edgeOrdinals touch the stretch; lod; lowerEightMetresSourceRelative.areaWeighted.geometricMeanTexelsPerMetre.p50",
+   "how": "LOD3 buildings within 25 m of B"
+  },
+  "model.B.lod3_texel_cm": {
+   "value": 2.38,
+   "shown": "2.4",
+   "file": "experience/evidence/realism-01/qualification/texture/texture-density.json",
+   "field": "objects[] whose edgeOrdinals touch the stretch; lod; lowerEightMetresSourceRelative.areaWeighted.geometricMeanTexelsPerMetre.p50",
+   "how": "100 cm divided by the median of 42.04 texels per metre"
+  },
+  "B.fine_from_m": {
+   "value": 1265.4,
+   "shown": "1,265",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 45",
+   "how": "start of the first edge that has a LOD3 building within 25 m"
+  },
+  "B.fine_length_m": {
+   "value": 88.05,
+   "shown": "88",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 46 to 54",
+   "how": "length of the edges that have a LOD3 building within 25 m (texture-density.json objects[].edgeOrdinals); three of the four buildings touch only edges 50 to 54"
+  },
+  "open360.A.count": {
+   "value": 4,
+   "shown": "4",
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "edges[0].panoramax_360",
+   "how": "Panoramax frames with a 360 degree field of view in the search box of edge 1"
+  },
+  "open360.A.offset_m": {
+   "value": 25.4,
+   "shown": "25",
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "edges[0].panoramax_dates: 'nearest 360 25.4 m'",
+   "how": "distance from the path to the nearest of those frames"
+  },
+  "B.crossing_m": {
+   "value": 1126.34,
+   "shown": "1,126",
+   "file": "experience/src/neighborhoods/shijo-east/geography.json",
+   "field": "selectedRoute.edgeIds joined to navigation.edges[].lengthMetres, edges 1 to 30",
+   "how": "start of the marked crossing over Kawaramachi-dori (route-edges.json edges[30].street)"
+  },
+  "fact.nishiki_year": {
+   "value": 1615,
+   "shown": "1615",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[3].facts[6].fact",
+   "how": "quote: 'it was in 1615 that Nishiki market was born'"
+  },
+  "fact.nishiki_length_m": {
+   "value": 390,
+   "shown": "390",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[3].facts[5].fact",
+   "how": "quote: 'stretches approximately 390 meters from east to west'"
+  },
+  "fact.takase_year": {
+   "value": 1614,
+   "shown": "1614",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[5].facts[0].fact",
+   "how": "the source writes the year in kanji numerals, read here as 1614"
+  },
+  "fact.pontocho_length_m": {
+   "value": 490,
+   "shown": "490",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[6].facts[0].fact",
+   "how": "road length as the city leaflet states it"
+  },
+  "fact.pontocho_width_min_m": {
+   "value": 1.6,
+   "shown": "1.6",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[6].facts[0].fact",
+   "how": "road width, smallest"
+  },
+  "fact.pontocho_width_max_m": {
+   "value": 4.4,
+   "shown": "4.4",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[6].facts[0].fact",
+   "how": "road width, largest"
+  },
+  "fact.bridge_first_year": {
+   "value": 1142,
+   "shown": "1142",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[7].facts[0].fact",
+   "how": "year of the first bridge as the city leaflet states it"
+  },
+  "fact.bridge_rebuilt_year": {
+   "value": 1942,
+   "shown": "1942",
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[7].facts[0].fact",
+   "how": "the source gives Showa 17; converted here to 1942"
+  }
+ },
+ "literal_words_with_digits": {
+  "1": "step 1 of the path",
+  "2": "step 2 of the path",
+  "4": "step 4 of the path",
+  "6": "question 6 in the team's list of questions open with the owner",
+  "19": "day of the month in a date",
+  "28": "day of the month in a date",
+  "2026": "year in a date",
+  "LOD2": "name of a level of detail of the city model",
+  "LOD3": "name of a level of detail of the city model",
+  "CC0": "name of a licence",
+  "360": "a 360-degree photograph: a kind, not a count",
+  "3D": "three-dimensional"
+ },
+ "stretches": {
+  "A": {
+   "name": "Karasuma to Nishiki Market entrance",
+   "from": "Shijo-Karasuma, at the Mitsui frontage (route start)",
+   "to": "Nishiki Market west entrance, at Takakura-dori",
+   "edges": [
+    1,
+    8
+   ],
+   "start_m": 0.0,
+   "end_m": 379.85,
+   "length_m": 379.85,
+   "pace_m_per_s": 1.0,
+   "minutes": 6.33,
+   "sights": [
+    "Mitsui frontage, at 0 m",
+    "Nishiki Market entrance, at 380 m"
+   ],
+   "open_photographs": {
+    "licence_review": "unreviewed: licences are as the source pages show them",
+    "along_the_path_commons": {
+     "source": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+     "unique_files": 188,
+     "by_family": {
+      "cc0pd": 163,
+      "by": 13,
+      "bysa": 12
+     },
+     "titled_restaurant": 134,
+     "per_edge_counts_add_up_to": 305,
+     "night": "not judged in this set"
+    },
+    "picked_at_the_sights_flickr": {
+     "source": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+     "unique_photographs": 35,
+     "rows_listed": 41,
+     "by_family": {
+      "cc0pd": 0,
+      "by": 26,
+      "bysa": 9
+     },
+     "night_by_family": {
+      "cc0pd": 0,
+      "by": 8,
+      "bysa": 0
+     },
+     "night_by_sight": {
+      "Shijo-Karasuma crossing": 8,
+      "Mitsui frontage": 3,
+      "Nishiki Market west entrance": 0
+     }
+    }
+   },
+   "edge_rows": [
+    {
+     "edge": 1,
+     "from_m": 0.0,
+     "to_m": 95.07,
+     "length_m": 95.07,
+     "street": "#1 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura",
+     "commons_within_40m": 43,
+     "panoramax_360": 4,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 2,
+     "from_m": 95.07,
+     "to_m": 104.78,
+     "length_m": 9.71,
+     "street": "#2 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura",
+     "commons_within_40m": 21,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 3,
+     "from_m": 104.78,
+     "to_m": 111.92,
+     "length_m": 7.14,
+     "street": "#3 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura",
+     "commons_within_40m": 98,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 4,
+     "from_m": 111.92,
+     "to_m": 233.65,
+     "length_m": 121.73,
+     "street": "#4 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura",
+     "commons_within_40m": 113,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 5,
+     "from_m": 233.65,
+     "to_m": 241.57,
+     "length_m": 7.91,
+     "street": "#5 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura",
+     "commons_within_40m": 16,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 6,
+     "from_m": 241.57,
+     "to_m": 373.23,
+     "length_m": 131.67,
+     "street": "#6 Takakura-dori 高倉通 (OSM way 1148700851, highway=pedestrian), Shijo to Nishikikoji",
+     "commons_within_40m": 0,
+     "panoramax_360": 0,
+     "best_open_image_licence": "none"
+    },
+    {
+     "edge": 7,
+     "from_m": 373.23,
+     "to_m": 378.2,
+     "length_m": 4.97,
+     "street": "#7 Takakura-dori 高倉通 (OSM way 1148700851, highway=pedestrian), Shijo to Nishikikoji",
+     "commons_within_40m": 7,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 4.0"
+    },
+    {
+     "edge": 8,
+     "from_m": 378.2,
+     "to_m": 379.85,
+     "length_m": 1.64,
+     "street": "#8 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)",
+     "commons_within_40m": 7,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 4.0"
+    }
+   ]
+  },
+  "B": {
+   "name": "Shinkyogoku to Shijo Bridge",
+   "from": "Shinkyogoku corner on Shijo-dori",
+   "to": "Shijo Bridge, the viewpoint on the bridge (route end)",
+   "edges": [
+    25,
+    54
+   ],
+   "start_m": 933.41,
+   "end_m": 1353.44,
+   "length_m": 420.03,
+   "pace_m_per_s": 1.0,
+   "minutes": 7.0,
+   "sights": [
+    "Takase River, at 1,257 m",
+    "Pontocho entrance, at 1,313 m",
+    "Shijo Bridge, at 1,353 m"
+   ],
+   "open_photographs": {
+    "licence_review": "unreviewed: licences are as the source pages show them",
+    "along_the_path_commons": {
+     "source": "artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json",
+     "unique_files": 237,
+     "by_family": {
+      "cc0pd": 128,
+      "by": 63,
+      "bysa": 46
+     },
+     "titled_restaurant": 5,
+     "per_edge_counts_add_up_to": 1297,
+     "night": "not judged in this set"
+    },
+    "picked_at_the_sights_flickr": {
+     "source": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+     "unique_photographs": 41,
+     "rows_listed": 41,
+     "by_family": {
+      "cc0pd": 3,
+      "by": 29,
+      "bysa": 9
+     },
+     "night_by_family": {
+      "cc0pd": 1,
+      "by": 7,
+      "bysa": 4
+     },
+     "night_by_sight": {
+      "Takase River at Shijo": 2,
+      "Pontocho south entrance": 4,
+      "Shijo Bridge": 6
+     }
+    }
+   },
+   "edge_rows": [
+    {
+     "edge": 25,
+     "from_m": 933.41,
+     "to_m": 989.77,
+     "length_m": 56.36,
+     "street": "#25 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi",
+     "commons_within_40m": 25,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 26,
+     "from_m": 989.77,
+     "to_m": 1081.99,
+     "length_m": 92.22,
+     "street": "#26 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi",
+     "commons_within_40m": 22,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 27,
+     "from_m": 1081.99,
+     "to_m": 1092.03,
+     "length_m": 10.04,
+     "street": "#27 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi",
+     "commons_within_40m": 28,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 3.0"
+    },
+    {
+     "edge": 28,
+     "from_m": 1092.03,
+     "to_m": 1097.81,
+     "length_m": 5.78,
+     "street": "#28 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi",
+     "commons_within_40m": 34,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 3.0"
+    },
+    {
+     "edge": 29,
+     "from_m": 1097.81,
+     "to_m": 1120.82,
+     "length_m": 23.02,
+     "street": "#29 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi",
+     "commons_within_40m": 43,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 3.0"
+    },
+    {
+     "edge": 30,
+     "from_m": 1120.82,
+     "to_m": 1126.34,
+     "length_m": 5.51,
+     "street": "#30 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi",
+     "commons_within_40m": 38,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 3.0"
+    },
+    {
+     "edge": 31,
+     "from_m": 1126.34,
+     "to_m": 1138.97,
+     "length_m": 12.63,
+     "street": "#31 Marked crossing (OSM way 465069409) over Kawaramachi-dori, about 35 m north of the Shijo junction (position taken from coordinates)",
+     "commons_within_40m": 38,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 32,
+     "from_m": 1138.97,
+     "to_m": 1151.17,
+     "length_m": 12.2,
+     "street": "#32 Marked crossing (OSM way 465069409) over Kawaramachi-dori, about 35 m north of the Shijo junction (position taken from coordinates)",
+     "commons_within_40m": 35,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 33,
+     "from_m": 1151.17,
+     "to_m": 1152.51,
+     "length_m": 1.34,
+     "street": "#33 Kawaramachi-dori east sidewalk, covered (OSM way 465066445), back to Shijo",
+     "commons_within_40m": 36,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 34,
+     "from_m": 1152.51,
+     "to_m": 1156.66,
+     "length_m": 4.15,
+     "street": "#34 Kawaramachi-dori east sidewalk, covered (OSM way 465066445), back to Shijo",
+     "commons_within_40m": 35,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 35,
+     "from_m": 1156.66,
+     "to_m": 1177.85,
+     "length_m": 21.18,
+     "street": "#35 Kawaramachi-dori east sidewalk, covered (OSM way 465066445), back to Shijo",
+     "commons_within_40m": 40,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 3.0"
+    },
+    {
+     "edge": 36,
+     "from_m": 1177.85,
+     "to_m": 1184.5,
+     "length_m": 6.65,
+     "street": "#36 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi",
+     "commons_within_40m": 40,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 3.0"
+    },
+    {
+     "edge": 37,
+     "from_m": 1184.5,
+     "to_m": 1248.58,
+     "length_m": 64.09,
+     "street": "#37 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi",
+     "commons_within_40m": 19,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 2.0"
+    },
+    {
+     "edge": 38,
+     "from_m": 1248.58,
+     "to_m": 1251.9,
+     "length_m": 3.31,
+     "street": "#38 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi",
+     "commons_within_40m": 31,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 39,
+     "from_m": 1251.9,
+     "to_m": 1253.94,
+     "length_m": 2.05,
+     "street": "#39 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi",
+     "commons_within_40m": 30,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 40,
+     "from_m": 1253.94,
+     "to_m": 1255.56,
+     "length_m": 1.62,
+     "street": "#40 Shijo-dori north sidewalk, covered (OSM way 571488127), Kawaramachi to Kiyamachi",
+     "commons_within_40m": 30,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 41,
+     "from_m": 1255.56,
+     "to_m": 1257.04,
+     "length_m": 1.48,
+     "street": "#41 Shijo-dori north sidewalk, covered (OSM way 532008170), ends at the Takase River node",
+     "commons_within_40m": 30,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 42,
+     "from_m": 1257.04,
+     "to_m": 1258.52,
+     "length_m": 1.48,
+     "street": "#42 Shijo-dori north sidewalk, covered (OSM way 532008170), starts at the Takase River node",
+     "commons_within_40m": 31,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 43,
+     "from_m": 1258.52,
+     "to_m": 1260.0,
+     "length_m": 1.48,
+     "street": "#43 Shijo-dori north sidewalk, covered (OSM way 532008170), Takase to Kiyamachi",
+     "commons_within_40m": 33,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 44,
+     "from_m": 1260.0,
+     "to_m": 1261.47,
+     "length_m": 1.47,
+     "street": "#44 Shijo-dori north sidewalk, covered (OSM way 532008170), Takase to Kiyamachi",
+     "commons_within_40m": 35,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 45,
+     "from_m": 1261.47,
+     "to_m": 1265.4,
+     "length_m": 3.93,
+     "street": "#45 Signalised crossing over Kiyamachi-dori (OSM way 532008165, covered=yes)",
+     "commons_within_40m": 35,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 46,
+     "from_m": 1265.4,
+     "to_m": 1268.24,
+     "length_m": 2.84,
+     "street": "#46 Signalised crossing over Kiyamachi-dori (OSM way 532008165, covered=yes)",
+     "commons_within_40m": 36,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 47,
+     "from_m": 1268.24,
+     "to_m": 1269.86,
+     "length_m": 1.62,
+     "street": "#47 Shijo-dori north sidewalk, covered (OSM way 571523296), Kiyamachi to Pontocho",
+     "commons_within_40m": 48,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 48,
+     "from_m": 1269.86,
+     "to_m": 1271.2,
+     "length_m": 1.34,
+     "street": "#48 Shijo-dori north sidewalk, covered (OSM way 532008159), Kiyamachi to Pontocho",
+     "commons_within_40m": 49,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 49,
+     "from_m": 1271.2,
+     "to_m": 1274.92,
+     "length_m": 3.72,
+     "street": "#49 Shijo-dori north sidewalk, covered (OSM way 532008167), Kiyamachi to Pontocho",
+     "commons_within_40m": 48,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC0"
+    },
+    {
+     "edge": 50,
+     "from_m": 1274.92,
+     "to_m": 1309.05,
+     "length_m": 34.13,
+     "street": "#50 Shijo-dori north sidewalk, covered (OSM way 532008167), Kiyamachi to Pontocho",
+     "commons_within_40m": 74,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 51,
+     "from_m": 1309.05,
+     "to_m": 1312.94,
+     "length_m": 3.89,
+     "street": "#51 Shijo-dori north sidewalk, uncovered (OSM way 542888424), at the Pontocho mouth",
+     "commons_within_40m": 77,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 52,
+     "from_m": 1312.94,
+     "to_m": 1318.32,
+     "length_m": 5.38,
+     "street": "#52 Shijo-dori north sidewalk, uncovered (OSM way 228073861), between Pontocho and the bridge",
+     "commons_within_40m": 92,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 53,
+     "from_m": 1318.32,
+     "to_m": 1320.59,
+     "length_m": 2.27,
+     "street": "#53 Shijo-dori north sidewalk, uncovered (OSM way 228073861), at the bridge's west end",
+     "commons_within_40m": 92,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY-SA 4.0"
+    },
+    {
+     "edge": 54,
+     "from_m": 1320.59,
+     "to_m": 1353.44,
+     "length_m": 32.85,
+     "street": "#54 Shijo Ohashi bridge, north pedestrian area (OSM area way 1560746285, layer 1); authored approach",
+     "commons_within_40m": 93,
+     "panoramax_360": 0,
+     "best_open_image_licence": "CC BY 4.0"
+    }
+   ]
+  }
+ },
+ "sights": [
+  {
+   "n": 1,
+   "id": "mitsui-frontage",
+   "name": "Mitsui frontage",
+   "pos": "sight1.pos_m",
+   "stretch": "A",
+   "where": "A, at the start",
+   "note": "Its block is home to Naginata-boko, the float that leads the float procession every year.",
+   "note_source": [
+    "sights[2].facts[0].fact",
+    "sights[2].facts[1].fact",
+    "sights[2].facts[2].fact"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "nishiki-market",
+   "name": "Nishiki Market entrance",
+   "pos": "sight2.pos_m",
+   "stretch": "A",
+   "where": "A, at the end",
+   "note": "The market was born in {fact.nishiki_year} and runs about {fact.nishiki_length_m} m east from here.",
+   "note_source": [
+    "sights[3].facts[5].fact",
+    "sights[3].facts[6].fact",
+    "sights[3].facts[7].fact"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "nishiki-tenmangu",
+   "name": "Nishiki Tenmangu",
+   "pos": "sight3.pos_m",
+   "stretch": null,
+   "where": "in neither choice",
+   "note": "",
+   "note_source": []
+  },
+  {
+   "n": 4,
+   "id": "takase-river",
+   "name": "Takase River",
+   "pos": "sight4.pos_m",
+   "stretch": "B",
+   "where": "B, {sight4.in_m} m in",
+   "note": "A canal opened in {fact.takase_year}.",
+   "note_source": [
+    "sights[5].facts[0].fact"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "pontocho-entrance",
+   "name": "Pontocho entrance",
+   "pos": "sight5.pos_m",
+   "stretch": "B",
+   "where": "B, {sight5.in_m} m in",
+   "note": "A lane {fact.pontocho_length_m} m long and {fact.pontocho_width_min_m} to {fact.pontocho_width_max_m} m wide.",
+   "note_source": [
+    "sights[6].facts[0].fact"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "shijo-bridge",
+   "name": "Shijo Bridge",
+   "pos": "sight6.pos_m",
+   "stretch": "B",
+   "where": "B, at the end",
+   "note": "First bridged in {fact.bridge_first_year}; rebuilt in {fact.bridge_rebuilt_year}.",
+   "note_source": [
+    "sights[7].facts[0].fact"
+   ]
+  }
+ ],
+ "licence_families": [
+  {
+   "id": "cc0pd",
+   "label": "CC0 / public domain",
+   "review": "unreviewed"
+  },
+  {
+   "id": "by",
+   "label": "CC BY",
+   "review": "unreviewed"
+  },
+  {
+   "id": "bysa",
+   "label": "CC BY-SA",
+   "review": "unreviewed"
+  }
+ ],
+ "licence_families_note": "review is 'unreviewed' until the licensing reviewer confirms a family for these files; change the word here and the picture changes with it.",
+ "build_rows": [
+  {
+   "label": "Open city model, as blocks (LOD2)",
+   "A": {
+    "state": "full",
+    "text": "{model.A.lod2} buildings. Skin from aerial photographs: one dot of colour per {model.A.texel_cm} cm."
+   },
+   "B": {
+    "state": "full",
+    "text": "{model.B.lod2} buildings of the same kind: one dot of colour per {model.B.texel_cm} cm."
+   }
+  },
+  {
+   "label": "Finer open city model (LOD3)",
+   "A": {
+    "state": "empty",
+    "text": "None."
+   },
+   "B": {
+    "state": "full",
+    "text": "{model.B.lod3} buildings beside the last {B.fine_length_m} m: one dot of colour per {model.B.lod3_texel_cm} cm."
+   }
+  },
+  {
+   "label": "Open 360 photographs",
+   "A": {
+    "state": "full",
+    "text": "{open360.A.count}, from a car roof at the Karasuma corner, {open360.A.offset_m} m off the path."
+   },
+   "B": {
+    "state": "empty",
+    "text": "None."
+   }
+  },
+  {
+   "label": "Open walking video",
+   "A": {
+    "state": "empty",
+    "text": "None found."
+   },
+   "B": {
+    "state": "empty",
+    "text": "None found."
+   }
+  },
+  {
+   "label": "A capture at night",
+   "A": {
+    "state": "empty",
+    "text": "None."
+   },
+   "B": {
+    "state": "empty",
+    "text": "None."
+   }
+  },
+  {
+   "label": "A splat made by someone else",
+   "A": {
+    "state": "half",
+    "text": "The Naginata-boko float on Shijo: one object, view only."
+   },
+   "B": {
+    "state": "half",
+    "text": "The Pontocho lane. No licence: it can be linked, not copied."
+   }
+  },
+  {
+   "label": "Nearest result today: a judgement of the technical artist",
+   "A": {
+    "state": "none",
+    "text": "A photo walk, each photograph dated. Not explorable 3D."
+   },
+   "B": {
+    "state": "none",
+    "text": "The same photo walk, plus a 3D corner from the finer model in the last {B.fine_length_m} m."
+   }
+  }
+ ],
+ "build_rows_source": {
+  "file": "experience/evidence/realism-01/eye-level-references/result.json",
+  "field": "plateau.per_stretch, plateau.finding, open_walking_video.finding, without_capture",
+  "note": "the technical artist's findings of 28 December 2026; the counts were recomputed here"
+ },
+ "case": {
+  "A": {
+   "for": [
+    "Starts where the route starts.",
+    "Ends at the market door, so the market can follow.",
+    "The route's only open 360 photographs, at its first corner."
+   ],
+   "against": [
+    "No sight between its two ends.",
+    "{A.hollow_length_m} m with no open photograph.",
+    "City model: blocks only.",
+    "Night photographs only at its start."
+   ]
+  },
+  "B": {
+   "for": [
+    "{B.sight_count} sights close together at the end.",
+    "The only finer city model, beside its last {B.fine_length_m} m.",
+    "Night photographs at all {B.sight_count} sights.",
+    "More open photographs along the path."
+   ],
+   "against": [
+    "No sight in its first {B.first_sight_in_m} m.",
+    "Starts in the middle of the route.",
+    "No open 360 photograph.",
+    "The Pontocho splat has no licence: link only."
+   ]
+  }
+ },
+ "case_note": "Every line under case is a judgement of the experience designer, an agent.",
+ "text": {
+  "kicker": "STEP 2 OF THE PATH · 28 DEC 2026",
+  "title": "Which stretch next?",
+  "lead": "Two candidates on the {route.length_m} m Shijo route in Kyoto. Choose A or B.",
+  "stats_A": "{A.length_m} m · {A.time} · {A.sight_count} sights",
+  "stats_B": "{B.length_m} m · {B.time} · {B.sight_count} sights",
+  "header_mini": "The bar in each box shows where the stretch lies on the route, start at the left. Dots are its sights.",
+  "pace_note": "Times are for walking only, at {pace.m_per_s} m per second: a stroll. This pace is a judgement; step 4 tests it. At the benchmark's {pace.alt_m_per_s} m per second: A {A.alt_time}, B {B.alt_time}.",
+  "map_heading": "The route, to scale",
+  "map_note": "The route is unrolled into a straight line. Its start, the west end, is at the top. Every mark sits at its true distance from the start.",
+  "map_big_A": "{A.length_m} m",
+  "map_small_A": "{A.time} at a stroll",
+  "map_big_B": "{B.length_m} m",
+  "map_small_B": "{B.time} at a stroll",
+  "map_corner": "Corner into Takakura-dori · {A.corner_m} m",
+  "map_hollow": "Hollow: no open photograph, {A.hollow_length_m} m",
+  "map_between_1": "In neither choice: {between.length_m} m",
+  "map_between_2": "The Nishiki Market arcade, then the Shinkyogoku arcade.",
+  "map_start_B": "Shinkyogoku corner · {B.start_m} m",
+  "map_crossing": "Kawaramachi crossing · {B.crossing_m} m",
+  "map_fine": "Dark bar on the left: finer city model, last {B.fine_length_m} m",
+  "sights_heading": "Where the sights fall",
+  "sights_note": "Both strips are drawn to one scale.",
+  "strip_A": "{A.sights_gap_m} m with no sight between its two ends",
+  "strip_B_1": "{B.first_sight_in_m} m before the first sight",
+  "strip_B_2": "then {B.sight_count} sights within {B.sights_span_m} m",
+  "sight_list_note": "Notes from the team's facts file. The Kyoto editor has not checked them.",
+  "photos_heading": "Open photographs",
+  "photos_note_1": "Licences are as the source pages show them. The licensing reviewer has confirmed none yet, so every licence here is marked unreviewed.",
+  "photos_note_2": "CC0 or public domain: free to use, no credit required. CC BY: credit the author. CC BY-SA: credit the author, and what is built from it must be shared under the same licence.",
+  "photos_note_3": "Share-alike is your open question 6. A no would remove the CC BY-SA rows below.",
+  "set1_heading": "Along the path",
+  "set1_note": "Wikimedia Commons files geotagged within {commons.radius_m} m of the middle of each piece of the path. Raw counts: nobody judged what they show, or whether it is night.",
+  "set1_all": "All files",
+  "set1_pale": "Pale part: files titled \"Restaurant\". A {commons.A.restaurant}, B {commons.B.restaurant}.",
+  "set1_gap": "A has none beside its {A.hollow_length_m} m on Takakura-dori. Every part of B has {commons.B.min_per_edge} or more nearby.",
+  "set2_heading": "Picked at the sights",
+  "set2_note": "Flickr photographs that an agent looked at on 19 Dec 2026, all taken at eye level. One square is one photograph. Black with a white dot: night.",
+  "set2_people": "Several of these photographs show people who can be recognised. A licence does not cover that.",
+  "set2_total_A": "A: {picked.A.total} photographs, {picked.A.night} at night.",
+  "set2_total_B": "B: {picked.B.total} photographs, {picked.B.night} at night.",
+  "set2_night_title": "Where the night photographs are",
+  "set2_night_A": "A: all {picked.A.night} at the Karasuma corner.",
+  "set2_night_B": "B: Takase River {picked.B.night_takase}, Pontocho {picked.B.night_pontocho}, Shijo Bridge {picked.B.night_bridge}.",
+  "build_heading": "What it can be built from today",
+  "build_note": "Findings of the technical artist, 28 Dec 2026. Nobody can film in Kyoto for now, so this is all there is to build from.",
+  "build_legend_full": "It exists, and its source calls it open (licence unreviewed).",
+  "build_legend_half": "It exists, to view only.",
+  "build_legend_empty": "None.",
+  "build_both": "Either way: neither stretch reaches the step 1 references without a capture on foot.",
+  "case_heading": "The case for and against",
+  "case_tag": "JUDGEMENT. These lines are how the experience designer, an agent, reads the facts above.",
+  "case_for": "For",
+  "case_against": "Against",
+  "case_default": "If you do not choose, the team's default is B.",
+  "case_pick": "The designer's pick, a judgement: B. It has more to see and more to build from at its end. Its cost is a slow first {B.first_sight_in_m} m.",
+  "foot_1": "A is route edges {A.edge_first} to {A.edge_last}. B is route edges {B.edge_first} to {B.edge_last}.",
+  "foot_2": "Every number here is in stretch-choice.json, with its source file and field.",
+  "foot_3": "Drawn and checked by code. Nobody has looked at this picture before you."
+ },
+ "text_sources": {
+  "map_between_2": {
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "edges[8..14].street and edges[17..23].street"
+  },
+  "map_corner": {
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "edges[4].street and edges[5].street"
+  },
+  "map_crossing": {
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "edges[30].street"
+  },
+  "set1_note": {
+   "file": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+   "field": "method_and_limits"
+  },
+  "set2_note": {
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "method_and_limits: 'Read-only run on 19 Dec 2026', what 'Eye level' and 'Night' mean; by_sight[].candidates[].eye_level and .night"
+  },
+  "set2_people": {
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "method_and_limits: 'Several candidates show identifiable people: visitors at the Nishiki portal, maiko, crowds' and the deeds' note on publicity and privacy rights"
+  },
+  "set2_night_A": {
+   "file": "experience/evidence/realism-01/decision-materials/round3/cc-photos.json",
+   "field": "by_sight[sight=Nishiki Market west entrance].candidates[].night is false for all"
+  },
+  "build_note": {
+   "file": "experience/evidence/realism-01/eye-level-references/result.json",
+   "field": "without_capture; open_walking_video.finding; and experience/docs/team.md, open questions table, row 8: 'Nobody can film in Kyoto for now'"
+  },
+  "photos_note_3": {
+   "file": "experience/docs/team.md",
+   "field": "open questions table, row 6: share-alike photographs"
+  },
+  "pace_note": {
+   "file": "experience/sprints/realism-01/benchmark.md",
+   "field": "table row Camera: 'walk 1.4 m/s'; the 1.0 m per second is the designer's judgement"
+  },
+  "build_both": {
+   "file": "experience/evidence/realism-01/eye-level-references/result.json",
+   "field": "without_capture: 'neither reaches a bar set by R1, R2 or R3 without a capture on foot'"
+  },
+  "case_default": {
+   "file": "experience/docs/team.md",
+   "field": "open questions table, row 1: 'Which stretch is next?'"
+  },
+  "sight_list_note": {
+   "file": "experience/evidence/realism-01/decision-materials/round2/facts-route-sights.json",
+   "field": "sights[].facts[]; no review by the Kyoto editor is recorded"
+  },
+  "header_mini": "a caption for the small bars; they are drawn from the same numbers as the route line",
+  "spelling": "The technical artist writes Naginata-hoko; the facts file writes Naginata-boko. The picture uses the facts file's spelling."
+ },
+ "cross_checks": [
+  {
+   "check": "The two route files agree",
+   "result": "holds",
+   "detail": "54 edges in the same order; largest difference between a rounded and a full length 0.0049 m; total 1353.44 m against 1353.444 m"
+  },
+  {
+   "check": "Stretch A is route edges 1 to 8",
+   "result": "holds",
+   "detail": "from the route's first node (Mitsui frontage) to the Nishiki Market sight node: 379.848 m (route-edges.json sum 379.84 m)"
+  },
+  {
+   "check": "Stretch B is route edges 25 to 54",
+   "result": "holds",
+   "detail": "from the Shinkyogoku corner on Shijo-dori to the Shijo Bridge sight node: 420.032 m (route-edges.json sum 420.03 m)"
+  },
+  {
+   "check": "The Commons work record matches the committed file",
+   "result": "holds",
+   "detail": "for all 54 edges the number of files listed equals commons_within_40m; 621 files with the licence breakdown stated in route-edges.json method_and_limits"
+  },
+  {
+   "check": "The technical artist's edges, lengths and building counts hold",
+   "result": "holds",
+   "detail": "recomputed from geography.json and texture-density.json: A = edges 1 to 8, 379.85 m, 60 LOD2 buildings; B = edges 25 to 54, 420.03 m, 84 LOD2 and 4 LOD3 buildings beside edges 46 to 54"
+  },
+  {
+   "check": "The wording of the build rows, of the default and of the open questions is in the records",
+   "result": "holds",
+   "detail": "seven phrases found in the technical artist's without_capture text, one in the record as a whole, and three rows of the open questions table found in team.md (questions 1, 6 and 8)"
+  }
+ ],
+ "differences_from_technical_artist": [
+  {
+   "point": "Edges and lengths",
+   "technical_artist": "A = route edges 1 to 8, 379.8 m; B = route edges 25 to 54, 420.0 m",
+   "this_check": "confirmed: A = 379.85 m, B = 420.03 m, from geography.json and route-edges.json",
+   "verdict": "agree"
+  },
+  {
+   "point": "City model",
+   "technical_artist": "A: 60 buildings, all LOD2; B: 84 LOD2 and 4 LOD3 beside edges 46 to 54, about 90 m",
+   "this_check": "confirmed from texture-density.json; edges 46 to 54 measure 88.0 m, and three of the four LOD3 buildings touch only edges 50 to 54",
+   "verdict": "agree"
+  },
+  {
+   "point": "Open stills along A",
+   "technical_artist": "open stills line Shijo on the first 242 m (16 to 113 Commons photographs within 40 m of each edge)",
+   "this_check": "the per-edge counts overlap: they add up to 305 but name 188 files, and 134 of those have 'Restaurant' in the title; B has 237 files, 5 titled 'Restaurant'",
+   "verdict": "disagree: A is thinner in street views than the raw counts suggest"
+  },
+  {
+   "point": "Open 360 frames on A",
+   "technical_artist": "open 360 frames cover 95 m of 380 m and only from a car roof",
+   "this_check": "route-edges.json puts all four in the corner of edge 1's search box on Karasuma-dori, the nearest 25.4 m from the path, and says none shows the north sidewalk; within 25 m of the path it counts 0",
+   "verdict": "disagree on wording: one opening view at the corner, not 95 m of cover"
+  },
+  {
+   "point": "Night",
+   "technical_artist": "night has no source on either stretch",
+   "this_check": "true for a capture to build from; but openly licensed night stills are listed: 8 on A, all at the Karasuma corner, and 12 on B across its three sights (cc-photos.json)",
+   "verdict": "agree for a night walk; stills exist"
+  },
+  {
+   "point": "Densest stills",
+   "technical_artist": "B's last 90 m has the densest open stills of the route (36 to 93 within 40 m of each edge)",
+   "this_check": "the highest per-edge counts are on A (113 and 98, the restaurant series); per metre of path B's last 88 m has 128 files against 181 on A's 242 m of Shijo-dori",
+   "verdict": "agree once the restaurant series is set aside"
+  }
+ ],
+ "not_checked": [
+  "Nobody, person or agent, has looked at the picture or at any photograph counted here.",
+  "No licence here has been confirmed by the licensing reviewer; each is as its source page shows it.",
+  "The Wikimedia Commons files were counted, not viewed: nobody judged what they show or whether it is night. 'Restaurant' is a match on the title only.",
+  "Night in the Flickr set is the judgement of the agent that viewed those photographs on 19 December 2026.",
+  "The sight notes have not been checked by the Kyoto editor.",
+  "The Commons counts per stretch rest on a work record kept outside the repository; commons-files-by-stretch.json holds a copy of the rows used.",
+  "The colour-vision figures use matrices typed from memory and not compared with their publication.",
+  "The picture was opened only in a desktop browser build that imitates the phone, never on the phone itself."
+ ]
+}

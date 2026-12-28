@@ -1,0 +1,140 @@
+{
+  "answer": "The picture is ready for the owner's phone: 1080 x 14,682 px, smallest text 40 px, all 17 code checks pass, and a phone-sized browser shows it pixel for pixel (6.7 screens of scrolling). Nobody, person or agent, has looked at it.\nIt sets A (route edges 1 to 8, 379.85 m, 6 min 20 s, 2 sights) against B (route edges 25 to 54, 420.03 m, 7 min 0 s, 3 sights); the technical artist's edge sets are confirmed. Every licence is marked unreviewed.\nMy pick, labelled as a judgement on the picture: B. Its cost is a first 324 m with no sight; neither stretch reaches the step 1 references without a capture on foot.",
+  "picture_path": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step2/stretch-choice.png",
+  "script_path": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step2/draw_stretch_choice.py",
+  "data_path": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step2/stretch-choice.json",
+  "stretches": [
+    {
+      "name": "A: Karasuma to Nishiki Market entrance (route edges 1 to 8)",
+      "from": "Shijo-Karasuma at the Mitsui frontage, the start of the route (0 m)",
+      "to": "Nishiki Market west entrance at Takakura-dori (380 m)",
+      "length_m": 379.85,
+      "minutes": 6.33,
+      "pace_m_per_s": 1,
+      "sights": [
+        "Mitsui frontage, at 0 m (its start)",
+        "Nishiki Market entrance, at 380 m (its end)"
+      ],
+      "open_photographs": "Every licence is unreviewed: each is as its source page shows it. ALONG THE PATH (Wikimedia Commons files geotagged within 40 m of an edge midpoint): 188 unique files = CC0 or public domain 163, CC BY 13, CC BY-SA 12. Night was not judged in this set. 134 of the 188 have 'Restaurant' in the title (all CC0). None lies beside the 132 m of edge 6. Source: the work record artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json (per_edge 1 to 8, files[].lic and .title), which agrees edge by edge with round3/route-edges.json edges[0..7].commons_within_40m; those raw counts add up to 305 because one file can lie near several edges. A copy of the rows used is in commons-files-by-stretch.json beside the picture. PICKED AT THE SIGHTS (Flickr, viewed by an agent on 19 Dec 2026, all eye level): 35 unique photographs = CC BY 26 (8 at night), CC BY-SA 9 (0 at night), CC0 or public domain 0. Night: 8, all at the Karasuma corner, none at the market entrance. Source: round3/cc-photos.json by_sight[Shijo-Karasuma crossing, Mitsui frontage, Nishiki Market west entrance].candidates[].licence and .night, counted once per url (41 rows are listed; 6 repeat).",
+      "buildable_without_capture": "Finding of the technical artist (step 1 result.json, without_capture), with the counts recomputed here: a photo walk with each photograph dated, not explorable 3D. Material: 60 LOD2 buildings within 25 m, textured from aerial photographs at one texel per 8 cm, and no LOD3; 4 open 360 photographs from a car roof at the Karasuma corner, the nearest 25.4 m off the path; no open walking video found; no capture at night; one view-only splat of the Naginata-boko float (one object). It does not reach the step 1 references without a capture on foot, and the team's record says nobody can film in Kyoto for now.",
+      "case_for": "Judgement. It starts where the route starts, so every visitor meets it first. It ends at the market door, so the market can follow. It has the route's only open 360 photographs, at its first corner.",
+      "case_against": "Judgement. No sight between its two ends (380 m). 132 m on Takakura-dori with no open photograph. City model is blocks only. Night photographs only at its start. 134 of its 188 Commons files are one restaurant series by title, so it is thinner in street views than the raw counts suggest."
+    },
+    {
+      "name": "B: Shinkyogoku to Shijo Bridge, the east stretch (route edges 25 to 54)",
+      "from": "Shinkyogoku corner on Shijo-dori (933 m from the start of the route)",
+      "to": "Shijo Bridge, the end of the route (1,353 m)",
+      "length_m": 420.03,
+      "minutes": 7,
+      "pace_m_per_s": 1,
+      "sights": [
+        "Takase River, at 1,257 m (324 m into the stretch)",
+        "Pontocho entrance, at 1,313 m (380 m in)",
+        "Shijo Bridge, at 1,353 m (its end)"
+      ],
+      "open_photographs": "Every licence is unreviewed: each is as its source page shows it. ALONG THE PATH (Wikimedia Commons files geotagged within 40 m of an edge midpoint): 237 unique files = CC0 or public domain 128, CC BY 63, CC BY-SA 46. Night was not judged in this set. 5 have 'Restaurant' in the title. Every edge has 19 or more nearby. Source: the same work record, per_edge 25 to 54, which agrees edge by edge with round3/route-edges.json edges[24..53].commons_within_40m (raw sum 1,297); copy of the rows in commons-files-by-stretch.json. PICKED AT THE SIGHTS (Flickr, viewed by an agent on 19 Dec 2026, all eye level): 41 unique photographs = CC0 or public domain 3 (1 at night), CC BY 29 (7 at night), CC BY-SA 9 (4 at night). Night: 12 = Takase River 2, Pontocho 4, Shijo Bridge 6. Source: round3/cc-photos.json by_sight[Takase River at Shijo, Pontocho south entrance, Shijo Bridge].candidates[].licence and .night, counted once per url.",
+      "buildable_without_capture": "Finding of the technical artist (step 1 result.json, without_capture), with the counts recomputed here: the same dated photo walk for its first 332 m, plus a 3D corner from the finer model in its last 88 m (4 LOD3 buildings beside edges 46 to 54 at one texel per 2.4 cm; 84 LOD2 buildings at one texel per 8 cm), and a link out to the Pontocho lane splat, which has no licence and may be linked but not copied. No open 360 photograph, no open walking video found, no capture at night. It does not reach the step 1 references without a capture on foot either.",
+      "case_for": "Judgement. Three sights within 96 m at its end. The only finer city model on the route, beside its last 88 m. Night photographs at all three sights (12). More open photographs along the path (237, only 5 restaurant-titled). It is also the team's recorded default for question 1.",
+      "case_against": "Judgement. No sight in its first 324 m. It starts in the middle of the route. No open 360 photograph. The Pontocho splat has no licence: a link only. It leans more on share-alike photographs (46 along the path), which depends on the owner's open question 6."
+    }
+  ],
+  "layout_checks": "All by code: draw_stretch_choice.py writes /home/user/wt-impl/artifacts/realism-01/next-iteration/step2/layout-proof.json and exits non-zero on any failure; the phone numbers are in /home/user/wt-impl/artifacts/realism-01/next-iteration/step2/phone-check.json.\nPICTURE: 1080 x 14,682 px, PNG, 1,434,897 bytes; the height is a multiple of 6.\nSMALLEST TEXT: 40 px (sizes used 40, 42, 44, 48, 52, 54, 64, 92; floor 38).\nITEMS RECORDED: 482 = 7 boxes, 220 marks, 255 text lines.\n17 CHECKS, ALL PASS: canvas size; text size; nothing leaves the canvas and every text is at least 24 px from the edge (nearest 48 px left, 49 px right); every item lies inside its container (tightest text 13 px inside its box); overlap: 772 overlapping pairs, each an item inside its own container or a declared group of marks (dots on a line), none by mistake; no text touches another text (closest 13 px); every mark stands out from its box by at least 3 to 1 (weakest 3.63); 227 boxes and marks sampled at their centres are the colour the item list says; text ink: 1,260,260 pixels changed by text, 0 outside the recorded text boxes; the pixels behind every text, read before the text was drawn, are one flat colour; contrast of every text at least 4.5 to 1, lowest 5.18 (white letter on the orange B chip); 349 style and character pairs each have a glyph; 135 number words drawn, each from the data file or one of 12 declared words, and all 86 shown forms agree with their values; 54 lengths, positions and counts read back from the marks agree with the data (largest gap 0.49 m); colour pairs kept apart (OKLab distance at least 15 for normal sight, at least 8 under three simulated colour-vision types, lowest 11.2); 11 deliberately broken layouts each fail exactly the checks they should; the saved PNG read back equals the checked picture.\nPHONE-SIZED BROWSER (the built-in Pixel 9 profile, 360 x 732 CSS px at pixel ratio 3, in a desktop browser build): opened by itself, or in a page edge to edge, the picture fills the width at 1 screen pixel per picture pixel; smallest text 40 px on screen (13.3 CSS px); no sideways scroll; 6.69 screens tall. Six screenshots were subtracted from the picture pixel by pixel: largest difference 0. With 16 px kept free at each side the scale is 0.911 and the smallest text 36.4 px, below the 38 px rule.\nOne fault found and fixed on the way: with a height not divisible by 3, a page resampled the picture (about 4% of pixels differed); the script now rounds the height up to a multiple of 6 and checks it.",
+  "what_to_look_at": "1. The two boxes at the top: A is 380 m, 6 min 20 s, 2 sights; B is 420 m, 7 min 0 s, 3 sights. The small bar in each shows where it lies on the route.\n2. The route line: A has a sight at each end and none between, and its hollow part is 132 m with no open photograph. B's three sights all come in its last 96 m, after 324 m with none.\n3. Open photographs: bars and squares by licence, black squares are night. Every licence is still unreviewed, and the CC BY-SA rows depend on your open question 6.\n4. What it can be built from today: only B has the finer city model (its last 88 m); only A has open 360 photographs (4, from a car roof). Neither reaches the step 1 references without a capture on foot.\n5. The last block is judgement and says so: the designer's pick is B, at the cost of a slow first 324 m. Then choose A or B.",
+  "sources": [
+    {
+      "number_or_claim": "A = route edges 1 to 8 = 379.85 m; B = route edges 25 to 54 = 420.03 m; route 1,353.44 m; part in neither choice 553.56 m",
+      "source": "experience/src/neighborhoods/shijo-east/geography.json: selectedRoute.edgeIds joined to navigation.edges[].lengthMetres; cross-checked with round3/route-edges.json edges[].length_m (sums 379.84, 420.03, 553.57) and recounted with jq"
+    },
+    {
+      "number_or_claim": "Sight positions 0, 380, 769, 1,257, 1,313 and 1,353 m; B's first sight 324 m in; B's three sights within 96 m",
+      "source": "geography.json: sights[].nodeId found in selectedRoute.nodeIds (indexes 0, 8, 15, 41, 51, 54), then the sum of the edge lengths before each node"
+    },
+    {
+      "number_or_claim": "Minutes: 6 min 20 s and 7 min 0 s at 1.0 m per second; 4 min 31 s and 5 min 0 s at 1.4 m per second",
+      "source": "1.0 m per second is my stated judgement (a stroll; step 4 tests the pace). 1.4 m per second is experience/sprints/realism-01/benchmark.md, table row Camera: 'walk 1.4 m/s', the only walking speed written in the repository"
+    },
+    {
+      "number_or_claim": "Hollow part of A: 132 m (131.67 m) with no open photograph; corner into Takakura-dori at 242 m",
+      "source": "round3/route-edges.json edges[5]: length_m 131.67, commons_within_40m 0, best_open_image 'none: ...'; street names from edges[4].street and edges[5].street"
+    },
+    {
+      "number_or_claim": "Commons files along the path: A 188 (163 / 13 / 12; 134 titled Restaurant), B 237 (128 / 63 / 46; 5 titled Restaurant); at least 19 beside every edge of B",
+      "source": "work record artifacts/realism-01/decision-materials/round3/route-edges/work/commons_ranked.json (per_edge, files[].lic, files[].title), checked against round3/route-edges.json: all 54 per-edge counts equal commons_within_40m and the 621-file licence breakdown equals method_and_limits; rows copied to commons-files-by-stretch.json"
+    },
+    {
+      "number_or_claim": "Flickr photographs at the sights: A 35 (CC BY 26, CC BY-SA 9; 8 night), B 41 (CC0 or public domain 3, CC BY 29, CC BY-SA 9; 12 night: 2, 4, 6 by sight)",
+      "source": "round3/cc-photos.json: by_sight[].candidates[].licence, .night, .url; method_and_limits for 'Read-only run on 19 Dec 2026', the meaning of eye level and night, and 'Several candidates show identifiable people'"
+    },
+    {
+      "number_or_claim": "City model: A 60 LOD2 buildings at 8 cm per texel; B 84 LOD2 at 8 cm and 4 LOD3 at 2.4 cm beside edges 46 to 54 (88.05 m)",
+      "source": "experience/evidence/realism-01/qualification/texture/texture-density.json: objects[].lod, .edgeOrdinals, lowerEightMetresSourceRelative.areaWeighted.geometricMeanTexelsPerMetre.p50; agrees with the technical artist's result.json plateau.per_stretch"
+    },
+    {
+      "number_or_claim": "Open 360 photographs: 4 on A, from a car roof at the Karasuma corner, nearest 25.4 m off the path; none on B",
+      "source": "round3/route-edges.json: edges[0].panoramax_360 and edges[0].panoramax_dates ('nearest 360 25.4 m'); edges[24..53].panoramax_360 all 0"
+    },
+    {
+      "number_or_claim": "Build rows: dated photo walk, view-only float splat, Pontocho splat without a licence, no open walking video, no night capture, neither reaches the references without a capture on foot",
+      "source": "experience/evidence/realism-01/eye-level-references/result.json (identical to artifacts/realism-01/next-iteration/step1/result.json): without_capture and plateau.finding; the builder asserts eight of its phrases word for word"
+    },
+    {
+      "number_or_claim": "The team's default is B; share-alike is open question 6; nobody can film in Kyoto for now",
+      "source": "experience/docs/team.md, table 'Questions open with the owner', rows 1, 6 and 8"
+    },
+    {
+      "number_or_claim": "Sight notes: Naginata-boko leads the float procession; market born in 1615, about 390 m; canal opened 1614; lane 490 m long and 1.6 to 4.4 m wide; bridge first built 1142, rebuilt 1942",
+      "source": "round2/facts-route-sights.json: sights[2].facts[0..2], sights[3].facts[5..7], sights[5].facts[0], sights[6].facts[0], sights[7].facts[0]; 1942 is my conversion of Showa 17; not checked by the Kyoto editor"
+    },
+    {
+      "number_or_claim": "No photograph licence has been confirmed by the licensing reviewer",
+      "source": "experience/docs/agent-checkpoint.md and the repository: no rights ledger or confirmation was found by search; the task brief says the same"
+    },
+    {
+      "number_or_claim": "Every layout number",
+      "source": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step2/layout-proof.json (checks, item list, guard tests, palette, marks against data)"
+    },
+    {
+      "number_or_claim": "Every phone number",
+      "source": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step2/phone-check.json, made by check_on_phone.cjs and compare_phone_shots.py in the same folder"
+    },
+    {
+      "number_or_claim": "Every number on the picture, with file and field",
+      "source": "/home/user/wt-impl/artifacts/realism-01/next-iteration/step2/stretch-choice.json: numbers (86 entries), text_sources, cross_checks, differences_from_technical_artist, not_checked; rebuilt from the sources by build_stretch_data.py in the same folder"
+    }
+  ],
+  "reasoning_steps": [
+    "Edge sets. I rebuilt the cumulative distances from geography.json and compared them with route-edges.json (same 54 edges in the same order, largest difference 0.005 m). Edges 1 to 8 run from the route's first node to the Nishiki Market sight node: 379.85 m. Edges 25 to 54 run from the first Shijo-dori edge after the Shinkyogoku arcade to the Shijo Bridge sight node: 420.03 m. The technical artist's 379.8 m and 420.0 m are confirmed; I used exactly those edges.",
+    "Pace. No walking pace is set in the product code. I stated 1.0 m per second (a stroll) and labelled it a judgement on the picture, with the benchmark's 1.4 m per second beside it, so the owner sees both: 6 min 20 s and 7 min 0 s, or 4 min 31 s and 5 min 0 s. Walking only, no stops.",
+    "Photographs. The two files named in the brief hold two different sets, so the picture shows two: Commons files along the path (bars by licence family; night not judged) and Flickr photographs picked at the sights (one square each, night ones black with a white dot). The per-stretch licence families of the Commons files cannot be read from route-edges.json alone, so I used its work record, proved it agrees with the committed file, and saved the rows used beside the picture. Every family label carries the word unreviewed, which is a field in the data file.",
+    "What the raw counts hide. The per-edge Commons counts overlap: on A they add up to 305 but name 188 files, and 134 of those are titled 'Restaurant'; on B 1,297 name 237 files, 5 so titled. The bars show the restaurant-titled part pale. This is a count of titles, not of what the photographs show.",
+    "Where I disagree with the technical artist. (1) 'Open stills line Shijo on the first 242 m': true by raw count, but most are one restaurant series, so A is thinner in street views than it looks. (2) 'Open 360 frames cover 95 m of 380 m': the four frames sit at the Karasuma corner, the nearest 25.4 m from the path, from a car roof; that is one opening view, not 95 m of cover. (3) 'Night has no source on either': true for a capture to build from, but open night stills are listed: 8 on A, all at its first corner, and 12 on B across its three sights. (4) 'About 90 m' of finer model is 88.05 m, and three of the four LOD3 buildings touch only edges 50 to 54. I agree with the edges, lengths, building counts and with the finding that neither stretch reaches the references without a capture on foot.",
+    "Layout. A plain single column that code can prove: square boxes, bars, squares and dots, text always in ink or in white on a solid chip, A and B always carried by a letter as well as a colour. Every box, mark and text line is recorded; shapes are painted first and the picture is kept, so the contrast check reads the real pixels behind each text. The draw script reads only the data file, so a corrected number or review status redraws the picture and repeats every check.",
+    "Guarding the guards. Eleven deliberately broken layouts (a line longer than its box, two texts on top of each other, text off the canvas, grey text, text across a bar, 30 px text, crossing boxes, missing glyphs, a dot out of its ring, an invisible mark, and a clean one) must each fail exactly the checks they should. Two checks failed on my own first drawing and were fixed at the cause: the pale colours were too close (OKLab distance 13.4, now 21.4), and the test for a circle inside a circle wrongly tested the corners of its bounding box.",
+    "Phone. I opened the picture in the phone-sized browser three ways and compared screenshots with the picture by subtraction, without looking at any. It is pixel exact when opened by itself or edge to edge in a page. This check caught a real fault: a height not divisible by 3 made a page resample the picture, so the height is now a multiple of 6.",
+    "Judgement, labelled as such on the picture. I pick B: it ends on three sights within 96 m, has the only finer city model and night photographs at all three sights, and is the team's default. Its cost is 324 m with no sight at its start and no open 360 photograph. A's case is real (it is the opening of the route and leads to the market door) but it has no sight between its ends, 132 m with no open photograph and blocks only. Either way a capture on foot is still needed, and the record says nobody can film in Kyoto for now.",
+    "How to correct and redraw. Edit stretch-choice.json, then run: TMPDIR=/home/user/wt-impl/artifacts/t python3 /home/user/wt-impl/artifacts/realism-01/next-iteration/step2/draw_stretch_choice.py. For the phone check run check_on_phone.cjs with TMPDIR and NODE_PATH set as in the brief, then compare_phone_shots.py. build_stretch_data.py rebuilds the data file from the sources and discards hand edits; it refuses without --overwrite.",
+    "Limits kept. I wrote only under /home/user/wt-impl/artifacts/realism-01/next-iteration/step2 (nine files) and scratch files under /home/user/wt-impl/artifacts/t, which the comparison script deleted. Nothing else in the repository changed (git status shows no change), nothing was committed or pushed, no outside request was made, and nothing under /tmp or /root/.claude was read.",
+    "Memory. No memory note was opened for this task and nothing in this report comes from memory. Three things the main session may want to keep, each learned today: (1) from my phone check: a picture in a page on a pixel-ratio-3 phone stays pixel exact only at 1080 px wide with a height divisible by 3, and 16 px of side padding shrinks 40 px text to 36.4 px; (2) from the sources: the Commons per-edge counts in route-edges.json overlap heavily, and licence families per stretch need the work record under artifacts; (3) from this environment: the charting skill's validator and references sit under /tmp, which these briefs forbid reading, and fontTools is not installed."
+  ],
+  "not_checked": [
+    "Nobody, person or agent, has looked at the picture, at any screenshot of it, or at any photograph counted on it. Everything was checked by numbers and code. Taste, balance and whether six and a half screens is too long are unjudged.",
+    "No licence on the picture has been confirmed by the licensing reviewer: the Commons and Flickr licences, and the 'open' of the city model and the 360 photographs, are as their sources state.",
+    "The Commons files were counted, not viewed: nobody judged what they show or whether it is night. 'Restaurant' is a match on the title only.",
+    "Night in the Flickr set is the judgement of the agent that viewed those photographs on 19 December 2026; I did not view them.",
+    "The sight notes have not been checked by the Kyoto editor. The float is spelt Naginata-boko in the facts file and Naginata-hoko by the technical artist; the picture uses the facts file's spelling.",
+    "The Commons counts per stretch rest on a work record under artifacts/, outside the committed repository. It agrees with the committed file on all 54 per-edge counts and on the licence breakdown of its 621 files, but it is not itself committed.",
+    "The phone check ran in a desktop browser build told to behave like a Pixel 9, rendering in software. The real phone was not used, and how a chat app, a gallery or a file viewer shows a picture this tall is unknown.",
+    "The charting skill's own palette validator and reference files were not used, because they sit in a folder this task may not read. I computed contrast and colour distance in my script; its colour-vision matrices were typed from memory and not compared with their publication (only checked to keep white white).",
+    "The check that painted pixels match the item list samples each box and mark at its centre only (227 points); it does not test every pixel of every shape.",
+    "The search radius of the Commons counts is 40 m from each edge midpoint, which does not reach the ends of long edges; 'no open photograph' on the 132 m of edge 6 carries that limit.",
+    "The three gap files in the eye-level references folder were only checked for structure; the picture makes no claim about other products."
+  ],
+  "questions_for_director": [
+    "How will the owner open the picture? It must be shown edge to edge: opened by itself in Chrome, or in a page with the image at full width and no side padding. With 16 px kept free at each side the smallest text falls to 36.4 px on screen, below the 38 px rule, and the browser resamples it.",
+    "The Commons counts per stretch rest on a work record that is not committed. Should the copy I saved (commons-files-by-stretch.json, 425 rows with licence and title) be committed with the record of step 2, and should the licensing reviewer start the rights ledger from it?",
+    "Keep 1.0 m per second as the stated pace until step 4 tests it, or show the benchmark's 1.4 m per second first? Both are on the picture; one line in the data file changes it.",
+    "If the owner chooses B: all three sights and the finer city model lie in its last 96 m. Should step 7 build from the east end first? This is a suggestion, not something the picture decides.",
+    "The sight notes are marked on the picture as not checked by the Kyoto editor. Should that role check them before the owner sees the picture, or does the label suffice?",
+    "Several of the Flickr photographs show people who can be recognised (the source file says so). The picture carries one line on it. Does the licensing reviewer want that treated as a separate check before any of them is used?"
+  ]
+}

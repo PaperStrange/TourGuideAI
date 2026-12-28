@@ -63,9 +63,9 @@ record, newest entry first; a checkpoint entry dated later than this section win
   9. Public site, then extend along the route. Production release, only on the owner's yes.
 
   Steps 1 to 4 need nobody in Kyoto. Steps 5 and 7 wait for someone to film a street.
-- **Open with the owner:** eleven questions. On 28 December the owner answered two and gave
-  the go-ahead for steps 1 and 2; step 1 then added two. Each has a default until answered:
-  [the questions and their defaults](experience/docs/team.md#questions-open-with-the-owner).
+- **Open with the owner:** eleven questions. Steps 1 and 2 were delivered on 28 December (six
+  references, then the stretch picture, both checked by the licensing reviewer); the owner has
+  not chosen yet: [questions and defaults](experience/docs/team.md#questions-open-with-the-owner).
 - **Public site:** since 20 December it shows the October version of the test page
   (`gh-pages` commit `0d28cdf`). The source of that page on this branch
   (`experience/perspective.html` and `experience/src/perspective/`) still holds the rejected

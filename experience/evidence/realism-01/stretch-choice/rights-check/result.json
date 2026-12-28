@@ -1,0 +1,297 @@
+{
+  "verdict": "holds_with_corrections",
+  "checks": [
+    {
+      "item": "Picture: length of A",
+      "claim": "A is 380 m (379.85 m), route edges 1 to 8",
+      "result": "confirmed",
+      "proof": "Recomputed from geography.json with my own script, not the designer's: 379.848 m in the route's flat frame, 379.853 m on the ellipsoid; route-edges.json adds up to 379.84 m. All 54 route edges join their two route nodes."
+    },
+    {
+      "item": "Picture: length of B",
+      "claim": "B is 420 m (420.03 m), route edges 25 to 54",
+      "result": "confirmed",
+      "proof": "Recomputed: 420.032 m flat, 420.040 m on the ellipsoid; route-edges.json adds up to 420.03 m."
+    },
+    {
+      "item": "Picture: walking times",
+      "claim": "A 6 min 20 s and B 7 min 0 s at 1.0 m per second; A 4 min 31 s and B 5 min 0 s at 1.4 m per second",
+      "result": "confirmed",
+      "proof": "379.8 s, 420.0 s, 271.3 s and 300.0 s. Proven as arithmetic only: the pace of 1.0 m per second is the designer's judgement, not a measurement, and the picture says so."
+    },
+    {
+      "item": "Picture: route length and positions",
+      "claim": "Route 1,353 m; six sight positions; 554 m in neither choice; corner at 242 m; hollow of 132 m; crossing at 1,126 m; finer model on the last 88 m; B's first sight after 324 m; B's three sights within 96 m",
+      "result": "confirmed",
+      "proof": "Route 1353.444 m (1353.458 m on the ellipsoid). Sight positions 0, 379.85, 768.98, 1257.04, 1312.94 and 1353.44 m agree. Between 553.56; corner 241.57; hollow 131.67; crossing 1126.34; finer model 88.05; first sight 323.62; span 96.41: all agree to the centimetre."
+    },
+    {
+      "item": "Picture: photograph counts",
+      "claim": "Commons: A 188 (163 / 13 / 12; 134 titled 'Restaurant'), B 237 (128 / 63 / 46; 5 titled 'Restaurant'). Flickr: A 35 (0 / 26 / 9; 8 at night), B 41 (3 / 29 / 9; 12 at night). Night by sight: A all 8 at the Karasuma corner; B 2, 4 and 6.",
+      "result": "confirmed",
+      "proof": "Recounted from the raw API answers of 19 December (Commons) and from cc-photos.json (Flickr): every count agrees. The two sets do not overlap and no file is counted on both stretches. These are counts of the 19 December records."
+    },
+    {
+      "item": "Picture: city model and 360 counts",
+      "claim": "A 60 LOD2 buildings; B 84 LOD2 and 4 LOD3; one dot of colour per 8 cm, 8 cm and 2.4 cm; four 360 photographs, 25 m off the path",
+      "result": "confirmed",
+      "proof": "Recomputed from texture-density.json: 60; 84 and 4 (beside edges 46 to 54); 7.91, 8.24 and 2.38 cm. The Panoramax catalogue today returns the same 21 frames as on 19 December, 4 of them 360, lying 25.4, 28.2, 30.1 and 33.9 m from the path, taken between 09:26 and 11:37 Japan time."
+    },
+    {
+      "item": "Picture: licences of the sampled photographs",
+      "claim": "Each licence is as its source shows it",
+      "result": "confirmed",
+      "proof": "63 of the 501 counted photographs read at source on 28 December 2026 (31 on A, 32 on B): 48 Commons files through one API answer and 15 Flickr photographs through Flickr's oEmbed record. All 63 show the licence recorded on 19 December and fall in the family the picture gives them. Every licence string that occurs among the 501 was sampled at least once. By family: 29 of 294, 22 of 131, 12 of 76."
+    },
+    {
+      "item": "Picture: licences of the other 438 photographs",
+      "claim": "Each licence is as its source shows it today",
+      "result": "unprovable",
+      "proof": "Not read again today: the Commons API refused four of my five requests (429) and the request budget is spent. For the 377 Commons files outside the sample I re-derived the families from the raw API answers of 19 December and they hold. The 61 Flickr photographs outside the sample are as the agent of 19 December recorded them."
+    },
+    {
+      "item": "Picture: mapping into three licence families",
+      "claim": "CC0 / public domain, CC BY, CC BY-SA",
+      "result": "confirmed",
+      "proof": "All 501 land in the family their label names. Commons A: CC0 162, CC BY-SA 4.0 9, CC BY 2.0 7, CC BY 4.0 4, CC BY-SA 2.0 3, CC BY 3.0 2, Public domain 1. Commons B: CC0 128, CC BY 3.0 31, CC BY-SA 4.0 23, CC BY 2.0 22, CC BY-SA 2.0 15, CC BY 4.0 10, CC BY-SA 3.0 8. Flickr A: CC BY 2.0 24, CC BY-SA 2.0 9, CC BY 4.0 2. Flickr B: CC BY 2.0 26, CC BY-SA 2.0 9, CC BY 4.0 3, Public Domain Mark 2, CC0 1. The grouping is right as labels; what the first family grants is the next check."
+    },
+    {
+      "item": "Picture: 'CC0 or public domain: free to use, no credit required'",
+      "claim": "Everything in the first family is free to use",
+      "result": "corrected",
+      "proof": "Two of B's three picked photographs in that family carry only a Public Domain Mark (Flickr licence id 10, read today): flickr.com/photos/weeth/52835731458 and flickr.com/photos/152716228@N08/32442215164. The mark's deed: 'Unless expressly stated otherwise, the person who identified the work makes no warranties about the work, and disclaims liability for all uses of the work'. It is a label, not a licence or a waiver.",
+      "fix": "The note now reads: 'CC0, or released into the public domain by the author: free to use, no credit required. ... Not proven free: 2 of B's 3 picked photographs in the first family carry only a public domain mark, a label and not a licence.' A number for the two was added to the data file. The count of 3 stays: it is what the record holds."
+    },
+    {
+      "item": "Picture: 'The licensing reviewer has confirmed none yet' and the word 'unreviewed'",
+      "claim": "No licence has been reviewed",
+      "result": "corrected",
+      "proof": "False since today's sample of 63.",
+      "fix": "The three family labels now end in 'sample confirmed'. The first note now reads: 'On 28 Dec 2026 the licensing reviewer read 63 of these 501 photographs at their sources: all 63 show the licence recorded here. The rest are as recorded on 19 Dec 2026.'"
+    },
+    {
+      "item": "Picture: the four open 360 photographs on A",
+      "claim": "Open, with no licence named and no tie to question 6",
+      "result": "corrected",
+      "proof": "Missing on the picture. The Panoramax catalogue and the hosting instance (Panoramax Taiwan) both state CC BY-SA 4.0 today, producer Irvin Chen. A no to share-alike would remove them, and they are one of A's three points in its favour.",
+      "fix": "The row now ends: 'Licence: CC BY-SA, so a no to question 6 would remove them too.'"
+    },
+    {
+      "item": "Picture: legend of the build rows, '(licence unreviewed)'",
+      "claim": "The licences of the city model and of the 360 photographs are unreviewed",
+      "result": "corrected",
+      "proof": "Both were read at their sources today and both ask for credit.",
+      "fix": "The legend now reads: 'It exists, and its source calls it open. Licence read at the source on 28 Dec 2026: credit required.'"
+    },
+    {
+      "item": "Picture: night counts",
+      "claim": "A 8 night photographs, B 12, and the black squares per family",
+      "result": "confirmed",
+      "proof": "Recounted from cc-photos.json: A 8 (all CC BY); B 12 (CC BY 7, CC BY-SA 4, first family 1). Proven as counts of the record's marks only."
+    },
+    {
+      "item": "Picture: truth of each night mark",
+      "claim": "Each of the 76 marks is right",
+      "result": "unprovable",
+      "proof": "Checked by numbers only: the sun's height at Kyoto at the time the Flickr page gives, and the brightness of the thumbnail saved on 19 December. 74 of 76 marks are supported by at least one of the two numbers. Two are questioned by both: flickr.com/photos/kyotozin1/19983126060 (marked night; page time 14:43, though the record's note describes lit lanterns) and flickr.com/photos/pauljill/11627406095 (marked day; page time 02:56, dark thumbnail, inside the market arcade). If the second is a night photograph, A has 9 and 'A: all 8 at the Karasuma corner' is wrong. A person has to look. Night on the Commons files was never judged."
+    },
+    {
+      "item": "Picture: that each uploader is the true author",
+      "claim": "The licences were given by people entitled to give them",
+      "result": "unprovable",
+      "proof": "No licence text warrants it (CC BY 4.0 section 5: offered 'as-is and as-available'). 261 of the 425 counted Commons files are one CC0 series of June 2026 from two accounts; the Commons API refused my request for those accounts' public records. 14 of the 48 sampled Commons files, imports from Flickr and Panoramio, do carry Commons' own licence-review categories."
+    },
+    {
+      "item": "Picture: no non-commercial condition",
+      "claim": "A free public site open to donations may use what the picture counts",
+      "result": "confirmed",
+      "proof": "The licences that occur are CC0, public domain, CC BY 2.0, 3.0 and 4.0, CC BY-SA 2.0, 3.0 and 4.0, and the city model's policy (usable under CC BY 4.0). None limits commercial use, so donations change no verdict. The CC BY 4.0 text saved today does not contain the word 'commercial' at all."
+    },
+    {
+      "item": "Picture: two historic images among B's picks",
+      "claim": "B's 41 picked photographs include a library postcard and a stereograph dated 1904",
+      "result": "confirmed",
+      "proof": "cc-photos.json notes: 'Historic postcard of the bridge' (flickr.com/photos/152716228@N08/32442215164, also one of the two marked items) and 'Historic stereograph', page date 1904 (flickr.com/photos/tekniskamuseet/8764295809). The picture does not say this.",
+      "fix": "Not changed on the picture: 41 is what the record holds. Recorded in the data file's not_checked list. Without the two marked items and the stereograph, B has 38 picks."
+    },
+    {
+      "item": "Step 1: R1's licence and download",
+      "claim": "The page shows 'Download' and 'CC BY 4.0'",
+      "result": "confirmed",
+      "proof": "Page read once today: a rel=license link to creativecommons.org/licenses/by/4.0/, the badge, the button, author 'geopon', and the author's words 'I filmed a walk-through of the entire 160-meter stretch.' Step 1's saved record: downloads enabled, licence 'by', 315,128,847 bytes."
+    },
+    {
+      "item": "Step 1: R2 and R3",
+      "claim": "R2: no licence, downloads off. R3: CC BY 4.0, downloads on.",
+      "result": "confirmed",
+      "proof": "Step 1's saved search records of 28 December 2026 state exactly this. Not re-read at source by me: by then I had read the platform's rule against automated access and stopped."
+    },
+    {
+      "item": "Step 1: R4",
+      "claim": "Sketchfab 'Standard' licence, a paid model, view only",
+      "result": "corrected",
+      "proof": "API record today: licence 'Standard', not downloadable. Missing in step 1's result: the page says 'NoAI: This model may not be used in datasets for, in the development of, or as inputs to generative AI programs.' The line is in step 1's own saved page text (probe/b07).",
+      "fix": "Recorded as a condition: no capture of R4 goes to any generative AI tool, which includes showing it to an agent that sees."
+    },
+    {
+      "item": "Step 1: R5",
+      "claim": "No licence, not downloadable, view only",
+      "result": "confirmed",
+      "proof": "Sketchfab API record today: licence empty, isDownloadable false."
+    },
+    {
+      "item": "Step 1: R6",
+      "claim": "Open Licence 2.0, producer immergis",
+      "result": "confirmed",
+      "proof": "Step 1's saved picture record gives the licence link and the producers; the hosting instance's configuration today gives license id 'etalab-2.0', and its terms name the Licence Ouverte 2.0."
+    },
+    {
+      "item": "Step 1: 'no category of exactly that title exists'",
+      "claim": "The 26 December report's Commons category with 282 stills could not be confirmed",
+      "result": "corrected",
+      "proof": "The category exists as 'Category:Shijō Street in 2026', with a long o: the API answer of 28 December 2026 gives 282 files and 2 subcategories. Step 1 asked for the title without the long o. In the 19 December record, 81 files near the route carry this category and all 81 are CC0.",
+      "fix": "The 26 December claim is confirmed for the category and its count. I could not list its 282 files today: the API refused."
+    },
+    {
+      "item": "Step 1: the Nishiki Market clip's licence",
+      "claim": "Not confirmed",
+      "result": "corrected",
+      "proof": "Commons API record today: CC BY 4.0 (also tagged GFDL), own work of the uploader Nesnad, 32.5 s, 1920 x 1080, taken 30 December 2022.",
+      "fix": "Frames may be used for 3D under CC BY 4.0 with credit; no non-commercial condition. It changes nothing on the picture: the clip is inside Nishiki Market, between the two stretches, and whether it was filmed while walking is unknown."
+    },
+    {
+      "item": "Step 1 and the picture: 'Open walking video: none found'",
+      "claim": "No openly licensed walking video of either stretch exists",
+      "result": "unprovable",
+      "proof": "Nothing found contradicts it, and the picture's words 'None found' are the right ones. But the search was bounded and the Commons video search never ran (API refused on both days). The Mixkit and Videvo clips use their sites' own licences, which were not read: Mixkit's licence page was opened once, but its licence text is drawn by script and is not in the page. Neither clip is a walk along the route."
+    },
+    {
+      "item": "Step 1: may the six links be linked and viewed",
+      "claim": "Yes",
+      "result": "confirmed",
+      "proof": "Three sets of terms read today: PlayCanvas (last updated May 15, 2024), Sketchfab (effective October 27, 2026) and the hosting Panoramax instance. None restricts linking. Viewing conditions: 13 or older on SuperSplat, 18 or older on Sketchfab."
+    },
+    {
+      "item": "Step 1's method: SuperSplat pages opened by script",
+      "claim": "Opening SuperSplat pages by script is within the platform's terms",
+      "result": "wrong",
+      "proof": "PlayCanvas terms: 'You will not use any robot, spider, crawler, scraper, or other automated means or interface to access the Services or extract other users' information.' Step 1's probe and search requests, and three requests of mine, were automated. Step 1 had said plainly that it had not read these terms. Whether they bind a visitor who never signed up is a legal point; the careful course is to follow them.",
+      "fix": "I stopped after reading the clause. From now on a person opens those pages."
+    },
+    {
+      "item": "City model: licence and credit line as PLATEAU's own site states them today",
+      "claim": "Open under PDL1.0, usable under CC BY 4.0, credit line required",
+      "result": "confirmed",
+      "proof": "https://www.mlit.go.jp/plateau/site-policy/ read 28 December 2026 (no date shown): '権利表記の記載がない限り「公共データ利用規約（第1.0版）」（PDL1.0）に準拠した利用条件の下で、利用することができます。' Credit: 'コンテンツを利用する際は出典を記載してください。' Example: '出典：国土交通省 PLATEAUウェブサイト（当該ページのURL）'. Edited use: 'コンテンツを編集・加工等して利用する場合は、上記出典とは別に、編集・加工等を行ったことを記載してください。なお、編集・加工した情報を、あたかも国土交通省が作成したかのような態様で公表・利用してはいけません。' Example: '「○○調査」（国土交通省）（当該ページのURL）を加工して作成'. Compatibility: '本利用ルールは、クリエイティブ・コモンズ・ライセンスの表示4.0 国際ライセンス（以下「CC BY」）と互換性があります。' Copyright in the city models' open data belongs to each local government. Line proposed for this project: '出典：国土交通省 PLATEAUウェブサイト（https://www.geospatial.jp/ckan/dataset/plateau-26100-kyoto-shi-2025）を加工して作成'; confirm that address and copy the dataset's exact title when the portal answers."
+    },
+    {
+      "item": "City model: the Kyoto dataset's own record",
+      "claim": "It follows the site policy and allows commercial use",
+      "result": "unprovable",
+      "proof": "The G-space portal answered 503 twice today, about 25 minutes apart, as it did for step 1. The proof of 19 December quotes the record: license_title 'PLATEAU Site Policy 「３．著作権について」に拠る' and '商用利用も含め、どなたでも無償で自由にご利用いただけます。'. The site policy read today names this portal's data in its own first sentence. The Survey Act handbook the policy points to was not read."
+    },
+    {
+      "item": "Question 13: R1 as the rehearsal street",
+      "claim": "The CC BY 4.0 splat may be downloaded and used on a free public site open to donations",
+      "result": "confirmed",
+      "proof": "Allowed with conditions. CC BY 4.0 section 2(a)(1): 'the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to: reproduce and Share the Licensed Material, in whole or in part; and produce, reproduce, and Share Adapted Material.' Section 3(a)(1): 'If You Share the Licensed Material (including in modified form), You must: ... identification of the creator(s) ... a URI or hyperlink to the Licensed Material to the extent reasonably practicable; ... indicate if You modified the Licensed Material and retain an indication of any previous modifications; and indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License.' Section 2(a)(5)(C): 'You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material'. Section 2(b): 'Moral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights' and 'Patent and trademark rights are not licensed under this Public License.' No non-commercial condition, so donations change nothing. Platform (PlayCanvas terms): 'You will not use any robot, spider, crawler, scraper, or other automated means or interface to access the Services'; 'You must be 13 years or older to use the Services.'; the terms do not mention downloading a scene, and the scene's own page offers the button and names the licence. EXACT CREDIT LINE: \"出町桝形商店街(Demachi Masugata Shopping Street)\" by geopon, on SuperSplat: https://superspl.at/scene/b43b8007 — licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ — Changes: cropped and reduced for phones. (Write the Changes sentence to match what was really done; leave it out only if nothing was changed.)",
+      "fix": "Conditions: the owner agrees first; a person downloads it with the page's button; the credit line is shown wherever the splat is shown and on the credits page; changes are stated; the dated copy of the page's licence statement is kept; no added terms or locks; no suggestion that its author endorses the project; people and shop signs in it are blurred or cropped, or legal advice is taken. It supplies a finished splat, not footage: the splat method only."
+    },
+    {
+      "item": "Question 13: whether the download needs an account",
+      "claim": "A person can download without signing up",
+      "result": "unprovable",
+      "proof": "Not tried: I may sign up for nothing and stopped scripted access to the site. The sign-up page says 'By signing up, you agree to our' terms of use and privacy policy. Who and what is visible in the splat is also unknown: nobody has looked."
+    },
+    {
+      "item": "Notes for the director (not a claim on the picture)",
+      "claim": "Facts worth remembering, with where each was learned; none of this result came from stored memory",
+      "result": "confirmed",
+      "proof": "(1) The Commons category is spelled 'Shijō Street in 2026': Commons API answer, 28 December 2026. (2) Flickr's oEmbed record gives a licence without a key; id 9 is CC0 and id 10 is the Public Domain Mark, and Flickr shows both as 'Public domain': 15 oEmbed answers and the mark's deed. (3) The Commons API refused four of five requests; the one that worked was a single batched POST of up to 50 titles: my request ledger. (4) PlayCanvas's terms forbid automated access to SuperSplat: playcanvas.com/terms. (5) Sketchfab's terms bar anyone under 18 and forbid giving NoAI content to generative AI programs; R4 carries the tag: sketchfab.com/terms and step 1's saved page text. (6) A's four 360 photographs are CC BY-SA 4.0: Panoramax catalogue. (7) draw_stretch_choice.py takes --data, --picture and --proof, so a correction can be tried elsewhere first: the script. Full result: /home/user/wt-impl/artifacts/realism-01/next-iteration/check/check.json. One process slip, recorded there: I once changed a helper file of my own with a stream editor, then rewrote it with the file tool."
+    }
+  ],
+  "picture_rerendered": "Yes. Drawn again with the designer's draw_stretch_choice.py, unchanged, from the corrected /home/user/wt-impl/artifacts/realism-01/next-iteration/step2/stretch-choice.json. Final layout: 1080 x 15,054 px (was 1080 x 14,682), 7 boxes, 220 marks, 262 text lines (was 255), smallest text 40 px, all 17 code checks pass, 1,513,239 bytes, sha256 466aa0734d6956b873b733c92c8360156ad840f23f852a9acb346f97ddf0f8fe. Wording only: 23 text lines are new and 16 are gone; the 226 boxes and marks inside the page keep their sizes, colours and order and only sit lower. No length, time, position, count or mark changed, and the designer's judgement lines were left alone. In a phone-sized browser (the designer's two phone scripts, run on a copy in check/after): 360 x 5018 CSS px edge to edge, one screen pixel per picture pixel, smallest text 13.33 CSS px, no sideways scroll, 6.86 screens to scroll (was 6.69); six screenshots subtracted from the picture pixel by pixel show no difference. Nobody has looked at the picture or at those screenshots; this is a desktop browser told to behave like the phone, not the phone. Not refreshed, because I may change nothing else: step2/phone-check.json, step2/result.json and the private page still describe the old picture. The step 2 files as they were are in /home/user/wt-impl/artifacts/realism-01/next-iteration/check/before/, the new ones in check/after/. The corrections are hand edits: build_stretch_data.py --overwrite would remove them. Nothing was committed or pushed; the artifacts folder is ignored by git.",
+  "reference_terms": [
+    {
+      "url": "https://superspl.at/scene/b43b8007",
+      "linking": "allowed with conditions",
+      "clause": "R1. No clause restricts linking. \"PlayCanvas grants you a personal, worldwide, non-assignable, non-exclusive, non-sublicenseable, and revocable license to access and use the Services in accordance with these Terms.\" \"You must be 13 years or older to use the Services.\" \"You will not use any robot, spider, crawler, scraper, or other automated means or interface to access the Services or extract other users' information.\" Conditions: viewers 13 or older; a person opens it, not a script. The scene itself is CC BY 4.0 with downloads on.",
+      "source": "https://playcanvas.com/terms",
+      "date": "Last updated: May 15, 2024; read 28 December 2026"
+    },
+    {
+      "url": "https://superspl.at/scene/a8bcaa0d",
+      "linking": "allowed with conditions",
+      "clause": "R2. The same terms and clauses as R1. The scene shows no licence and its downloads are off (step 1's saved record of 28 December 2026). Conditions: link and view only; copy nothing; viewers 13 or older; no script. The terms' broad clause on public content (\"you agree to allow others to use, host, store, archive, copy, modify ... and otherwise exploit your content\") should not be relied on to copy it without legal advice.",
+      "source": "https://playcanvas.com/terms",
+      "date": "Last updated: May 15, 2024; read 28 December 2026"
+    },
+    {
+      "url": "https://superspl.at/scene/c0c28787",
+      "linking": "allowed with conditions",
+      "clause": "R3. The same terms and clauses as R1. Step 1's saved record: downloads on, licence 'by'. Conditions: viewers 13 or older; no script.",
+      "source": "https://playcanvas.com/terms",
+      "date": "Last updated: May 15, 2024; read 28 December 2026"
+    },
+    {
+      "url": "https://sketchfab.com/3d-models/omoide-yokocho-cross-alley-scan-e965869535ee460abcdab7c9555cfe02",
+      "linking": "allowed with conditions",
+      "clause": "R4. No clause restricts linking; the terms describe embedding as a normal use (\"or embed on third-party websites by means of our proprietary viewer\"). \"THE SERVICES ARE NOT INTENDED FOR CHILDREN UNDER 18, and persons under the age of 18 are prohibited from registering with or using the Services.\" \"Except as expressly permitted in this Agreement, you may not reproduce, distribute, adapt, modify, translate, create derivative works from, publish or otherwise use any portion of the Services or Sketchfab Content for any purpose without express prior written permission from us or the applicable rights holder.\" \"Collect, aggregate, mine, scrape or otherwise use NoAI Content (i) in datasets utilized by Generative AI Programs; (ii) in the development of Generative AI Programs; or (iii) as inputs to Generative AI Programs.\" Conditions: for the owner, not the public site (18 or older); view only; no screenshot published; R4 carries the NoAI tag, so no capture of it goes to any generative AI tool.",
+      "source": "https://sketchfab.com/terms",
+      "date": "Effective October 27, 2026; read 28 December 2026"
+    },
+    {
+      "url": "https://sketchfab.com/3d-models/real-machiya-street-in-kyoto-fc31b09d834f4f4cb71c301dee568649",
+      "linking": "allowed with conditions",
+      "clause": "R5. The same terms as R4, without the NoAI tag. The model has no licence and cannot be downloaded (API record of 28 December 2026). Conditions: for the owner, not the public site (18 or older); view only; no screenshot published.",
+      "source": "https://sketchfab.com/terms",
+      "date": "Effective October 27, 2026; read 28 December 2026"
+    },
+    {
+      "url": "https://api.panoramax.xyz/#focus=pic&pic=bb7c05af-1ac9-4066-b48f-b0490d82a201&map=19/48.86531/2.34693",
+      "linking": "allowed",
+      "clause": "R6. No clause restricts linking or viewing. Terms of the instance that hosts the picture: \"La licence de publication des photos ainsi que des métadonnées et tags sémantiques est la Licence Ouverte 2.0.\" \"Ces données personnelles sont automatiquement floutées lors de l'envoi et préalablement à leur diffusion.\" Its configuration states license id 'etalab-2.0'. The catalogue that the link opens publishes no terms of its own. The text of the Open Licence 2.0 was not read; a link does not need it.",
+      "source": "https://panoramax.ign.fr/api/pages/terms-of-service/fr",
+      "date": "No date shown; read 28 December 2026"
+    }
+  ],
+  "conditions_for_use": [
+    "Keep one rights row for every file actually used: source link, author, licence and version, the date it was read, what was changed, and where the credit appears. Read the licence again at the source on the day a file is taken: only 63 of the 501 were read today.",
+    "CC BY photographs (131 counted: 79 under 2.0, 33 under 3.0, 19 under 4.0): credit the author by the name given, give the title where one is supplied, link to the source page and to the licence, say what was changed, and put the credit where other credits appear and no less prominently.",
+    "CC BY-SA photographs (76 counted) and A's four 360 photographs: all of the above, and whatever is built from them (a texture, a splat, a mesh) is released under CC BY-SA 4.0 with no added terms and no technical lock. Only if the owner says yes to question 6.",
+    "CC0 files (291 counted): no condition from the licence. It clears no trademark and no other person's rights. Before relying on the June 2026 series (261 of the 425 Commons files, from two accounts), have someone check those two accounts on Commons.",
+    "Leave out the two photographs that carry only a Public Domain Mark unless a lawyer confirms they are free. The postcard and the 1904 stereograph among B's picks are not the street today.",
+    "People who can be recognised, number plates, shop signs and logos are not cleared by any of these licences. Blur or crop them, or take legal advice.",
+    "City model: show the source line (出典：国土交通省 PLATEAUウェブサイト（当該ページのURL）) and the edit note (…を加工して作成); never present the edited model as the ministry's or the city's; copy the dataset's exact title from its record once the portal answers.",
+    "R1 splat: only after the owner agrees; downloaded by a person with the page's button; this credit line shown wherever it appears: \"出町桝形商店街(Demachi Masugata Shopping Street)\" by geopon, on SuperSplat: https://superspl.at/scene/b43b8007 — licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ — Changes: cropped and reduced for phones. State the real changes; keep the dated copy of its licence statement; add no terms or locks; do not suggest its author endorses the project.",
+    "View-only items (R2, R4, R5 and the float splat on Shijo): link only. Copy nothing and publish no screenshot. Give no capture of R4 to any generative AI tool. The two Sketchfab links are for adults: its terms bar anyone under 18.",
+    "No script opens SuperSplat or PlayCanvas pages from now on: their terms forbid automated access.",
+    "Nothing the picture counts carries a non-commercial condition, so a free site open to donations meets every licence above. That changes if non-commercial material is ever added.",
+    "The corrections are hand edits in stretch-choice.json: running build_stretch_data.py with --overwrite would remove them. step2/phone-check.json, step2/result.json and the private page must be refreshed for the new picture before it goes out."
+  ],
+  "needs_owner": [
+    "Question 13: whether R1 is used as the rehearsal street, and, if its Download button asks for an account, whether to create one. That means accepting the platform's terms; no agent may do it.",
+    "Question 6: share-alike, yes or no. A no removes 76 counted photographs (12 and 46 Commons files, 9 and 9 Flickr picks) and A's four 360 photographs.",
+    "Question 1: which stretch.",
+    "Whether to ask the author of the Pontocho splat (R2) for a grant. Only the owner contacts people.",
+    "Whether to take legal advice on three points: people and shop signs in captures and in R1; the two photographs that carry only a Public Domain Mark; whether 3D built from share-alike photographs must itself be share-alike.",
+    "Who looks at the two night photographs that numbers could not settle. The picture still says that nobody has looked at it or at any photograph.",
+    "Whether the two Sketchfab references stay on the owner's list, given the 18-or-older rule and R4's NoAI tag."
+  ],
+  "not_checked": [
+    "Nobody has looked at any picture, photograph, render or screenshot, including the new picture. Everything rests on text, licence records, numbers and code.",
+    "The licences of 438 of the 501 counted photographs today: the Commons API refused four of five requests and I did not go round it.",
+    "That each uploader is the true author; the two accounts behind the CC0 series of June 2026.",
+    "Night on the Commons files; two Flickr night marks (kyotozin1/19983126060 and pauljill/11627406095).",
+    "The CC BY 3.0 and CC BY-SA 3.0 texts (33 and 8 counted files) and the text of the French Open Licence 2.0.",
+    "The licences of the Mixkit and Videvo clips.",
+    "The Kyoto dataset's record at the G-space portal today (503 twice); the Survey Act handbook.",
+    "R2's and R3's pages by me; whether R1's download needs an account; the downloaded file itself; who and what is visible in R1.",
+    "The terms text of the Panoramax instance that hosts A's four 360 photographs: only its index was reached before the request budget ended (45 of 45 used). The catalogue behind R6 publishes no terms of its own.",
+    "The 282 files of the Commons category today; 81 of them are in the 19 December record, all CC0.",
+    "Sketchfab's licence pages and Flickr's terms.",
+    "The shopping street's own rules beyond its front page, which states none about filming.",
+    "The real phone.",
+    "Legal points I can only flag: whether 3D built from many photographs is an adaptation of each; portrait, privacy and trademark rights under Japanese practice; whether the platform's clause on public content lets anyone copy a scene that shows no licence; whether donations would make a site commercial under a non-commercial licence."
+  ]
+}

@@ -54,14 +54,19 @@ started directly by the director, never on a timer.
 3. The files to read first.
 4. The output wanted, its format and where to write it. For a separate session, also the
    branch it may push to: the director cannot read that session's disk.
-5. The limits: reading budget, number of web requests, no `/tmp`, the privacy rules.
+5. The limits: reading budget, number of web requests, no `/tmp`, the privacy rules, and the
+   rule on scripted access below.
 6. What "done" means.
 
-Two more rules:
+Three more rules:
 - Results come back as files or structured data, never as a retelling from memory.
 - A brief never asks for transcripts or a "chain of thought". On 20 December 2026 a safety
   filter stopped an agent whose brief asked for that. Ask for the reasoning steps from
   evidence to recommendation, and hand over extracted inputs.
+- Before a script or a scripted browser opens a site, the agent reads that site's terms on
+  automated access and its `robots.txt`, and obeys both. On 28 December 2026 the licensing
+  reviewer found that step 1 had opened SuperSplat pages by script although that platform's
+  terms forbid automated access. No script opens SuperSplat or PlayCanvas pages: a person does.
 
 ## When a brief leaves a point out
 
@@ -88,17 +93,17 @@ the question here.
 
 | | Question | Default |
 | ---: | --- | --- |
-| 1 | Which stretch is next? | The east stretch (Shinkyōgoku to Shijō Bridge), after the owner has seen the comparison picture of step 2 |
+| 1 | Which stretch is next? | The east stretch (Shinkyōgoku to Shijō Bridge). The comparison picture of step 2 has been with the owner since 28 December 2026 |
 | 2 | Can anyone film 100 m of a nearby street, by day and after dark, with a written grant? | Only the steps that need no capture run |
 | 3 | Must night be captured at night? | Yes; an evening relit from day only as a labelled experiment |
 | 4 | May the walk rely on sound? (The phone is settled: a Pixel 9 with Chrome.) | Sound on after the first tap, captions always |
-| 6 | May our 3D be built from share-alike photographs (what is built from them must be shared under the same licence)? | Yes, with CC0 and CC BY photographs first |
+| 6 | May our 3D be built from share-alike photographs (what is built from them must be shared under the same licence)? | Yes, with CC0 and CC BY photographs first. A no would remove 76 of the 501 photographs counted in step 2 and the four open 360 photographs at the Karasuma corner |
 | 7 | What does the AI do behind the touring? | It prepares the guide's lines and voices ahead of time, and the page picks what to say from where the visitor looks and lingers; no chat box and no live AI call |
 | 8 | Nobody can film in Kyoto for now (owner, 28 December 2026). What follows? | Kyoto stays first; search for openly licensed walking video; compare methods on the rehearsal street |
 | 9 | How is this milestone accepted? | The owner's judgement on their phone plus chosen testers; the old benchmark (32 participants, laptops, file-size gates) waits for a public release |
 | 11 | What happens to the handover on `master`? | Untouched; the brief marks it as archived |
 | 12 | Which of the six [eye-level references](../evidence/realism-01/eye-level-references/README.md) sets the bar by day and by night, or does none? | No bar is set; step 3 compares the methods against all six |
-| 13 | May the openly licensed splat of a Kyoto covered shopping street stand in for the rehearsal street, for the splat method only? | Not used until the licensing reviewer has checked its terms and the owner agrees |
+| 13 | May the openly licensed splat of a Kyoto covered shopping street stand in for the rehearsal street, for the splat method only? | Not used until the owner agrees. Checked on 28 December 2026: its licence, CC BY 4.0, allows it with credit; a person downloads it, and an account, if the page asks for one, is the owner's decision |
 
 ## Usage
 
@@ -117,6 +122,7 @@ which is the highest level since 28 December 2026.
 | 21 December 2026: three roles and a chair, one at a time, medium effort | 14 minutes; about 22 points of the five-hour allowance and 3 of the weekly one |
 | Two agents in parallel at high effort | about 15 five-hour points in two minutes |
 | One step in the director's long conversation | about 3 to 4 five-hour points, which is why work moves into fresh sessions |
+| 28 December 2026: one agent at the highest effort level | 17 five-hour points in 47 minutes on its own; 28 points in 41 minutes with the director working beside it |
 
 ## Releases
 

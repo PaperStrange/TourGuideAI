@@ -1,0 +1,771 @@
+{
+ "inputs": {
+  "geography": "experience/src/neighborhoods/shijo-east/geography.json",
+  "route_edges": "experience/evidence/realism-01/decision-materials/round3/route-edges.json",
+  "route_id": "shijo-east-six-sights",
+  "edges_on_route": 54,
+  "nodes_on_route": 55,
+  "every_edge_joins_its_two_route_nodes": true,
+  "edges_with_a_stored_length": 54,
+  "edges_with_more_than_two_points": 0,
+  "listed_edges": 54
+ },
+ "route": {
+  "stored_field_selectedRoute_lengthMetres": 1353.444059858351,
+  "stored_field_geodesicLengthMetres": 1353.4582346830623,
+  "recomputed_planar_m": 1353.444059858351,
+  "recomputed_geodesic_m": 1353.458222558683,
+  "listed_sum_m": 1353.44,
+  "largest_planar_minus_listed_m": 0.004860143465849509,
+  "largest_planar_minus_geodesic_m": 0.00245844873214196,
+  "stored_edge_lengths_sum_m": 1353.444059858351
+ },
+ "stretches": {
+  "A": {
+   "edges": [
+    1,
+    8
+   ],
+   "start_m": 0.0,
+   "end_m": 379.8478870551756,
+   "length_planar_m": 379.8478870551756,
+   "length_geodesic_m": 379.8527842191517,
+   "length_listed_m": 379.84,
+   "first_street": "#1 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura",
+   "last_street": "#8 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)",
+   "street_before": null,
+   "street_after": "#9 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)",
+   "times": {
+    "stroll_1.0": {
+     "seconds": 379.8478870551756,
+     "clock": "6 min 20 s",
+     "minutes": 6.3307981175862595
+    },
+    "benchmark_1.4": {
+     "seconds": 271.31991932512545,
+     "clock": "4 min 31 s",
+     "minutes": 4.5219986554187575
+    }
+   }
+  },
+  "B": {
+   "edges": [
+    25,
+    54
+   ],
+   "start_m": 933.4117498566035,
+   "end_m": 1353.444059858351,
+   "length_planar_m": 420.0323100017476,
+   "length_geodesic_m": 420.03952712321774,
+   "length_listed_m": 420.03000000000003,
+   "first_street": "#25 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi",
+   "last_street": "#54 Shijo Ohashi bridge, north pedestrian area (OSM area way 1560746285, layer 1); authored approach",
+   "street_before": "#24 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo",
+   "street_after": null,
+   "times": {
+    "stroll_1.0": {
+     "seconds": 420.0323100017476,
+     "clock": "7 min 0 s",
+     "minutes": 7.000538500029126
+    },
+    "benchmark_1.4": {
+     "seconds": 300.02307857267687,
+     "clock": "5 min 0 s",
+     "minutes": 5.000384642877948
+    }
+   }
+  }
+ },
+ "sights": [
+  {
+   "n": 1,
+   "id": "mitsui-frontage",
+   "route_node_index": 0,
+   "position_m": 0.0,
+   "picture_value": 0.0,
+   "agree": true
+  },
+  {
+   "n": 2,
+   "id": "nishiki-market",
+   "route_node_index": 8,
+   "position_m": 379.85,
+   "picture_value": 379.85,
+   "agree": true
+  },
+  {
+   "n": 3,
+   "id": "nishiki-tenmangu",
+   "route_node_index": 15,
+   "position_m": 768.98,
+   "picture_value": 768.98,
+   "agree": true
+  },
+  {
+   "n": 4,
+   "id": "takase-river",
+   "route_node_index": 41,
+   "position_m": 1257.04,
+   "picture_value": 1257.04,
+   "agree": true
+  },
+  {
+   "n": 5,
+   "id": "pontocho-entrance",
+   "route_node_index": 51,
+   "position_m": 1312.94,
+   "picture_value": 1312.94,
+   "agree": true
+  },
+  {
+   "n": 6,
+   "id": "shijo-bridge",
+   "route_node_index": 54,
+   "position_m": 1353.44,
+   "picture_value": 1353.44,
+   "agree": true
+  }
+ ],
+ "compare_with_picture": [
+  {
+   "what": "A length",
+   "picture_value": 379.85,
+   "picture_shows": "380",
+   "recomputed": 379.848,
+   "recomputed_geodesic": 379.853,
+   "agree": true
+  },
+  {
+   "what": "A time at 1.0 m/s",
+   "picture_value": 379.8,
+   "picture_shows": "6 min 20 s",
+   "recomputed": 379.8,
+   "recomputed_clock": "6 min 20 s",
+   "agree": true
+  },
+  {
+   "what": "A time at 1.4 m/s",
+   "picture_value": 271.3,
+   "picture_shows": "4 min 31 s",
+   "recomputed": 271.3,
+   "recomputed_clock": "4 min 31 s",
+   "agree": true
+  },
+  {
+   "what": "A minutes field in stretches",
+   "picture_value": 6.33,
+   "recomputed": 6.33,
+   "agree": true
+  },
+  {
+   "what": "A start",
+   "picture_value": 0.0,
+   "recomputed": 0.0,
+   "agree": true
+  },
+  {
+   "what": "A end",
+   "picture_value": 379.85,
+   "recomputed": 379.85,
+   "agree": true
+  },
+  {
+   "what": "B length",
+   "picture_value": 420.03,
+   "picture_shows": "420",
+   "recomputed": 420.032,
+   "recomputed_geodesic": 420.04,
+   "agree": true
+  },
+  {
+   "what": "B time at 1.0 m/s",
+   "picture_value": 420.0,
+   "picture_shows": "7 min 0 s",
+   "recomputed": 420.0,
+   "recomputed_clock": "7 min 0 s",
+   "agree": true
+  },
+  {
+   "what": "B time at 1.4 m/s",
+   "picture_value": 300.0,
+   "picture_shows": "5 min 0 s",
+   "recomputed": 300.0,
+   "recomputed_clock": "5 min 0 s",
+   "agree": true
+  },
+  {
+   "what": "B minutes field in stretches",
+   "picture_value": 7.0,
+   "recomputed": 7.0,
+   "agree": true
+  },
+  {
+   "what": "B start",
+   "picture_value": 933.41,
+   "recomputed": 933.41,
+   "agree": true
+  },
+  {
+   "what": "B end",
+   "picture_value": 1353.44,
+   "recomputed": 1353.44,
+   "agree": true
+  },
+  {
+   "what": "part in neither stretch (edges 9 to 24)",
+   "picture_value": 553.56,
+   "recomputed": 553.56,
+   "agree": true
+  },
+  {
+   "what": "route length",
+   "picture_value": 1353.44,
+   "recomputed": 1353.44,
+   "agree": true
+  }
+ ],
+ "between_m": 553.563862801428,
+ "edge_rows": [
+  {
+   "edge": 1,
+   "joined": true,
+   "points": 2,
+   "stored": 95.065,
+   "planar": 95.065,
+   "geodesic_between_end_nodes": 95.067,
+   "listed": 95.07,
+   "street": "#1 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura"
+  },
+  {
+   "edge": 2,
+   "joined": true,
+   "points": 2,
+   "stored": 9.713,
+   "planar": 9.713,
+   "geodesic_between_end_nodes": 9.713,
+   "listed": 9.71,
+   "street": "#2 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura"
+  },
+  {
+   "edge": 3,
+   "joined": true,
+   "points": 2,
+   "stored": 7.139,
+   "planar": 7.139,
+   "geodesic_between_end_nodes": 7.139,
+   "listed": 7.14,
+   "street": "#3 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura"
+  },
+  {
+   "edge": 4,
+   "joined": true,
+   "points": 2,
+   "stored": 121.735,
+   "planar": 121.735,
+   "geodesic_between_end_nodes": 121.737,
+   "listed": 121.73,
+   "street": "#4 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura"
+  },
+  {
+   "edge": 5,
+   "joined": true,
+   "points": 2,
+   "stored": 7.915,
+   "planar": 7.915,
+   "geodesic_between_end_nodes": 7.915,
+   "listed": 7.91,
+   "street": "#5 Shijo-dori north sidewalk, covered (OSM way 465066447, footway=sidewalk), Karasuma to Takakura"
+  },
+  {
+   "edge": 6,
+   "joined": true,
+   "points": 2,
+   "stored": 131.668,
+   "planar": 131.668,
+   "geodesic_between_end_nodes": 131.668,
+   "listed": 131.67,
+   "street": "#6 Takakura-dori 高倉通 (OSM way 1148700851, highway=pedestrian), Shijo to Nishikikoji"
+  },
+  {
+   "edge": 7,
+   "joined": true,
+   "points": 2,
+   "stored": 4.97,
+   "planar": 4.97,
+   "geodesic_between_end_nodes": 4.97,
+   "listed": 4.97,
+   "street": "#7 Takakura-dori 高倉通 (OSM way 1148700851, highway=pedestrian), Shijo to Nishikikoji"
+  },
+  {
+   "edge": 8,
+   "joined": true,
+   "points": 2,
+   "stored": 1.643,
+   "planar": 1.643,
+   "geodesic_between_end_nodes": 1.643,
+   "listed": 1.64,
+   "street": "#8 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 9,
+   "joined": true,
+   "points": 2,
+   "stored": 61.791,
+   "planar": 61.791,
+   "geodesic_between_end_nodes": 61.791,
+   "listed": 61.79,
+   "street": "#9 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 10,
+   "joined": true,
+   "points": 2,
+   "stored": 63.487,
+   "planar": 63.487,
+   "geodesic_between_end_nodes": 63.487,
+   "listed": 63.49,
+   "street": "#10 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 11,
+   "joined": true,
+   "points": 2,
+   "stored": 85.83,
+   "planar": 85.83,
+   "geodesic_between_end_nodes": 85.83,
+   "listed": 85.83,
+   "street": "#11 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 12,
+   "joined": true,
+   "points": 2,
+   "stored": 65.542,
+   "planar": 65.542,
+   "geodesic_between_end_nodes": 65.543,
+   "listed": 65.54,
+   "street": "#12 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 13,
+   "joined": true,
+   "points": 2,
+   "stored": 66.096,
+   "planar": 66.096,
+   "geodesic_between_end_nodes": 66.096,
+   "listed": 66.1,
+   "street": "#13 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 14,
+   "joined": true,
+   "points": 2,
+   "stored": 42.613,
+   "planar": 42.613,
+   "geodesic_between_end_nodes": 42.613,
+   "listed": 42.61,
+   "street": "#14 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 15,
+   "joined": true,
+   "points": 2,
+   "stored": 3.771,
+   "planar": 3.771,
+   "geodesic_between_end_nodes": 3.771,
+   "listed": 3.77,
+   "street": "#15 Nishikikoji-dori 錦小路通, covered Nishiki Market arcade (OSM way 66703315)"
+  },
+  {
+   "edge": 16,
+   "joined": true,
+   "points": 2,
+   "stored": 10.089,
+   "planar": 10.089,
+   "geodesic_between_end_nodes": 10.089,
+   "listed": 10.09,
+   "street": "#16 Nishikikoji-dori 錦小路通, uncovered east end at Nishiki Tenmangu (OSM way 66703316)"
+  },
+  {
+   "edge": 17,
+   "joined": true,
+   "points": 2,
+   "stored": 19.436,
+   "planar": 19.436,
+   "geodesic_between_end_nodes": 19.436,
+   "listed": 19.44,
+   "street": "#17 Nishikikoji-dori 錦小路通, uncovered east end at Nishiki Tenmangu (OSM way 66703316)"
+  },
+  {
+   "edge": 18,
+   "joined": true,
+   "points": 2,
+   "stored": 21.813,
+   "planar": 21.813,
+   "geodesic_between_end_nodes": 21.813,
+   "listed": 21.81,
+   "street": "#18 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo"
+  },
+  {
+   "edge": 19,
+   "joined": true,
+   "points": 2,
+   "stored": 22.999,
+   "planar": 22.999,
+   "geodesic_between_end_nodes": 22.999,
+   "listed": 23,
+   "street": "#19 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo"
+  },
+  {
+   "edge": 20,
+   "joined": true,
+   "points": 2,
+   "stored": 11.816,
+   "planar": 11.816,
+   "geodesic_between_end_nodes": 11.816,
+   "listed": 11.82,
+   "street": "#20 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo"
+  },
+  {
+   "edge": 21,
+   "joined": true,
+   "points": 2,
+   "stored": 17.663,
+   "planar": 17.663,
+   "geodesic_between_end_nodes": 17.663,
+   "listed": 17.66,
+   "street": "#21 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo"
+  },
+  {
+   "edge": 22,
+   "joined": true,
+   "points": 2,
+   "stored": 20.869,
+   "planar": 20.869,
+   "geodesic_between_end_nodes": 20.869,
+   "listed": 20.87,
+   "street": "#22 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo"
+  },
+  {
+   "edge": 23,
+   "joined": true,
+   "points": 2,
+   "stored": 14.134,
+   "planar": 14.134,
+   "geodesic_between_end_nodes": 14.134,
+   "listed": 14.13,
+   "street": "#23 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo"
+  },
+  {
+   "edge": 24,
+   "joined": true,
+   "points": 2,
+   "stored": 25.616,
+   "planar": 25.616,
+   "geodesic_between_end_nodes": 25.616,
+   "listed": 25.62,
+   "street": "#24 Shinkyogoku-dori 新京極通, covered arcade (OSM way 1568699671), Nishikikoji to Shijo"
+  },
+  {
+   "edge": 25,
+   "joined": true,
+   "points": 2,
+   "stored": 56.358,
+   "planar": 56.358,
+   "geodesic_between_end_nodes": 56.36,
+   "listed": 56.36,
+   "street": "#25 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi"
+  },
+  {
+   "edge": 26,
+   "joined": true,
+   "points": 2,
+   "stored": 92.22,
+   "planar": 92.22,
+   "geodesic_between_end_nodes": 92.222,
+   "listed": 92.22,
+   "street": "#26 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi"
+  },
+  {
+   "edge": 27,
+   "joined": true,
+   "points": 2,
+   "stored": 10.042,
+   "planar": 10.042,
+   "geodesic_between_end_nodes": 10.042,
+   "listed": 10.04,
+   "street": "#27 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi"
+  },
+  {
+   "edge": 28,
+   "joined": true,
+   "points": 2,
+   "stored": 5.775,
+   "planar": 5.775,
+   "geodesic_between_end_nodes": 5.775,
+   "listed": 5.78,
+   "street": "#28 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi"
+  },
+  {
+   "edge": 29,
+   "joined": true,
+   "points": 2,
+   "stored": 23.017,
+   "planar": 23.017,
+   "geodesic_between_end_nodes": 23.018,
+   "listed": 23.02,
+   "street": "#29 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi"
+  },
+  {
+   "edge": 30,
+   "joined": true,
+   "points": 2,
+   "stored": 5.515,
+   "planar": 5.515,
+   "geodesic_between_end_nodes": 5.515,
+   "listed": 5.51,
+   "street": "#30 Shijo-dori north sidewalk, covered (OSM way 465066447), Shinkyogoku to Kawaramachi"
+  },
+  {
+   "edge": 31,
+   "joined": true,
+   "points": 2,
+   "stored": 12.633,
+   "planar": 12.633,
+   "geodesic_between_end_nodes": 12.634,
+   "listed": 12.63,
+   "street": "#31 Marked crossing (OSM way 465069409) over Kawaramachi-dori, about 35 m north of the Shijo junction (position taken from coordinates)"
+  },
+  {
+   "edge": 32,
+   "joined": true,
+   "points": 2,
+   "stored": 12.195,
+   "planar": 12.195,
+   "geodesic_between_end_nodes": 12.195,
+   "listed": 12.2,
+   "street": "#32 Marked crossing (OSM way 465069409) over Kawaramachi-dori, about 35 m north of the Shijo junction (position taken from coordinates)"
+  },
+  {
+   "edge": 33,
+   "joined": true,
+   "points": 2,
+   "stored": 1.344,
+   "planar": 1.344,
+   "geodesic_between_end_nodes": 1.344,
+   "listed": 1.34,
+   "street": "#33 Kawaramachi-dori east sidewalk, covered (OSM way 465066445), back to Shijo"
+  },
+  {
+   "edge": 34,
+   "joined": true,
+   "points": 2,
+   "stored": 4.153,
+   "planar": 4.153,
+   "geodesic_between_end_nodes": 4.153,
+   "listed": 4.15,
+   "street": "#34 Kawaramachi-dori east sidewalk, covered (OSM way 465066445), back to Shijo"
+  },
+  {
+   "edge": 35,
+   "joined": true,
+   "points": 2,
+   "stored": 21.184,
+   "planar": 21.184,
+   "geodesic_between_end_nodes": 21.184,
+   "listed": 21.18,
+   "street": "#35 Kawaramachi-dori east sidewalk, covered (OSM way 465066445), back to Shijo"
+  },
+  {
+   "edge": 36,
+   "joined": true,
+   "points": 2,
+   "stored": 6.648,
+   "planar": 6.648,
+   "geodesic_between_end_nodes": 6.648,
+   "listed": 6.65,
+   "street": "#36 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi"
+  },
+  {
+   "edge": 37,
+   "joined": true,
+   "points": 2,
+   "stored": 64.085,
+   "planar": 64.085,
+   "geodesic_between_end_nodes": 64.087,
+   "listed": 64.09,
+   "street": "#37 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi"
+  },
+  {
+   "edge": 38,
+   "joined": true,
+   "points": 2,
+   "stored": 3.314,
+   "planar": 3.314,
+   "geodesic_between_end_nodes": 3.314,
+   "listed": 3.31,
+   "street": "#38 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi"
+  },
+  {
+   "edge": 39,
+   "joined": true,
+   "points": 2,
+   "stored": 2.045,
+   "planar": 2.045,
+   "geodesic_between_end_nodes": 2.045,
+   "listed": 2.05,
+   "street": "#39 Shijo-dori north sidewalk, covered (OSM way 571488126), Kawaramachi to Kiyamachi"
+  },
+  {
+   "edge": 40,
+   "joined": true,
+   "points": 2,
+   "stored": 1.616,
+   "planar": 1.616,
+   "geodesic_between_end_nodes": 1.616,
+   "listed": 1.62,
+   "street": "#40 Shijo-dori north sidewalk, covered (OSM way 571488127), Kawaramachi to Kiyamachi"
+  },
+  {
+   "edge": 41,
+   "joined": true,
+   "points": 2,
+   "stored": 1.479,
+   "planar": 1.479,
+   "geodesic_between_end_nodes": 1.479,
+   "listed": 1.48,
+   "street": "#41 Shijo-dori north sidewalk, covered (OSM way 532008170), ends at the Takase River node"
+  },
+  {
+   "edge": 42,
+   "joined": true,
+   "points": 2,
+   "stored": 1.48,
+   "planar": 1.48,
+   "geodesic_between_end_nodes": 1.48,
+   "listed": 1.48,
+   "street": "#42 Shijo-dori north sidewalk, covered (OSM way 532008170), starts at the Takase River node"
+  },
+  {
+   "edge": 43,
+   "joined": true,
+   "points": 2,
+   "stored": 1.48,
+   "planar": 1.48,
+   "geodesic_between_end_nodes": 1.48,
+   "listed": 1.48,
+   "street": "#43 Shijo-dori north sidewalk, covered (OSM way 532008170), Takase to Kiyamachi"
+  },
+  {
+   "edge": 44,
+   "joined": true,
+   "points": 2,
+   "stored": 1.474,
+   "planar": 1.474,
+   "geodesic_between_end_nodes": 1.474,
+   "listed": 1.47,
+   "street": "#44 Shijo-dori north sidewalk, covered (OSM way 532008170), Takase to Kiyamachi"
+  },
+  {
+   "edge": 45,
+   "joined": true,
+   "points": 2,
+   "stored": 3.925,
+   "planar": 3.925,
+   "geodesic_between_end_nodes": 3.925,
+   "listed": 3.93,
+   "street": "#45 Signalised crossing over Kiyamachi-dori (OSM way 532008165, covered=yes)"
+  },
+  {
+   "edge": 46,
+   "joined": true,
+   "points": 2,
+   "stored": 2.84,
+   "planar": 2.84,
+   "geodesic_between_end_nodes": 2.84,
+   "listed": 2.84,
+   "street": "#46 Signalised crossing over Kiyamachi-dori (OSM way 532008165, covered=yes)"
+  },
+  {
+   "edge": 47,
+   "joined": true,
+   "points": 2,
+   "stored": 1.625,
+   "planar": 1.625,
+   "geodesic_between_end_nodes": 1.625,
+   "listed": 1.62,
+   "street": "#47 Shijo-dori north sidewalk, covered (OSM way 571523296), Kiyamachi to Pontocho"
+  },
+  {
+   "edge": 48,
+   "joined": true,
+   "points": 2,
+   "stored": 1.337,
+   "planar": 1.337,
+   "geodesic_between_end_nodes": 1.337,
+   "listed": 1.34,
+   "street": "#48 Shijo-dori north sidewalk, covered (OSM way 532008159), Kiyamachi to Pontocho"
+  },
+  {
+   "edge": 49,
+   "joined": true,
+   "points": 2,
+   "stored": 3.724,
+   "planar": 3.724,
+   "geodesic_between_end_nodes": 3.724,
+   "listed": 3.72,
+   "street": "#49 Shijo-dori north sidewalk, covered (OSM way 532008167), Kiyamachi to Pontocho"
+  },
+  {
+   "edge": 50,
+   "joined": true,
+   "points": 2,
+   "stored": 34.132,
+   "planar": 34.132,
+   "geodesic_between_end_nodes": 34.133,
+   "listed": 34.13,
+   "street": "#50 Shijo-dori north sidewalk, covered (OSM way 532008167), Kiyamachi to Pontocho"
+  },
+  {
+   "edge": 51,
+   "joined": true,
+   "points": 2,
+   "stored": 3.891,
+   "planar": 3.891,
+   "geodesic_between_end_nodes": 3.891,
+   "listed": 3.89,
+   "street": "#51 Shijo-dori north sidewalk, uncovered (OSM way 542888424), at the Pontocho mouth"
+  },
+  {
+   "edge": 52,
+   "joined": true,
+   "points": 2,
+   "stored": 5.378,
+   "planar": 5.378,
+   "geodesic_between_end_nodes": 5.378,
+   "listed": 5.38,
+   "street": "#52 Shijo-dori north sidewalk, uncovered (OSM way 228073861), between Pontocho and the bridge"
+  },
+  {
+   "edge": 53,
+   "joined": true,
+   "points": 2,
+   "stored": 2.27,
+   "planar": 2.27,
+   "geodesic_between_end_nodes": 2.27,
+   "listed": 2.27,
+   "street": "#53 Shijo-dori north sidewalk, uncovered (OSM way 228073861), at the bridge's west end"
+  },
+  {
+   "edge": 54,
+   "joined": true,
+   "points": 2,
+   "stored": 32.852,
+   "planar": 32.852,
+   "geodesic_between_end_nodes": 32.853,
+   "listed": 32.85,
+   "street": "#54 Shijo Ohashi bridge, north pedestrian area (OSM area way 1560746285, layer 1); authored approach"
+  }
+ ],
+ "all_agree": true
+}

@@ -1,5 +1,30 @@
 # Agent checkpoint · Explore and Together homepage
 
+28 December 2026, evening · **Step 2 is with the owner: one picture comparing the two stretches,
+checked and corrected by the licensing reviewer. Nobody has looked at it yet.**
+
+- Step 2 started the same evening on the owner's word. The experience designer drew the picture
+  by script from the route file and the photo records. A, Karasuma to the Nishiki Market
+  entrance: 380 m, 6 min 20 s at 1 m per second, 2 sights, one at each end. B, Shinkyōgoku to
+  Shijō Bridge: 420 m, 7 min, 3 sights within its last 96 m. The designer's own pick, labelled
+  as a judgement, is B. Record: [stretch-choice](../evidence/realism-01/stretch-choice/README.md).
+- The licensing reviewer checked 33 points: 19 confirmed, 7 corrected, 6 not provable either
+  way, 1 wrong. Lengths, times, positions and every count hold. The corrections are words about
+  licences, and the picture was drawn again from the corrected data.
+- Wrong, in step 1's method: SuperSplat pages were opened by script, which that platform's terms
+  forbid. No script opens them again. The rule is in
+  [team.md](team.md#what-every-task-brief-contains).
+- Corrected in step 1's record: the Commons category of the 26 December report exists, with 282
+  files, under a title written with a long ō; and reference R4 carries a "no AI" condition.
+- Question 13 is answered on rights: the covered-street splat may be used under CC BY 4.0 with
+  credit, and a person has to download it. The owner has not agreed yet.
+- Checked by script only: 17 layout checks, a recount of lengths, times and photo counts, and a
+  phone-sized browser. Not checked: nobody, person or agent, has looked at the picture or at any
+  photograph counted on it.
+- Asked of the owner, thirteen answers by tapping on the private page: the reference by day and
+  by night, keep or drop for the splat, mesh and 360 steps, question 13 and the stretch.
+- Next: nothing starts until the owner answers.
+
 28 December 2026, later · **Step 1 of the path is with the owner: six eye-level references to
 open on the phone. Nobody has looked at them yet. Step 2 has not started.**
 

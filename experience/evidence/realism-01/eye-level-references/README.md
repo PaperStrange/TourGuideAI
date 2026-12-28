@@ -75,6 +75,9 @@ By the director's script, the same day:
   search. The Commons API refused five of six requests, so that part of the search is thin.
 - **A report of 26 December** named a Commons category with 282 stills of Shijō Street in
   2026. No category of that exact title was found; the count is not confirmed.
+  **Corrected on 28 December by the licensing reviewer:** the category exists as
+  "Category:Shijō Street in 2026", written with a long ō, with 282 files and 2 subcategories.
+  Step 1 had asked for the title without the long ō.
 - **Without a capture on foot,** neither stretch reaches the level of R1, R2 or R3. The east
   stretch comes nearest, at its last 90 m only. Night has no source on either stretch.
 - **Other people have published Kyoto splats.** The Pontochō lane (R2) and a festival float on
@@ -84,6 +87,23 @@ By the director's script, the same day:
 - **A first budget for the phone** is in `result.json` (`phone_budget`): a start of 1 million
   splats on screen and about 23 MB per 100 m. Every figure in it waits for a measurement on the
   phone.
+
+## Corrections after the rights check (28 December 2026)
+
+The licensing reviewer checked this record the same day. Its full record is in
+[stretch-choice/rights-check](../stretch-choice/rights-check/check.json).
+
+- **The method broke a platform's terms.** The probes of the three SuperSplat pages (R1, R2, R3)
+  were made by script, and the terms of that platform forbid automated access. The probe files
+  stay here as the record of what was done. No script opens SuperSplat or PlayCanvas pages
+  again: a person opens them.
+- **R4 carries a "no AI" condition** on its page, which the result above left out: no capture of
+  it is given to a generative AI tool. R4 and R5 are on a site whose terms bar anyone under 18.
+- **R1's licence and download are confirmed** (CC BY 4.0). It may stand in for the rehearsal
+  street with credit once the owner agrees, downloaded by a person with the page's own button.
+- **The Nishiki Market clip is CC BY 4.0**, read at its Commons record. It lies inside the
+  market, between the two stretches of step 2.
+- **The Commons category of the 26 December report exists**, as corrected in the finding above.
 
 ## Files
 

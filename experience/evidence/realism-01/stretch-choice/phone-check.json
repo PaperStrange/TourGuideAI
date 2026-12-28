@@ -1,0 +1,262 @@
+{
+ "what": "How the picture is laid out in a phone-sized browser. Numbers only: nobody looked at a screenshot.",
+ "limits": [
+  "This is a desktop browser build told to behave like the phone, not the phone itself.",
+  "It renders in software, so it says nothing about speed on the real phone.",
+  "It does not show how a chat app, a gallery or a file viewer would show the picture."
+ ],
+ "picture": {
+  "file": "stretch-choice.png",
+  "width_px": 1080,
+  "height_px": 15054,
+  "sha256": "466aa0734d6956b873b733c92c8360156ad840f23f852a9acb346f97ddf0f8fe"
+ },
+ "device_profile": {
+  "name": "Pixel 9",
+  "viewport_css": [
+   360,
+   732
+  ],
+  "device_scale_factor": 3,
+  "is_mobile": true,
+  "has_touch": true
+ },
+ "browser_version": "158.0.8127.36",
+ "cases": [
+  {
+   "case": "picture opened by itself",
+   "viewport_css": [
+    1080,
+    2196
+   ],
+   "device_pixel_ratio": 3,
+   "visual_viewport": {
+    "width": 1080,
+    "height": 2196,
+    "scale": 0.3333333432674408
+   },
+   "image_natural_px": [
+    1080,
+    15054
+   ],
+   "image_shown_css": [
+    1080,
+    15054
+   ],
+   "page_scroll_css": [
+    1080,
+    15054
+   ],
+   "screen_pixels_per_picture_pixel": 1,
+   "smallest_text_on_screen_px": 40,
+   "smallest_text_on_screen_css_px": 13.33,
+   "picture_fills_the_width": true,
+   "sideways_scroll_needed": false,
+   "screens_to_scroll": 6.86,
+   "shots": [
+    {
+     "file": "case0-shot0.png (scratch, deleted after the comparison)",
+     "scroll_y_css": 0,
+     "image_top_in_view_css": 0,
+     "image_left_in_view_css": 0,
+     "comparison": {
+      "compared": true,
+      "screenshot_px": [
+       1080,
+       2196
+      ],
+      "picture_rows_compared": [
+       0,
+       2196
+      ],
+      "pixels_compared": 2371680,
+      "share_of_screenshot_compared": 1.0,
+      "largest_difference_of_255": 0,
+      "pixels_differing_by_more_than_2": 0,
+      "share_identical": 1.0
+     }
+    },
+    {
+     "file": "case0-shot1.png (scratch, deleted after the comparison)",
+     "scroll_y_css": 6429,
+     "image_top_in_view_css": -6429,
+     "image_left_in_view_css": 0,
+     "comparison": {
+      "compared": true,
+      "screenshot_px": [
+       1080,
+       2196
+      ],
+      "picture_rows_compared": [
+       6429,
+       8625
+      ],
+      "pixels_compared": 2371680,
+      "share_of_screenshot_compared": 1.0,
+      "largest_difference_of_255": 0,
+      "pixels_differing_by_more_than_2": 0,
+      "share_identical": 1.0
+     }
+    },
+    {
+     "file": "case0-shot2.png (scratch, deleted after the comparison)",
+     "scroll_y_css": 12858,
+     "image_top_in_view_css": -12858,
+     "image_left_in_view_css": 0,
+     "comparison": {
+      "compared": true,
+      "screenshot_px": [
+       1080,
+       2196
+      ],
+      "picture_rows_compared": [
+       12858,
+       15054
+      ],
+      "pixels_compared": 2371680,
+      "share_of_screenshot_compared": 1.0,
+      "largest_difference_of_255": 0,
+      "pixels_differing_by_more_than_2": 0,
+      "share_identical": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "case": "picture in a page, edge to edge",
+   "viewport_css": [
+    360,
+    732
+   ],
+   "device_pixel_ratio": 3,
+   "visual_viewport": {
+    "width": 360,
+    "height": 732,
+    "scale": 1
+   },
+   "image_natural_px": [
+    1080,
+    15054
+   ],
+   "image_shown_css": [
+    360,
+    5018
+   ],
+   "page_scroll_css": [
+    360,
+    5018
+   ],
+   "screen_pixels_per_picture_pixel": 1,
+   "smallest_text_on_screen_px": 40,
+   "smallest_text_on_screen_css_px": 13.33,
+   "picture_fills_the_width": true,
+   "sideways_scroll_needed": false,
+   "screens_to_scroll": 6.86,
+   "shots": [
+    {
+     "file": "case1-shot0.png (scratch, deleted after the comparison)",
+     "scroll_y_css": 0,
+     "image_top_in_view_css": 0,
+     "image_left_in_view_css": 0,
+     "comparison": {
+      "compared": true,
+      "screenshot_px": [
+       1080,
+       2196
+      ],
+      "picture_rows_compared": [
+       0,
+       2196
+      ],
+      "pixels_compared": 2371680,
+      "share_of_screenshot_compared": 1.0,
+      "largest_difference_of_255": 0,
+      "pixels_differing_by_more_than_2": 0,
+      "share_identical": 1.0
+     }
+    },
+    {
+     "file": "case1-shot1.png (scratch, deleted after the comparison)",
+     "scroll_y_css": 2143,
+     "image_top_in_view_css": -2143,
+     "image_left_in_view_css": 0,
+     "comparison": {
+      "compared": true,
+      "screenshot_px": [
+       1080,
+       2196
+      ],
+      "picture_rows_compared": [
+       6429,
+       8625
+      ],
+      "pixels_compared": 2371680,
+      "share_of_screenshot_compared": 1.0,
+      "largest_difference_of_255": 0,
+      "pixels_differing_by_more_than_2": 0,
+      "share_identical": 1.0
+     }
+    },
+    {
+     "file": "case1-shot2.png (scratch, deleted after the comparison)",
+     "scroll_y_css": 4286,
+     "image_top_in_view_css": -4286,
+     "image_left_in_view_css": 0,
+     "comparison": {
+      "compared": true,
+      "screenshot_px": [
+       1080,
+       2196
+      ],
+      "picture_rows_compared": [
+       12858,
+       15054
+      ],
+      "pixels_compared": 2371680,
+      "share_of_screenshot_compared": 1.0,
+      "largest_difference_of_255": 0,
+      "pixels_differing_by_more_than_2": 0,
+      "share_identical": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "case": "picture in a page with 16 px kept free at each side",
+   "viewport_css": [
+    360,
+    732
+   ],
+   "device_pixel_ratio": 3,
+   "visual_viewport": {
+    "width": 360,
+    "height": 732,
+    "scale": 1
+   },
+   "image_natural_px": [
+    1080,
+    15054
+   ],
+   "image_shown_css": [
+    328,
+    4571.953125
+   ],
+   "page_scroll_css": [
+    360,
+    4572
+   ],
+   "screen_pixels_per_picture_pixel": 0.9111,
+   "smallest_text_on_screen_px": 36.44,
+   "smallest_text_on_screen_css_px": 12.15,
+   "picture_fills_the_width": false,
+   "sideways_scroll_needed": false,
+   "screens_to_scroll": 6.25,
+   "shots": []
+  }
+ ],
+ "pixel_comparison": {
+  "screenshots_compared": 6,
+  "every_compared_pixel_matches_the_picture": true,
+  "method": "each screenshot taken in the phone-sized browser is subtracted, pixel by pixel, from the same rows of the picture"
+ }
+}
