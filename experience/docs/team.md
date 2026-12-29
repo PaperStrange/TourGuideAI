@@ -47,15 +47,32 @@ A role always starts from a written task brief and remembers nothing.
 A separate session is told in its brief which role file to read first. Sub-sessions are
 started directly by the director, never on a timer.
 
+## The director and one block of work
+
+These rules hold since 29 December 2026; their purpose is that the director's conversation grows slowly and is summarised less often. The director:
+- It decides, writes the task lines of each brief (the lines about the one task), checks what comes back and reports to the owner. It runs no build and no web search and writes no long file: those go to a role. Its own commands are stored ones (saved as files before they run) that print a few lines: the check of the end result at phone size ([check 1 below](#how-results-are-checked)), the gates and the verifier ([section 6 of the brief](../../CLAUDE.md#6-commands-that-work)), and the scan and the push (last point of this list).
+- Work that takes three or more tool steps, is likely to fail on the way, or produces a file goes to a role, or to a helper if it is routine collection. A quick lookup or a small edit the director does itself.
+- It reads in full the start-here brief, its own state file, and whatever it sends to the owner or asks the owner to decide on. What goes to the owner is therefore short: one picture or one page that opens on a phone, and at most twelve lines of text. Any other file it opens by search and reads at most 100 lines at a time; the checker does the full reading.
+- It sends nothing and pushes nothing unless the result says "checked: pass" and by whom. If the owner asks for a result before its check, it goes labelled "not checked".
+- Only the director commits to the delivery branch (this one), pushes it and releases: with one stored command (`git push` for the one branch), after a stored scan of the outgoing commits, never to `master`, and to `gh-pages` only on the owner's explicit yes. The scan searches the lines those commits add, their file names, authors and messages for the director's list of private words, which serves the privacy rule in [section 4 of the brief](../../CLAUDE.md#4-rules-that-always-apply); script and list stay off the branch, because the list is itself private.
+
+One block of work:
+- A block is one stored script that runs without a step by the director. A role makes the work, a second agent checks it, the maker fixes it once, and the failed checks run again. The block ends in a checked file. It sends, pushes and publishes nothing.
+- One agent per task, run as the role that owns the task's question, at the effort level the owner has set. The exception is a helper without a role file that does routine collection (searching, matching quotes, drawing from a fixed form): it runs at a lower level that the director picks to control usage.
+- Agents that only read, and share no file and no open decision, may run up to three at once. Anything that edits files runs one at a time.
+- A block lasts at most 50 minutes. Each run has a budget of minutes and tool steps in its brief. When the budget is used up, return `partial` or `blocked`; do not run on.
+- With every launch the director sets a reminder for five minutes after the block's time limit. A reminder wakes the director; it starts no agent.
+
 ## What every task brief contains
 
+A brief is a file with its own number. It names the role file to read first and contains:
+
 1. The goal of the task and what it is for.
-2. What is already known or ruled out.
-3. The files to read first.
+2. What is already known or ruled out, and the decisions in force, cited by section of the start-here brief or by question number from [the table below](#questions-open-with-the-owner).
+3. The files to read first, with line ranges.
 4. The output wanted, its format and where to write it. For a separate session, also the
    branch it may push to: the director cannot read that session's disk.
-5. The limits: reading budget, number of web requests, no `/tmp`, the privacy rules, and the
-   rule on scripted access below.
+5. The limits: a budget of minutes and tool steps, a reading budget, the number of web requests, no `/tmp`, the privacy rules, and the rule on scripted access below.
 6. What "done" means.
 
 Three more rules:
@@ -63,19 +80,27 @@ Three more rules:
 - A brief never asks for transcripts or a "chain of thought". On 20 December 2026 a safety
   filter stopped an agent whose brief asked for that. Ask for the reasoning steps from
   evidence to recommendation, and hand over extracted inputs.
-- Before a script or a scripted browser opens a site, the agent reads that site's terms on
-  automated access and its `robots.txt`, and obeys both. On 28 December 2026 the licensing
+- Before a script or a scripted browser opens a site, the agent writes down each host and what
+  its terms on automated access and its `robots.txt` say, and obeys both. On 28 December 2026 the licensing
   reviewer found that step 1 had opened SuperSplat pages by script although that platform's
   terms forbid automated access. No script opens SuperSplat or PlayCanvas pages: a person does.
+
+If you make the work:
+- Read the usage figures as your first step only where your brief says how. At the stops it gives, by default 80% of the five-hour allowance or 90% of the weekly one, stop and return `blocked`.
+- Send long output to a log file. Print only the count, the first error and the last lines.
+- Return at most 2,000 characters: status (done, partial or blocked), the result in three lines, up to five paths, three assumptions and how many more there are, the one decision you need, what you did not check, steps and minutes used. The rest goes in a full-return file of at most 60 lines, off the branch, where the brief says; a separate session puts it below the short part of its last reply.
+- Decide nothing that the brief does not give you. Return it as an assumption or a question.
+- If the brief names no branch for an output, commit and push nothing. Who commits to the delivery branch and pushes it: see [the director's rules](#the-director-and-one-block-of-work).
 
 ## When a brief leaves a point out
 
 A role does not guess a missing point. The rules in the brief apply whether or not the task
 brief repeats them. For the rest, these defaults hold:
 
-- **No place for the result:** return the whole result in your reply. Files you have to make
-  (a picture, a page) go under ignored `artifacts/`, with their paths in the reply. Commit
-  and push nothing.
+- **No place for the result:** return it in your reply, up to the 2,000 characters above; the rest, and files you have to make
+  (a picture, a page) go under ignored `artifacts/`, with their paths in the reply. A separate
+  session, whose disk the director cannot read, puts the rest below the short part of its last
+  reply. Commit and push nothing.
 - **No format:** Markdown, with the parts your role file lists under "What you return".
 - **No number of web requests, or no stop:** do the task once, use as few requests as it
   needs, report how many, and start no further round on your own.
@@ -87,7 +112,7 @@ brief repeats them. For the rest, these defaults hold:
 
 Eleven questions were put to the owner on 21 and 22 December 2026. On 28 December the owner
 answered 5 and 10 and part of 4, so those rows are gone or shortened; the other numbers are
-unchanged. Questions 12 and 13 came out of step 1 the same day. Each default applies until the
+unchanged. Questions 12 and 13 came out of step 1 the same day. Questions 14 to 16, on how the team works, were added on 29 December 2026 with their defaults already applied. Each default applies until the
 owner answers. When the owner answers, the director records it in the checkpoint and removes
 the question here.
 
@@ -104,18 +129,22 @@ the question here.
 | 11 | What happens to the handover on `master`? | Untouched; the brief marks it as archived |
 | 12 | Which of the six [eye-level references](../evidence/realism-01/eye-level-references/README.md) sets the bar by day and by night, or does none? | No bar is set; step 3 compares the methods against all six |
 | 13 | May the openly licensed splat of a Kyoto covered shopping street stand in for the rehearsal street, for the splat method only? | Not used until the owner agrees. Checked on 28 December 2026: its licence, CC BY 4.0, allows it with credit; a person downloads it, and an account, if the page asks for one, is the owner's decision |
+| 14 | May routine work (searching, quote checks, drawing from a fixed form) run below the owner's effort level? | Applied since 29 December 2026: yes, for a helper without a role file, at a lower level that the director picks; a role keeps the owner's level |
+| 15 | May up to three agents run at once when they only read and share no file and no open decision? | Applied since 29 December 2026: yes; anything that edits files runs one at a time |
+| 16 | May the director leave the full reading of a result that does not go to the owner to the checker, and itself check the numbers and two claims? | Applied since 29 December 2026: the checker reads in full; the director reads in full the start-here brief, its state file and what goes to the owner, and anything else by search |
 
 ## Usage
 
 Usage is limited by a five-hour allowance and a weekly allowance; the figures below are
 percentage points of each. The owner's rule: watch the five-hour limit, control usage through
 the effort level (the setting for how much reasoning an agent spends) and rely on
-sub-sessions. Role files set no effort level: a role runs at the level the owner has set,
-which is the highest level since 28 December 2026.
+sub-sessions. Role files set no effort level. Since 28 December 2026 the owner's level is the
+highest one.
 
-- Before any run with more than one agent, the director takes a fresh usage reading.
-- One agent at a time, at the effort level the owner has set.
-- Stop at 80% of the five-hour allowance and at 90% of the weekly one.
+- A block starts only if the usage reading plus the block's budget stays under 80% of the five-hour allowance and under 90% of the weekly one. By the three rows of 29 December 2026 below, 50 minutes of agent work take 12 to 23 points of the five-hour allowance and 3 to 6 of the weekly one.
+- The director reads usage before and after a block and not during it. For an agent's own reading, see "If you make the work" under [What every task brief contains](#what-every-task-brief-contains).
+- At or above a stop nothing starts, unless the owner says so for one named block. The director records that.
+- How many agents run at once, and at which effort level: see [one block of work](#the-director-and-one-block-of-work).
 
 | Measured | Result |
 | --- | --- |
@@ -123,6 +152,9 @@ which is the highest level since 28 December 2026.
 | Two agents in parallel at high effort | about 15 five-hour points in two minutes |
 | One step in the director's long conversation | about 3 to 4 five-hour points, which is why work moves into fresh sessions |
 | 28 December 2026: one agent at the highest effort level | 17 five-hour points in 47 minutes on its own; 28 points in 41 minutes with the director working beside it |
+| 29 December 2026: nine agents, three at once twice, mixed effort levels | 35 minutes; 16 points of the five-hour allowance and 4 of the weekly one |
+| 29 December 2026: seven agents, four at once at the start, mixed effort levels | 86 minutes; 33 points of the five-hour allowance and 10 of the weekly one |
+| 29 December 2026: the first block under the rules above: a maker, two checkers, one fix round, two second checks; two at once at most | 48 minutes; 12 points of the five-hour allowance and 3 of the weekly one |
 
 ## Releases
 
@@ -147,8 +179,16 @@ The site is free to use and open to donations.
 4. **By the repository's own checks,** listed in [the brief](../../CLAUDE.md#6-commands-that-work).
 5. **By the owner,** on their own phone. That judgement decides.
 
-After a task, the director records the outcome in
-[the checkpoint](agent-checkpoint.md), newest entry first.
+If you check the work:
+- You did not write it, you read it in full, and you run as the role that owns the claims at risk: for licence claims, the licensing reviewer.
+- Check in this order: the brief itself, the method (site terms, `robots.txt`, rights), the result claim by claim, privacy, and the assumptions against the decisions in force. Say for each claim whether it holds, and say what you could not check.
+- After a fix, run the failed checks again on the final version.
+- A summary made for a later brief is checked by the agent that first uses it: two of its claims against the source.
+
+Records:
+- Decisions in force stand in [the start-here brief](../../CLAUDE.md) and in [the table of questions](#questions-open-with-the-owner). An entry of [the checkpoint](agent-checkpoint.md) dated later wins over both, as the brief says, until the director has written it into them. No further list of decisions is kept. Only the director writes decisions; a brief cites them by section, by question number or by the date of the checkpoint entry. After a task the director records the outcome in the checkpoint, newest entry first; it keeps the history.
+- Nothing that a later step needs stays only in a conversation. Checked work that may be public goes to the branch after the block, as [the director's rules](#the-director-and-one-block-of-work) say. Briefs, returns, logs and the director's state file (its own dated notes) stay off the branch. A separate session and the director cannot read each other's disk. Its brief is the text of the message that starts it; its return is its last reply, the short part first and the full part below it, which the director reads from that session's record. Neither goes on the branch.
+- The director writes a line in its state file, with the time, in the same step as any launch, push or release, and at each decision. When its conversation has been cut down to a summary, it first reads its state file and the newest checkpoint entry.
 
 ## Keeping these files right
 
@@ -174,3 +214,10 @@ pages show no date):
 | Each agent needs an objective, an output format, guidance on sources and clear boundaries; results are stored as files and passed by reference | <https://www.anthropic.com/engineering/multi-agent-research-system> (13 June 2025) |
 | Keep what an agent reads small and high in signal; keep notes outside the conversation | <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> (29 September 2025) |
 | Start with the simplest arrangement; pause for a person at checkpoints | <https://www.anthropic.com/engineering/building-effective-agents> (19 December 2024) |
+| Agents run at once only when they only read and share nothing: "Delegate independent work in parallel only when the tasks don't depend on each other's results." | <https://code.visualstudio.com/docs/copilot/agents/subagents> (15 December 2026; read 28 December 2026) |
+| Anything that edits files runs one at a time: "Actions carry implicit decisions, and conflicting decisions carry bad results" | <https://cognition.com/blog/dont-build-multi-agents> (12 June 2025; read 28 December 2026) |
+| A maker returns a short summary and keeps the rest in a file: a sub-agent hands back "only a condensed, distilled summary of its work" | <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> (29 September 2025; read 28 December 2026) |
+| One stored script runs a block, so its intermediate results stay out of the director's conversation: the agent "writes a Python script that orchestrates the entire workflow" | <https://www.anthropic.com/engineering/advanced-tool-use> (24 November 2025; read 28 December 2026) |
+| The state file and the checkpoint carry the work past a summarised conversation: "leaving clear artifacts for the next session." | <https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents> (26 November 2025; read 28 December 2026) |
+| Long output goes to a log file: an oversized tool response is replaced "with a file path reference and a preview of the first 10 lines" | <https://www.langchain.com/blog/context-management-for-deepagents> (28 January 2026; read 29 December 2026) |
+| Usage is budgeted before a block starts: "agents typically use about 4× more tokens than chat interactions" | <https://www.anthropic.com/engineering/multi-agent-research-system> (13 June 2025; read 28 December 2026) |

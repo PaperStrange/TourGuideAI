@@ -63,7 +63,7 @@ record, newest entry first; a checkpoint entry dated later than this section win
   9. Public site, then extend along the route. Production release, only on the owner's yes.
 
   Steps 1 to 4 need nobody in Kyoto. Steps 5 and 7 wait for someone to film a street.
-- **Open with the owner:** eleven questions. Steps 1 and 2 were delivered on 28 December (six
+- **Open with the owner:** fourteen questions, three of them added on 29 December. Steps 1 and 2 were delivered on 28 December (six
   references, then the stretch picture, both checked by the licensing reviewer); the owner has
   not chosen yet: [questions and defaults](experience/docs/team.md#questions-open-with-the-owner).
 - **Public site:** since 20 December it shows the October version of the test page
@@ -75,7 +75,7 @@ record, newest entry first; a checkpoint entry dated later than this section win
 
 | Read | Why |
 | --- | --- |
-| The first 70 lines of [the checkpoint](experience/docs/agent-checkpoint.md) (150 KB: search the rest) | What the owner decided up to 20 December and why the pilot was rejected |
+| The entries at the top of [the checkpoint](experience/docs/agent-checkpoint.md) dated 15 December 2026 or later (150 KB: search the rest) | What the owner decided up to 20 December and why the pilot was rejected |
 | [Lessons](experience/sprints/realism-01/lessons.md) L14 to L18 | Why the pilot of 14 December was rejected while all its checks passed. L15 is older than the 3D main view: section 4 says how to read it |
 | [Decision materials](experience/evidence/realism-01/decision-materials/README.md) | The proofs behind every claim about competitors and sources: 1,008 checked claims about 165 sources |
 | [How the team works](experience/docs/team.md) | Roles, task briefs, usage limits, releases, how results are checked |
@@ -151,7 +151,7 @@ record, newest entry first; a checkpoint entry dated later than this section win
 
 ## 5. How the team works
 
-Each piece of work goes to one role as a written task brief, in a fresh sub-session that the
+Each piece of work goes to one role as a written task brief (routine collection may go to a helper without a role file, see [the team file](experience/docs/team.md#the-director-and-one-block-of-work)), in a fresh sub-session that the
 director starts directly, never on a timer (scheduled sessions did not run on 10 and 11
 December 2026, and nobody was warned). The roles are `technical-artist`, `experience-designer`,
 `licensing-reviewer`, `kyoto-editor`, `community-lead` and `producer`, each with a standing

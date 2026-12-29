@@ -1,5 +1,36 @@
 # Agent checkpoint · Explore and Together homepage
 
+29 December 2026 · **New working rules are in the team file: how work is handed out, checked and
+recorded. The director set them; three of them are defaults the owner has not confirmed.**
+
+- Researched: how others keep a long agent conversation small and hand work to sub-agents. 115
+  findings from 63 pages of 28 publishers; 90 quotes were matched on their page by script and 25
+  were read through the fetch tool. No full talk transcript was read.
+- New in [team.md](team.md#the-director-and-one-block-of-work): what the director does itself
+  and what it reads, and one block of work: one stored script that makes, checks, fixes once and
+  checks again, lasts at most 50 minutes and sends, pushes and publishes nothing.
+- Also in team.md: a maker returns at most 2,000 characters and puts the rest in a file; the
+  checker reads in full and checks in a fixed order; decisions in force stand in the
+  start-here brief and the table of questions, and a later checkpoint entry wins over both;
+  briefs, returns, logs and the director's state file stay off the branch.
+- Replaced: "one agent at a time". Agents that only read and share nothing run up to three at
+  once; anything that edits files runs one at a time. Only the director commits to this branch,
+  pushes and releases, after "checked: pass" and a stored scan of the outgoing commits.
+- Usage rule: a block starts only if the reading plus the block's budget stays under 80% of the
+  five-hour allowance and under 90% of the weekly one.
+- Measured today: nine agents, three at once twice, mixed effort levels: 35 minutes, 16 points
+  of the five-hour allowance and 4 of the weekly one. Seven agents, four at once at the start,
+  mixed effort levels: 86 minutes, 33 and 10 points. The first block under the new rules (a
+  maker, two checkers, one fix round, two second checks; two at once at most): 48 minutes, 12
+  and 3 points. So 50 minutes of agent work take 12 to 23 points of the five-hour allowance and
+  3 to 6 of the weekly one.
+- Open with the owner, [questions 14 to 16](team.md#questions-open-with-the-owner), each with
+  its default already applied: a helper for routine collection runs below the owner's effort
+  level; up to three reading agents run at once; the checker, not the director, reads in full
+  a result that does not go to the owner.
+- Seven practices in the table at the end of team.md carry a quote, a link and a date. The full
+  table of findings stays on the director's disk.
+
 28 December 2026, evening · **Step 2 is with the owner: one picture comparing the two stretches,
 checked and corrected by the licensing reviewer. Nobody has looked at it yet.**
 

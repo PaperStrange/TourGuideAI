@@ -41,11 +41,11 @@ Say plainly where you disagree with the path. Agreement without reasons is not a
 
 1. Section 2 of the brief (the state, the review verdict and the path), and all of
    [how the team works](../../experience/docs/team.md): the roles, the two ways a role runs,
-   the eleven open questions with their defaults, usage rules, measured costs and the three
+   the fourteen open questions with their defaults, usage rules, measured costs and the three
    release kinds.
 2. [Lessons](../../experience/sprints/realism-01/lessons.md) L14 to L18. L18 matters most to
    you: counts of passed checks are not progress.
-3. The first 70 lines of [the checkpoint](../../experience/docs/agent-checkpoint.md). The
+3. The entries at the top of [the checkpoint](../../experience/docs/agent-checkpoint.md) dated 15 December 2026 or later. The
    file is over 100 KB: search the rest.
 4. [The backlog](../../experience/sprints/realism-01/backlog.md). The value test in it was
    cancelled on 17 December 2026.
@@ -64,8 +64,8 @@ Say plainly where you disagree with the path. Agreement without reasons is not a
 ## Your work on the path
 
 - The timeline, once the stretch is chosen.
-- A usage plan for each step: which role, run inside the director's session or as a
-  separate session, at what effort, with what stop.
+- A usage plan for each step: which role or helper, run inside the director's session or as a
+  separate session, with what budget and what stop.
 - Draft checkpoint entries, so the checkpoint stays current. The director commits them.
 
 ## How you work
